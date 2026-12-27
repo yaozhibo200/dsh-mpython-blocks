@@ -1,0 +1,177 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="JyW8C0g,Xl3ZP,bzVQsV">zhi_nan_zhen</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="Gj=EeL}5ROUM6:6rcw(]" x="-238" y="-487">
+    <next>
+      <block type="hunan_mpython_magnetic_init" id="[`?^0@-$MTQjxL_~csk%">
+        <next>
+          <block type="hunan_mpython_magnetic_calibrate" id="i(L@jvVSSkLudXF,Lz$3">
+            <next>
+              <block type="hunan_mpython_magnetic_peeling" id="Vid|-%JGgQ|vTgnQs/IN">
+                <next>
+                  <block type="hunan_mpython3_init_wifi" id=";xlCks@}r}_nM$^glKoZ">
+                    <field name="ssid">my_wifi</field>
+                    <field name="password">12345678</field>
+                    <next>
+                      <block type="hunan_dengdaizhidao" id="9$B`wdgyT9_TSH5?KRP3">
+                        <value name="BOOL">
+                          <block type="hunan_mpython_wifi_isconnected" id="V)Q]Md[}#mXG?S4;w4`i"></block>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_display_DispChar_5lines" id="IjHI.:qjGg?x-O0[ilCW">
+                            <value name="message">
+                              <shadow type="text" id="+$3L1{/)=LG!w|?uWOM_">
+                                <field name="TEXT">WiFi连接成功</field>
+                              </shadow>
+                            </value>
+                            <value name="DispChar_5lines">
+                              <shadow type="hunan_mpython_4_lines" id="v{~7St.^[Fxp]g~Tg*?.">
+                                <field name="line">1</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_siot_init" id="73x;;!idB+!3:#N!HJ%z">
+                                <value name="CLIENT_ID">
+                                  <shadow type="text" id="9x_KKKZkC0roZRqSX^Vb">
+                                    <field name="TEXT">userA</field>
+                                  </shadow>
+                                </value>
+                                <value name="SERVER">
+                                  <shadow type="text" id="7[riHiEHB!$x_Z#Tte((">
+                                    <field name="TEXT">192.168.1.150</field>
+                                  </shadow>
+                                </value>
+                                <value name="IOT_USER">
+                                  <shadow type="text" id=")b$as!aZHCaHWO(9L?Tz">
+                                    <field name="TEXT">siot</field>
+                                  </shadow>
+                                </value>
+                                <value name="IOT_PWD">
+                                  <shadow type="text" id="B^+7#b9[OTj7dFO;8We#">
+                                    <field name="TEXT">zhangkong</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_siot_connect" id="M4te)F|4A_T*0PxKi_AH">
+                                    <next>
+                                      <block type="hunan_dengdaizhidao" id="T3IhsuNWsz}}s7-HL6H~">
+                                        <value name="BOOL">
+                                          <block type="hunan_mpython_siot_isconnected" id="Y]d_sBxO=P/L#aCE!.KH"></block>
+                                        </value>
+                                        <next>
+                                          <block type="hunan_mpython_display_DispChar_5lines" id="x4c.R{JL}a).83B%O%B:">
+                                            <value name="message">
+                                              <shadow type="text" id="K!uc3A91O|kH0JL8v1^z">
+                                                <field name="TEXT">MQTT连接成功</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="hunan_mpython_4_lines" id="Vm%Mm^}A7xpL*?;@qy*1">
+                                                <field name="line">2</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="hunan_repeat_until" id=".:r`v9`A(a?_$a+HAMmC">
+                                                <value name="BOOL">
+                                                  <block type="hunan_mpython_button_pressed" id="}%P5$Q)0x8BZY8!G5^%V">
+                                                    <field name="button">b</field>
+                                                    <field name="action">PRESSED</field>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO">
+                                                  <block type="variables_set" id="76Nc.[`U@)(R-Or!m$MH">
+                                                    <field name="VAR" id="JyW8C0g,Xl3ZP,bzVQsV">zhi_nan_zhen</field>
+                                                    <value name="VALUE">
+                                                      <block type="hunan_string_to_number" id="Hy);fX!%1}}RCH5fKxM[">
+                                                        <field name="TYPE">int</field>
+                                                        <value name="TEXT">
+                                                          <shadow type="text" id="g8:9-7R+apLFw*w?joQ;">
+                                                            <field name="TEXT">1</field>
+                                                          </shadow>
+                                                          <block type="hunan_mpython_magnetic_get_heading" id="(v3.8UjrEyX6=E!:{|FC"></block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="hunan_mpython_display_DispChar_5lines" id="03xSJ_,RB$?Kog.e6$)*">
+                                                        <value name="message">
+                                                          <shadow type="text" id="WO10^]L=Qt])wN8%TPJ7">
+                                                            <field name="TEXT">与北方向的夹角：</field>
+                                                          </shadow>
+                                                          <block type="hunan_text_join" id="1x,fWKgw9|hJ.$yBFcI^">
+                                                            <value name="TEXT1">
+                                                              <shadow type="text" id="R@hVYHx1`$oh~MJM`UZV">
+                                                                <field name="TEXT"></field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="Vq5HXzhwHYglF{}nMfG_">
+                                                                <field name="VAR" id="JyW8C0g,Xl3ZP,bzVQsV">zhi_nan_zhen</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="TEXT2">
+                                                              <shadow type="text" id="~m0JIy(,`d(h;^8vLK3R">
+                                                                <field name="TEXT">度</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="DispChar_5lines">
+                                                          <shadow type="hunan_mpython_4_lines" id="Ag;nN7r@ZMKI]^z?.O?!">
+                                                            <field name="line">3</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="hunan_mpython_siot_publish_to" id="Dz{KkAyFWPD7u?4m@_I.">
+                                                            <value name="MESSAGE">
+                                                              <shadow type="text" id="{pkivvlcV-oB+,fY4Fhc">
+                                                                <field name="TEXT"></field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="o[e-|YDv=9W.H%G6[VnU">
+                                                                <field name="VAR" id="JyW8C0g,Xl3ZP,bzVQsV">zhi_nan_zhen</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="TOPIC">
+                                                              <shadow type="text" id="QAWRp0an[|[orVB;^JN0">
+                                                                <field name="TEXT">共享单车/方向</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="hunan_wait_seconds" id="rsc@s~o2.9#xlI#AK0-R">
+                                                                <value name="TIME">
+                                                                  <shadow type="math_number" id="/X!`+:OW$q+r%vQd+`aG">
+                                                                    <field name="NUM">1</field>
+                                                                  </shadow>
+                                                                </value>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

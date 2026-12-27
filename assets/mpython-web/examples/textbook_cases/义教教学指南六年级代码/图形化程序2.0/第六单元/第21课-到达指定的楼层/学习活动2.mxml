@@ -1,0 +1,312 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="^-2)2_#IABJ[qL[qW4b9">i</variable>
+    <variable id="Gn^V0?,P;iH:VbkDSzSi">j</variable>
+    <variable id="Wja$bK(^#]8=sZ.A=[8H">z</variable>
+  </variables>
+  <block type="mpython_main" id="5`k6i{.Q~J#joPM(zi4:" x="-312" y="-287">
+    <next>
+      <block type="mpython_v3_show_clear" id="S`@L3FD-BYVuL%)oPDjZ">
+        <field name="type"></field>
+        <next>
+          <block type="mpython_v3_show_txt_row" id="~QW(O)Z|-gguIW6,2cR@">
+            <field name="color">#ffffff</field>
+            <field name="wrap">False</field>
+            <value name="row">
+              <shadow type="mpython_v3_show_7_lines" id="Ukb9dSl[J;2-n]n6`zik">
+                <field name="row">1</field>
+              </shadow>
+            </value>
+            <value name="title">
+              <shadow type="text" id="AU2FZIN^Z#/TXOuqs.7b">
+                <field name="TEXT">A--1楼   B--2楼</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_v3_show_txt_row" id="X8LVN_]M.5FZGj:TI/9$">
+                <field name="color">#ffffff</field>
+                <field name="wrap">False</field>
+                <value name="row">
+                  <shadow type="mpython_v3_show_7_lines" id="vt=aJ0Om6Ipk,}~/r]TA">
+                    <field name="row">2</field>
+                  </shadow>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="b^lP3Vbr%9fYY6x(;tOO">
+                    <field name="TEXT">刷卡选择楼层</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_v3_show_show" id="VwruGSq9eoE~+Y.z=,CX">
+                    <next>
+                      <block type="variables_set" id="mW_D}:=_+NjW~=3BH6@a">
+                        <field name="VAR" id="^-2)2_#IABJ[qL[qW4b9">i</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="kEN^(%QL7?lX:j5~13Lb">
+                            <field name="NUM">0</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="gO5h!JpV2k8F2xp+vwHk">
+                            <field name="VAR" id="Gn^V0?,P;iH:VbkDSzSi">j</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="YHQ#FOC9G0V)uLcq6,Ld">
+                                <field name="NUM">0</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set" id="sX]goPtEbuvT,j4WE`}e">
+                                <field name="VAR" id="Wja$bK(^#]8=sZ.A=[8H">z</field>
+                                <value name="VALUE">
+                                  <block type="logic_boolean" id="r|4PN[l$qRcE7wl;d;t%">
+                                    <field name="BOOL">FALSE</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="controls_repeat_forever" id=":E@$}skrW}Bz[+aAm`Y6">
+                                    <statement name="DO">
+                                      <block type="mpython_bluebit_newrfid_scan" id=";:Z`[g|zobD-x]8vQdfQ">
+                                        <next>
+                                          <block type="controls_if" id="OB!1Z-qh41[]_xJ~@{2}">
+                                            <value name="IF0">
+                                              <block type="mpython_button_pressed" id="_I^AfA;[J0jw/mkoz^;o">
+                                                <field name="BUTTON">a</field>
+                                                <field name="category">is_pressed</field>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="variables_set" id="CtxJWTuo/k:=aAIjIs=]">
+                                                <field name="VAR" id="Wja$bK(^#]8=sZ.A=[8H">z</field>
+                                                <value name="VALUE">
+                                                  <block type="logic_boolean" id=";ST+$OT/q6Na!1o*)pfU">
+                                                    <field name="BOOL">TRUE</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="variables_set" id="#Bw[G=d#z1SO*-F4[i}u">
+                                                    <field name="VAR" id="^-2)2_#IABJ[qL[qW4b9">i</field>
+                                                    <value name="VALUE">
+                                                      <block type="math_number" id="B=3]hM:q`?d{+}+_(ry=">
+                                                        <field name="NUM">1</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                            <next>
+                                              <block type="controls_if" id="s~yL@,O)+(5Cb#t^P68[">
+                                                <value name="IF0">
+                                                  <block type="mpython_button_pressed" id="xs@C=REQNyy8Vj5kSpDi">
+                                                    <field name="BUTTON">b</field>
+                                                    <field name="category">is_pressed</field>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="variables_set" id=".=w#()IcS`z^#(|Y5kE8">
+                                                    <field name="VAR" id="Wja$bK(^#]8=sZ.A=[8H">z</field>
+                                                    <value name="VALUE">
+                                                      <block type="logic_boolean" id="0wdHQ.Y%@F-icueMannr">
+                                                        <field name="BOOL">TRUE</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="variables_set" id="lu|wiWw1,V+2:6$1T[qd">
+                                                        <field name="VAR" id="^-2)2_#IABJ[qL[qW4b9">i</field>
+                                                        <value name="VALUE">
+                                                          <block type="math_number" id="8RRwI1T)SW|WZ:*+d()b">
+                                                            <field name="NUM">2</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="controls_if" id="@H6V)HX/vClk)l!p=R9A">
+                                                    <mutation else="1"></mutation>
+                                                    <value name="IF0">
+                                                      <block type="logic_operation_2" id="iGdF[,/AwCo$,Yy*5beP">
+                                                        <field name="OP">AND</field>
+                                                        <value name="A">
+                                                          <block type="logic_compare" id="1VlPPgz,5iRKIp]Gkd]]">
+                                                            <field name="OP">NEQ</field>
+                                                            <value name="A">
+                                                              <block type="mpython_bluebit_newrfid_getserial" id="jI#sWjMlr(j%$WbOJJL}"></block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="logic_null" id="isvQK%KhN7!*7a7#u]as"></block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="logic_operation_2" id="s+4(1anQK!eobi=BM/}4">
+                                                            <field name="OP">AND</field>
+                                                            <value name="A">
+                                                              <block type="logic_compare" id="84Rv$,|pDeq#1M*AuLKr">
+                                                                <field name="OP">EQ</field>
+                                                                <value name="A">
+                                                                  <block type="variables_get" id="12?z([sk]q_$|f#iLvYv">
+                                                                    <field name="VAR" id="Wja$bK(^#]8=sZ.A=[8H">z</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="B">
+                                                                  <block type="logic_boolean" id="tc=b{4Ya[YY!H$BVh@jz">
+                                                                    <field name="BOOL">TRUE</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="logic_compare" id="(e`[~!TG5HH^H%zt{7fX">
+                                                                <field name="OP">NEQ</field>
+                                                                <value name="A">
+                                                                  <block type="variables_get" id="{J)ndsu)B.nPj{LUHWCg">
+                                                                    <field name="VAR" id="^-2)2_#IABJ[qL[qW4b9">i</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="B">
+                                                                  <block type="variables_get" id="07NA;$+8@3%hiS4x?U^B">
+                                                                    <field name="VAR" id="Gn^V0?,P;iH:VbkDSzSi">j</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="mpython_v3_show_clear_row" id="*R;.D(uJ[Vz4U1LHi0at">
+                                                        <value name="row">
+                                                          <shadow type="mpython_v3_show_7_lines" id="a^n[K+Sd]5yA{X$Ereus">
+                                                            <field name="row">3</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_v3_show_txt_row" id="p^^/.g80{6/|K8hx`h^c">
+                                                            <field name="color">#ffffff</field>
+                                                            <field name="wrap">False</field>
+                                                            <value name="row">
+                                                              <shadow type="mpython_v3_show_7_lines" id="8o.^[T@t:Q8{%^vc4Pzj">
+                                                                <field name="row">3</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="title">
+                                                              <shadow type="text" id="H-/d]TLMqdNS3V85LsY=">
+                                                                <field name="TEXT">刷卡选择楼层</field>
+                                                              </shadow>
+                                                              <block type="text_join" id="J]Y9-)oUWLyJx%a=}N-*">
+                                                                <mutation items="3"></mutation>
+                                                                <value name="ADD0">
+                                                                  <block type="text" id="f=)[b+^B20P;V]=+I2*Q">
+                                                                    <field name="TEXT">到达</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD1">
+                                                                  <block type="variables_get" id="bvOB:2x3k4((PkjtlZTP">
+                                                                    <field name="VAR" id="^-2)2_#IABJ[qL[qW4b9">i</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD2">
+                                                                  <block type="text" id=";5v0PbJ1$C]HX@GkCx(l">
+                                                                    <field name="TEXT">层</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_v3_show_show" id="s2EV2@w^a*6l*S#+w/W7">
+                                                                <next>
+                                                                  <block type="ledon_m1m2_Forward" id="+uH[9}(o?g,8byg6kUVT">
+                                                                    <field name="m1m2">1</field>
+                                                                    <value name="on">
+                                                                      <shadow type="math_number" id="P?,()_Yh@`/5RLV6Gv,o">
+                                                                        <field name="NUM">100</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="mpython_sleep_ms" id="SFENGtJ%DH@cw9hScF5X">
+                                                                        <field name="ms_us">s</field>
+                                                                        <value name="duration">
+                                                                          <shadow type="math_number" id="eAMkFkVSDRR5||55oD9f">
+                                                                            <field name="NUM">1</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="ledon_m1m2_off" id="uv/~ck7*N)]sF;=v8tH^">
+                                                                            <field name="m1m2">1</field>
+                                                                            <next>
+                                                                              <block type="variables_set" id="s6TO3UQPpmH7sMd$2xR`">
+                                                                                <field name="VAR" id="Wja$bK(^#]8=sZ.A=[8H">z</field>
+                                                                                <value name="VALUE">
+                                                                                  <block type="logic_boolean" id="9;gRS]fMLjMN,NJL._A5">
+                                                                                    <field name="BOOL">FALSE</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <next>
+                                                                                  <block type="variables_set" id="qOHDKP/L=8t,g4}QtUa7">
+                                                                                    <field name="VAR" id="Gn^V0?,P;iH:VbkDSzSi">j</field>
+                                                                                    <value name="VALUE">
+                                                                                      <block type="variables_get" id=".iq(UXb#oHMX8Vf*wa-y">
+                                                                                        <field name="VAR" id="^-2)2_#IABJ[qL[qW4b9">i</field>
+                                                                                      </block>
+                                                                                    </value>
+                                                                                  </block>
+                                                                                </next>
+                                                                              </block>
+                                                                            </next>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </statement>
+                                                    <statement name="ELSE">
+                                                      <block type="ledon_m1m2_off" id="0L!sWYgMI/3OMs}i^iLB">
+                                                        <field name="m1m2">1</field>
+                                                      </block>
+                                                    </statement>
+                                                    <next>
+                                                      <block type="mpython_sleep_ms" id="-q[|BG#aXDq`2ZIvSpp-">
+                                                        <field name="ms_us">ms</field>
+                                                        <value name="duration">
+                                                          <shadow type="math_number" id="va^:ZL2R(CchjV()g/#n">
+                                                            <field name="NUM">10</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

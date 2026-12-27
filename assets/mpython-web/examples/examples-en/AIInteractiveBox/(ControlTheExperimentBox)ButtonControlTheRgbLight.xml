@@ -1,0 +1,93 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="W,%9b[Kom*2XFk$Yp^pw" x="-282" y="-325">
+    <statement name="DO">
+      <block type="controls_if" id="r#_XKz7*/Fmr,tw4XP@r">
+        <value name="IF0">
+          <block type="mpythonbox_5button" id="W%-Ago0Vm$}uo(ER{Qm.">
+            <field name="button_val">btn_up</field>
+            <field name="button_val2">is_pressed()</field>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="mpythonbox_RGB_Image" id="?bKgE**1Ya8)M//N5V[z">
+            <value name="image">
+              <shadow type="mpython_image_builtins" id="9P#=[G@!(Sc?po3oZODe">
+                <field name="image">ARROW_N</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+        <next>
+          <block type="controls_if" id="2H.40~o/Tw08G;;eN[+J">
+            <value name="IF0">
+              <block type="mpythonbox_5button" id="M/Ze)R,/y8mv`TZ98oaI">
+                <field name="button_val">btn_down</field>
+                <field name="button_val2">is_pressed()</field>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="mpythonbox_RGB_Image" id="k4R9iA@D`NJYV19aTxJJ">
+                <value name="image">
+                  <shadow type="mpython_image_builtins" id="o7c-rCfWNmQ:R}HC7)TH">
+                    <field name="image">ARROW_S</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <next>
+              <block type="controls_if" id="eFJ#9*W6Dk5y/5b6J#__">
+                <value name="IF0">
+                  <block type="mpythonbox_5button" id=")!u-oYjXqNKn;s|S51n9">
+                    <field name="button_val">btn_left</field>
+                    <field name="button_val2">is_pressed()</field>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="mpythonbox_RGB_Image" id="t|#3N(x:T35mA3=W)zQ-">
+                    <value name="image">
+                      <shadow type="mpython_image_builtins" id="=,g+$BqoY44lxK.#Y8iX">
+                        <field name="image">ARROW_W</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <next>
+                  <block type="controls_if" id="}z8ot=~u@Ql/I^,,!29q">
+                    <value name="IF0">
+                      <block type="mpythonbox_5button" id="%?`F0yAf4du~]|+3S#3k">
+                        <field name="button_val">btn_right</field>
+                        <field name="button_val2">is_pressed()</field>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpythonbox_RGB_Image" id="k^+{ULmvxj|Y2]Jw8ngA">
+                        <value name="image">
+                          <shadow type="mpython_image_builtins" id="V2cIQX!{(LV7A4~R;]aZ">
+                            <field name="image">ARROW_E</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="controls_if" id="l*]xaaOht[;n2[D?OS(r">
+                        <value name="IF0">
+                          <block type="mpythonbox_5button" id="BSMyv#jaj7.MMLv8Hc~:">
+                            <field name="button_val">btn_ok</field>
+                            <field name="button_val2">is_pressed()</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="mpythonbox_RGB_clear" id="+Ga6]xxs@9=sCi7.d[;o"></block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

@@ -1,0 +1,79 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="ledong_v2_camera_init" id="Qrr,PY$P7z+ZiQTSxe}@" x="-187" y="-412">
+    <field name="mode">FACE_DETECTION</field>
+    <next>
+      <block type="controls_repeat_forever" id=",C@][q+nRpfxHm{.[r*m">
+        <statement name="DO">
+          <block type="ledong_v2_camera_is_detect" id="PCam5_0u{H`a_6g8ogtd">
+            <statement name="DO_STATEMENT">
+              <block type="text_print" id="=|00uu5VFIe5+0cs^~,V">
+                <value name="TEXT">
+                  <shadow type="text" id="rx3)g!#P4RrFOG1:aD`%">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="text_append_text" id="vP9/tO)x*wbYs/2WdZ)a">
+                    <value name="text_abc">
+                      <shadow type="text" id="mf,u}p#.%S//%zak#}AC">
+                        <field name="TEXT">人脸数量：</field>
+                      </shadow>
+                    </value>
+                    <value name="append_text">
+                      <shadow type="text" id="A)tlU1X`ddd5iO0]kI(]">
+                        <field name="TEXT">def</field>
+                      </shadow>
+                      <block type="ledong_v2_camera_face_det_get_num" id="5fHzHYoY]lpMsg)Srf`z"></block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="text_print" id="t.${.RgLrld-9OQDNHS(">
+                    <value name="TEXT">
+                      <shadow type="text" id="vPI_MokMG4|6jh.,Qg_:">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="ledong_v2_camera_face_det_get_pos" id="]Qfs2%Qaz[;N0x@=u2$(">
+                        <value name="index">
+                          <shadow type="math_number" id="`h6Tx?P`~Y0j}*ld|vd=">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="text_print" id="u]o:z+]:TY2hTqi5yzd_">
+                        <value name="TEXT">
+                          <shadow type="text" id="DcL^TzEpcgT~iT5aVfVQ">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="ledong_v2_camera_face_det_get_keypoint" id="~?!-924cag{;}+I,P_wW">
+                            <field name="type">4</field>
+                            <value name="index">
+                              <shadow type="math_number" id="A*[?EJ9g21%(Y?-,p+!|">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="mpython_sleep_ms" id="GF[X/I!ZCGZ8N@~dVXuZ">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="7AUB-az77t=kI+BU?Jv:">
+                    <field name="NUM">0.1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

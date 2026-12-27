@@ -1,0 +1,63 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="h38p9sWyB(B!G8tohJN{">x</variable>
+  </variables>
+  <block type="mpython_main" id="MEJAmLyBRB=a,B2PsIiF" x="-737" y="-613">
+    <next>
+      <block type="controls_repeat_forever" id="4L.][iSoe_v{F.`W}=UG">
+        <statement name="DO">
+          <block type="variables_set" id="Z[tqqk.%2:[g(/RT4kQ:">
+            <field name="VAR" id="h38p9sWyB(B!G8tohJN{">x</field>
+            <value name="VALUE">
+              <block type="mpython_bluebit_ultrasonic" id="UBMeA$-)ivUn/D~ej9{%"></block>
+            </value>
+            <next>
+              <block type="mpython_display_fill" id="hsu)|;Tgr.,R=4cli4w_">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="08f4s^.JBYHNe!b}4~rl">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="qI5l5o}R~I,FM}2GjZz+">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="N]l)*SyhiXj@?G%r%aaq">
+                        <field name="TEXT">距离</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="If5lv0)%O}?TzC86X1T#">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="=s_Qw!oI|@p4_`(78Dz?">
+                            <field name="mpython_4_lines">2</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="~ae_3mn3tTQ3O{#$ZH!$">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="variables_get" id="ot2NdZnxt]lERy`A~,#5">
+                            <field name="VAR" id="h38p9sWyB(B!G8tohJN{">x</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_Show" id="{,E,e[FBKoJC/;Jd,TQT"></block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

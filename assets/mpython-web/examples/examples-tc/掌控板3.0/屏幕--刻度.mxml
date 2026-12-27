@@ -1,0 +1,144 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="7amnh0XNSylc%w;|(aSR">scale1</variable>
+  </variables>
+  <block type="mpython_main" id="c0GbYyI9}nyv.hIEWT-)" x="-463" y="-862">
+    <next>
+      <block type="mpython_v3_gui_bg_color" id="Z2`d:6$+7,su~eADcU6}">
+        <field name="color">#ffffff</field>
+        <next>
+          <block type="mpython_v3_gui_show" id="C?(t=WV_[OFJViI%;{{u">
+            <next>
+              <block type="mpython_v3_gui_scale_init" id="`jtGK3vT{mo_R1:xKgc+">
+                <field name="mode">round_inner</field>
+                <field name="needle">1</field>
+                <value name="key">
+                  <block type="variables_get" id="kZW`]7)ZNn4]AR?_4nS-">
+                    <field name="VAR" id="7amnh0XNSylc%w;|(aSR">scale1</field>
+                  </block>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="ZH]xQ|V*~YI|7G3HC%da">
+                    <field name="NUM">10</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="f8s/(mf/FODRvwPMkHKw">
+                    <field name="NUM">10</field>
+                  </shadow>
+                </value>
+                <value name="w">
+                  <shadow type="math_number" id="ey~?2cUd:3%/VITE_m~~">
+                    <field name="NUM">152</field>
+                  </shadow>
+                </value>
+                <value name="h">
+                  <shadow type="math_number" id="2{^fLz=@Djh_YKFF(x4m">
+                    <field name="NUM">152</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_v3_gui_scale_set_range" id="U?Dv]8hZ86?aOf+ZnNWE">
+                    <field name="color">#0000ff</field>
+                    <value name="key">
+                      <block type="variables_get" id="BIODUm2#MM,E|G1O-oXD">
+                        <field name="VAR" id="7amnh0XNSylc%w;|(aSR">scale1</field>
+                      </block>
+                    </value>
+                    <value name="min">
+                      <shadow type="math_number" id="_CY/JuqV[}/gemWFZFNv">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                    <value name="max">
+                      <shadow type="math_number" id="crscFm+*`m?6UdLY/Tfk">
+                        <field name="NUM">100</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_v3_gui_scale_set_label" id=")P42vdF_3#Y;QnDn.vu_">
+                        <field name="color">#0000ff</field>
+                        <value name="key">
+                          <block type="variables_get" id="XC@Y3rF^o:]`W7YuSO|O">
+                            <field name="VAR" id="7amnh0XNSylc%w;|(aSR">scale1</field>
+                          </block>
+                        </value>
+                        <value name="txt">
+                          <shadow type="text" id="ZsA1vbz5?xnqYU#|Hud=">
+                            <field name="TEXT">0°C,25°C,50°C,75°C,100°C</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_v3_gui_scale_set_red_section" id="E^Y8v8m1So_vqmxrF+i(">
+                            <field name="color">#ff0000</field>
+                            <value name="key">
+                              <block type="variables_get" id="i-gh0.:i?:8^SW)NZAQy">
+                                <field name="VAR" id="7amnh0XNSylc%w;|(aSR">scale1</field>
+                              </block>
+                            </value>
+                            <value name="min">
+                              <shadow type="math_number" id="C6TW.M5FvE#8L-QtT?@-">
+                                <field name="NUM">75</field>
+                              </shadow>
+                            </value>
+                            <value name="max">
+                              <shadow type="math_number" id="]VJYt-(n;9n[BzfFo5^o">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="controls_repeat_forever" id=",,=3u0V$J-WF)FNVmkcw">
+                                <statement name="DO">
+                                  <block type="mpython_v3_gui_scale_set_value" id="vvFFwGw@!kRUdIfHH$#V">
+                                    <field name="needle">0</field>
+                                    <value name="key">
+                                      <block type="variables_get" id="7[V{)oF{rtqL-X[*cR)U">
+                                        <field name="VAR" id="7amnh0XNSylc%w;|(aSR">scale1</field>
+                                      </block>
+                                    </value>
+                                    <value name="val">
+                                      <shadow type="math_number" id="P!A*uLraOjtxa_~mV2B4">
+                                        <field name="NUM">60</field>
+                                      </shadow>
+                                      <block type="math_random_int_time" id="JG55JZHGHxuBt!~Vmu!h">
+                                        <value name="FROM">
+                                          <shadow type="math_number" id="wcgh@p~g$:p+5d|`;%F~">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="TO">
+                                          <shadow type="math_number" id="Ju-[cVf|4/hvGYQj2Ii_">
+                                            <field name="NUM">100</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="KFB`:p::!%97MS={FSUw">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="JB=p3m8a!AL)7}ktQ/Z_">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

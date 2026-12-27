@@ -1,0 +1,74 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="4OkTGXQD=NC2$bZH;#l!" x="188" y="137">
+    <next>
+      <block type="process_control_AIcamera_uart_init" id="Lf.I`ony0cF-0P~oCI#E">
+        <value name="tx">
+          <shadow type="process_control_tx_pin_in" id="k8kyDXYScA2JCL/sFam|">
+            <field name="process_control_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="process_control_rx_pin_in" id="Q5P$3sj((LG6qviM{wCh">
+            <field name="process_control_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="process_control_AIcamera_ai_init" id="DUNy`$xWbr]x+X`@U7A%">
+            <field name="choice_ai">1</field>
+            <next>
+              <block type="controls_repeat_forever" id="UmjBz%]uDZ~yvMM:4C@]">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_ai_recognize" id="2IRzV0NwE;?m[My:x6D8">
+                    <field name="choice_ai">1</field>
+                    <next>
+                      <block type="controls_if" id="pVQX?$pJhrLPIAnN3x+C">
+                        <value name="IF0">
+                          <block type="logic_compare" id="OoO_^[}=l}HxMo4Z7aQE">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="mpython_AIcamera_face_detect_result" id="A;v1T)U59!@jph05R_GY">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="De17=}Gi%f^kX%(dyxz-"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="}05IQmljouaLQLG%Esgb">
+                            <value name="TEXT">
+                              <shadow type="text" id="!ayJQmt{(C,fm3N6[gX|">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_face_detect_result" id="#fSrA;HB|#`a[t{$+5l$">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="-i^i=ZuobN$6_]GSjTk1">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_face_detect_result" id="9sUYNgg{K3HjUEiw2;E4">
+                                    <field name="result">2</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

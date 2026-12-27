@@ -1,0 +1,118 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="zlr0t(dm=[vGG1R0vmgu">dustDensity</variable>
+  </variables>
+  <block type="mpython_main" id="+mDMiuti9~67dL^C!-:d" x="137" y="87">
+    <next>
+      <block type="mpython_bluebit_pm25_init" id="Yy4DA%ttLcQom7wI?u)p">
+        <next>
+          <block type="controls_repeat_forever" id="aE|UTlPxNJDLhwE/jy#U">
+            <statement name="DO">
+              <block type="variables_set" id="@@$U(cC[)bkCUrtNpO%(">
+                <field name="VAR" id="zlr0t(dm=[vGG1R0vmgu">dustDensity</field>
+                <value name="VALUE">
+                  <block type="mpython_bluebit_pm25_mg" id="rX8a[Zv{~%q4OBOQA79y"></block>
+                </value>
+                <next>
+                  <block type="text_print" id="`,`^mL#9`Cijauc+e?K7">
+                    <value name="TEXT">
+                      <shadow type="text" id="QB}DUg]/W/pxBxJy~;D=">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="text_join" id=".J`DxuWxWRSe4P:}djEx">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="math_keep_decimal" id="Z:*ec0R?b6ajSS)ZIs:z">
+                            <value name="NUM">
+                              <shadow type="math_number" id="[plykVmO1NcyU8h3-xy{">
+                                <field name="NUM">3.1415926</field>
+                              </shadow>
+                              <block type="variables_get" id="?~x(GrNb=[UM(YT!x@T[">
+                                <field name="VAR" id="zlr0t(dm=[vGG1R0vmgu">dustDensity</field>
+                              </block>
+                            </value>
+                            <value name="PLACE">
+                              <shadow type="math_number" id="HA0;@!W^)_U8v9lwYWD=">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="text" id="GmeSvJ=B/Qd;o((1/(a2">
+                            <field name="TEXT"> ug/m3</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_fill" id="qjbz4dEg{%NWXjMb{R=5">
+                        <field name="display_fill">fill(0)</field>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="63/m}_2B`7os;:^b.(F=">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="mg,T~`AtTI_v{CPELoyt">
+                                <field name="mpython_4_lines">1</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="G0){iFk2XN./#]GPhkS#">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="text_join" id="mm5:c`?^6h=2KnA:0``r">
+                                <mutation items="2"></mutation>
+                                <value name="ADD0">
+                                  <block type="math_keep_decimal" id=";eoS/g1Mr?~_4B1AHMM1">
+                                    <value name="NUM">
+                                      <shadow type="math_number">
+                                        <field name="NUM">3.1415926</field>
+                                      </shadow>
+                                      <block type="variables_get" id="_Q2Ye~|Qa)I,iM.7(L/K">
+                                        <field name="VAR" id="zlr0t(dm=[vGG1R0vmgu">dustDensity</field>
+                                      </block>
+                                    </value>
+                                    <value name="PLACE">
+                                      <shadow type="math_number" id="C`zXHTv-eK:q^vFemP;r">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="text" id="jh$MqfP7?/{XVsXjkPb.">
+                                    <field name="TEXT"> ug/m3</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="wnT~_j@9e[wHx/=~.@vy">
+                                <next>
+                                  <block type="mpython_sleep_ms" id="QMRnleTz^ST1udB1ARv@">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="Q_`P.Dte{5yO@l8KJafP">
+                                        <field name="NUM">3</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

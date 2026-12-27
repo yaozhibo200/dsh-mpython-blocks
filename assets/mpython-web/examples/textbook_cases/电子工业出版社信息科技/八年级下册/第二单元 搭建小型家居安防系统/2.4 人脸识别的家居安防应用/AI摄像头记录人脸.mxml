@@ -1,0 +1,24 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="6[g{uzX.Yhcpx_fMx2[@" x="-237" y="-287">
+    <next>
+      <block type="AIcamera_v4_init" id="UHkbaZFSlU%Ti2ZIAKJ9">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="-I19x^.%.{%I(Y1@CIIM">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id=";kcCL..5d`OgGgGkhBf-">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="AIcamera_v4_ai_init" id="l]N+=w7.v1(PTl)[/]pk">
+            <field name="choice_ai">35</field>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

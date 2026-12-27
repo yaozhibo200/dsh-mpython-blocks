@@ -1,0 +1,67 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id=".ma`)`[+=r+I{T.[V#f/" x="-363" y="-437">
+    <next>
+      <block type="process_control_screen_init" id="$8SF8}n==9H|jOsj_9CQ">
+        <next>
+          <block type="controls_repeat_ext" id="4W,Y38$!st_C~[e^0ofv">
+            <value name="TIMES">
+              <shadow type="math_number" id="ZCxA{41Z)Me}#-uB9_:t">
+                <field name="NUM">10</field>
+              </shadow>
+            </value>
+            <statement name="DO">
+              <block type="process_control_screen_clear" id="*Nqof=,}Rqko^$^4/~jC">
+                <next>
+                  <block type="process_control_screen_show" id="m[{THIx3@QNDIM-UGp:$">
+                    <field name="size">2</field>
+                    <value name="str">
+                      <shadow type="text" id="E%!j8(5]i(XPn=H_VRO+">
+                        <field name="TEXT">信息科技示教板</field>
+                      </shadow>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id="!p54S43hp.J*qw,=^)SC">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="O;Mhh$@pQX`+9z{sB1Dw">
+                        <field name="NUM">10</field>
+                      </shadow>
+                      <block type="math_random_int_time" id="wAa)94L,U^Q%J;OZ=?D$">
+                        <value name="FROM">
+                          <shadow type="math_number" id="ZK@%}6yE+EK|pCQ7GBI9">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <value name="TO">
+                          <shadow type="math_number" id="eNz3q,1-TlmQX5P.C,8A">
+                            <field name="NUM">200</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="On1:dcZRY/x-|)F]*g40">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="a1|~A^Av7Zb(qqiL1uLu">
+                            <field name="NUM">2</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="process_control_screen_clear" id="^0kU~FSa[IF.rR!jdz.^"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

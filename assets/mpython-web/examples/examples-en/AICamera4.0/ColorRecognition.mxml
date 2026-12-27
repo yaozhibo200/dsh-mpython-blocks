@@ -1,0 +1,114 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="p:{Zk6z7NQ2fnLmG|`v[">flag</variable>
+    <variable id="/[aACt,vu9n9Uzo@c|2m">count</variable>
+  </variables>
+  <block type="AIcamera_v4_init" id="7.anVX|i]:(r;f`zaRMP" x="-237" y="-188">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="!j0=:|ZKWSH69jO$k@V=">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="(0q8BAD/4[?wHJ8ctzKL">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_color_recognize_init" id="C$eWzD,E}:mn*,z0GnsW">
+        <value name="l_min">
+          <block type="math_number" id="aZcfG-e5srV9)+{4oc9*">
+            <field name="NUM">0</field>
+          </block>
+        </value>
+        <value name="l_max">
+          <block type="math_number" id="BAD`^b6bQ$*=SebNOvyF">
+            <field name="NUM">79</field>
+          </block>
+        </value>
+        <value name="a_min">
+          <block type="math_number" id="h[N$h7fbMcB%jfx!45=`">
+            <field name="NUM">31</field>
+          </block>
+        </value>
+        <value name="a_max">
+          <block type="math_number" id="G26E!3T07yyd^P9jTI,i">
+            <field name="NUM">67</field>
+          </block>
+        </value>
+        <value name="b_min">
+          <block type="math_number" id="u9}hZp25R~%Y$bv=?$lK">
+            <field name="NUM">26</field>
+          </block>
+        </value>
+        <value name="b_max">
+          <block type="math_number" id="|cC?9x-/_UIfnP10m6br">
+            <field name="NUM">60</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="JK29E+^V=a~dzjFBpL9}">
+            <statement name="DO">
+              <block type="AIcamera_v4_color_recognize_run" id="h64U(|?nSe_^^6PX1bN1">
+                <next>
+                  <block type="variables_set" id="wcL0/eWK_HH2jOu7TkHu">
+                    <field name="VAR" id="p:{Zk6z7NQ2fnLmG|`v[">flag</field>
+                    <value name="VALUE">
+                      <block type="AIcamera_v4_color_recognize_get_res" id=")x+A]pbL;#j[4t^(`Hd1">
+                        <field name="type">flag</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set" id=";Ow3iW}sun2UTL4`4kOS">
+                        <field name="VAR" id="/[aACt,vu9n9Uzo@c|2m">count</field>
+                        <value name="VALUE">
+                          <block type="AIcamera_v4_color_recognize_get_res" id="p)(0oHh|IWw?+F5B6xsE">
+                            <field name="type">color_count</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="C8*qrd~k%^$BXcfDN$K?">
+                            <value name="IF0">
+                              <block type="variables_get" id="A*cL||4PegO-/:PxG3fk">
+                                <field name="VAR" id="p:{Zk6z7NQ2fnLmG|`v[">flag</field>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="jwQthJ^*(xdSx5llYnRY">
+                                <value name="TEXT">
+                                  <shadow type="text" id="pHTzqN9cKr;30d2sQwqa">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="text_append_text" id="@Ai]M~UK:Zvr^T}4iYjZ">
+                                    <value name="text_abc">
+                                      <shadow type="text" id="^*:Cn_[-ooqvb3$HAJL,">
+                                        <field name="TEXT">色块数量：</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="append_text">
+                                      <shadow type="text" id="`w3k{d}$AtS5t+En)#/f">
+                                        <field name="TEXT">def</field>
+                                      </shadow>
+                                      <block type="variables_get" id="tN;]K^8R+DwPnVaJ-(F$">
+                                        <field name="VAR" id="/[aACt,vu9n9Uzo@c|2m">count</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

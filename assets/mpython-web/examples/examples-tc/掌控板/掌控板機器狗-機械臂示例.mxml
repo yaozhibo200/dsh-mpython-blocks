@@ -1,0 +1,120 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="fvHIe~bzcAnTa+p!pwt~" x="-313" y="-262">
+    <next>
+      <block type="mpython_dog_uart_init" id="F,9]b/pNYd{|+SkkLsCH">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="Rue^#m#AY/]LH^hxwFBP">
+            <field name="uart_tx_pin">15</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="^jG`UWL}N]IHUQD%Ci[|">
+            <field name="uart_rx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="uart_num">
+          <shadow type="math_number" id="Kb#??7qj?e6fOmzAHfy,">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_dog_show_expression" id="()Tt6i=gifIFVE#59Zl4">
+            <field name="mode">/dog/dog3.pbm</field>
+            <next>
+              <block type="mpython_dog_uart_arm_mode" id="DoTRWSJ.`r!|tCT4Kpr@">
+                <field name="mode">1</field>
+                <next>
+                  <block type="mpython_dog_uart_arm_claw" id="r.wV7SF%s`nYrUo.Ja(0">
+                    <value name="pos">
+                      <shadow type="math_number" id="3D@AzkH%Sc6kte`J8W1i">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="Sw+Q]^[AYKjbXC,qTu[x">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="CI6Yw*Qz8e9AF#O9(CRe">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_dog_uart_arm" id="kRb8RLQwj]723xO=l|]f">
+                            <value name="x">
+                              <shadow type="math_number" id="W[;t|=+;wz]8+imMv+!8">
+                                <field name="NUM">80</field>
+                              </shadow>
+                            </value>
+                            <value name="z">
+                              <shadow type="math_number" id="/}BmW;(-Ou)X9i5nyPAW">
+                                <field name="NUM">-90</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="po,GswRC5QV@S+f!Y~V_">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="j/_3[89I~NivtSZmlv@D">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_dog_uart_arm_claw" id="iJ:duD):@LO)M=-rv-Ks">
+                                    <value name="pos">
+                                      <shadow type="math_number" id="SR2|kJ5abaq:GtZhCbbY">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="g#Aix|GWXcP!_LVSerQJ">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="hj{n|EHXG-5k-Q#2b9ew">
+                                            <field name="NUM">3</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_dog_uart_arm_claw" id="JN_wE*T46*n|%QRBqQW5">
+                                            <value name="pos">
+                                              <shadow type="math_number" id="tP%@/Gs!o]H6!qfLkKVR">
+                                                <field name="NUM">255</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_sleep_ms" id="*sq)?PYi(]=)BF!EoZoD">
+                                                <field name="ms_us">s</field>
+                                                <value name="duration">
+                                                  <shadow type="math_number" id="pn5`5F3lXS*q53OJmIQx">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_dog_uart_action" id="nAx}(k=i[3q_gwrn.97I">
+                                                    <field name="action">reset()</field>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

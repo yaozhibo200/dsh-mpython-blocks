@@ -1,0 +1,125 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="7S{m2XfdV#T8.$qKWKv6">human</variable>
+  </variables>
+  <block type="mpython_main" id="6[g{uzX.Yhcpx_fMx2[@" x="-237" y="-287">
+    <next>
+      <block type="AIcamera_v4_init" id="UHkbaZFSlU%Ti2ZIAKJ9">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="-I19x^.%.{%I(Y1@CIIM">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id=";kcCL..5d`OgGgGkhBf-">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="AIcamera_v4_ai_init" id="l]N+=w7.v1(PTl)[/]pk">
+            <field name="choice_ai">35</field>
+            <next>
+              <block type="AIcamera_v4_ai_switcher_mode" id="[-+.CW(|4*gvYgO$]J.2">
+                <field name="choice_ai">31</field>
+                <next>
+                  <block type="variables_set" id="5_1.7|iIrqJ1!-ZK!F3I">
+                    <field name="VAR" id="7S{m2XfdV#T8.$qKWKv6">human</field>
+                    <value name="VALUE">
+                      <block type="logic_null" id="86+}Np~P{T`+B0fFH7v@"></block>
+                    </value>
+                    <next>
+                      <block type="controls_repeat_forever" id="Q:FsUiym.A@p7Bn^4LgK">
+                        <statement name="DO">
+                          <block type="AIcamera_v4_ai_recognize" id="[#6Ogf}5xOcv6dk_eA/s">
+                            <field name="choice_ai">31</field>
+                            <next>
+                              <block type="variables_set" id="k}%vnkJ.~@J=R!3/jnX-">
+                                <field name="VAR" id="7S{m2XfdV#T8.$qKWKv6">human</field>
+                                <value name="VALUE">
+                                  <block type="AIcamera_v4_face_recognize_get_res" id="faiE.2HUSBPeY^cNXou(">
+                                    <field name="type">id</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="controls_if" id=".}8w+zClFf_t1fVpe,N0">
+                                    <mutation else="1"></mutation>
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="%XlZ@x4JZEM#xSBd0KGZ">
+                                        <field name="OP">NEQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="7qodicT/VR~pvwt9KX^4">
+                                            <field name="VAR" id="7S{m2XfdV#T8.$qKWKv6">human</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="logic_null" id="#21o,DP]Zz%NWn1ZhH$?"></block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="mpython_display_fill" id="uJL=DDdTY@sPNLuU1qXK">
+                                        <field name="display_fill">fill(0)</field>
+                                        <next>
+                                          <block type="mpython_display_DispChar_5lines" id="nV%jjn=?.2K,^aq7m4F0">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="JiR:R#V6gZD:X1Km67Um">
+                                                <field name="mpython_4_lines">1</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text" id="nUh;r*Mi~(ZYh3)LH/cx">
+                                                <field name="TEXT">开门</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_Show" id="^Rn7A4N))s~w:.GA8yc6"></block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <statement name="ELSE">
+                                      <block type="mpython_display_fill" id="c3ZAv5AyO-UR[beNs4Gn">
+                                        <field name="display_fill">fill(0)</field>
+                                        <next>
+                                          <block type="mpython_display_DispChar_5lines" id="+]r#a*6oPh1aBq^ZETuu">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="eyD_QO;zG]SZoq_EPz+7">
+                                                <field name="mpython_4_lines">1</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text" id=";l~w^F:(EecOr6C4L2ZT">
+                                                <field name="TEXT">关门</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_Show" id="dtU}uC+L20Wa21L*rwxP"></block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

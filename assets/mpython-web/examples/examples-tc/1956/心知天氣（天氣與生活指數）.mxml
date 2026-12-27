@@ -1,0 +1,83 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main_1956" id="jSA|d]U!p]2qzu%676P*" x="-12" y="-212">
+    <next>
+      <block type="1956_define_seniverse_weather" id="x,?#]d5I#!%SKwPw,8`-">
+        <field name="var_name">w1</field>
+        <value name="info">
+          <block type="1956_seniverse_city_weather_new" id="P{)O${tQh5:k3V0DE`]^">
+            <field name="api">api_2</field>
+            <field name="key">SMhSshUxuTL0GLVLS</field>
+            <field name="language">zh-Hans</field>
+            <field name="unit">c</field>
+            <value name="location">
+              <block type="china_city" id="CB{eZBem^u~f;kwS^$0H">
+                <field name="province">本地</field>
+                <field name="city">-</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="text_print" id=",uumN+-;zeF,S3@QHV!A">
+            <value name="TEXT">
+              <shadow type="text" id="D*=g6cPMq?[}@T)`*`tM">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="text_join" id="MT|qDqJ-kp):a{Xlh?;S">
+                <mutation items="8"></mutation>
+                <value name="ADD0">
+                  <block type="1956_get_seniverse_weather_info" id="qiJJiuJK(R9LZ]|)3|c#">
+                    <field name="var_name">w1</field>
+                    <field name="type">name</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="text" id="HDJQ{VI8`iECXo)wuekp">
+                    <field name="TEXT">   </field>
+                  </block>
+                </value>
+                <value name="ADD2">
+                  <block type="1956_get_seniverse_weather_info2" id="e;?U+bD*sV;0DW=?l5gm">
+                    <field name="var_name">w1</field>
+                    <field name="date">0</field>
+                    <field name="type">text_day</field>
+                  </block>
+                </value>
+                <value name="ADD3">
+                  <block type="text" id="uJ;iXis(jY6=M_5IE`tg">
+                    <field name="TEXT">   </field>
+                  </block>
+                </value>
+                <value name="ADD4">
+                  <block type="1956_get_seniverse_weather_info2" id="|*4~l$L-GI8m_CV8^mTS">
+                    <field name="var_name">w1</field>
+                    <field name="date">0</field>
+                    <field name="type">low</field>
+                  </block>
+                </value>
+                <value name="ADD5">
+                  <block type="text" id="39w7Z`g82.SBW(N:(%ms">
+                    <field name="TEXT">  - </field>
+                  </block>
+                </value>
+                <value name="ADD6">
+                  <block type="1956_get_seniverse_weather_info2" id="cTzafi_c(Na1D(7C0D9J">
+                    <field name="var_name">w1</field>
+                    <field name="date">0</field>
+                    <field name="type">high</field>
+                  </block>
+                </value>
+                <value name="ADD7">
+                  <block type="text" id="$N};U$VXeu2|@V)B;9r@">
+                    <field name="TEXT"> 度</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

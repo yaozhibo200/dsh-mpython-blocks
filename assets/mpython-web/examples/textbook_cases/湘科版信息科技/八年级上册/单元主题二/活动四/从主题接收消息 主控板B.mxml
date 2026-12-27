@@ -1,0 +1,135 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="Gj=EeL}5ROUM6:6rcw(]" x="-238" y="-487">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="r,x(oRFfHu+_M3S]JPxG">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="9$B`wdgyT9_TSH5?KRP3">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="V)Q]Md[}#mXG?S4;w4`i"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="IjHI.:qjGg?x-O0[ilCW">
+                <value name="message">
+                  <shadow type="text" id="+$3L1{/)=LG!w|?uWOM_">
+                    <field name="TEXT">WiFi连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="v{~7St.^[Fxp]g~Tg*?.">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="73x;;!idB+!3:#N!HJ%z">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="9x_KKKZkC0roZRqSX^Vb">
+                        <field name="TEXT">userB</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="7[riHiEHB!$x_Z#Tte((">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id=")b$as!aZHCaHWO(9L?Tz">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="B^+7#b9[OTj7dFO;8We#">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="M4te)F|4A_T*0PxKi_AH">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="T3IhsuNWsz}}s7-HL6H~">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="Y]d_sBxO=P/L#aCE!.KH"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="x4c.R{JL}a).83B%O%B:">
+                                <value name="message">
+                                  <shadow type="text" id="K!uc3A91O|kH0JL8v1^z">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="Vm%Mm^}A7xpL*?;@qy*1">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_siot_subscribe" id="N/vqS{/)?8DKF=qSI2Xr">
+                                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="0fvcPlLG}gd!w.*XF8p8">
+                                        <field name="TEXT">共享单车/方向</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_siot_receive_from" id="I%z4AzP1YWP~vh4g2JKM" x="-237" y="-13">
+    <field name="TOPIC">共享单车/方向</field>
+    <next>
+      <block type="hunan_mpython_display_DispChar_5lines" id="03xSJ_,RB$?Kog.e6$)*">
+        <value name="message">
+          <shadow type="text" id="WO10^]L=Qt])wN8%TPJ7">
+            <field name="TEXT">共享单车/方向</field>
+          </shadow>
+        </value>
+        <value name="DispChar_5lines">
+          <shadow type="hunan_mpython_4_lines" id="Ag;nN7r@ZMKI]^z?.O?!">
+            <field name="line">3</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="hunan_mpython_display_DispChar_5lines" id="eeTZQu6N51vD|1pX$xWM">
+            <value name="message">
+              <shadow type="text" id="P;UgV|R#:~Bxj0:_~v)q">
+                <field name="TEXT">共享单车/方向</field>
+              </shadow>
+              <block type="hunan_text_join" id="1x,fWKgw9|hJ.$yBFcI^">
+                <value name="TEXT1">
+                  <shadow type="text" id="R@hVYHx1`$oh~MJM`UZV">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="hunan_mpython_siot_message" id="`MT.Lo1|r/f9T#%1%gP4"></block>
+                </value>
+                <value name="TEXT2">
+                  <shadow type="text" id="~m0JIy(,`d(h;^8vLK3R">
+                    <field name="TEXT">度</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <value name="DispChar_5lines">
+              <shadow type="hunan_mpython_4_lines" id="t|YD=yypk2UDps?;!8SY">
+                <field name="line">4</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

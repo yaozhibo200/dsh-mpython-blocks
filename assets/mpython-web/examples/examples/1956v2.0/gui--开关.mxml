@@ -1,0 +1,96 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="1Za3v[SjLGgU^lwCsWDR">switch1</variable>
+    <variable id=":]Bq/fHLJJKb?FL+ZPM)">label1</variable>
+  </variables>
+  <block type="_1956v2_gui_label_init" id="H;et[UWR*MILv%:*gqUk" x="162" y="-288">
+    <field name="font">36</field>
+    <field name="color">#ffffff</field>
+    <field name="mode">wrap</field>
+    <value name="name">
+      <block type="variables_get" id="T+na;;g6WG?l7ug;*fyq">
+        <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+      </block>
+    </value>
+    <value name="txt">
+      <shadow type="text" id="a5T1z7zSSn-8V6GF3V#a">
+        <field name="TEXT">False</field>
+      </shadow>
+    </value>
+    <value name="x">
+      <shadow type="math_number" id=";z_[]Pr471ho}D*LpW)4">
+        <field name="NUM">100</field>
+      </shadow>
+    </value>
+    <value name="y">
+      <shadow type="math_number" id="A62Gwu}Rs0%FUSQ-Z0-/">
+        <field name="NUM">40</field>
+      </shadow>
+    </value>
+    <value name="w">
+      <shadow type="math_number" id=":A5!`OSJ,-*Qf{h!K+_3">
+        <field name="NUM">480</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="_1956v2_gui_switch_init" id="GF~,mJ8:U4AVI}@X.l?,">
+        <value name="name">
+          <block type="variables_get" id="aPK/,{Qd?M+m;NI2_cGh">
+            <field name="VAR" id="1Za3v[SjLGgU^lwCsWDR">switch1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="{!*{C5w{jsiaZ%2Ed8kh">
+            <field name="NUM">80</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="(5=@?ye1Z[_5r/{cm:H8">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="s^8;[cH?^u$Zc5iw,gV0">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <value name="h">
+          <shadow type="math_number" id="(+1Ooz{smu)!tg808J6j">
+            <field name="NUM">50</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="_1956v2_gui_switch_event" id="h5%e[4o_%rM6acCsGafC" x="163" y="-162">
+    <field name="event_type">vlaue_change_cb</field>
+    <value name="name">
+      <block type="variables_get" id="#bX7SD[XVWKvzg6m]]ET">
+        <field name="VAR" id="1Za3v[SjLGgU^lwCsWDR">switch1</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="_1956v2_gui_label_set_name" id="i.eRKvG|,P*.Hp{i@(`g">
+        <field name="font">36</field>
+        <value name="name">
+          <block type="variables_get" id="my`}|SaGAxn91rV`lAqQ">
+            <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+          </block>
+        </value>
+        <value name="txt">
+          <shadow type="text" id="-#)z6GlBC.kf|C0v/ihI">
+            <field name="TEXT">输入框内容为：</field>
+          </shadow>
+          <block type="_1956v2_gui_switch_get_value" id=";U8vlxa-m;0dnQ:,6(7G">
+            <value name="name">
+              <block type="variables_get" id="1{`2hP#mh-cEh{;nyI:G">
+                <field name="VAR" id="1Za3v[SjLGgU^lwCsWDR">switch1</field>
+              </block>
+            </value>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+</xml>

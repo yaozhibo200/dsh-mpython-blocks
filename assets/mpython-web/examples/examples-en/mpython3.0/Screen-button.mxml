@@ -1,0 +1,194 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="H/sb4v[eG[|{c%D*`q!h">btn1</variable>
+    <variable id="GA(WpMkNE(~Fz1f/k2ay">btn2</variable>
+  </variables>
+  <block type="mpython_main" id="8[GBR%N#rir-cO7/t!w5" x="-463" y="-1037">
+    <next>
+      <block type="mpython_v3_gui_clear" id="XVVY(yttwV%M{$!HBO[Y">
+        <field name="type">0</field>
+        <next>
+          <block type="mpython_v3_gui_txt_row" id="tJO+w+PJUS/wGvUE}yC,">
+            <field name="color">#ffffff</field>
+            <field name="wrap">False</field>
+            <value name="row">
+              <shadow type="mpython_7_lines" id="JY=`[P#cW4)G=oBn|Xv{">
+                <field name="row">1</field>
+              </shadow>
+            </value>
+            <value name="title">
+              <shadow type="text" id="=h65(XgyoM5YhEL[Ou,D">
+                <field name="TEXT">按A键触发事件</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_v3_gui_txt_row" id="xGQ.|T/.X)G@3NiKkjx!">
+                <field name="color">#ffffff</field>
+                <field name="wrap">False</field>
+                <value name="row">
+                  <shadow type="mpython_7_lines" id="VJio+.}HB*5By{Yi9YuJ">
+                    <field name="row">2</field>
+                  </shadow>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="[g{9ZOK(#h]8*}{/+zaK">
+                    <field name="TEXT">按B键切换按钮</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_v3_gui_show" id="9.S:^aWfVBo-P2P+%kWc">
+                    <next>
+                      <block type="mpython_v3_gui_btn_init" id="Z]#:;5H#7QX7bihoP!?7">
+                        <field name="color">#ffffff</field>
+                        <field name="bc">#33a3ff</field>
+                        <value name="key">
+                          <block type="variables_get" id="D4Qi%a#GN@sXEs_Z.+YJ">
+                            <field name="VAR" id="H/sb4v[eG[|{c%D*`q!h">btn1</field>
+                          </block>
+                        </value>
+                        <value name="label">
+                          <shadow type="text" id="BTN?Ku[F|as])W,-tn6a">
+                            <field name="TEXT">按钮1</field>
+                          </shadow>
+                        </value>
+                        <value name="x">
+                          <shadow type="math_number" id="T@zR{y{+0Zn/Pt4K^Ie,">
+                            <field name="NUM">60</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="q(L9y(6L.,9J)4=DwkxO">
+                            <field name="NUM">120</field>
+                          </shadow>
+                        </value>
+                        <value name="w">
+                          <shadow type="math_number" id="/Z|afX2n|)2JUO+O6-ip">
+                            <field name="NUM">80</field>
+                          </shadow>
+                        </value>
+                        <value name="h">
+                          <shadow type="math_number" id="~fapkJ}MHtDkQ^H;RqC-">
+                            <field name="NUM">34</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_v3_gui_btn_init" id="JpI,3ZeRO-CNmE|fL64~">
+                            <field name="color">#ffffff</field>
+                            <field name="bc">#33a3ff</field>
+                            <value name="key">
+                              <block type="variables_get" id="zR]p9{2^uSpWvi`_+}Y`">
+                                <field name="VAR" id="GA(WpMkNE(~Fz1f/k2ay">btn2</field>
+                              </block>
+                            </value>
+                            <value name="label">
+                              <shadow type="text" id="%v_}]}z_ZZM]xn2{q/oZ">
+                                <field name="TEXT">按钮2</field>
+                              </shadow>
+                            </value>
+                            <value name="x">
+                              <shadow type="math_number" id="%4xYmZ5K`{/.7.I5m[Lk">
+                                <field name="NUM">180</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="AU.dB3)+}xux`k2wQf*z">
+                                <field name="NUM">120</field>
+                              </shadow>
+                            </value>
+                            <value name="w">
+                              <shadow type="math_number" id="zKm5/-kgXS1Tsy+sWUZu">
+                                <field name="NUM">80</field>
+                              </shadow>
+                            </value>
+                            <value name="h">
+                              <shadow type="math_number" id="l-nQt%lkafr+Lm][Fp7%">
+                                <field name="NUM">34</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_v3_gui_btn_event" id="J-lw;x7@?GpA_aS5l7uc" x="-463" y="-713">
+    <comment pinned="false" h="80" w="160">按A键触发按钮点击事件&#10;&#10;按B键切换下一个按钮。</comment>
+    <value name="key">
+      <block type="variables_get" id="YI]M@Y{YP)3/[oz;O4sd">
+        <field name="VAR" id="H/sb4v[eG[|{c%D*`q!h">btn1</field>
+      </block>
+    </value>
+    <next>
+      <block type="mpython_v3_gui_clear_row" id="UrYdQg@7#29=!F;6LYbF">
+        <value name="row">
+          <shadow type="mpython_7_lines" id="~Y2(u2om!csHt[^Qmu`x">
+            <field name="row">3</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_v3_gui_txt_row" id="MeGHL}0UQM/uLw=~f_Gs">
+            <field name="color">#ff0000</field>
+            <field name="wrap">False</field>
+            <value name="row">
+              <shadow type="mpython_7_lines" id="78d$ojJn/07P0vx0s91D">
+                <field name="row">3</field>
+              </shadow>
+            </value>
+            <value name="title">
+              <shadow type="text" id="M$aMh.AZY(bg;VBc=qj,">
+                <field name="TEXT">按钮1被按下了</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_v3_gui_show" id="C?(t=WV_[OFJViI%;{{u"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_v3_gui_btn_event" id="Iv+YGXT!f$:Mkeh3!xQ#" x="-463" y="-512">
+    <comment pinned="false" h="80" w="160">按A键触发按钮点击事件&#10;&#10;按B键切换下一个按钮。</comment>
+    <value name="key">
+      <block type="variables_get" id="GbKGtL}^1P,/UR54V7o%">
+        <field name="VAR" id="GA(WpMkNE(~Fz1f/k2ay">btn2</field>
+      </block>
+    </value>
+    <next>
+      <block type="mpython_v3_gui_clear_row" id=":L;8$`_yOgWQV?~5S!P2">
+        <value name="row">
+          <shadow type="mpython_7_lines" id="xud.1}X|=PB)z^8Y*~k?">
+            <field name="row">3</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_v3_gui_txt_row" id="@U;[.R4mUSd{t#;WH(Lx">
+            <field name="color">#33ff33</field>
+            <field name="wrap">False</field>
+            <value name="row">
+              <shadow type="mpython_7_lines" id="e~Dr+o7GXt]dr3lPQ+c]">
+                <field name="row">3</field>
+              </shadow>
+            </value>
+            <value name="title">
+              <shadow type="text" id="3=+-D%SV-@/Lk$yTyMwr">
+                <field name="TEXT">按钮2被按下了</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_v3_gui_show" id="i/PrX;5X(rOp?nn4NYA4"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

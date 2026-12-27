@@ -1,0 +1,57 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id="QDE,flB@zy4+.B7^$VHo" x="-537" y="-463">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_repeat_until" id=",.*._,R(D5qs9erS/=TP">
+        <value name="BOOL">
+          <block type="hunan_mpython_button_pressed" id="4ZHU~O%i+iF-r)TXL77j">
+            <field name="button">b</field>
+            <field name="action">PRESSED</field>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="hunan_mpython_display_DispChar_5lines" id="~*8!f*^;dTq~|[Mt4|f^">
+            <value name="message">
+              <shadow type="text" id="?IBW;i:dPeNPtI-Qf*6#">
+                <field name="TEXT">三轴加速度强度</field>
+              </shadow>
+            </value>
+            <value name="DispChar_5lines">
+              <shadow type="hunan_mpython_4_lines" id="rHF4FGWXZRg#mp4RY(]O">
+                <field name="line">1</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="g=5km^s(7@H./YWi~1ED">
+                <value name="message">
+                  <shadow type="text" id="XZpW?V0)4RfRBhv*LGJ^">
+                    <field name="TEXT">三轴加速度传感器：</field>
+                  </shadow>
+                  <block type="hunan_mpython_accelerometer_get" id="9[:s}NFCZJ2y.)]C--T[">
+                    <field name="axis">STRENGTH</field>
+                  </block>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="~#;5?C3TMJQz7A#8tE3H">
+                    <field name="line">3</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_wait_seconds" id="?HZw@,wvL7?P!znwKuj~">
+                    <value name="TIME">
+                      <shadow type="math_number" id="pKbDY$%d[2iVNKMJ,CRV">
+                        <field name="NUM">0.5</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

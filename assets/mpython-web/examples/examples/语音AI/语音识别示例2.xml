@@ -1,0 +1,331 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="g9aO,}q6]/a)pHtO?kC5" x="-364" y="-233">
+    <next>
+      <block type="mpython3_init_wifi" id="MPG6v/+nq}=]gyE7gVnM">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mpython_display_fill" id="6Zk:[?G}#h#`O0JjTq)l">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="7MkeSMI$g_P8b--o1iZ[">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="-ttEo|n!#=YT~LdL1F*q">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="h.X7AriFi4aJ%*S.i#jF">
+                    <field name="TEXT">按下A键开始录音</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="Bp@^9}8m68P;E[UMr?#j"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="d]-ozJUxdCDJvTm}/Kka" x="215" y="-219">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_urequests_post_file" id="Au5aiREj4wPH0cG9%n#}">
+        <value name="url">
+          <shadow type="text" id="r_:_Ag{f5`l?G!gV4Cn7">
+            <field name="TEXT">http://119.23.66.134:8085/file_upload</field>
+          </shadow>
+        </value>
+        <value name="file_name">
+          <shadow type="text" id="O1b4#C!,TTE)ROuoHtXQ">
+            <field name="TEXT">1.wav</field>
+          </shadow>
+        </value>
+        <value name="file_type">
+          <shadow type="text" id=".8AA953QpacEY?(zlj4q">
+            <field name="TEXT">audio/wav</field>
+          </shadow>
+        </value>
+        <value name="json">
+          <block type="dict_create_with_items_insert" id="2b|{u`si8G;j8{1R}z*R">
+            <mutation items="3"></mutation>
+            <field name="TIP">初始化字典</field>
+            <field name="KEY0">appid</field>
+            <field name="KEY1">deviceid</field>
+            <field name="KEY2">mediatype</field>
+            <value name="ADD0">
+              <block type="text" id="9:9bXntk(iLW}_h.f9vs">
+                <field name="TEXT">1</field>
+              </block>
+            </value>
+            <value name="ADD1">
+              <block type="mpython_mac_address" id="YM*[Z5-%Hr*PN}=uXUEw"></block>
+            </value>
+            <value name="ADD2">
+              <block type="text" id="ku6o|8}aQuJnxN~PPFl0">
+                <field name="TEXT">2</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="HnyM0m]~{JifIwDf2MUb">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="text_print" id="`a=Rv/|8YH=?[^a2X+z#">
+                <value name="TEXT">
+                  <shadow type="text">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="mpython_response" id="vWLK+,NTFnurGGQhESer">
+                    <field name="response">text</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_try_except" id="~L-U==lh~|1[5LPiBr[{">
+                    <statement name="TRY">
+                      <block type="dict_create_with" id="MAMUDV0n_ol?*w6q*RKi">
+                        <value name="dict_name">
+                          <block type="variables_get" id="8=IOagYMAa?t~1kFy|m{">
+                            <field name="VAR">resp</field>
+                          </block>
+                        </value>
+                        <value name="dict_items">
+                          <shadow type="text_dict">
+                            <field name="TEXT">"Age":8</field>
+                          </shadow>
+                          <block type="mpython_response" id="nCAAEXi8%92wKwr47`cQ">
+                            <field name="response">json()</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="5g^1EJ#Gr0UPJf]P3.cv">
+                            <mutation else="1"></mutation>
+                            <value name="IF0">
+                              <block type="dict_key_exist" id="09~H}gwMbMp27GKYA@)V">
+                                <value name="dict_name">
+                                  <shadow type="text_dict">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="3%vquZ86pJ_|}/I-~j)*">
+                                    <field name="VAR">resp</field>
+                                  </block>
+                                </value>
+                                <value name="dict_items">
+                                  <shadow type="text" id="=bKCm;JqfR|vhI@tp~/#">
+                                    <field name="TEXT">text</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="mpython_display_DispChar_5lines" id="?{haFLU2xk+.06MK|3/G">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="c6Vv55A/sloB1t0aW%h#">
+                                    <field name="mpython_4_lines">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="w-zbM.[x2?BWtI(518Oj">
+                                    <field name="TEXT">-- 识别成功 --</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id="UKJ1JmA*=a^}!WPnasf[">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="ZaBw4:d[:oK^,OFw?+kB">
+                                        <field name="mpython_4_lines">2</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="dict_key_value" id="w4Z}OD_3-c%H2,d1yj[H">
+                                        <value name="dict_name">
+                                          <shadow type="text_dict">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="variables_get" id="izS^LDy*1b!kjy*v`YsW">
+                                            <field name="VAR">resp</field>
+                                          </block>
+                                        </value>
+                                        <value name="dict_items">
+                                          <shadow type="text" id="=Vx^u$Wrd,*U{+94AhsW">
+                                            <field name="TEXT">text</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <statement name="ELSE">
+                              <block type="mpython_display_DispChar_5lines" id="G,kPD`)$rx-7z@$rbdRo">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="c_M_1if$ku(N6YUSK%E6">
+                                    <field name="mpython_4_lines">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="0Q82w!c:/9X|9}gmaLV1">
+                                    <field name="TEXT">-- 服务器响应异常 --</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <statement name="EXCEPT">
+                      <block type="mpython_display_DispChar_5lines" id="uuCBVx`#MIHvU2:iogT_">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="5bB,LWc{jII0zK*[;o-2">
+                            <field name="mpython_4_lines">1</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="ku=@Fa|9FF:Sun@iMQho">
+                            <field name="TEXT">-- 识别失败 --</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_display_Show" id="U|nt(66Z2@D4oQr:NL[S"></block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id=";x=du7^Ab^38^6%D=BMP" x="-363" y="-60">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_set_rgb_list_color" id="P8?L)gU=_(+JU@gRnBp7">
+        <field name="COLOUR">#ff0000</field>
+        <value name="num">
+          <shadow type="mpython_rgb_list" id=";v{]xxaV}41u6=[d5N:r">
+            <field name="rgb_list">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="47C98Ulg@MTEGyS$ySfj">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="lN}S{IOI_WB1FG7%aiJ9">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="]6w:A;idYE|Mv`A?QkJ4">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="l_Q8,s.%77kOJdDmg#=/">
+                    <field name="TEXT">正在录音...</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="/D,$mgPfg,(YGk[M+JL3">
+                    <next>
+                      <block type="mpython_record_init" id="$SdJL[WR{}PzE(W~RjR^">
+                        <next>
+                          <block type="mpython_record_wav" id="MXP3wlU2(bPxUq4yzW!{">
+                            <value name="file_name">
+                              <shadow type="text" id="1JV6W:FGtbNB?Putq_8)">
+                                <field name="TEXT">1.wav</field>
+                              </shadow>
+                            </value>
+                            <value name="record_time">
+                              <shadow type="math_number" id="Iyjh@w4szElXK]Nu!jkO">
+                                <field name="NUM">2</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_record_deinit" id="%86xPRQ9nz)UuXA~]l4X">
+                                <next>
+                                  <block type="mpython_off_rgb_list" id="wgHBQw,d55D7mu9kTh64">
+                                    <value name="num">
+                                      <shadow type="mpython_rgb_list" id="Q;-o7VmnfkJzM3[R5#D,">
+                                        <field name="rgb_list">0</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_fill" id=":r^v9.w-]0xt-O;12F0x">
+                                        <field name="display_fill">fill(0)</field>
+                                        <next>
+                                          <block type="mpython_display_DispChar_5lines" id=";rZ:ucD$M1PL(#L_j-xS">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="xg}VVZ*u3I;laer`@v?/">
+                                                <field name="mpython_4_lines">1</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text" id="^7wii#C.,7Ip4P$9FR`k">
+                                                <field name="TEXT">录音完成</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_DispChar_5lines" id="2,nzCI%@_FChCYx=vnW,">
+                                                <field name="TEXTMODE">1</field>
+                                                <field name="AUTORETURN">False</field>
+                                                <value name="DispChar_5lines">
+                                                  <shadow type="mpython_4_lines" id="jEsOo{C^lhDltDC`%.Zj">
+                                                    <field name="mpython_4_lines">2</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="message">
+                                                  <shadow type="text" id="KrkYX2ST(6)Y(Zz-63O/">
+                                                    <field name="TEXT">按下B键开始识别</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_display_Show" id="`0|^:RHZqJ5^;K^j,$F."></block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

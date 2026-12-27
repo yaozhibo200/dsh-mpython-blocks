@@ -1,0 +1,49 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="sO,4{I@+{htJlV%%E?X:" x="-912" y="-313">
+    <field name="ssid">zhangkong1</field>
+    <field name="password">66666666</field>
+    <next>
+      <block type="mpython_udp_init" id="cYp*A1$Z]`hs+dL9inex"></block>
+    </next>
+  </block>
+  <block type="mpython3_udp_recv_event" id="Q-4z3kJrm)JoFjBJ$E2$" x="-913" y="-212">
+    <next>
+      <block type="controls_if" id="O]k($FV@na;n?3nhCLv+">
+        <mutation else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="@hp5fcvvF?sbl5ZpHZ_T">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="mpython_udp_recv_msg" id="aD8DB0u}=hCpnp.dN{(+"></block>
+            </value>
+            <value name="B">
+              <block type="text" id="]wAVi-}i/A.[SRerY4Z.">
+                <field name="TEXT">报警</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="mpython_set_rgb_list_color" id="+h%pC4ARbGkvb$E.Kj%k">
+            <field name="COLOUR">#ff0000</field>
+            <value name="num">
+              <shadow type="mpython_rgb_list" id="O(3V-zsl$})^{$[vV}Cs">
+                <field name="rgb_list">-1</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="mpython_off_rgb_list" id=")GgpX$ZhL1w6i(|X;ur1">
+            <value name="num">
+              <shadow type="mpython_rgb_list" id="$|9G):xK@@1DKaL29#W1">
+                <field name="rgb_list">-1</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

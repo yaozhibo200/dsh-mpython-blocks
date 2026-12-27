@@ -1,0 +1,155 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="~$kP!-Co:70$q(OV^!5U">price</variable>
+    <variable id="+4])8QTQhsQ/PYO:#ym=">distance</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="-=[W]oeXtGzBt57qv6Ss" x="-263" y="-488">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="^%Z~d(|,YP/A]$h8%XIB">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="PEqO2@uu?{(`l8R*%}fq">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="b3LhCd,9|Q)Z+O~mfuys"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="1J4tC!CbA,in[wT)FtG;">
+                <value name="message">
+                  <shadow type="text" id="mz5{.zx3~0xK_N7r}9]W">
+                    <field name="TEXT">WiFi连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="*H(0-GbC}=9VCF|?w3}e">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="Kf445VFOKb2Y`!EAz#D-">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="Kwp~?D]2fWe08ahQvg^N">
+                        <field name="TEXT">Vending</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="a@5jiz2+LGVI`.6Ghd@n">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="P1qN#ZP1~mO@VjXl$gC2">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="A97}C|msQ6)phAlt)I}:">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="-zZ;ALBWWHM^7v;?N]I!">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="TP[b)1cPv!E6]1f-#);H">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="6K|xx_NBsxgIM3P0Vj2Q"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="+j!@Q:~,`5jYJF%V)O3)">
+                                <value name="message">
+                                  <shadow type="text" id="uA68vl3VCisiu+R[3`,#">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="S.vxhrUQU_ffKO:u;HiF">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_loop" id="InrqC8A5|`59|:qW@hR:">
+                                    <statement name="DO">
+                                      <block type="variables_set" id="GYJmZ3FmlH[Gywcv9}AN">
+                                        <field name="VAR" id="~$kP!-Co:70$q(OV^!5U">price</field>
+                                        <value name="VALUE">
+                                          <block type="math_number" id="e#Hgr:eS8Nx$ip{:Jg_#">
+                                            <field name="NUM">10</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="variables_set" id="*0I*Ne+eR7yOfni0IowY">
+                                            <field name="VAR" id="+4])8QTQhsQ/PYO:#ym=">distance</field>
+                                            <value name="VALUE">
+                                              <block type="hunan_mpython_bluebit_ultrasonic" id="ZOJZ4{25R:jGw!5lEn;9"></block>
+                                            </value>
+                                            <next>
+                                              <block type="hunan_if" id="~hTjiMa{n_uEl+a*/Z;*">
+                                                <value name="IF0">
+                                                  <block type="hunan_logic_compare" id="Z~Vy@`H@+78+7X{YYI.:">
+                                                    <field name="OP">GT</field>
+                                                    <value name="A">
+                                                      <shadow type="math_number" id="f7!%1Bf9)TV0LX^yiq)?">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="xJ-(OfOF12;J#y6,P_@X">
+                                                        <field name="VAR" id="+4])8QTQhsQ/PYO:#ym=">distance</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <shadow type="math_number" id="J6LgY+CquUa2pM[U?w)s">
+                                                        <field name="NUM">10</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="hunan_wait_seconds" id="4q+S6-}B4[%lI5.=M~l(">
+                                                    <value name="TIME">
+                                                      <shadow type="math_number" id="%C0tF*VFEi6lAtqBwe7$">
+                                                        <field name="NUM">3</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="hunan_mpython_siot_publish_to" id="*7{y_DxxRtfW~M43f](y">
+                                                        <value name="MESSAGE">
+                                                          <shadow type="text" id="Jy4HdA+?5Ooo0R4`L.Mi">
+                                                            <field name="TEXT"></field>
+                                                          </shadow>
+                                                          <block type="variables_get" id="5Jm,t^|_C=hb2k;46:9H">
+                                                            <field name="VAR" id="~$kP!-Co:70$q(OV^!5U">price</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="TOPIC">
+                                                          <shadow type="text" id="oX]3o/[Es7#[{y;_K]14">
+                                                            <field name="TEXT">自动售卖/价格</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

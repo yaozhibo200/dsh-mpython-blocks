@@ -1,0 +1,91 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="yN!CqVRs)!D%H`bN.8U6">tmp</variable>
+  </variables>
+  <block type="mpython_main" id="(40_x;tqBO,7/iiCR7Pj" x="-138" y="-62">
+    <next>
+      <block type="controls_repeat_forever" id="JrIJgz#:-}yMDRCYMEbP">
+        <statement name="DO">
+          <block type="variables_set" id="zE^e2iNf/1I1Yw$z`[Cx">
+            <field name="VAR" id="yN!CqVRs)!D%H`bN.8U6">tmp</field>
+            <value name="VALUE">
+              <block type="LEDONG_GESTURE_READGESTURE" id="aCNe_g|=@.-X6],,h3$%"></block>
+            </value>
+            <next>
+              <block type="mpython_v3_gui_clear" id="]FCBq~J*VmKXW$U^e#!}">
+                <field name="type">0</field>
+                <next>
+                  <block type="controls_if" id="$prDb+1HAEs`?!{;LGTw">
+                    <value name="IF0">
+                      <block type="logic_compare" id="?Yo.w=5~v9k+z0WqB]*i">
+                        <field name="OP">NEQ</field>
+                        <value name="A">
+                          <block type="variables_get" id="-$77#RxqefKt4JIE;]u.">
+                            <field name="VAR" id="yN!CqVRs)!D%H`bN.8U6">tmp</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="text" id="MjuBQFP?Q[@YkbUPqZ-v">
+                            <field name="TEXT">none</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_v3_gui_txt_row" id="8X^KeIH#3T)ZP4Yqjs6M">
+                        <field name="color">#ffffff</field>
+                        <field name="wrap">False</field>
+                        <value name="row">
+                          <shadow type="mpython_7_lines" id="aLn:X/aV/T-Zeqv-pLwk">
+                            <field name="row">1</field>
+                          </shadow>
+                        </value>
+                        <value name="title">
+                          <shadow type="text" id="|ZUEq9Gk,/OnMIBT|aKZ">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="variables_get" id="JQMkrqs@qbq1HIjb7w,+">
+                            <field name="VAR" id="yN!CqVRs)!D%H`bN.8U6">tmp</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_v3_gui_show" id="}xnYP0:_-MAL]T|Za`%+">
+                            <next>
+                              <block type="mpython_sleep_ms" id=",@SzNH/jd^-MOfFA}J-L">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="yItUmkcms`B*9|Dtd4#u">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_v3_gui_show" id="OEZ!-F)Z@xUx,p#[YQmg">
+                        <next>
+                          <block type="mpython_sleep_ms" id="8;B[f}+~T3)hgO(RziDp">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="ZfHxE`|vXj_RKXkO~{Fs">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

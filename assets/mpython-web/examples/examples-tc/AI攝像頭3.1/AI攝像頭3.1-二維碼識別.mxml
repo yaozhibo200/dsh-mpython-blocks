@@ -1,0 +1,77 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_2_uart_init" id="Lwkt;{H.EFfGY0Y4_{6=" x="-387" y="-87">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="DB#-_[(8YFqW.XV?MWXP">
+        <field name="uart_tx_pin">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="J=+!DrAAEC1*_eaorFp]">
+        <field name="uart_rx_pin">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="process_control_AIcamera_qrcode_init" id="c1nuL[=Nmz^8]PmQo%kc">
+        <next>
+          <block type="mpython_AIcamera_add_qrcode" id="*hNoqh}=2#QV{@g/]]S*" disabled="true">
+            <value name="num">
+              <block type="math_number" id="YoEjx9ESJ5Gg[LAO*|Wb">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="TbNh5_LY~zj[sBh%Mx3t">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_qrcode_recognize" id="$mk49u!uRwl*4LV4fA-G">
+                    <next>
+                      <block type="controls_if" id="ta$%zIXWP*K#8=J1F/[V">
+                        <value name="IF0">
+                          <block type="logic_compare" id="IV=EFOYM@lAlI.a$zzy3">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="mpython_AIcamera_qrcode_result" id="x1FEGL.c{mI~T`)xLQA.">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="uXwAwNe33|AmZDrQk}9W"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="HQXr`mK[/-Qjc[pRv5(f">
+                            <value name="TEXT">
+                              <shadow type="text" id="2^je2F*%xF6ioFV(=eqM">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_qrcode_result" id="oT]zcRUU@`DAd?-Mm_]6">
+                                <field name="result">0</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="qZ0e=Q50U/c2l,r+K7pn">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_qrcode_result" id="?$umGi0Khp3[3_xbh0TE">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

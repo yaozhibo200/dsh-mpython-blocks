@@ -1,0 +1,56 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="ledong_event_main" x="40" y="40">
+    <comment pinned="false" h="180" w="470">填写 Wi-Fi，以及 IoT 平台设备 MQTT 配置中的客户端 ID、用户名、密码和 Topic.topic；服务器地址和端口已固定。程序初始化 P0 上的 7 颗 RGB 灯带；右侧独立的事件积木在温度高于 28 ℃ 时回调，执行打印和灯带变红两个图形化动作。事件回调不要放长时间等待，以免阻塞掌控板。</comment>
+    <next>
+      <block type="mpython_init_wifi" id="ledong_event_wifi">
+        <value name="ssid">
+          <shadow type="text" id="ledong_event_ssid"><field name="TEXT"></field></shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id="ledong_event_wifi_password"><field name="TEXT"></field></shadow>
+        </value>
+        <next>
+          <block type="smart_home_mqtt_init" id="ledong_event_mqtt_init">
+            <value name="CLIENT_ID">
+              <shadow type="text" id="ledong_event_mqtt_client_id"><field name="TEXT">mpython_001</field></shadow>
+            </value>
+            <value name="USER">
+              <shadow type="text" id="ledong_event_mqtt_user"><field name="TEXT"></field></shadow>
+            </value>
+            <value name="PASSWORD">
+              <shadow type="text" id="ledong_event_mqtt_password"><field name="TEXT"></field></shadow>
+            </value>
+            <value name="TOPIC_KEY">
+              <shadow type="text" id="ledong_event_mqtt_topic_key"><field name="TEXT"></field></shadow>
+            </value>
+            <next>
+              <block type="smart_home_rgb_strip_init" id="ledong_event_rgb_init">
+                <field name="PIN">0</field>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="smart_home_rule_event" id="ledong_temp_event" x="640" y="40">
+    <field name="SENSOR">temp_humi_01|temperature_c</field>
+    <field name="OPERATOR">&gt;</field>
+    <value name="TRIGGER_VALUE">
+      <shadow type="math_number" id="ledong_temp_threshold"><field name="NUM">28</field></shadow>
+    </value>
+    <statement name="DO">
+      <block type="text_print" id="ledong_event_print">
+        <value name="TEXT">
+          <shadow type="text" id="ledong_event_message"><field name="TEXT">温度超阈值，灯带变红</field></shadow>
+        </value>
+        <next>
+          <block type="smart_home_rgb_strip_set_color" id="ledong_event_red">
+            <field name="COLOUR">#FF0000</field>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

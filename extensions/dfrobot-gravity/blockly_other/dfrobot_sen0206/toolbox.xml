@@ -1,0 +1,8 @@
+<category name="MLX90614 红外测温传感器（SEN0206/SEN0263）（SEN0206）" colour="#0087BD">
+    <block type="dfr_sen0206_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0206_object"></block>
+    <block type="dfr_sen0206_ambient"></block>
+</category>

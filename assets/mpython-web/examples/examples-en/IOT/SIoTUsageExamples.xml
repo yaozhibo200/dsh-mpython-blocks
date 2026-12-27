@@ -1,0 +1,230 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_siot_receive_from" id="a)QxZW/S+k)5}g*GJHN}" x="213" y="-312">
+    <field name="TOPIC">mPython/001</field>
+    <next>
+      <block type="text_print" id="(Kw:g+d%4+ZK`Vj6FMP+">
+        <value name="TEXT">
+          <block type="mpython_siot_message" id="t3.l~g=2Q{$?mb9RUdKk"></block>
+        </value>
+        <next>
+          <block type="mpython_clear_dispchar_5lines" id="d3E,E$P(tsqo^v7EN%uO">
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="x[[icKz0xGU[#XuLy)u*">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="v2EhGgS@MM{G;C$Ahx8$">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="qkaY}N5:/~L~xaHS7Q}0">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="V_m/`lc~1+G{oP48=fd5">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="mpython_siot_message" id="W{J69M|6#S3ToOaWn($8"></block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="-6,*d[J+_kG/#$va`$^L"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_main" id="22nZd?v_ph0q6?cg.mj?" x="-259" y="-268">
+    <next>
+      <block type="mpython3_init_wifi" id="X*Y9*+~J+zeg|bB9ocHV">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mpython_siot_connect" id="K47}Z$*l,,CZ3~tXa8eX">
+            <value name="CLIENT_ID">
+              <shadow type="text" id="t`9R-BYw/Csa_5k/!:Ih">
+                <field name="TEXT"></field>
+              </shadow>
+            </value>
+            <value name="SERVER">
+              <shadow type="text" id=")$Xd#]!w[fCo4Tv06)D$">
+                <field name="TEXT">127.0.0.1</field>
+              </shadow>
+            </value>
+            <value name="IOT_USER">
+              <shadow type="text" id="jnEve0H-Q:2!2APFRs]4">
+                <field name="TEXT">siot</field>
+              </shadow>
+            </value>
+            <value name="IOT_PWD">
+              <shadow type="text" id="l.-)@d2_pKg%:8ySL}3E">
+                <field name="TEXT"></field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_if" id="PsTfUXYzC#9jUBa:;Yz-">
+                <value name="IF0">
+                  <block type="mpython_siot_isconnected" id="L*u+XUFsPC`XA.?bq4G9"></block>
+                </value>
+                <statement name="DO0">
+                  <block type="mpython_siot_subscribe" id="#YS6iDbUq45u}/)Q(k)-">
+                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="A9l@_)PdxWuz[ns6cGze">
+                        <field name="TEXT">mPython/001</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="text" id="7bMF*tr;tKzMBwPs6y@!">
+                        <field name="TEXT">mPython/002</field>
+                      </block>
+                    </value>
+                    <value name="ADD2">
+                      <block type="text" id="Le.Vc2NNn`VkpP0%I}ox">
+                        <field name="TEXT">mPython/003</field>
+                      </block>
+                    </value>
+                  </block>
+                </statement>
+                <next>
+                  <block type="controls_repeat_forever" id="fKRs7Qq@ji!}BxZNP[lU">
+                    <statement name="DO">
+                      <block type="mpython_sleep_ms" id="4xSr2ELgBV+[D;@?+kcD">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="{M@E#EQC]%y^62=Yu~Bz">
+                            <field name="NUM">3</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_siot_publish_to" id=")~J=-iV)]93r_~*RIs7J">
+                            <value name="MESSAGE">
+                              <shadow type="text" id=":DC80%ue%0@J,$0xm#KW">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_accelerometer_get" id="Mx.*@wHbupj-dof$W{uU">
+                                <field name="axis">X</field>
+                              </block>
+                            </value>
+                            <value name="TOPIC">
+                              <shadow type="text" id="?^NzEw0M9_F/)nwyI}{^">
+                                <field name="TEXT">mPython/001</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_siot_publish_to" id="(I+KL[=-Bv;WP_jh|l_%">
+                                <value name="MESSAGE">
+                                  <shadow type="text" id="X8_@^Q5ps^Khr4!iAl+n">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_accelerometer_get" id="Wv00.7d:ilEi@SdEF`dB">
+                                    <field name="axis">Y</field>
+                                  </block>
+                                </value>
+                                <value name="TOPIC">
+                                  <shadow type="text" id="rclW^ZfJy!IZbkTDcaaP">
+                                    <field name="TEXT">mPython/002</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_siot_publish_to" id="@d3nP_VXwVx}q)H3J0o}">
+                                    <value name="MESSAGE">
+                                      <shadow type="text" id="ru)S{FST~(QFjJ/ET[}#">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_accelerometer_get" id=":.dDoJ=q9x{bBC#ua;Z:">
+                                        <field name="axis">Z</field>
+                                      </block>
+                                    </value>
+                                    <value name="TOPIC">
+                                      <shadow type="text" id="Fl~8Phd|Ys4#-(2|QH$;">
+                                        <field name="TEXT">mPython/003</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_siot_receive_from" id="DT5c!PZo+P9DL53}_*]X" x="213" y="-62">
+    <field name="TOPIC">mPython/002</field>
+    <next>
+      <block type="mpython_clear_dispchar_5lines" id="8]LM;dMXoU1E-[Zk3tS7">
+        <value name="DispChar_5lines">
+          <shadow type="mpython_4_lines" id="k(]W[RmmCvc,]MH|2LEQ">
+            <field name="mpython_4_lines">2</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="h:}O.y4d_*67@.f(HAN.">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="/nSDYZU2x=;%;)VJyN0O">
+                <field name="mpython_4_lines">2</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="M`t*UYtOTNO/(9n~6k:@">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="mpython_siot_message" id="^{p$zP4cq+b=?$fk$/Ji"></block>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="kF*-Nu?t|BaEwZ_zko)j"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_siot_receive_from" id="RLAjT~-H/COd;JSAgWDu" x="213" y="163">
+    <field name="TOPIC">mPython/003</field>
+    <next>
+      <block type="mpython_clear_dispchar_5lines" id="D;B#PWugbxGj[{k1lPOI">
+        <value name="DispChar_5lines">
+          <shadow type="mpython_4_lines" id="Axs!}6a?2TqmIO4,R2i^">
+            <field name="mpython_4_lines">3</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="jaJHSCK3VL@?THI~OgS]">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="7mZt8Y[pZMrmv?S(C=8=">
+                <field name="mpython_4_lines">3</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="j=])?]Gy+rpv1o]7)g~(">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="mpython_siot_message" id="Pf;KoLGp_:$^/0W5!,I;"></block>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="{tl#Z#e0s,hZi/VCOGw3"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

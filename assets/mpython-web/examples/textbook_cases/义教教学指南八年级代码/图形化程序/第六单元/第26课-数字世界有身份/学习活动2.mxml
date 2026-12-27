@@ -1,0 +1,270 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="T22((1cRVcWXv|^oJ]^/">s</variable>
+    <variable id="QWoo0@)eriT1Pu}NA#@`">msg</variable>
+  </variables>
+  <block type="educore_wifi" id="oi(c6hQT$BtL1Sq}O|6@" x="-812" y="-287">
+    <value name="ssid">
+      <shadow type="text" id="o]6q0j_U3(*@X:}!,t^!">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="3#@-65zkLUs~UZ-92_i_">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="N#^axs^/%LC|JMobRV(w">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_ntptime_settime" id=";Ce0%O#R6(~aw9B+kyfB">
+        <field name="timezone">8</field>
+        <value name="server">
+          <block type="mpython_ntp_server" id="FsnoPBAY:Q6ic=MesBKb">
+            <field name="SERVER">"time.windows.com"</field>
+          </block>
+        </value>
+        <next>
+          <block type="educore_mqtt_connect" id="kfN%l?#Q+*6.{5rtD,k`">
+            <mutation xmlns="http://www.w3.org/1999/xhtml" items="5"></mutation>
+            <field name="KEY2">client_id</field>
+            <field name="KEY3">user</field>
+            <field name="KEY4">psd</field>
+            <value name="ADD0">
+              <block type="text" id="UbGI*zm!FTq-nuEuv:jO">
+                <field name="TEXT">iot.mpython.cn</field>
+              </block>
+            </value>
+            <value name="ADD1">
+              <block type="math_number" id="00X1$X7Gm,+]h,Q]hWrL">
+                <field name="NUM">1883</field>
+              </block>
+            </value>
+            <value name="ADD2">
+              <block type="text" id="mpImEiNK|5GA|pfrX2y2">
+                <field name="TEXT">375b5315b9</field>
+              </block>
+            </value>
+            <value name="ADD3">
+              <block type="text" id="odK#6#r1Zd7IGbdkz=_.">
+                <field name="TEXT">375b5n3sdo</field>
+              </block>
+            </value>
+            <value name="ADD4">
+              <block type="text" id="V2j#K,QWvF-p6X{Ob{V@">
+                <field name="TEXT">375b5Dw8SF</field>
+              </block>
+            </value>
+            <next>
+              <block type="educore_web_smartcamera_init" id="Yg*Y{_o}=;-cgspPMrE`">
+                <value name="_id">
+                  <shadow type="text" id="]CWQriOgG/6z*+1:wV~v">
+                    <field name="TEXT"></field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="f`2ET5hYj,wuKeMW)xic">
+                    <statement name="DO">
+                      <block type="variables_set" id="iu-:%o:{T0v+tn%?e}W3">
+                        <field name="VAR" id="QWoo0@)eriT1Pu}NA#@`">msg</field>
+                        <value name="VALUE">
+                          <block type="educore_web_smartcamera_face_result" id="l]?Jg+,Jsm4ywbrsjZ$b"></block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="VxjlEZy39WloE-~hs#}#">
+                            <value name="IF0">
+                              <block type="logic_compare" id="xl+?)h_d2^8{+{Mhj94+">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="dict_key_value" id="|OMgclEZrk7uO@FwtcX2">
+                                    <value name="dict_name">
+                                      <shadow type="text_dict" id="y^,o1s:,(`C1A1TQ;noI">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="variables_get" id="6#JJLTji-h$Wkf3.([?#">
+                                        <field name="VAR" id="QWoo0@)eriT1Pu}NA#@`">msg</field>
+                                      </block>
+                                    </value>
+                                    <value name="dict_items">
+                                      <shadow type="text" id="B}(L:kR)HHi7N=~mo]V*">
+                                        <field name="TEXT">status</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="k`78n9yeOG?CVBZw*ePh">
+                                    <field name="NUM">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="procedures_callnoreturn" id="lR;.`ZGey0=@|!p-2lX%">
+                                <mutation name="open"></mutation>
+                                <next>
+                                  <block type="educore_mqtt_publish" id="(utW|3]iV$ajU^e!5;gN">
+                                    <value name="content">
+                                      <shadow type="text">
+                                        <field name="TEXT">hello</field>
+                                      </shadow>
+                                      <block type="text_join" id=":An~5~Mp|vbro-LR[37m">
+                                        <mutation items="10"></mutation>
+                                        <value name="ADD0">
+                                          <block type="mpython_time_localtime" id="6[_$osJs$Qa39m+fbIdF">
+                                            <field name="time_localtime">[0]</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="text" id="tg_8e8/JapZ?5)4^w}Nh">
+                                            <field name="TEXT">年</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD2">
+                                          <block type="mpython_time_localtime" id="(wHQ^eIgVW]ON8i^cucR">
+                                            <field name="time_localtime">[1]</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD3">
+                                          <block type="text" id="4CW`wG]Mb}Mby]mYh,:!">
+                                            <field name="TEXT">月</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD4">
+                                          <block type="mpython_time_localtime" id="MZgF)D%jmMnWbPosrb7D">
+                                            <field name="time_localtime">[2]</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD5">
+                                          <block type="text" id="=?7fob!#qNrf9ri-`-]v">
+                                            <field name="TEXT">日</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD6">
+                                          <block type="mpython_time_localtime" id="r0lx4-D5C-,JEl!^$u@~">
+                                            <field name="time_localtime">[3]</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD7">
+                                          <block type="text" id="J+Ek|uV_$%:yIP!4ow?k">
+                                            <field name="TEXT">时</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD8">
+                                          <block type="mpython_time_localtime" id="{G*C8alG=-s{VlGK[F+E">
+                                            <field name="time_localtime">[4]</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD9">
+                                          <block type="text" id="~ucGbgs1n-pQe*=[nStu">
+                                            <field name="TEXT">分</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="topic">
+                                      <shadow type="text" id="`zY5-5+8~7kqEiKZZ9:Y">
+                                        <field name="TEXT">375b5aBFaJ</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_sleep_ms" id="t{`_pYrO.|2jJk)Z{nJO">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="-RHa;t~{z.Ea0(n-{7TB">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="procedures_defnoreturn" id="c,$Y26TdK}h,MtW*x{@-" x="-212" y="-237">
+    <field name="NAME">open</field>
+    <statement name="STACK">
+      <block type="educore_servo_init" id="|4|$5)0D_fkJ1-kCWvBy">
+        <value name="name">
+          <block type="variables_get" id="mXh5!`yFkYSpj+@R;GHo">
+            <field name="VAR" id="T22((1cRVcWXv|^oJ]^/">s</field>
+          </block>
+        </value>
+        <value name="pin">
+          <shadow type="ledong_v2_all" id="h5.PHDy!a2Z3b~^=dcO4">
+            <field name="ledong_v2_all">1</field>
+          </shadow>
+        </value>
+        <value name="modules">
+          <block type="educore_servo" id="[:Q:zXFi7Agy-tJcwx4+">
+            <value name="name">
+              <block type="variables_get" id="sB#$2jG(z_Ms?1;(Aik{">
+                <field name="VAR" id="T22((1cRVcWXv|^oJ]^/">s</field>
+              </block>
+            </value>
+            <value name="angle">
+              <shadow type="math_number" id="o?0kbc6Ztm1Gy7;vr;kr">
+                <field name="NUM">180</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_sleep_ms" id="d7oKA^W+fK5t.0tzhXg7">
+            <field name="ms_us">s</field>
+            <value name="duration">
+              <shadow type="math_number" id="gyiyLUIz.gzZd~}/qiHx">
+                <field name="NUM">1.5</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="educore_servo_init" id="Qk#btmDa+U]z1W)[XrEe">
+                <value name="name">
+                  <block type="variables_get" id="-rB%xwcJ$?tH=#aXtIjD">
+                    <field name="VAR" id="T22((1cRVcWXv|^oJ]^/">s</field>
+                  </block>
+                </value>
+                <value name="pin">
+                  <shadow type="ledong_v2_all" id="B[s~O:?;K,U+78B;]=[%">
+                    <field name="ledong_v2_all">1</field>
+                  </shadow>
+                </value>
+                <value name="modules">
+                  <block type="educore_servo" id="SU2xZ#-^ts0rixDUQmh}">
+                    <value name="name">
+                      <block type="variables_get" id="!Ka_o{PV`kW)eMq9t+a%">
+                        <field name="VAR" id="T22((1cRVcWXv|^oJ]^/">s</field>
+                      </block>
+                    </value>
+                    <value name="angle">
+                      <shadow type="math_number" id="].uAJ@)wf7_$g^AT@Y/W">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

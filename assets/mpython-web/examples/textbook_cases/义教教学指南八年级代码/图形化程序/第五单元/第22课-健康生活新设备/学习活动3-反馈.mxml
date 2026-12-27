@@ -1,0 +1,507 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="3[r,/BFGC`~sbT`NW:rI">f</variable>
+    <variable id="t}x9rM;6C7j%EiCXS9/U">m</variable>
+    <variable id="mX$L-/.{vqbuLr@q^Sc~">msg</variable>
+    <variable id="Tlo%=f!rsjd~UAt!nd%#">bj</variable>
+    <variable id="y7w;4=CsDRU7zhgcNugB">xb</variable>
+  </variables>
+  <block type="educore_wifi" id="!g6?1-pf^WlVV@2%k(]a" x="-512" y="-312">
+    <value name="ssid">
+      <shadow type="text" id="..;UM`45;Nx5kh8g4]NS">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="czqH_tCU~m]vY_M3a+6G">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="keA={)E4EwIxV:L}%cZ-">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_mqtt_connect" id="V`9+}^~MhQOy+30qOmVG">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="5"></mutation>
+        <field name="KEY2">client_id</field>
+        <field name="KEY3">user</field>
+        <field name="KEY4">psd</field>
+        <value name="ADD0">
+          <block type="text" id="yCh1w4R5w}Px9xr-TKEk">
+            <field name="TEXT">iot.mpython.cn</field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="math_number" id="a|xx$F{^)n/2xiZ}f,Uf">
+            <field name="NUM">1883</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text" id="c{FH%5QhqxGR17f:4h0r">
+            <field name="TEXT">a73ac32c25</field>
+          </block>
+        </value>
+        <value name="ADD3">
+          <block type="text" id="8yj0vs61z68~U,jyKZV{">
+            <field name="TEXT">a73acV5ktf</field>
+          </block>
+        </value>
+        <value name="ADD4">
+          <block type="text" id="@h}6bhgh.B/yh[V9^*eF">
+            <field name="TEXT">a73acNjTf7</field>
+          </block>
+        </value>
+        <next>
+          <block type="dict_create_with" id="J.%a[#`c|T4BJ6m=82D8">
+            <value name="dict_name">
+              <block type="variables_get" id="1pPXp#3oeQS4qeavKsx*">
+                <field name="VAR" id="3[r,/BFGC`~sbT`NW:rI">f</field>
+              </block>
+            </value>
+            <value name="dict_items">
+              <shadow type="text_dict" id="b$rYT%l?x-jXkSu7AHnZ">
+                <field name="TEXT">"Age":8</field>
+              </shadow>
+              <block type="dict_create_with_items_insert" id="?*Py_M[Re{hUoftN|}e6">
+                <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                <field name="KEY0">1班</field>
+                <field name="KEY1">2班</field>
+                <field name="KEY2">3班</field>
+                <value name="ADD0">
+                  <block type="math_number" id="sjX.OU?3)L+Df^Kq_M4L">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="math_number" id="x+l-EgL*|}hZFhPRAVbl">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+                <value name="ADD2">
+                  <block type="math_number" id=")Klj{HJv9whtR!MM+4iR">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="dict_create_with" id="LFFHc8.A/WDf}R78r|VD">
+                <value name="dict_name">
+                  <block type="variables_get" id="6.!s-r7hH(b|%B/E8^}A">
+                    <field name="VAR" id="t}x9rM;6C7j%EiCXS9/U">m</field>
+                  </block>
+                </value>
+                <value name="dict_items">
+                  <shadow type="text_dict">
+                    <field name="TEXT">"Age":8</field>
+                  </shadow>
+                  <block type="dict_create_with_items_insert" id="If+)u!|fPJ{Wc8!SjK]H">
+                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                    <field name="KEY0">1班</field>
+                    <field name="KEY1">2班</field>
+                    <field name="KEY2">3班</field>
+                    <value name="ADD0">
+                      <block type="math_number" id="8XIyXWnicKZDsWcX|a.~">
+                        <field name="NUM">0</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="math_number" id="6,F$sHaEd/oB!a/(zUvy">
+                        <field name="NUM">0</field>
+                      </block>
+                    </value>
+                    <value name="ADD2">
+                      <block type="math_number" id="Vpm2WTSy^gHdP.E7qn5o">
+                        <field name="NUM">0</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="educore_mqtt_receive_event" id="/TPLWscgSBN+~|F{Wzc[">
+                    <field name="topic">a73acOQbFR</field>
+                    <statement name="DO">
+                      <block type="variables_set" id="**Nj0)5Z=_5$IAZMOO}C">
+                        <field name="VAR" id="mX$L-/.{vqbuLr@q^Sc~">msg</field>
+                        <value name="VALUE">
+                          <block type="mpython_split" id="O*IamIv;L6-=Aku;$U$f">
+                            <value name="data">
+                              <shadow type="text" id="XE(nv5WogEBQ[G$:E`x$">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="educore_mqtt_message" id="`/6k%KzQet7%o,WRxGN^"></block>
+                            </value>
+                            <value name="split_data">
+                              <shadow type="text" id="qcn(%T:lw`wuHiOqjvcm">
+                                <field name="TEXT">,</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id=":.g{kpQ^*wFs~2m;HL$/">
+                            <field name="VAR" id="Tlo%=f!rsjd~UAt!nd%#">bj</field>
+                            <value name="VALUE">
+                              <block type="list_order_item" id="}KPu61=QU}NUZ`w!3syz">
+                                <field name="list_order">[</field>
+                                <value name="list_name">
+                                  <shadow type="text_list" id="B5K8O(^fywyVv1r*=Iq)">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="V^f6j38T$j/x[g_[$-zL">
+                                    <field name="VAR" id="mX$L-/.{vqbuLr@q^Sc~">msg</field>
+                                  </block>
+                                </value>
+                                <value name="list_order_item">
+                                  <shadow type="math_number" id="#5^#(Aks^c3N|(=DHsi8">
+                                    <field name="NUM">0</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set" id="IGm=h=H5W[?:hSxic,Ao">
+                                <field name="VAR" id="y7w;4=CsDRU7zhgcNugB">xb</field>
+                                <value name="VALUE">
+                                  <block type="list_order_item" id=";^lQy=gC-i#Pxih!HPox">
+                                    <field name="list_order">[</field>
+                                    <value name="list_name">
+                                      <shadow type="text_list">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="variables_get" id="#MF*J_#8$8*,hV;2I`UK">
+                                        <field name="VAR" id="mX$L-/.{vqbuLr@q^Sc~">msg</field>
+                                      </block>
+                                    </value>
+                                    <value name="list_order_item">
+                                      <shadow type="math_number" id="-vGwj`R}vgtE`X,54BB~">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="controls_if" id="7)xQ$wvMyKr]5hL3kaa4">
+                                    <mutation else="1"></mutation>
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="!xnfru9e)~8O.r^+;ZhT">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="UMQ,ab5y3$%*y#%EhxP_">
+                                            <field name="VAR" id="y7w;4=CsDRU7zhgcNugB">xb</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="text" id="MvUj-33[t5a/sc`CpJY@">
+                                            <field name="TEXT">男</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="add_dict_key_value" id="KuhP4GTU!O+$_@x:Xy]`">
+                                        <value name="dict_name">
+                                          <shadow type="text_dict" id="+tC;LluE{A)g#TvkHpfk">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="variables_get" id="?Q6y2rUmpa}3A0`#S8eB">
+                                            <field name="VAR" id="3[r,/BFGC`~sbT`NW:rI">f</field>
+                                          </block>
+                                        </value>
+                                        <value name="dict_items">
+                                          <shadow type="text" id=",$J:Rwo|L[qoW+$5JfXR">
+                                            <field name="TEXT">Age</field>
+                                          </shadow>
+                                          <block type="variables_get" id=",D+b%yvxBL4}cg|bX?kk">
+                                            <field name="VAR" id="Tlo%=f!rsjd~UAt!nd%#">bj</field>
+                                          </block>
+                                        </value>
+                                        <value name="add_value">
+                                          <shadow type="math_number" id="|HP98slyEVYu~z,EH7+F">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                          <block type="math_arithmetic" id="4X!._BP.h3%aQG$yWUW]">
+                                            <field name="OP">ADD</field>
+                                            <value name="A">
+                                              <shadow type="math_number" id="1q~4Tr(MTkOb%HMh=Hyt">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="dict_key_value" id=".wxLB8XwCYo:uXCeL,8`">
+                                                <value name="dict_name">
+                                                  <shadow type="text_dict" id="C[?HQQ#=k@F?KRGssd;G">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="`.uaAQNc/yp{e1PGZ1Ne">
+                                                    <field name="VAR" id="3[r,/BFGC`~sbT`NW:rI">f</field>
+                                                  </block>
+                                                </value>
+                                                <value name="dict_items">
+                                                  <shadow type="text" id="LC@~VKPJ.Zs6}S%`-}J}">
+                                                    <field name="TEXT">Age</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="U2cy.e58qRbg7ky27edR">
+                                                    <field name="VAR" id="Tlo%=f!rsjd~UAt!nd%#">bj</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="h=S3mAVv+H*3Z*qArSm%">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <statement name="ELSE">
+                                      <block type="add_dict_key_value" id="7{cLhyvtShRiuU{LrC).">
+                                        <value name="dict_name">
+                                          <shadow type="text_dict">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="variables_get" id="L{O~NZ)[g=p$**`hWBF*">
+                                            <field name="VAR" id="t}x9rM;6C7j%EiCXS9/U">m</field>
+                                          </block>
+                                        </value>
+                                        <value name="dict_items">
+                                          <shadow type="text">
+                                            <field name="TEXT">Age</field>
+                                          </shadow>
+                                          <block type="variables_get" id="~pun(*W]]I1{k5XY@~l#">
+                                            <field name="VAR" id="Tlo%=f!rsjd~UAt!nd%#">bj</field>
+                                          </block>
+                                        </value>
+                                        <value name="add_value">
+                                          <shadow type="math_number">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                          <block type="math_arithmetic" id="XN5.cJdowuv1uywAjF-B">
+                                            <field name="OP">ADD</field>
+                                            <value name="A">
+                                              <shadow type="math_number">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="dict_key_value" id="w^b3!^G6zatVgck;UY,O">
+                                                <value name="dict_name">
+                                                  <shadow type="text_dict" id="^%UaCf-{mf_!u5}.K=8[">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="-Y=Zwb.O/;u@D{pIp:(X">
+                                                    <field name="VAR" id="t}x9rM;6C7j%EiCXS9/U">m</field>
+                                                  </block>
+                                                </value>
+                                                <value name="dict_items">
+                                                  <shadow type="text">
+                                                    <field name="TEXT">Age</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="DWq7C0MqGRO@v{e?@KS#">
+                                                    <field name="VAR" id="Tlo%=f!rsjd~UAt!nd%#">bj</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="$nwVsw]k-}0AEM|*OSMP">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="educore_oled_print" id=":2%{hG,~%+BQJb.3Vyjo">
+                                        <value name="txt">
+                                          <shadow type="text" id="05so)RSPD_=I;B]`jxDS">
+                                            <field name="TEXT">Hello,\n world!</field>
+                                          </shadow>
+                                          <block type="text_add" id="wqh`PCTP-bx9/83l0j=4">
+                                            <mutation xmlns="http://www.w3.org/1999/xhtml" items="12"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="I/hn]SmG^EZbOoX5nwI4">
+                                                <field name="TEXT">班级    男生    女生\n1           </field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="text_join" id="D12^Lg*c_0c;!]CLF/Y]">
+                                                <mutation items="1"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="dict_key_value" id="[MC39XPR4v,qUQwPd5Mw">
+                                                    <value name="dict_name">
+                                                      <shadow type="text_dict">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="26mlmZ4LpT[GdP-WrqI[">
+                                                        <field name="VAR" id="3[r,/BFGC`~sbT`NW:rI">f</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="dict_items">
+                                                      <shadow type="text" id="E)vp0)]$yQ~7W+NaV9//">
+                                                        <field name="TEXT">1班</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="ADD2">
+                                              <block type="text" id="H6DyE9N{:?q3$Ck?qY!x">
+                                                <field name="TEXT">           </field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD3">
+                                              <block type="text_join" id="X,kp=(wTT~RiN][K|xNS">
+                                                <mutation items="1"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="dict_key_value" id="SNQ%7EK#~CHFLG6ZKk%+">
+                                                    <value name="dict_name">
+                                                      <shadow type="text_dict">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="Yocc=OnWB:ZGnjbE[#^o">
+                                                        <field name="VAR" id="t}x9rM;6C7j%EiCXS9/U">m</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="dict_items">
+                                                      <shadow type="text" id="W+lSVR/AahX^srEdw|B-">
+                                                        <field name="TEXT">1班</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="ADD4">
+                                              <block type="text" id="/9HN!,-WxesB%EHxXnJ=">
+                                                <field name="TEXT">\n2           </field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD5">
+                                              <block type="text_join" id=";K?7-[=,/R(e?XZ|bFDF">
+                                                <mutation items="1"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="dict_key_value" id="sf*Tq=Y][BXa}-K-SCVk">
+                                                    <value name="dict_name">
+                                                      <shadow type="text_dict">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="h~7t_ATaGO8X=vwp[`L)">
+                                                        <field name="VAR" id="3[r,/BFGC`~sbT`NW:rI">f</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="dict_items">
+                                                      <shadow type="text" id="0`bexO;$Y}d0a_n]!_m1">
+                                                        <field name="TEXT">2班</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="ADD6">
+                                              <block type="text" id="ZK~AwVZ7l9|^eFn)e{p,">
+                                                <field name="TEXT">           </field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD7">
+                                              <block type="text_join" id="R4(AIlm,cRzox6)].p_q">
+                                                <mutation items="1"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="dict_key_value" id="{-_]N1HBDj3^~l21G;Ng">
+                                                    <value name="dict_name">
+                                                      <shadow type="text_dict">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="^@Z03/6Ug|TmlOssugf{">
+                                                        <field name="VAR" id="t}x9rM;6C7j%EiCXS9/U">m</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="dict_items">
+                                                      <shadow type="text" id=";6+F:kql#pIf+sV~yo,e">
+                                                        <field name="TEXT">2班</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="ADD8">
+                                              <block type="text" id="mb06S-a$W(R5L7L^zyqJ">
+                                                <field name="TEXT">\n3           </field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD9">
+                                              <block type="text_join" id="JOEyeg.kAIWIWwn=r:qE">
+                                                <mutation items="1"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="dict_key_value" id="@lPI=xUW4y]C64qUxw}e">
+                                                    <value name="dict_name">
+                                                      <shadow type="text_dict">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="(ON*fU@uOS4U1Ev^2M9[">
+                                                        <field name="VAR" id="3[r,/BFGC`~sbT`NW:rI">f</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="dict_items">
+                                                      <shadow type="text" id="xUk[+|;@zP83nDY/o]mN">
+                                                        <field name="TEXT">3班</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="ADD10">
+                                              <block type="text" id="nm~K${y}v5MV(AktN1mn">
+                                                <field name="TEXT">           </field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD11">
+                                              <block type="text_join" id="+DaM^j/xea^#=vXvXv[B">
+                                                <mutation items="1"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="dict_key_value" id="IY[$(kEc_ubN^r.;QKQb">
+                                                    <value name="dict_name">
+                                                      <shadow type="text_dict">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="d%8*}S1b63v`FF(;HwZl">
+                                                        <field name="VAR" id="t}x9rM;6C7j%EiCXS9/U">m</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="dict_items">
+                                                      <shadow type="text" id="{E,d2kp`URu)Vm}nb=q9">
+                                                        <field name="TEXT">3班</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,108 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="IM$?Z-^[G|A(WB=)9N_N" x="-612" y="-612">
+    <next>
+      <block type="mpython_display_fill" id="zE{3p5MMfF+/T5ZRVih!">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="Z;?DF4-:af5E@s2^y$j=">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="JVSN]IbUx-Ni/J:11Hr]">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="Vm5O2KS,DdrH-p+xm.YE">
+                <field name="TEXT">主机</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="F%~$OB2P@XMkUiv@f)b;">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="zlVsTH}297$y]nUK|M6@">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="??4){0x4DI,u/VU*ae?6">
+                    <field name="TEXT">未连接</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="U#)XBwnBJS6thQ?Nd(4:">
+                    <next>
+                      <block type="ble_setup_uart_master" id="CuXvUI/?xtcL.S3ek*}+">
+                        <field name="TYPE">name</field>
+                        <value name="VALUE">
+                          <shadow type="text" id="Yog_,nZ16Kn;}%l^dK$.">
+                            <field name="TEXT">IOT_Classroom</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="ble_uart_received" id="?+XP(JG8hbV8k#OSJ/ZU" x="-612" y="-362">
+    <next>
+      <block type="text_print" id="]L@$cJ$8xCbPOI=f!Y,H">
+        <value name="TEXT">
+          <block type="ble_uart_read" id="T:0D!o*@h}{.!9u)82V%"></block>
+        </value>
+        <next>
+          <block type="mpython_clear_dispchar_5lines" id="c#EwPpa8@`2J_By|x,GK">
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="bG.qkimO+Zqt(.b.)1Ut">
+                <field name="mpython_4_lines">2</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="-K@;uQ||9%U8#.F;L~US">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="$tG,g1a-#fF))D%tzLo*">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id="@}91*uZ@K9xr+:g]EAIe">
+                    <mutation items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="AB2S1OdGyKVO75=D{(|j">
+                        <field name="TEXT">收到：</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="mpython_bytes_decode" id="cS%)/;B+UjmyQx}Fb#k_">
+                        <value name="bytes_decode">
+                          <block type="ble_uart_read" id=":[$6`[OFRtNRSmq%%14m"></block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="8!#$QIQT+Xx[zcUcqTj/"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

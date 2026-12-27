@@ -1,0 +1,66 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="AIcamera_v4_init" id="w@eV;-dd!PrZgDFtU{Q)" x="-538" y="-37">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id=";QQ/xS`PPT5XC(-IW,.H">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="6-G~gyF}3Wm|(@Uh-$2u">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_linear_regression_fast_v3_init" id="GsQBB_[#SE#:J]V#U^#q">
+        <field name="intersections">True</field>
+        <field name="zebra">True</field>
+        <field name="color">black</field>
+        <next>
+          <block type="controls_repeat_forever" id=".bW{Tezbj5}+,skwX)|x">
+            <statement name="DO">
+              <block type="AIcamera_v4_linear_regression_fast_v3_run" id="KE=}B+F?R0~vFr]^6}w;">
+                <next>
+                  <block type="text_print" id="D?6H9Id-:E:zpQo3;u_:">
+                    <value name="TEXT">
+                      <shadow type="text" id="y0Wn^lBp1g+`{I+iWID3">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="AIcamera_v4_linear_regression_fast_v3_get_res" id="SZ{pR}Ch3Y.!G$(.e4mt">
+                        <field name="type">cx</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="text_print" id="oLuT+zS7!Tzx~E-|}Vuv">
+                        <value name="TEXT">
+                          <shadow type="text">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="AIcamera_v4_linear_regression_fast_v3_get_res" id="rj-UVH?)ye4plo(Kpq7V">
+                            <field name="type">cy</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="text_print" id="yWfb]b45vGBm*vyI4xj@">
+                            <value name="TEXT">
+                              <shadow type="text">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="AIcamera_v4_linear_regression_fast_v3_get_res" id="HVlveG.y6h|XeD,:ViXD">
+                                <field name="type">angle</field>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

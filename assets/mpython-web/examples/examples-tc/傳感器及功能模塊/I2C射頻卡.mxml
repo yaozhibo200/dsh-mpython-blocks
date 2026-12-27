@@ -1,0 +1,92 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_Interrupt_AB" id="DW5s}3D,1wu7Z]zhf+La" x="-713" y="-763">
+    <field name="button">button_a</field>
+    <field name="action">down</field>
+    <statement name="DO">
+      <block type="mpython_bluebit_newrfid_scan" id="9wb0,M^F;b4nidSYkMd$">
+        <next>
+          <block type="controls_if" id="2(P?w4M_aR.1NioA#/[A">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="mpython_bluebit_newrfid_scan_assignment" id="XHrk;Q~z6D3bLxeNmj.F"></block>
+            </value>
+            <statement name="DO0">
+              <block type="text_print" id=".wy,E-@MDX2LJ8Kw[EHe">
+                <value name="TEXT">
+                  <shadow type="text" id="^mhCatVYq{|$ETJUNT!+">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="mpython_bluebit_newrfid_getserial" id="Pcd^gGTU#`tZZi@aEF7,"></block>
+                </value>
+                <next>
+                  <block type="mpython_bluebit_newrfid_set" id="ZZ~{WtT,#Ywhpz@$:(hb"></block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="text_print" id="ZkbE{r?I.|c`{3U,BREU">
+                <value name="TEXT">
+                  <shadow type="text" id="3ft#iG[hHrVyoS?udpQ%">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="text" id="@fCQK)1$/Bz@b*K=D:=n">
+                    <field name="TEXT">未检测到射频卡</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython_Interrupt_AB" id="Z$?mq7:DX]uKiK5K5aym" x="-362" y="-763">
+    <field name="button">button_b</field>
+    <field name="action">down</field>
+    <statement name="DO">
+      <block type="mpython_bluebit_newrfid_scan" id="vSvUuY4^+gzFYB^0j6S-">
+        <next>
+          <block type="controls_if" id="Q1r=8(yXN`MY1w/9Ut((">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="mpython_bluebit_newrfid_scan_assignment" id="w@;8Ud_-VIYcgZ}B[wya"></block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_bluebit_newrfid_money" id="_+#N|DK[F!Y!}DNOVQQ^">
+                <field name="select">increment</field>
+                <value name="num">
+                  <shadow type="math_number" id=".7vTt.8K*WlSBRS`$N8V">
+                    <field name="NUM">10</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="text_print" id="-$DXeH~Q(AK#88q6sh=:">
+                    <value name="TEXT">
+                      <shadow type="text" id="6-g-g~RJxbZS]bm;KiBF">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="mpython_bluebit_newrfid_get" id="s!(zTz?DVX]dh(s=QPAf"></block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="text_print" id="LdunUuKY@5{ohpu|.DxC">
+                <value name="TEXT">
+                  <shadow type="text">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="text" id="m8{ak@F;86So#c%X8THG">
+                    <field name="TEXT">未检测到射频卡</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

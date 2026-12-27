@@ -1,0 +1,126 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="{HcmcVT;+hraJ:Nwc6}|">chart1</variable>
+  </variables>
+  <block type="mpython_main" id="c0GbYyI9}nyv.hIEWT-)" x="-488" y="-887">
+    <next>
+      <block type="mpython_v3_gui_chart_init" id="ML=@x_060LmVW4J,}MU8">
+        <field name="serie_num">2</field>
+        <field name="type">line</field>
+        <value name="key">
+          <block type="variables_get" id="Tiz6{J{n?FPqft=$`Y)}">
+            <field name="VAR" id="{HcmcVT;+hraJ:Nwc6}|">chart1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="z(Fu6hEESSN@i`[(9]hh">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="{gHVKBKXc%a%:`QFu10k">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="bnNf:tQkKy9C`NVCzX@X">
+            <field name="NUM">280</field>
+          </shadow>
+        </value>
+        <value name="h">
+          <shadow type="math_number" id="H+K2qn.jJvdVcyqHK7ZV">
+            <field name="NUM">152</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_v3_gui_chart_set_range" id=")L/M}ZU|dTs}/]lfq:p/">
+            <value name="key">
+              <block type="variables_get" id="R!gw+q7Z9h`O@//l|DKy">
+                <field name="VAR" id="{HcmcVT;+hraJ:Nwc6}|">chart1</field>
+              </block>
+            </value>
+            <value name="min">
+              <shadow type="math_number" id="-Eq+VT3bl%4T;^w}.bm4">
+                <field name="NUM">0</field>
+              </shadow>
+            </value>
+            <value name="max">
+              <shadow type="math_number" id="jmM+yM:$8ba:u)/_Lmgy">
+                <field name="NUM">100</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="t9:Ec]xl_tL3YEpbwgzi">
+                <statement name="DO">
+                  <block type="mpython_v3_gui_chart_add_point" id="Zo,gHYNX[kQQUn@/w(1c">
+                    <field name="serie_num">0</field>
+                    <value name="key">
+                      <block type="variables_get" id="(b/_O*UgO0%M,3QnSYSI">
+                        <field name="VAR" id="{HcmcVT;+hraJ:Nwc6}|">chart1</field>
+                      </block>
+                    </value>
+                    <value name="val">
+                      <shadow type="math_number" id="J]@?yQ9K^eB_Kp/.nX+V">
+                        <field name="NUM">10</field>
+                      </shadow>
+                      <block type="math_random_int_time" id="Vx^`c4ef4a2s86g`jz9,">
+                        <value name="FROM">
+                          <shadow type="math_number" id="v{pgMj2@Za`?UZY?yjx1">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <value name="TO">
+                          <shadow type="math_number" id="RG(Mi8Xa~JN#F?[FOS)A">
+                            <field name="NUM">100</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_v3_gui_chart_add_point" id="61aaZ8_PF1VKkiu/[})(">
+                        <field name="serie_num">1</field>
+                        <value name="key">
+                          <block type="variables_get" id="v5#Tc0)0Et5Fk]8*t}u`">
+                            <field name="VAR" id="{HcmcVT;+hraJ:Nwc6}|">chart1</field>
+                          </block>
+                        </value>
+                        <value name="val">
+                          <shadow type="math_number" id="DWLs6-vNN3L];8NwL^LH">
+                            <field name="NUM">10</field>
+                          </shadow>
+                          <block type="math_random_int_time" id="?MBV7MB[7=d^Yj$2y)ik">
+                            <value name="FROM">
+                              <shadow type="math_number" id="e02tS.ei2_Qtm=:Hx%uG">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                            <value name="TO">
+                              <shadow type="math_number" id="^)xg+p3e8:4B_R|[;09[">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_sleep_ms" id="3ezQ+YbPg:KH(aLJ.D$@">
+                            <field name="ms_us">s</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="c^,_WT[@Qle`K$^++EJ}">
+                                <field name="NUM">0.5</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

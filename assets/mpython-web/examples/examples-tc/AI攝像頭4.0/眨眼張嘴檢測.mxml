@@ -1,0 +1,77 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="AIcamera_v4_init" id="z)=|Y3g]8U}ZGnf]/Z,r" x="-287" y="-388">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="lOJbg;-Oc77d)Q4P4{G`">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="-o)uwj%oB)1QJZi%/2@N">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_ai_init" id="@;Ko;9:TVA|)$ve_oWg1">
+        <field name="choice_ai">27</field>
+        <next>
+          <block type="controls_repeat_forever" id="syr5X[t}^h6QR+r_)GWs">
+            <statement name="DO">
+              <block type="AIcamera_v4_ai_recognize" id="M3qS,^J~3+R]8Sk@iqs]">
+                <field name="choice_ai">27</field>
+                <next>
+                  <block type="text_print" id="8T,^Zm-UM913~/1W_CSB">
+                    <value name="TEXT">
+                      <shadow type="text" id="[G9(v,~zP,/sq=.MOwie">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="text_append_text" id=")-K@lH!IP,s$NNdc1s.S">
+                        <value name="text_abc">
+                          <shadow type="text" id="P#[B*GFx@etmwgj^OCG$">
+                            <field name="TEXT">眨眼次数：</field>
+                          </shadow>
+                        </value>
+                        <value name="append_text">
+                          <shadow type="text" id="MK%iFN;=4J.T9Q}B):L#">
+                            <field name="TEXT">def</field>
+                          </shadow>
+                          <block type="AIcamera_v4_face_living_body_get_res" id=":n++E31KD5eO?DWU/[A%">
+                            <field name="type">0</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="text_print" id="=-2HQkHW8douDfGJ0IT1">
+                        <value name="TEXT">
+                          <shadow type="text">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="text_append_text" id="gzkm2/)a.cmQ`b=PM5q1">
+                            <value name="text_abc">
+                              <shadow type="text" id="ydX;k7_lR~KG+ar62WaF">
+                                <field name="TEXT">张嘴次数：</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text">
+                                <field name="TEXT">def</field>
+                              </shadow>
+                              <block type="AIcamera_v4_face_living_body_get_res" id=":93=xXj3JIyFw1e:[Hfj">
+                                <field name="type">1</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

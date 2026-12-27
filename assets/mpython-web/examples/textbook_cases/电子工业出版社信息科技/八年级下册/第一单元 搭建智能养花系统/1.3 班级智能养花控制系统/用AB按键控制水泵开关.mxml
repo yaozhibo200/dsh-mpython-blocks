@@ -1,0 +1,37 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="HWPyvYyLOCSkr=FPuPPC" x="-537" y="-512">
+    <statement name="DO">
+      <block type="controls_if" id="F83Rx^duzD`h+;k^6|R7">
+        <mutation elseif="1"></mutation>
+        <value name="IF0">
+          <block type="mpython_button_pressed" id="Kl|FO,CnS`@,aX3_CM1C">
+            <field name="BUTTON">a</field>
+            <field name="category">is_pressed</field>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="ledon_m1m2_Forward" id="9~9TDo`bsWgZ,Gv5%zjI">
+            <field name="m1m2">2</field>
+            <value name="on">
+              <shadow type="math_number" id="d`6,A^xKRf,O0z_z9|=M">
+                <field name="NUM">70</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+        <value name="IF1">
+          <block type="mpython_button_pressed" id="juda_{h5ut1ItZ4U8a0u">
+            <field name="BUTTON">b</field>
+            <field name="category">is_pressed</field>
+          </block>
+        </value>
+        <statement name="DO1">
+          <block type="ledon_m1m2_off" id="7+aQI5BouUl(z(DT1cCM">
+            <field name="m1m2">2</field>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

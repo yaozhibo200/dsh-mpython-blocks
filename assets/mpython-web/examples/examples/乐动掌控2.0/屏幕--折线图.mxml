@@ -1,0 +1,132 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="c0GbYyI9}nyv.hIEWT-)" x="-488" y="-887">
+    <next>
+      <block type="mpython_v3_show_led_chart_init" id=")pCQVMasxo5IQmV0mCta">
+        <field name="chart_name">my_chart</field>
+        <field name="serie_num">3</field>
+        <field name="type">line</field>
+        <value name="x">
+          <shadow type="math_number" id="BI7$m!wNJ+]z|l#3:0q%">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="Iu(,e$^snK^fdoT[MkPq">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="KSg9gC{dvYd-)H`tr][/">
+            <field name="NUM">280</field>
+          </shadow>
+        </value>
+        <value name="h">
+          <shadow type="math_number" id="({y@WDy=bLVfP`)w;h4V">
+            <field name="NUM">140</field>
+          </shadow>
+        </value>
+        <value name="padding">
+          <shadow type="math_number" id="i0V5*K5|GUPiC_Tik;cN">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="t9:Ec]xl_tL3YEpbwgzi">
+            <statement name="DO">
+              <block type="mpython_v3_show_clear" id="P_Uz?[GRT~ftpp-#^Kj/">
+                <field name="type"></field>
+                <next>
+                  <block type="mpython_v3_show_led_chart_add_data_line" id="M2Ot7qIx[%IdZETEI0FI">
+                    <field name="chart_name">my_chart</field>
+                    <field name="serie_num">0</field>
+                    <field name="show_grid">False</field>
+                    <value name="val">
+                      <shadow type="math_number" id="`UXlrOQ=.g-hfpJ)8}z@">
+                        <field name="NUM">10</field>
+                      </shadow>
+                      <block type="math_random_int_time" id="`uO$*Ujgehm]+ygBh}/~">
+                        <value name="FROM">
+                          <shadow type="math_number" id="LMB?aQB|UoWO!{OO4krd">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <value name="TO">
+                          <shadow type="math_number" id="!}B,0..A51Jbed(^Mhv7">
+                            <field name="NUM">100</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_v3_show_led_chart_add_data_line" id="AjXek|HS^Th|wif5+T;F">
+                        <field name="chart_name">my_chart</field>
+                        <field name="serie_num">1</field>
+                        <field name="show_grid">False</field>
+                        <value name="val">
+                          <shadow type="math_number">
+                            <field name="NUM">10</field>
+                          </shadow>
+                          <block type="math_random_int_time" id="jq=Z^-/WHlYOp.S0{0YM">
+                            <value name="FROM">
+                              <shadow type="math_number" id="6z=3];UN2MgE%2LQ12-e">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                            <value name="TO">
+                              <shadow type="math_number" id="T$%`egOUE^w|NkHB]-#g">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_v3_show_led_chart_add_data_line" id="0$xW[T5AIhE~_K8+OuR!">
+                            <field name="chart_name">my_chart</field>
+                            <field name="serie_num">2</field>
+                            <field name="show_grid">False</field>
+                            <value name="val">
+                              <shadow type="math_number">
+                                <field name="NUM">10</field>
+                              </shadow>
+                              <block type="math_random_int_time" id="DjN1t+fC7o!wy@1gHkJ+">
+                                <value name="FROM">
+                                  <shadow type="math_number" id="B^CLg_irk{zWzG?!@XQp">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="TO">
+                                  <shadow type="math_number" id="t(`fKNOuoY0(Xm?~LPU4">
+                                    <field name="NUM">100</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_v3_show_show" id="AF7B]svFn]LpR$([LJYS">
+                                <next>
+                                  <block type="mpython_sleep_ms" id="3ezQ+YbPg:KH(aLJ.D$@">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="c^,_WT[@Qle`K$^++EJ}">
+                                        <field name="NUM">0.5</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,239 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="Tne.T;MQ:49`^}}y8w~!" x="-206" y="-392">
+    <next>
+      <block type="mpython3_init_wifi" id="i8EMp=VDd/IO=d%:0c3-">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mpython_blynk_setup" id="u1iW;x*X-CG[ar.j]5m}">
+            <value name="server">
+              <shadow type="text" id="GaTf9.$eD=z9ezu[mfPp">
+                <field name="TEXT">blynk.mpython.cn</field>
+              </shadow>
+            </value>
+            <value name="port">
+              <shadow type="math_number" id="-h2(?`Jlg=mQSd)a2LZ#">
+                <field name="NUM">8080</field>
+              </shadow>
+            </value>
+            <value name="auth">
+              <shadow type="text" id="Wwu2E1Z):HjzW/b4.!4T">
+                <field name="TEXT">PUT THE TOKEN FROM THE EMAIL YOU GENERATED</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_blynk_received" id=";bw%j{AcoCH*zM8HeX5A">
+                <value name="virtual_pin">
+                  <shadow type="math_number" id="#EWuaFht^q{1D|b]6]`u">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+                <statement name="DO">
+                  <block type="mpython_clear_dispchar_5lines" id="$+Tx2*f]CnvR?/:9a.wz">
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="QtN(]M9$P`;M;b3ap4@r">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="CXxd6bj/[IJv~A6Llf^r">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="xV4ZKkAehT)]2}n{P+~,">
+                            <field name="mpython_4_lines">1</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="mpython_blynk_value" id=",Rz#7]+o4zh0MOi;NxC+"></block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_Show" id="o6Y$Tj(7[5.f[@`t-6};"></block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpython_blynk_received" id="(hxk]X#AQ.umPcfWwCrl">
+                    <value name="virtual_pin">
+                      <shadow type="math_number" id="9,IIqBf{3fv!a^MHW4bR">
+                        <field name="NUM">2</field>
+                      </shadow>
+                    </value>
+                    <statement name="DO">
+                      <block type="mpython_clear_dispchar_5lines" id="5uS9q-tcBnbpI{.I)m(u">
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="2w{PraYMt]t.5Q[8Hb*-">
+                            <field name="mpython_4_lines">2</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="Nmo1o.^;e3[_L1)@.xAZ">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="GZ=Y4u61/To7^70WIw5:">
+                                <field name="mpython_4_lines">2</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="mpython_blynk_value" id="{Cl0*!Jgfl*ncjh6?z)Y"></block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="TWtw;zmBVfBt8Jsc3H^R"></block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_blynk_received" id="MB[f18$G8@M@G/Ot@A?G">
+                        <value name="virtual_pin">
+                          <shadow type="math_number" id="59~y?u0!jdKSPXF/F,_2">
+                            <field name="NUM">3</field>
+                          </shadow>
+                        </value>
+                        <statement name="DO">
+                          <block type="mpython_clear_dispchar_5lines" id="|7X2z0{nI_{7JQX1E{Rd">
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="+:zK:MoLpX5s$F=u?-/:">
+                                <field name="mpython_4_lines">3</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id="(a9w)XcQ!-8:]}!reC`[">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="K}qprnNQ-]i}lk;8LMbb">
+                                    <field name="mpython_4_lines">3</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text">
+                                    <field name="TEXT">Hello, world!</field>
+                                  </shadow>
+                                  <block type="mpython_blynk_value" id="/4=G?rOpQ5fuY4GZUY4c"></block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="x)jR=uErb61H-qQ8%Ryh"></block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_blynk_received" id="ON1Fr?8XdjJvw^~`{hCp">
+                            <value name="virtual_pin">
+                              <shadow type="math_number" id="aVHEbsSJnSJOBNj8p5b(">
+                                <field name="NUM">4</field>
+                              </shadow>
+                            </value>
+                            <statement name="DO">
+                              <block type="mpython_clear_dispchar_5lines" id="J#ZQFIqn9[LZNaWEJU4c">
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="JE1K5Bn,hU1}W|X.]4f9">
+                                    <field name="mpython_4_lines">4</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id="GPtbUfWImK[`!~V*=dHS">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="kWh+f:;0~vZ1EbdM_h7`">
+                                        <field name="mpython_4_lines">4</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="mpython_blynk_value" id="Z?fk):K~vY}|yMIH[UIr"></block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_Show" id="4|uLLDVBP|P=]Vd9bIS$"></block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_blynktimer" id="c}C]{r;j5Q;bIKn%t7@z">
+                                <field name="Timer_mode">False</field>
+                                <value name="Num">
+                                  <shadow type="math_number" id="FY|boR1s%7oG:IuB3jOR">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="period">
+                                  <shadow type="math_number" id="M0o@R0f?C_Fsav@1@H9K">
+                                    <field name="NUM">2</field>
+                                  </shadow>
+                                </value>
+                                <statement name="DO">
+                                  <block type="mpython_blynk_sensor_data_to_app" id="UG2r_EaPD-uwM?{Ii).H">
+                                    <value name="sensor_data">
+                                      <block type="mpython_read_light" id="LD5-_7!+$TMu0RWVZwbb"></block>
+                                    </value>
+                                    <value name="virtual_pin">
+                                      <shadow type="math_number" id="*3l@-I5E6?Bgq7[p.I!e">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="uZ6|6d}0T8XQSehcOe(l">
+                                        <value name="TEXT">
+                                          <shadow type="text">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="text_join" id="b,cmb},mxFXa+d(rE|.m">
+                                            <mutation items="2"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="`Yp:XmSQK~]9ELY$yv9w">
+                                                <field name="TEXT">Light value : </field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="mpython_read_light" id="@#Dz#v8WK~${g8R@o]!i"></block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="controls_repeat_forever" id="qLb$]p6X4BBj62kfuFp%">
+                                    <statement name="DO">
+                                      <block type="mpython_blynk_run" id="_g6!`bv$8.`O*=?(K=|y">
+                                        <next>
+                                          <block type="mpython_blynktimer_run" id="10?qzKcfIZX8D`Y?L;up"></block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,8 @@
+<category name="Gravity BMP388 气压温度传感器（SEN0251）" colour="#0087BD">
+    <block type="dfr_sen0251_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0251_temperature"></block>
+    <block type="dfr_sen0251_pressure"></block>
+</category>

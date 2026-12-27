@@ -1,0 +1,51 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id="9/e@VA}SOJvS1?;21ius" x="-237" y="-237">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_fill" id="N$nR|!(874M[^DPOEHQ+">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_mpython_display_DispChar" id="z)#IQckySLuE2LZ]tz%0">
+            <value name="message">
+              <shadow type="text" id="#~Mvg*gtn@c6M`qYltD4">
+                <field name="TEXT">当前光线强度</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="qA!W2C]wg@f/KP/wv_el">
+                <field name="NUM">8</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="=`Hs[8V)u=#AYSfx2T{_">
+                <field name="NUM">22</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar" id="2MG`s)rD0bV_5f}+ZWs]">
+                <value name="message">
+                  <shadow type="text" id="OSjcL7oC({D?@i0086=Q">
+                    <field name="TEXT">当前光线强度</field>
+                  </shadow>
+                  <block type="hunan_mpython_read_light" id="FD}Mc8kRhQZThiihdfvB"></block>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="968(MTY{([.Uq[;j:UM{">
+                    <field name="NUM">93</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="yBtm]C3BH]9)5c~fBaHN">
+                    <field name="NUM">22</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

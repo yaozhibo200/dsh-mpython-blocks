@@ -1,0 +1,6 @@
+<category name="数字贴片磁感应传感器（DFR0033）" colour="#0087BD">
+    <block type="dfr_dfr0033_update">
+      <field name="PIN">8</field>
+    </block>
+    <block type="dfr_dfr0033_state"></block>
+</category>

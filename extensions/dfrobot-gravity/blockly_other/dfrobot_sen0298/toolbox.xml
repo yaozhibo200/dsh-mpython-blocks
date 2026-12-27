@@ -1,0 +1,7 @@
+<category name="薄膜压力传感器 SEN0298（30g 触发）（SEN0298）" colour="#0087BD">
+    <block type="dfr_sen0298_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_sen0298_value"></block>
+    <block type="dfr_sen0298_raw"></block>
+</category>

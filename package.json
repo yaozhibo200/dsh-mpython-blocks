@@ -1,0 +1,76 @@
+{
+  "name": "dsh-mpython-blocks",
+  "version": "3.5.0",
+  "type": "module",
+  "description": "mPython graphical-block authoring studio for DeepSeek Harness: read, edit and validate real .mxml projects step by step, watch before/after snapshots in the process panel, and open finished projects in mPython. Includes 110 DFRobot independent extensions.",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "src",
+    "scripts",
+    "tests",
+    "README.md",
+    "docs",
+    "examples",
+    "extensions",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "licenses",
+    "mpython-web.js",
+    "studio.js",
+    "tools.js",
+    "mpython-system.js",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "dependencies": {
+    "blockly": "^13.5.1"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "mpython",
+    "blockly",
+    "micropython",
+    "dfrobot"
+  ],
+  "author": "yaozhibo200",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yaozhibo200/dsh-mpython-blocks.git"
+  },
+  "homepage": "https://github.com/yaozhibo200/dsh-mpython-blocks#readme",
+  "bugs": {
+    "url": "https://github.com/yaozhibo200/dsh-mpython-blocks/issues"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  }
+}

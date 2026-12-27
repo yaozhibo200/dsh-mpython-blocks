@@ -1,0 +1,214 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="5`k6i{.Q~J#joPM(zi4:" x="-312" y="-287">
+    <next>
+      <block type="RGB_LED_init" id="kQlkp-TM|FUy?iM3hC$E">
+        <field name="neopixel_name">my_rgb</field>
+        <value name="analogP_IO">
+          <shadow type="pwm_pin" id=".To`2*doE4OT_ZBO3}=:">
+            <field name="pwm_pin">13</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="4tGn^YJ:[kNPK2+`a+iu">
+            <statement name="DO">
+              <block type="mpython_display_fill" id="y+zXzkpl7J~}MS+Bgo6o">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="n.{G|N5yI}C@sK.2UjLV">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="rwdJ`vgkXRDD79b.}V,X">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="D[.slqaAVaQm/[j{[AK4">
+                        <field name="TEXT">Hello, world!</field>
+                      </shadow>
+                      <block type="text_join" id=",Ma8P%FuCuH1m/7#fKE4">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id="LE7g%;Jx{8o?qQPU_`La">
+                            <field name="TEXT">当前温度：</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="mpython_dh11_hum_tem" id="tyRcg$nrv*r_?*GKw*Mm">
+                            <field name="hum_tem">temperature</field>
+                            <value name="dh11_hum_tem_pin">
+                              <shadow type="dh11_hum_tem_pin" id="*yNZotM.]L}nq3][n0Xr">
+                                <field name="dh11_hum_tem_pin">15</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="5hG;xs6gjQI!8m_5(nIL">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="VIPg1lKA:-kK8]VyPIs9">
+                            <field name="mpython_4_lines">2</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="text_join" id="f|BGMf3OAK~:H-1~YO[E">
+                            <mutation items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="]8zD=Y8Co%3[~HWs]Ra/">
+                                <field name="TEXT">当前光照：</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="mpython_read_light" id="bbeg!=!`cbP6KXUv!s3*"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="=0_-+mp[nYj6Wo3{|xJ(">
+                            <mutation else="1"></mutation>
+                            <value name="IF0">
+                              <block type="logic_compare" id="Yf1Ycg|k{Y%4{5IoSH7q">
+                                <field name="OP">LT</field>
+                                <value name="A">
+                                  <block type="mpython_dh11_hum_tem" id="z9T?,v^Df$Pw[HNV7G;j">
+                                    <field name="hum_tem">temperature</field>
+                                    <value name="dh11_hum_tem_pin">
+                                      <shadow type="dh11_hum_tem_pin" id=",S;wkYzMMJR]v~Fa?]O:">
+                                        <field name="dh11_hum_tem_pin">15</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="OUce]T[0sa^BIe?mz|wL">
+                                    <field name="NUM">25</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="mpython_display_DispChar_5lines" id="j{`:!$Sti11}E[du!kPa">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="v[Iu%{E*v^AR$8t60vT5">
+                                    <field name="mpython_4_lines">3</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="YSu3:Y,{ZFTx@OJNtY$n">
+                                    <field name="TEXT">暖风机启动</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="ledong_bluebit_set_Fan" id="{hbz$3^b}QR0q^Y64lFt">
+                                    <field name="left_right_interface">1</field>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <statement name="ELSE">
+                              <block type="mpython_display_DispChar_5lines" id="sCIcv=p7b-#*BGJj0Syt">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="D|msq4)/!^..Ix1IXywp">
+                                    <field name="mpython_4_lines">3</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="JS!EUZ{nivl-Fz(yJ`*E">
+                                    <field name="TEXT">暖风机停止</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="ledong_bluebit_set_Fan_off" id="$`*`=~NzuAAa0ox:^u0]">
+                                    <field name="left_right_interface">1</field>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="controls_if" id="cwG0N@~UL*UW8Xfq?R%k">
+                                <mutation else="1"></mutation>
+                                <value name="IF0">
+                                  <block type="logic_compare" id="cE4XIH%(fQ|LfWoD=rZA">
+                                    <field name="OP">LT</field>
+                                    <value name="A">
+                                      <block type="mpython_read_light" id="4j;n(}}DMKw9Qz`9b9|U"></block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="hDogZfja*b1+/|GuiAX(">
+                                        <field name="NUM">100</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="RGB_LED_all" id="fQdF/F40K[D5aC[eWI%W">
+                                    <field name="neopixel_name">my_rgb</field>
+                                    <value name="r">
+                                      <shadow type="math_number" id="YJFF]CM0bw4$p;dEWccn">
+                                        <field name="NUM">255</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="g">
+                                      <shadow type="math_number" id="T`!ZYFZw;23kzf5#BIuJ">
+                                        <field name="NUM">255</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="b">
+                                      <shadow type="math_number" id="skV1SrWq?PYDTq11TQ-*">
+                                        <field name="NUM">255</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="RGB_LED_show" id="JJ8.kj)uw(Pg2Q828^LQ">
+                                        <field name="neopixel_name">my_rgb</field>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <statement name="ELSE">
+                                  <block type="RGB_LED_off" id="Hk9E?s;yaLi2,,z9^e)!">
+                                    <field name="neopixel_name">my_rgb</field>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mpython_display_Show" id="J+(^vg=#IK^##`q(57a:">
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="jM[aXDz5ovrCW(@xyUw!">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="WoiLl[0#B0-D@Zt$Sg.-">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

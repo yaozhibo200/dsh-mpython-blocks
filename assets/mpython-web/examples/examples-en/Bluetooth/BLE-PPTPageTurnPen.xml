@@ -1,0 +1,198 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="r,CK_UwW*9(aNg1gUrw4" x="-153" y="-280">
+    <next>
+      <block type="ble_setup_hid" id="K3.V):+BV/4,hjdTlKN5">
+        <field name="TYPE">keyboard</field>
+        <value name="NAME">
+          <shadow type="text" id="O{.jQ9A[l3v=q3?V$6[q">
+            <field name="TEXT">mpy_hid</field>
+          </shadow>
+        </value>
+        <value name="battery_level">
+          <shadow type="math_number" id="EK{b+W*m;Om?F@Ldrb)t">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="ble_hid_advertise" id="H:+|t7b|P`:-T`d3q;Ka">
+            <field name="toggle">True</field>
+            <next>
+              <block type="mpython_display_fill" id="Kg`{Plz=On{P1kBo7c]1">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="HsG}-p#V+rende9t{KE:">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id=";waGLG1De#/hLxl+M:ZS">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="u:I];|}EF*Jn8-[4qO+[">
+                        <field name="TEXT">蓝牙PPT翻页笔</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="]PpJM]/jSesR,cpUiU[5">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="mJ4~XP1aI2[WR.vu|wva">
+                            <field name="mpython_4_lines">2</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="+?jE{/+Pn`5C(wf[@+BE">
+                            <field name="TEXT">A - PgUp  B - PgDn</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id=",vP|2*Lt]bMhRRJ]a;DG">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="C0oJaH$DOiGYjRKC0kCv">
+                                <field name="mpython_4_lines">3</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="I(;Tv(@^t3r0v[9/fe2w">
+                                <field name="TEXT">P - 阅读 N - 全屏</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id=":$A^XNT#[oxRsZ/_oY+j">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="(dgQJ)~TJNpcl[Zyqi#,">
+                                    <field name="mpython_4_lines">4</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="e.WNl@Fk11=vB*RIYvuY">
+                                    <field name="TEXT">T - 退出 H - 关闭</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="L[dJuyAzTaMzX^Yr6g/!"></block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="yrcG{i;p0yyuC,~HRUHM" x="202" y="62">
+    <field name="BUTTON">n</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ble_hid_keyboard_send_multi" id="VJz@Z*aH7K[r5N}Y.dUP">
+        <value name="BUTTON1">
+          <shadow type="ble_hid_keyboard_buttons" id="Trm[$Ks2[=CaN]dc^4Ke">
+            <field name="BUTTON">KeyboardCode.CONTROL</field>
+          </shadow>
+        </value>
+        <value name="BUTTON2">
+          <shadow type="ble_hid_keyboard_buttons" id="Al}xuaN}Q-jiBa_@eJLY">
+            <field name="BUTTON">KeyboardCode.L</field>
+          </shadow>
+        </value>
+        <value name="BUTTON3">
+          <shadow type="logic_null" id=",9u74PmI.fa;)vG[:$L("></shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="D~~5Sjb6z[mx|gXj@35}" x="-154" y="85">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ble_hid_keyboard_send" id="y9NbhLwd]JjOO=p#yHP;">
+        <value name="BUTTON">
+          <shadow type="ble_hid_keyboard_buttons" id="nzR6/q7mb%bG5dWr*z*c">
+            <field name="BUTTON">KeyboardCode.PAGE_UP</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="7`x,K*8Rz4RO}C!gZ(h0" x="-154" y="181">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ble_hid_keyboard_send" id="D,I~(rKJnhfo{JswyPm3">
+        <value name="BUTTON">
+          <shadow type="ble_hid_keyboard_buttons" id="]MFv#oJVjtv({K=qH^zO">
+            <field name="BUTTON">KeyboardCode.PAGE_DOWN</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id=";]CrG2IxAE[^~7mA%36*" x="201" y="199">
+    <field name="BUTTON">t</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ble_hid_keyboard_send" id="TZMQHp?jf]mvsV(8`Ur|">
+        <value name="BUTTON">
+          <shadow type="ble_hid_keyboard_buttons" id="HmA3zwblwz0t]4JpG*JJ">
+            <field name="BUTTON">KeyboardCode.ESCAPE</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="}$pp]Pp~1^cGR[+XM3qk" x="-154" y="273">
+    <field name="BUTTON">p</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ble_hid_keyboard_send_multi" id="Bzbt[P5;.U`eHGFW=]T8">
+        <value name="BUTTON1">
+          <shadow type="ble_hid_keyboard_buttons" id="=I0Gkgy+;=]*u#vf|hxM">
+            <field name="BUTTON">KeyboardCode.CONTROL</field>
+          </shadow>
+        </value>
+        <value name="BUTTON2">
+          <shadow type="ble_hid_keyboard_buttons" id="X0/NwL$8zglk:2bywFZ(">
+            <field name="BUTTON">KeyboardCode.H</field>
+          </shadow>
+        </value>
+        <value name="BUTTON3">
+          <shadow type="logic_null" id="+.#bkNq!nC#1z9$@(d%g"></shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="eXtSZN?],}_JAt!316He" x="204" y="278">
+    <field name="BUTTON">h</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ble_hid_keyboard_send_multi" id="7G9G}jJQ#8=XmW^XjD`k">
+        <value name="BUTTON1">
+          <shadow type="ble_hid_keyboard_buttons" id="p(m8?DIQ34{,hJq8wR5P">
+            <field name="BUTTON">KeyboardCode.ALT</field>
+          </shadow>
+        </value>
+        <value name="BUTTON2">
+          <shadow type="ble_hid_keyboard_buttons" id="ZlIBWrW{~8K,P,FtlTwR">
+            <field name="BUTTON">KeyboardCode.F4</field>
+          </shadow>
+        </value>
+        <value name="BUTTON3">
+          <shadow type="logic_null" id="%vDvZ2bl23:+V{MHPGN+"></shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

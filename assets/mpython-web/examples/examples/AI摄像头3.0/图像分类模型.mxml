@@ -1,0 +1,78 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="Kj]E^CuuaaT8:uhr2_B5" x="-187" y="-612">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="YwT9zWU4mQ)e@KT#~,E+">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="@g4hanQi4RqD=d1JG94p">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="0I9vP7Y5j`Zyqqc?_r0i">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_model_Restnet18_init_model" id="=KUMS/lBvj=/[^fFo_X`">
+            <value name="labels">
+              <block type="text_list" id="|xrrTI13E`rD.gnE*Yt#">
+                <field name="TEXT">"label1","label2","label3"</field>
+              </block>
+            </value>
+            <value name="model_param">
+              <shadow type="text" id="(vQv?EZVTnwY)w:Q`)Xk">
+                <field name="TEXT">/root/model/resnet18_1000/resnet18_1000_awnn.param</field>
+              </shadow>
+            </value>
+            <value name="model_bin">
+              <shadow type="text" id="YY6X(p.-hE:4QI9l$8Tv">
+                <field name="TEXT">/root/model/resnet18_1000/resnet18_1000_awnn.bin</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <block type="math_number" id="[JT(Yy6}._eyRn6.)Usj">
+                <field name="NUM">224</field>
+              </block>
+            </value>
+            <value name="height">
+              <block type="math_number" id="(B5^?(=!P,];~Bc33]^t">
+                <field name="NUM">224</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="g[LJ%Q;2nF*Ry!,TRF=?">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_v831_model_Restnet18_recognize" id="I6v8v5}xFC]bz%r*MCBM">
+                    <next>
+                      <block type="text_print" id="yC*)p7N*XNC)/7L*]I*8">
+                        <value name="TEXT">
+                          <shadow type="text" id="j-5,?7cO$@!l1mgb}]oH">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="mpython_AIcamera_v831_model_Restnet18_result" id="E#{yGfE;sJ5@=i*CyN{f">
+                            <field name="result">1</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_sleep_ms" id="SeUU8]y4NCsq0@0myY!J">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="sC@x1wmtz6LCe@CGeM-E">
+                                <field name="NUM">10</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

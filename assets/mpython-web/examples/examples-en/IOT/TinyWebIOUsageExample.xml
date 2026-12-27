@@ -1,0 +1,77 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="{YqxOt$@E:ZHVEJ+u[=V" x="-101" y="-394">
+    <next>
+      <block type="mpython3_init_wifi" id="fiMw[;aYJ%]d3{*#;Z(=">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mpython_display_fill" id="?s?WQx;+*_B8amt,f]i`">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="/`6)RNIKr)+P?Zpi=JPf">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id=";Z5RBr^exD:miSM$ad?c">
+                    <field name="mpython_4_lines">0</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id="?rrx=,q~TDyQwe^gxRI)">
+                    <mutation items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="mpython_WiFi_config" id="W3cAQ1hmdgvUKMpq8b:M">
+                        <field name="WiFi_config">0</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="text" id="GI}0Xsw9H[D.?Ka)q,6^">
+                        <field name="TEXT">:8888</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="(fmRYt(dI+KEBm/N_[TF">
+                    <next>
+                      <block type="mpython_tinywebio_client_setup" id="y.|T%82y^AOd0v:{HWZ3">
+                        <value name="db_server">
+                          <shadow type="text" id="%JCLb$vOs|YA?+@]f18R">
+                            <field name="TEXT">tinywebdb.17coding.net</field>
+                          </shadow>
+                        </value>
+                        <value name="send_items">
+                          <shadow type="text" id="h,Tv%U-gt^`79u5M1i[)">
+                            <field name="TEXT">light,sound,accelerometer,time</field>
+                          </shadow>
+                        </value>
+                        <value name="recv_items">
+                          <shadow type="text" id="?noDlm}%Wr?6+#u:JNw%">
+                            <field name="TEXT">rgb0,rgb1,rgb2,oled,music</field>
+                          </shadow>
+                        </value>
+                        <value name="interval">
+                          <shadow type="math_number" id="%X,p~UM9)YXJOIo[V-6p">
+                            <field name="NUM">1000</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_tinywebio_start" id="xo4B=1pOfBx0,]xj~q7t">
+                            <field name="tinywebio_mode">1</field>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

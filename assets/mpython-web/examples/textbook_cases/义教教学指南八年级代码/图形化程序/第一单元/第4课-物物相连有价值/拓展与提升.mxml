@@ -1,0 +1,130 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="+Js^|l){n:ZK_;nlu7m.">light_value</variable>
+    <variable id="l]b4nD!IT-;-2xP6C3G{">sound_value</variable>
+    <variable id="F@B)e?-NMIYBd2j{g~z7">lgt</variable>
+    <variable id="d227;-*fNCVF~UPUfXv_">bs</variable>
+  </variables>
+  <block type="controls_repeat_forever" id="Ksg]G@^wWtef+r@}2N2v" x="-362" y="-238">
+    <statement name="DO">
+      <block type="variables_set" id="93kyEf8z4=$EoM)mZ.e~">
+        <field name="VAR" id="+Js^|l){n:ZK_;nlu7m.">light_value</field>
+        <value name="VALUE">
+          <block type="educore_board_light_init" id="oSc~n#UrZX8ok43T=]sB">
+            <value name="modules">
+              <block type="educore_board_light_read" id="aUBaK*W19Cq@A}a:f30d">
+                <value name="name">
+                  <block type="variables_get" id="f@T_TKVt`s]`W]ZZM-`=">
+                    <field name="VAR" id="F@B)e?-NMIYBd2j{g~z7">lgt</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="ssO-K}}U}t;8B2i:5s}R">
+            <field name="VAR" id="l]b4nD!IT-;-2xP6C3G{">sound_value</field>
+            <value name="VALUE">
+              <block type="educore_board_sound_init" id=")45bCOk$cZ)yY5~#W;k{">
+                <value name="modules">
+                  <block type="educore_board_sound_read" id="~rbE+ulzn=p3c2jA5LlR">
+                    <value name="name">
+                      <block type="variables_get" id="Lef+g==.=*YClTK]}~w@">
+                        <field name="VAR" id="d227;-*fNCVF~UPUfXv_">bs</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="controls_if" id="MjJVvFcdq.n[3c!Frl{S">
+                <mutation else="1"></mutation>
+                <value name="IF0">
+                  <block type="logic_operation" id="4C$?K2d~*UHFXSS/n}tM">
+                    <field name="OP">AND</field>
+                    <value name="A">
+                      <block type="logic_compare" id="SN/iSFzSCfBL04.S}s[u">
+                        <field name="OP">LT</field>
+                        <value name="A">
+                          <block type="variables_get" id="A63I2(j8rV2oF^3jbx|h">
+                            <field name="VAR" id="+Js^|l){n:ZK_;nlu7m.">light_value</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="h=VQcul7VB9GO*pI{GWc">
+                            <field name="NUM">180</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="logic_compare" id="#0uV~/475OIJ!OzDRi=5">
+                        <field name="OP">GT</field>
+                        <value name="A">
+                          <block type="variables_get" id="];g.ghmt$Z+q{-X!XfGl">
+                            <field name="VAR" id="l]b4nD!IT-;-2xP6C3G{">sound_value</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="?nM/S?jj(OG86R/0Jqj=">
+                            <field name="NUM">100</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="educore_set_rgb_list_number" id="BoX=dBz{{X[.b9pTbg%:">
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="aVqs|iPD^@*Z(kopVfw#">
+                        <field name="rgb_list">-1</field>
+                      </shadow>
+                    </value>
+                    <value name="r">
+                      <shadow type="math_number" id=")`_KJ}:8|#fahZX`MU1O">
+                        <field name="NUM">255</field>
+                      </shadow>
+                    </value>
+                    <value name="g">
+                      <shadow type="math_number" id="vj,5`rJDsS=PJfbv4#r2">
+                        <field name="NUM">255</field>
+                      </shadow>
+                    </value>
+                    <value name="b">
+                      <shadow type="math_number" id="p;=;$ET[uSuGrX!}]Awz">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="L:9Wy5k6MZQ;xcJ5s3OB">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="di7y?g77gd]HuOM7|bFp">
+                            <field name="NUM">30</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <statement name="ELSE">
+                  <block type="educore_off_rgb_list" id="k;%YGVTIn$Y:#Vi_R6c~">
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="GS_O*@pXp%M=GU2YxE+6">
+                        <field name="rgb_list">-1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

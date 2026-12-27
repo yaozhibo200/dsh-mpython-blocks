@@ -1,0 +1,57 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="Xc?)g}LzQImNOmDSyVj,">cap</variable>
+    <variable id="Fk-Hf8blX19%KjnAB?bw">frame</variable>
+    <variable id="fPH.[(^_Qd/%@ncyY|a(">ret</variable>
+  </variables>
+  <block type="opencv_cap_init" id="d0)y9xM=rDJyp(e(rY6l" x="-38" y="-137">
+    <value name="cap">
+      <block type="variables_get" id="UGS#|w+%|Xc)*vVy^#lN">
+        <field name="VAR" id="Xc?)g}LzQImNOmDSyVj,">cap</field>
+      </block>
+    </value>
+    <next>
+      <block type="opencv_cap_open_0" id="zo2B)w]qhM#veT#t0L^P">
+        <field name="size">320,240</field>
+        <value name="cap">
+          <block type="variables_get" id=":^Eh(B|}iQ~c-rG?t?Mk">
+            <field name="VAR" id="Xc?)g}LzQImNOmDSyVj,">cap</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="ZdEQ4.MVo1LNwyS{g(-M">
+            <statement name="DO">
+              <block type="opencv_cap_read" id="qRm.v%?YLUcTEB38$X3{">
+                <value name="cap">
+                  <block type="variables_get" id="5rKV7gt.gzC+%f/h(_xG">
+                    <field name="VAR" id="Xc?)g}LzQImNOmDSyVj,">cap</field>
+                  </block>
+                </value>
+                <value name="frame">
+                  <block type="variables_get" id="RU*]?X43x0NOvZD~gE.?">
+                    <field name="VAR" id="Fk-Hf8blX19%KjnAB?bw">frame</field>
+                  </block>
+                </value>
+                <value name="ret">
+                  <block type="variables_get" id="AHOB%joww~l*yqUr327-">
+                    <field name="VAR" id="fPH.[(^_Qd/%@ncyY|a(">ret</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="opencv_show_img" id="Uj,?}v~3!O6JDgpy?dDZ">
+                    <value name="img">
+                      <block type="variables_get" id="A$8?S?^uiilL]DwHB-U!">
+                        <field name="VAR" id="Fk-Hf8blX19%KjnAB?bw">frame</field>
+                      </block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

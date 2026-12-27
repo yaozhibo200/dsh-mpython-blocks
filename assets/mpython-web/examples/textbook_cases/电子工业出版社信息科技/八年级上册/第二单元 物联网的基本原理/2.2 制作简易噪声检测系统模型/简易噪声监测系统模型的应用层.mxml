@@ -1,0 +1,81 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="N~pZxEZsgFhV?~f.{DcH" x="-487" y="-537">
+    <field name="ssid">office</field>
+    <field name="password">wearemaker</field>
+    <next>
+      <block type="mpython_siot_connect" id="J;*H|UiiO6IXmk)(:_oH">
+        <value name="CLIENT_ID">
+          <shadow type="text" id="Y_kyf#J{%x_sP|#w?U3C">
+            <field name="TEXT">abc</field>
+          </shadow>
+        </value>
+        <value name="SERVER">
+          <shadow type="text" id="W$x,~{S${FR]me#n|kU.">
+            <field name="TEXT">192.168.1.151</field>
+          </shadow>
+        </value>
+        <value name="IOT_USER">
+          <shadow type="text" id="FxE;^?A22`:c=Epne!1J">
+            <field name="TEXT">siot</field>
+          </shadow>
+        </value>
+        <value name="IOT_PWD">
+          <shadow type="text" id="pu2TmMGhK`YdEj{3{`YB">
+            <field name="TEXT">zhangkong</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="text_print" id="6Mk=]4pgb_oH`kMaEk7X">
+            <value name="TEXT">
+              <shadow type="text" id="kp2m*(u._6H)0`l53fsd">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="mpython_siot_isconnected" id="v(JHL?XcZ|:PV[[(1+zu"></block>
+            </value>
+            <next>
+              <block type="mpython_siot_subscribe" id="dIFgLTauY=k3Z?Ackm2y">
+                <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="9R|:lI9WHf23XCEId#6W">
+                    <field name="TEXT">mPyhton/001</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="lpCE@~!/C;(u%0h+wKC;">
+                    <statement name="DO">
+                      <block type="mpython_siot_publish" id="@=PJ{Xf~vs3qZYbyi9S)">
+                        <field name="TOPIC">1</field>
+                        <value name="MESSAGE">
+                          <shadow type="text" id="l=q^avWtj?hUp/jk:9_7">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="text_join" id="yeRR2Ru[uIVHx7g+R}#D">
+                            <mutation items="1"></mutation>
+                            <value name="ADD0">
+                              <block type="mpython_read_sound" id="Cr?85yJqqtq!E}0T:C7U"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_sleep_ms" id="iDl3R@x{a.YaGb$![;N+">
+                            <field name="ms_us">s</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="(=M}C0;PLb{7/^~SNsg(">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

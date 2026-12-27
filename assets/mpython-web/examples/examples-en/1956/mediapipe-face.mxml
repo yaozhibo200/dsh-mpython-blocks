@@ -1,0 +1,108 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="Xc?)g}LzQImNOmDSyVj,">cap</variable>
+    <variable id="Fk-Hf8blX19%KjnAB?bw">frame</variable>
+    <variable id="fPH.[(^_Qd/%@ncyY|a(">ret</variable>
+    <variable id="tjhGz3PUgi]4Yg[qih/v">i</variable>
+  </variables>
+  <block type="mpython_main_1956" id="D!W.[(F/LKyE/!R:rYcI" x="-38" y="-187">
+    <next>
+      <block type="opencv_cap_init" id="d0)y9xM=rDJyp(e(rY6l">
+        <value name="cap">
+          <block type="variables_get" id="UGS#|w+%|Xc)*vVy^#lN">
+            <field name="VAR" id="Xc?)g}LzQImNOmDSyVj,">cap</field>
+          </block>
+        </value>
+        <next>
+          <block type="opencv_cap_open_0" id="zo2B)w]qhM#veT#t0L^P">
+            <field name="size">176,144</field>
+            <value name="cap">
+              <block type="variables_get" id=":^Eh(B|}iQ~c-rG?t?Mk">
+                <field name="VAR" id="Xc?)g}LzQImNOmDSyVj,">cap</field>
+              </block>
+            </value>
+            <next>
+              <block type="MediaPipe_init_mp_drawing" id="dNKZMpZ]zs7j]p,hm}1c">
+                <next>
+                  <block type="MediaPipe_init_mp_face_detection_FaceDetection" id="6|HdI3+,Ua@@52x)#va|">
+                    <next>
+                      <block type="controls_repeat_forever" id="ZdEQ4.MVo1LNwyS{g(-M">
+                        <statement name="DO">
+                          <block type="opencv_cap_read" id="qRm.v%?YLUcTEB38$X3{">
+                            <value name="cap">
+                              <block type="variables_get" id="5rKV7gt.gzC+%f/h(_xG">
+                                <field name="VAR" id="Xc?)g}LzQImNOmDSyVj,">cap</field>
+                              </block>
+                            </value>
+                            <value name="frame">
+                              <block type="variables_get" id="RU*]?X43x0NOvZD~gE.?">
+                                <field name="VAR" id="Fk-Hf8blX19%KjnAB?bw">frame</field>
+                              </block>
+                            </value>
+                            <value name="ret">
+                              <block type="variables_get" id="AHOB%joww~l*yqUr327-">
+                                <field name="VAR" id="fPH.[(^_Qd/%@ncyY|a(">ret</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="MediaPipe_mp_face_detection_process" id="`!Et2f[;AU98`b+3bB[]">
+                                <value name="img">
+                                  <block type="variables_get" id="RZXH@[zoewzN1kcPNNxc">
+                                    <field name="VAR" id="Fk-Hf8blX19%KjnAB?bw">frame</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="controls_if" id="Y=(dPF[!r{^,E@kF94Q7">
+                                    <value name="IF0">
+                                      <block type="MediaPipe_mp_face_detection_detections" id="P-7#a6xEs@S2Ausvo6bv"></block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="controls_forEach" id="U9//.8g#EzMCqAm,u;{~">
+                                        <field name="VAR" id="tjhGz3PUgi]4Yg[qih/v">i</field>
+                                        <value name="LIST">
+                                          <block type="MediaPipe_mp_face_detection_detections" id="d7Ny0-cq+2fcY-S(L$4}"></block>
+                                        </value>
+                                        <statement name="DO">
+                                          <block type="MediaPipe_mp_draw_detection" id="aud^B8VEii!$1RaZJD@e">
+                                            <value name="img">
+                                              <block type="variables_get" id="?(}KH[rF4sON@j#ud5a|">
+                                                <field name="VAR" id="Fk-Hf8blX19%KjnAB?bw">frame</field>
+                                              </block>
+                                            </value>
+                                            <value name="detection">
+                                              <block type="variables_get" id=";O718S.}V@g3IJq`AwVR">
+                                                <field name="VAR" id="tjhGz3PUgi]4Yg[qih/v">i</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="opencv_show_img" id="Uj,?}v~3!O6JDgpy?dDZ">
+                                        <value name="img">
+                                          <block type="variables_get" id="A$8?S?^uiilL]DwHB-U!">
+                                            <field name="VAR" id="Fk-Hf8blX19%KjnAB?bw">frame</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

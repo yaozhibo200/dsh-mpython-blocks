@@ -1,0 +1,292 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="v_my5ji0w1_29_378pg">t</variable>
+    <variable id="v_my5ji0w1_2a_687l9">rh</variable>
+    <variable id="v_my5ji0w1_2b_206tz">p</variable>
+    <variable id="v_my5ji0w1_2c_2v4i7">lux</variable>
+  </variables>
+  <block type="mpython_main" id="b_my5jhut5_1u_2r8yr" x="40" y="40">
+    <next>
+      <block type="mpython_display_fill" id="b_my5jhy2b_1x_1u89i">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="b_my5jhy2b_1y_4pft1">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="b_my5jhy2b_1z_9b4rk">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="b_my5jhy2b_20_1leow">
+                <field name="TEXT">DFRobot 环境传感</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="b_my5jhy2b_21_2ozf9">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="b_my5jhy2b_22_14a10">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="b_my5jhy2b_23_8vpb8">
+                    <field name="TEXT">BME280 VEML7700 DHT22</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="b_my5jhy2c_24_5gpmm">
+                    <next>
+                      <block type="mpython_sleep_ms" id="b_my5jhy2c_25_567rd">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="b_my5jhy2c_26_5sdil">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="controls_repeat_forever" id="b_my5ji0w1_2d_89uhk">
+                            <statement name="DO">
+                              <block type="dfr_sen0236_update" id="b_my5ji356_2f_4ptku">
+                                <field name="SCL">19</field>
+                                <field name="SDA">20</field>
+                                <next>
+                                  <block type="dfr_sen0228_update" id="b_my5ji357_2g_4nhdb">
+                                    <field name="SCL">19</field>
+                                    <field name="SDA">20</field>
+                                    <next>
+                                      <block type="dfr_sen0137_update" id="b_my5ji357_2h_6m11">
+                                        <field name="PIN">12</field>
+                                        <next>
+                                          <block type="dfr_sen0250_update" id="b_my5ji357_2i_7ah33">
+                                            <field name="SCL">19</field>
+                                            <field name="SDA">20</field>
+                                            <next>
+                                              <block type="dfr_sen0328_update" id="b_my5ji357_2j_4b5i2">
+                                                <field name="TX">16</field>
+                                                <field name="RX">15</field>
+                                                <next>
+                                                  <block type="dfr_sen0231_update" id="b_my5ji357_2k_9ywxh">
+                                                    <field name="PIN">1</field>
+                                                    <next>
+                                                      <block type="dfr_dfr0721_update" id="b_my5ji358_2l_1ifdp">
+                                                        <field name="P8">8</field>
+                                                        <field name="P4">9</field>
+                                                        <field name="P2">10</field>
+                                                        <field name="P1">11</field>
+                                                        <next>
+                                                          <block type="variables_set" id="b_my5ji4yz_2n_b4fd">
+                                                            <field name="VAR" id="v_my5ji0w1_29_378pg">t</field>
+                                                            <value name="VALUE">
+                                                              <shadow type="math_number" id="b_my5ji4yz_2o_3sn2b">
+                                                                <field name="NUM">0</field>
+                                                              </shadow>
+                                                              <block type="dfr_sen0236_temperature" id="b_my5ji6r9_2w_31rbq"></block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="variables_set" id="b_my5ji4yz_2p_600hd">
+                                                                <field name="VAR" id="v_my5ji0w1_2a_687l9">rh</field>
+                                                                <value name="VALUE">
+                                                                  <shadow type="math_number" id="b_my5ji4yz_2q_8exnx">
+                                                                    <field name="NUM">0</field>
+                                                                  </shadow>
+                                                                  <block type="dfr_sen0236_humidity" id="b_my5ji6ra_2x_7ytma"></block>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="variables_set" id="b_my5ji4yz_2r_4ci19">
+                                                                    <field name="VAR" id="v_my5ji0w1_2b_206tz">p</field>
+                                                                    <value name="VALUE">
+                                                                      <shadow type="math_number" id="b_my5ji4yz_2s_825sr">
+                                                                        <field name="NUM">0</field>
+                                                                      </shadow>
+                                                                      <block type="dfr_sen0236_pressure" id="b_my5ji6ra_2y_9fqhf"></block>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="variables_set" id="b_my5ji4yz_2t_9tx8u">
+                                                                        <field name="VAR" id="v_my5ji0w1_2c_2v4i7">lux</field>
+                                                                        <value name="VALUE">
+                                                                          <shadow type="math_number" id="b_my5ji4yz_2u_4b1j7">
+                                                                            <field name="NUM">0</field>
+                                                                          </shadow>
+                                                                          <block type="dfr_sen0228_lux" id="b_my5ji6rb_2z_804z6"></block>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="mpython_display_DispChar_5lines" id="b_my5ji9mn_31_2npdi">
+                                                                            <field name="TEXTMODE">1</field>
+                                                                            <field name="AUTORETURN">False</field>
+                                                                            <value name="DispChar_5lines">
+                                                                              <shadow type="mpython_4_lines" id="b_my5ji9mn_32_8whe">
+                                                                                <field name="mpython_4_lines">1</field>
+                                                                              </shadow>
+                                                                            </value>
+                                                                            <value name="message">
+                                                                              <shadow type="text" id="b_my5ji9mn_33_21oru">
+                                                                                <field name="TEXT">Hello, world!</field>
+                                                                              </shadow>
+                                                                              <block type="variables_get" id="b_my5jig8b_3r_gg7u">
+                                                                                <field name="VAR" id="v_my5ji0w1_29_378pg">t</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <next>
+                                                                              <block type="mpython_display_DispChar_5lines" id="b_my5ji9mn_34_ypjc">
+                                                                                <field name="TEXTMODE">1</field>
+                                                                                <field name="AUTORETURN">False</field>
+                                                                                <value name="DispChar_5lines">
+                                                                                  <shadow type="mpython_4_lines" id="b_my5ji9mn_35_2ax6b">
+                                                                                    <field name="mpython_4_lines">2</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="message">
+                                                                                  <shadow type="text" id="b_my5ji9mn_36_2v8r8">
+                                                                                    <field name="TEXT">Hello, world!</field>
+                                                                                  </shadow>
+                                                                                  <block type="variables_get" id="b_my5jig8c_3s_3rnyr">
+                                                                                    <field name="VAR" id="v_my5ji0w1_2a_687l9">rh</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <next>
+                                                                                  <block type="mpython_display_DispChar_5lines" id="b_my5ji9mn_37_8jgwo">
+                                                                                    <field name="TEXTMODE">1</field>
+                                                                                    <field name="AUTORETURN">False</field>
+                                                                                    <value name="DispChar_5lines">
+                                                                                      <shadow type="mpython_4_lines" id="b_my5ji9mn_38_7yql3">
+                                                                                        <field name="mpython_4_lines">3</field>
+                                                                                      </shadow>
+                                                                                    </value>
+                                                                                    <value name="message">
+                                                                                      <shadow type="text" id="b_my5ji9mn_39_2mwc8">
+                                                                                        <field name="TEXT">Hello, world!</field>
+                                                                                      </shadow>
+                                                                                      <block type="variables_get" id="b_my5jig8d_3t_4moty">
+                                                                                        <field name="VAR" id="v_my5ji0w1_2b_206tz">p</field>
+                                                                                      </block>
+                                                                                    </value>
+                                                                                    <next>
+                                                                                      <block type="mpython_display_DispChar_5lines" id="b_my5ji9mn_3a_23c9e">
+                                                                                        <field name="TEXTMODE">1</field>
+                                                                                        <field name="AUTORETURN">False</field>
+                                                                                        <value name="DispChar_5lines">
+                                                                                          <shadow type="mpython_4_lines" id="b_my5ji9mn_3b_9z8i4">
+                                                                                            <field name="mpython_4_lines">4</field>
+                                                                                          </shadow>
+                                                                                        </value>
+                                                                                        <value name="message">
+                                                                                          <shadow type="text" id="b_my5ji9mn_3c_4ltw8">
+                                                                                            <field name="TEXT">Hello, world!</field>
+                                                                                          </shadow>
+                                                                                          <block type="variables_get" id="b_my5jig8e_3u_0dxn">
+                                                                                            <field name="VAR" id="v_my5ji0w1_2c_2v4i7">lux</field>
+                                                                                          </block>
+                                                                                        </value>
+                                                                                        <next>
+                                                                                          <block type="mpython_display_Show" id="b_my5ji9mn_3d_7wto8">
+                                                                                            <next>
+                                                                                              <block type="text_print" id="b_my5ji9mo_3e_79s9p">
+                                                                                                <value name="TEXT">
+                                                                                                  <shadow type="text" id="b_my5ji9mo_3f_kqdd">
+                                                                                                    <field name="TEXT">hello</field>
+                                                                                                  </shadow>
+                                                                                                  <block type="dfr_sen0137_temperature" id="b_my5jig8f_3v_31b4a"></block>
+                                                                                                </value>
+                                                                                                <next>
+                                                                                                  <block type="text_print" id="b_my5ji9mo_3g_8hdap">
+                                                                                                    <value name="TEXT">
+                                                                                                      <shadow type="text" id="b_my5ji9mo_3h_8u2to">
+                                                                                                        <field name="TEXT">hello</field>
+                                                                                                      </shadow>
+                                                                                                      <block type="dfr_sen0250_ax" id="b_my5jig8f_3w_7cwhg"></block>
+                                                                                                    </value>
+                                                                                                    <next>
+                                                                                                      <block type="text_print" id="b_my5ji9mo_3i_8fcgg">
+                                                                                                        <value name="TEXT">
+                                                                                                          <shadow type="text" id="b_my5ji9mo_3j_4zzg">
+                                                                                                            <field name="TEXT">hello</field>
+                                                                                                          </shadow>
+                                                                                                          <block type="dfr_sen0328_distance" id="b_my5jig8g_3x_339k4"></block>
+                                                                                                        </value>
+                                                                                                        <next>
+                                                                                                          <block type="text_print" id="b_my5ji9mp_3k_dbdw">
+                                                                                                            <value name="TEXT">
+                                                                                                              <shadow type="text" id="b_my5ji9mp_3l_6c0q8">
+                                                                                                                <field name="TEXT">hello</field>
+                                                                                                              </shadow>
+                                                                                                              <block type="dfr_dfr0721_code" id="b_my5jig8g_3y_7fa20"></block>
+                                                                                                            </value>
+                                                                                                            <next>
+                                                                                                              <block type="text_print" id="b_my5ji9mp_3m_3gyah">
+                                                                                                                <value name="TEXT">
+                                                                                                                  <shadow type="text" id="b_my5ji9mp_3n_89ikw">
+                                                                                                                    <field name="TEXT">hello</field>
+                                                                                                                  </shadow>
+                                                                                                                  <block type="dfr_sen0231_value" id="b_my5jig8g_3z_4oxac"></block>
+                                                                                                                </value>
+                                                                                                                <next>
+                                                                                                                  <block type="mpython_sleep_ms" id="b_my5ji9mp_3o_3gu8p">
+                                                                                                                    <field name="ms_us">s</field>
+                                                                                                                    <value name="duration">
+                                                                                                                      <shadow type="math_number" id="b_my5ji9mp_3p_6v1vy">
+                                                                                                                        <field name="NUM">1</field>
+                                                                                                                      </shadow>
+                                                                                                                    </value>
+                                                                                                                  </block>
+                                                                                                                </next>
+                                                                                                              </block>
+                                                                                                            </next>
+                                                                                                          </block>
+                                                                                                        </next>
+                                                                                                      </block>
+                                                                                                    </next>
+                                                                                                  </block>
+                                                                                                </next>
+                                                                                              </block>
+                                                                                            </next>
+                                                                                          </block>
+                                                                                        </next>
+                                                                                      </block>
+                                                                                    </next>
+                                                                                  </block>
+                                                                                </next>
+                                                                              </block>
+                                                                            </next>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

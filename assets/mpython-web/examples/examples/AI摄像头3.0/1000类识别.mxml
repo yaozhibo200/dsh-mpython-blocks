@@ -1,0 +1,122 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="-o8}ZNzK9)Oi06g@U=Yl" x="12" y="-687">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="Y.4mCp)+:JC|K6~W#aq=">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="/r.00+$y[/;Bz|kN9[`-">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="==y6~!*)%S%UFK8a*Tu@">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_ai_init" id="EBtOq`SOZGR7nx`AU=~z">
+            <field name="choice_ai">5</field>
+            <next>
+              <block type="controls_repeat_forever" id="sqSH4_O~MHrP/AV?_RY!">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_v831_ai_recognize" id="x:r1i+Wl8|ps3)VT=rf(">
+                    <field name="choice_ai">5</field>
+                    <next>
+                      <block type="controls_if" id="6/#Fo@Xs8ZpUKLTtqwT+">
+                        <value name="IF0">
+                          <block type="logic_compare" id="tDWszB$$z2EH~U!O0Bck">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="mpython_AIcamera_v831_1000_detect_result" id="N-GuAX,iv)?I%T@;66N2">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="34*Ak/B:%vg|4`=7gn|("></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="^1RF?icNP^([3V}pD!O:">
+                            <value name="TEXT">
+                              <shadow type="text" id="dE:k{zbUZN+agOgvc3-s">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="text_append_text" id="Fj0@ddoX82YDp+rnBcu?">
+                                <value name="text_abc">
+                                  <shadow type="text" id="Jiw%ZKX|,CFDEH34|P2G">
+                                    <field name="TEXT">类别：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text" id="|0QamF|~X6#)^qw`rCX!">
+                                    <field name="TEXT">def</field>
+                                  </shadow>
+                                  <block type="list_order_item" id="LOlU1=,Kp)slvv@e*=Kc">
+                                    <field name="list_order">[</field>
+                                    <value name="list_name">
+                                      <shadow type="text_list" id="l4@n2UG/QNt@[cE1JMG[">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_v831_1000_detect_list_result" id="^-0wa}@rbnT]H].`=_xA"></block>
+                                    </value>
+                                    <value name="list_order_item">
+                                      <shadow type="math_number" id="Z~wpE{Y;mJ5U{5UAUidv">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_v831_1000_detect_result" id="+e5.fq[d-z6P;.]7`[Yz">
+                                        <field name="result">1</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="uJt/1m}hNW%C-47.oHth">
+                                <value name="TEXT">
+                                  <shadow type="text" id="Q{D5QK,[uwFNT;jf_BOp">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="text_append_text" id="[qW8BK,~T7)DKH0-qXv1">
+                                    <value name="text_abc">
+                                      <shadow type="text" id="[dyLxdYsL]pkW#2p#*SX">
+                                        <field name="TEXT">置信度：</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="append_text">
+                                      <shadow type="text" id="|nr)OZ`-+$O^9VPXvP1)">
+                                        <field name="TEXT">def</field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_v831_1000_detect_result" id="!0y#i6rS43^Ts@p8RUT`">
+                                        <field name="result">2</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms" id="d%u++_TLy.hSy=35i19n">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="yTx,[/PgWDl4H`MZ:`to">
+                                <field name="NUM">20</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

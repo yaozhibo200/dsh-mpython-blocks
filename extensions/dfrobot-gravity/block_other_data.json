@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "dfrobot_sht31",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity SHT31 数字温湿度传感器（SEN0334）",
+    "word": "Gravity SHT31 数字温湿度传感器（SEN0334）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0334_Gravity_SHT31数字温湿度传感器",
+        "title": "DFRobot wiki · SEN0334"
+      }
+    ],
+    "introduce": "DFRobot Gravity SHT31 数字温湿度传感器（SEN0334） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 默认接 SCL=P19、SDA=P20，可在积木里改；地址 0x45/0x44 由驱动自动探测。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity SHT31 数字温湿度传感器（SEN0334）\" colour=\"#0087BD\">\n    <block type=\"dfr_sht31_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sht31_temperature\"></block>\n    <block type=\"dfr_sht31_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_bmp280",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity I2C BMP280 气压温度传感器（SEN0226）",
+    "word": "Gravity I2C BMP280 气压温度传感器（SEN0226）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0226_Gravity__I2C_BMP280_气压温度传感器",
+        "title": "DFRobot wiki · SEN0226"
+      }
+    ],
+    "introduce": "DFRobot Gravity I2C BMP280 气压温度传感器（SEN0226） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 默认接 SCL=P19、SDA=P20，可在积木里改；地址 0x76/0x77 由驱动自动探测。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity I2C BMP280 气压温度传感器（SEN0226）\" colour=\"#0087BD\">\n    <block type=\"dfr_bmp280_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_bmp280_temperature\"></block>\n    <block type=\"dfr_bmp280_pressure\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_urm09",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity URM09 超声波传感器（I2C）（SEN0304）",
+    "word": "Gravity URM09 超声波传感器（I2C）（SEN0304）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0304_URM09_Ultrasonic_Sensor_Gravity_I²C__V1.0_超声波传感器",
+        "title": "DFRobot wiki · SEN0304"
+      }
+    ],
+    "introduce": "DFRobot Gravity URM09 超声波传感器（I2C）（SEN0304） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 默认接 SCL=P19、SDA=P20，可在积木里改；固定地址 0x11（0x11 为出厂地址，驱动内部已处理）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity URM09 超声波传感器（I2C）（SEN0304）\" colour=\"#0087BD\">\n    <block type=\"dfr_urm09_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_urm09_distance\"></block>\n    <block type=\"dfr_urm09_temperature\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0473",
+    "master": "mPython,mPython_V3",
+    "title": "3V 继电器模块（DFR0473）",
+    "word": "3V 继电器模块（DFR0473）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0473_3V继电器模块",
+        "title": "DFRobot wiki · DFR0473"
+      }
+    ],
+    "introduce": "DFRobot 3V 继电器模块（DFR0473） 独立自制扩展：数字控制接口（接口）默认 P8，可选 P0–P16、P19、P20。高电平（≥2.8V）吸合、低电平断开；供电 2.8–5.5V。强电负载请断电接线并由成人操作。 驱动内联，无需额外 Python 库。",
+    "type": "Actuator_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 230,
+      "g": 126,
+      "b": 34
+    },
+    "xml": "<category name=\"3V 继电器模块（DFR0473）\" colour=\"#E67E22\">\n    <block type=\"dfr_dfr0473_set\">\n      <field name=\"PIN\">8</field>\n      <field name=\"STATE\">1</field>\n    </block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0017",
+    "master": "mPython,mPython_V3",
+    "title": "数字继电器模块（DFR0017）",
+    "word": "数字继电器模块（DFR0017）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0017_数字继电器模块",
+        "title": "DFRobot wiki · DFR0017"
+      }
+    ],
+    "introduce": "DFRobot 数字继电器模块（DFR0017） 独立自制扩展：数字控制接口（接口）默认 P8，可选 P0–P16、P19、P20。wiki 标称控制信号为 5V TTL，3.3V 主控可能无法可靠吸合；优先使用 3V 版 DFR0473，或加电平转换。强电负载请断电接线并由成人操作。 驱动内联，无需额外 Python 库。",
+    "type": "Actuator_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 230,
+      "g": 126,
+      "b": 34
+    },
+    "xml": "<category name=\"数字继电器模块（DFR0017）\" colour=\"#E67E22\">\n    <block type=\"dfr_dfr0017_set\">\n      <field name=\"PIN\">8</field>\n      <field name=\"STATE\">1</field>\n    </block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_df9gms",
+    "master": "mPython,mPython_V3",
+    "title": "DF9GMS 180° 微型舵机（SER0006）",
+    "word": "DF9GMS 180° 微型舵机（SER0006）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SER0006_DF9GMS_180°_微型舵机",
+        "title": "DFRobot wiki · SER0006"
+      }
+    ],
+    "introduce": "DFRobot DF9GMS 180° 微型舵机（SER0006） 独立自制扩展：PWM 接口（接口）默认 P9，可选 P0–P16。请用 4.8V 外部供电并与掌控板共地；角度输入 0–180（驱动内会钳位）。 驱动内联，无需额外 Python 库。",
+    "type": "Actuator_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 230,
+      "g": 126,
+      "b": 34
+    },
+    "xml": "<category name=\"DF9GMS 180° 微型舵机（SER0006）\" colour=\"#E67E22\">\n    <block type=\"dfr_df9gms_angle\">\n      <field name=\"PIN\">9</field>\n      <value name=\"ANGLE\"><shadow type=\"math_number\"><field name=\"NUM\">90</field></shadow></value>\n    </block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0605",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity 数字 RGB 全彩 LED 模块（DFR0605）",
+    "word": "Gravity 数字 RGB 全彩 LED 模块（DFR0605）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0605__Gravity_数字RGB全彩LED模块",
+        "title": "DFRobot wiki · DFR0605"
+      }
+    ],
+    "introduce": "DFRobot Gravity 数字 RGB 全彩 LED 模块（DFR0605） 独立自制扩展：单总线数字接口（接口）默认 P13，可选 P0–P16。WS2812 单总线 RGB 灯，可级联 1–100 个灯珠；级联较多时按 wiki 建议用 5V 外部供电并共地。 驱动内联，无需额外 Python 库。",
+    "type": "Actuator_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 230,
+      "g": 126,
+      "b": 34
+    },
+    "xml": "<category name=\"Gravity 数字 RGB 全彩 LED 模块（DFR0605）\" colour=\"#E67E22\">\n    <block type=\"dfr_dfr0605_init\">\n      <field name=\"PIN\">13</field>\n      <field name=\"COUNT\">1</field>\n    </block>\n    <block type=\"dfr_dfr0605_set_color\">\n      <field name=\"PIN\">13</field>\n      <field name=\"RED\">255</field>\n      <field name=\"GREEN\">0</field>\n      <field name=\"BLUE\">0</field>\n    </block>\n    <block type=\"dfr_dfr0605_off\">\n      <field name=\"PIN\">13</field>\n    </block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_lm35",
+    "master": "mPython,mPython_V3",
+    "title": "LM35 线性模拟温度传感器（DFR0023）",
+    "word": "LM35 线性模拟温度传感器（DFR0023）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0023_LM35线性模拟温度传感器",
+        "title": "DFRobot wiki · DFR0023"
+      }
+    ],
+    "introduce": "DFRobot LM35 线性模拟温度传感器（DFR0023） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。灵敏度 10mV/℃。wiki 明确提示：掌控板（ESP32）模拟输入不准，读数只能反映相对温度变化，不能当准确温度计；需要准确测温请用 SHT31 或 DS18B20。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"LM35 线性模拟温度传感器（DFR0023）\" colour=\"#0087BD\">\n    <block type=\"dfr_lm35_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_lm35_value\"></block>\n    <block type=\"dfr_lm35_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0026",
+    "master": "mPython,mPython_V3",
+    "title": "模拟环境光线传感器（DFR0026）",
+    "word": "模拟环境光线传感器（DFR0026）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0026_模拟环境光线传感器",
+        "title": "DFRobot wiki · DFR0026"
+      }
+    ],
+    "introduce": "DFRobot 模拟环境光线传感器（DFR0026） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。光照越强读数越大；wiki 标模拟输出 0–5V，请用 3.3V 供电并确认信号不超过 3.3V。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟环境光线传感器（DFR0026）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0026_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0026_value\"></block>\n    <block type=\"dfr_dfr0026_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0034",
+    "master": "mPython,mPython_V3",
+    "title": "模拟声音传感器（DFR0034）",
+    "word": "模拟声音传感器（DFR0034）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0034_模拟声音传感器_V2",
+        "title": "DFRobot wiki · DFR0034"
+      }
+    ],
+    "introduce": "DFRobot 模拟声音传感器（DFR0034） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。声音越大读数越大，板上电位器可调增益；wiki 标 5V 供电，若用 5V 请确认输出不超过 3.3V（建议用 3.3V 供电/先分压）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟声音传感器（DFR0034）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0034_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0034_value\"></block>\n    <block type=\"dfr_dfr0034_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0051",
+    "master": "mPython,mPython_V3",
+    "title": "模拟电压检测模块 V2（DFR0051）",
+    "word": "模拟电压检测模块 V2（DFR0051）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0051_模拟电压检测模块_V2",
+        "title": "DFRobot wiki · DFR0051"
+      }
+    ],
+    "introduce": "DFRobot 模拟电压检测模块 V2（DFR0051） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。模块把被测电压缩小 5 倍；掌控板 ADC 量程 3.3V，因此本扩展最多测约 16.5V（wiki 的 25V 是 5V ADC 下的上限）。信号脚不要超过 3.3V，被测电压请勿超过模块额定值。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟电压检测模块 V2（DFR0051）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0051_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0051_value\"></block>\n    <block type=\"dfr_dfr0051_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0052",
+    "master": "mPython,mPython_V3",
+    "title": "模拟压电陶瓷震动传感器（DFR0052）",
+    "word": "模拟压电陶瓷震动传感器（DFR0052）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0052_模拟压电陶瓷震动传感器",
+        "title": "DFRobot wiki · DFR0052"
+      }
+    ],
+    "introduce": "DFRobot 模拟压电陶瓷震动传感器（DFR0052） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。压电片受敲击时产生电压，静止时约 0；敲击瞬间电压可能超过 3.3V，建议先做限幅/分压保护再接入。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟压电陶瓷震动传感器（DFR0052）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0052_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0052_value\"></block>\n    <block type=\"dfr_dfr0052_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0053",
+    "master": "mPython,mPython_V3",
+    "title": "60 行程模拟直滑传感器（DFR0053）",
+    "word": "60 行程模拟直滑传感器（DFR0053）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0053_60行程模拟直滑传感器",
+        "title": "DFRobot wiki · DFR0053"
+      }
+    ],
+    "introduce": "DFRobot 60 行程模拟直滑传感器（DFR0053） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。滑动位置与输出电压近似线性；滑到两端时读数接近 0V / 供电电压。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"60 行程模拟直滑传感器（DFR0053）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0053_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0053_value\"></block>\n    <block type=\"dfr_dfr0053_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0054",
+    "master": "mPython,mPython_V3",
+    "title": "300° 模拟旋转角度传感器 V1（DFR0054）",
+    "word": "300° 模拟旋转角度传感器 V1（DFR0054）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0054_300度模拟旋转角度传感器",
+        "title": "DFRobot wiki · DFR0054"
+      }
+    ],
+    "introduce": "DFRobot 300° 模拟旋转角度传感器 V1（DFR0054） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。转动范围 300°；输出电压随角度近似线性变化，可用作角度/位置输入。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"300° 模拟旋转角度传感器 V1（DFR0054）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0054_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0054_value\"></block>\n    <block type=\"dfr_dfr0054_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0058",
+    "master": "mPython,mPython_V3",
+    "title": "模拟多圈旋转角度传感器 V2（DFR0058）",
+    "word": "模拟多圈旋转角度传感器 V2（DFR0058）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0058_模拟多圈旋转角度传感器",
+        "title": "DFRobot wiki · DFR0058"
+      }
+    ],
+    "introduce": "DFRobot 模拟多圈旋转角度传感器 V2（DFR0058） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 样例只做了原始 ADC 读取；此处同时给出 0–3.3V 电压换算。多圈旋转时电压会在两端回绕。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟多圈旋转角度传感器 V2（DFR0058）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0058_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0058_value\"></block>\n    <block type=\"dfr_dfr0058_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0022",
+    "master": "mPython,mPython_V3",
+    "title": "模拟灰度传感器（DFR0022）",
+    "word": "模拟灰度传感器（DFR0022）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0022_模拟灰度传感器",
+        "title": "DFRobot wiki · DFR0022"
+      }
+    ],
+    "introduce": "DFRobot 模拟灰度传感器（DFR0022） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。模拟输出，不同颜色/距离的读数不同；wiki 提示明亮环境和反光材质上效果不佳。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟灰度传感器（DFR0022）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0022_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0022_value\"></block>\n    <block type=\"dfr_dfr0022_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0076",
+    "master": "mPython,mPython_V3",
+    "title": "火焰传感器（模拟）（DFR0076）",
+    "word": "火焰传感器（模拟）（DFR0076）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0076_Flame_sensor火焰传感器_V2",
+        "title": "DFRobot wiki · DFR0076"
+      }
+    ],
+    "introduce": "DFRobot 火焰传感器（模拟）（DFR0076） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。火焰越近/红外越强，输出电压越高（探测波长 760–1100nm）；请用 3.3V 供电并避免信号超过 3.3V。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"火焰传感器（模拟）（DFR0076）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0076_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0076_value\"></block>\n    <block type=\"dfr_dfr0076_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0075",
+    "master": "mPython,mPython_V3",
+    "title": "ADKeyboard 模拟五按键模块（DFR0075）",
+    "word": "ADKeyboard 模拟五按键模块（DFR0075）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0075_ADKeyboard_模拟5按键模块",
+        "title": "DFRobot wiki · DFR0075"
+      }
+    ],
+    "introduce": "DFRobot ADKeyboard 模拟五按键模块（DFR0075） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。返回值 0–4 对应 S1–S5，-1 表示没有按键（或阈值不匹配）。阈值由 wiki 的 10 位示例值（600/650/700/800/900）换算到 12 位 ADC，模块个体差异较大，建议先实测校准。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"ADKeyboard 模拟五按键模块（DFR0075）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0075_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_dfr0075_value\"></block>\n    <block type=\"dfr_dfr0075_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0172",
+    "master": "mPython,mPython_V3",
+    "title": "LX1972 模拟环境光传感器（SEN0172）",
+    "word": "LX1972 模拟环境光传感器（SEN0172）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0172_LX1972模拟环境光传感器",
+        "title": "DFRobot wiki · SEN0172"
+      }
+    ],
+    "introduce": "DFRobot LX1972 模拟环境光传感器（SEN0172） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 标 5V 时输出 0–3.6V；请用 3.3V 供电（或分压）确保 ADC 输入不超过 3.3V。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"LX1972 模拟环境光传感器（SEN0172）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0172_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0172_value\"></block>\n    <block type=\"dfr_sen0172_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0043",
+    "master": "mPython,mPython_V3",
+    "title": "TEMT6000 模拟环境光传感器（SEN0043）",
+    "word": "TEMT6000 模拟环境光传感器（SEN0043）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0043_TEMT6000模拟环境光传感器",
+        "title": "DFRobot wiki · SEN0043"
+      }
+    ],
+    "introduce": "DFRobot TEMT6000 模拟环境光传感器（SEN0043） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 标 5V 时输出 0–5V；请用 3.3V 供电（或分压）确保 ADC 输入不超过 3.3V。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"TEMT6000 模拟环境光传感器（SEN0043）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0043_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0043_value\"></block>\n    <block type=\"dfr_sen0043_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0175",
+    "master": "mPython,mPython_V3",
+    "title": "ML8511 紫外线传感器（SEN0175）",
+    "word": "ML8511 紫外线传感器（SEN0175）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0175_UV_Sensor_V1.0-ML8511紫外线传感器",
+        "title": "DFRobot wiki · SEN0175"
+      }
+    ],
+    "introduce": "DFRobot ML8511 紫外线传感器（SEN0175） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。输出 1.0–2.8V 对应 UV 强度；wiki 的线性映射为 0.99–2.8V ⇒ 0–15mW/cm²（另有 2.9V 的版本参数），超出范围会钳位到 0–15。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"ML8511 紫外线传感器（SEN0175）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0175_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0175_value\"></block>\n    <block type=\"dfr_sen0175_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0114",
+    "master": "mPython,mPython_V3",
+    "title": "Moisture Sensor 土壤湿度传感器（SEN0114）",
+    "word": "Moisture Sensor 土壤湿度传感器（SEN0114）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0114_Moisture_Sensor土壤湿度传感器",
+        "title": "DFRobot wiki · SEN0114"
+      }
+    ],
+    "introduce": "DFRobot Moisture Sensor 土壤湿度传感器（SEN0114） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。土壤越湿读数越大（wiki 的 10 位参考：0–300 干燥、300–700 湿润、700–950 浸水）；输出电压 0–2.3V，可用 3.3V 供电。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Moisture Sensor 土壤湿度传感器（SEN0114）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0114_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0114_value\"></block>\n    <block type=\"dfr_sen0114_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0121",
+    "master": "mPython,mPython_V3",
+    "title": "水分传感器（SEN0121）",
+    "word": "水分传感器（SEN0121）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0121_水分传感器",
+        "title": "DFRobot wiki · SEN0121"
+      }
+    ],
+    "introduce": "DFRobot 水分传感器（SEN0121） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。输出电压随湿度变化；用 3.3V 供电时输出约 0–3.0V，请勿用 5V 供电后直接接 ADC。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"水分传感器（SEN0121）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0121_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0121_value\"></block>\n    <block type=\"dfr_sen0121_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0132",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity 模拟一氧化碳传感器（MQ-7）（SEN0132）",
+    "word": "Gravity 模拟一氧化碳传感器（MQ-7）（SEN0132）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0132_Gravity__模拟一氧化碳气体传感器__MQ7_",
+        "title": "DFRobot wiki · SEN0132"
+      }
+    ],
+    "introduce": "DFRobot Gravity 模拟一氧化碳传感器（MQ-7）（SEN0132） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。原始模拟读数（越大表示浓度越高）；MQ-7 需要预热，准确 ppm 标定需要专门校准电路/算法。wiki 标 5V 供电，用 5V 时请确认输出不超过 3.3V。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity 模拟一氧化碳传感器（MQ-7）（SEN0132）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0132_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0132_value\"></block>\n    <block type=\"dfr_sen0132_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0307",
+    "master": "mPython,mPython_V3",
+    "title": "URM09 模拟超声波传感器（SEN0307）",
+    "word": "URM09 模拟超声波传感器（SEN0307）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0307_URM09_Ultrasonic_Sensor_Gravity_Analog__V1.0_超声波传感器",
+        "title": "DFRobot wiki · SEN0307"
+      }
+    ],
+    "introduce": "DFRobot URM09 模拟超声波传感器（SEN0307） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。模拟输出与距离成正比；wiki 公式以 10 位 ADC 为例，这里按 12 位满量程 4095 换算。有效量程 2–500cm，分辨率 1cm；请用 3.3V 供电并避免信号超过 3.3V。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"URM09 模拟超声波传感器（SEN0307）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0307_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0307_value\"></block>\n    <block type=\"dfr_sen0307_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0232",
+    "master": "mPython,mPython_V3",
+    "title": "模拟声级计（分贝计）（SEN0232）",
+    "word": "模拟声级计（分贝计）（SEN0232）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0232_模拟分贝计",
+        "title": "DFRobot wiki · SEN0232"
+      }
+    ],
+    "introduce": "DFRobot 模拟声级计（分贝计）（SEN0232） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 公式：分贝值（dBA）= 输出电压（V）× 50；标称 30–130dBA（输出 0.6–2.6V）。读数有波动属正常。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟声级计（分贝计）（SEN0232）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0232_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0232_value\"></block>\n    <block type=\"dfr_sen0232_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0027",
+    "master": "mPython,mPython_V3",
+    "title": "数字震动传感器（DFR0027）",
+    "word": "数字震动传感器（DFR0027）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0027_数字震动传感器",
+        "title": "DFRobot wiki · DFR0027"
+      }
+    ],
+    "introduce": "DFRobot 数字震动传感器（DFR0027） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。平时输出高电平，震动时输出低电平脉冲（低电平有效）；脉冲很短时轮询可能漏检。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字震动传感器（DFR0027）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0027_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_dfr0027_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0028",
+    "master": "mPython,mPython_V3",
+    "title": "数字钢球倾角传感器（DFR0028）",
+    "word": "数字钢球倾角传感器（DFR0028）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0028_数字钢球倾角传感器",
+        "title": "DFRobot wiki · DFR0028"
+      }
+    ],
+    "introduce": "DFRobot 数字钢球倾角传感器（DFR0028） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。wiki 样例以高电平表示倾斜触发、低电平表示未触发；安装方向会影响触发，请以实测为准。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字钢球倾角传感器（DFR0028）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0028_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_dfr0028_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0029",
+    "master": "mPython,mPython_V3",
+    "title": "数字大按钮模块 V2（DFR0029）",
+    "word": "数字大按钮模块 V2（DFR0029）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0029_数字大按钮模块_V2",
+        "title": "DFRobot wiki · DFR0029"
+      }
+    ],
+    "introduce": "DFRobot 数字大按钮模块 V2（DFR0029） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。按下输出高电平，松开输出低电平（wiki V2）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字大按钮模块 V2（DFR0029）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0029_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_dfr0029_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0030",
+    "master": "mPython,mPython_V3",
+    "title": "数字触摸传感器（DFR0030）",
+    "word": "数字触摸传感器（DFR0030）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0030_数字触摸传感器",
+        "title": "DFRobot wiki · DFR0030"
+      }
+    ],
+    "introduce": "DFRobot 数字触摸传感器（DFR0030） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。触摸时输出高电平，松开输出低电平。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字触摸传感器（DFR0030）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0030_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_dfr0030_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0033",
+    "master": "mPython,mPython_V3",
+    "title": "数字贴片磁感应传感器（DFR0033）",
+    "word": "数字贴片磁感应传感器（DFR0033）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0033_数字贴片磁感应传感器",
+        "title": "DFRobot wiki · DFR0033"
+      }
+    ],
+    "introduce": "DFRobot 数字贴片磁感应传感器（DFR0033） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。wiki 页面对触发电平的前后表述不一致（一处写“平时高、检测到磁性低”，另一处写“磁性靠近输出高”）。本扩展只如实返回接口电平（0/1），请以板载指示灯/实测为准。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字贴片磁感应传感器（DFR0033）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0033_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_dfr0033_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0423",
+    "master": "mPython,mPython_V3",
+    "title": "自锁按钮模块（DFR0423）",
+    "word": "自锁按钮模块（DFR0423）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0423_自锁按钮模块_Self-Locking_Switch",
+        "title": "DFRobot wiki · DFR0423"
+      }
+    ],
+    "introduce": "DFRobot 自锁按钮模块（DFR0423） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。按一下锁存、再按一下释放；数字输出脚反映锁存状态（具体高低以实测为准）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"自锁按钮模块（DFR0423）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0423_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_dfr0423_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0018",
+    "master": "mPython,mPython_V3",
+    "title": "数字人体红外热释电运动传感器（SEN0018）",
+    "word": "数字人体红外热释电运动传感器（SEN0018）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0018_数字人体红外热释电运动传感器",
+        "title": "DFRobot wiki · SEN0018"
+      }
+    ],
+    "introduce": "DFRobot 数字人体红外热释电运动传感器（SEN0018） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。探测到活动（人/动物在范围内）输出高电平，无信号为低电平；输出高电平 wiki 标称约 4V，建议用 3.3V 供电并确认 IO 电平安全。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字人体红外热释电运动传感器（SEN0018）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0018_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0018_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0019",
+    "master": "mPython,mPython_V3",
+    "title": "红外数字避障传感器（SEN0019）",
+    "word": "红外数字避障传感器（SEN0019）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0019_红外数字避障传感器",
+        "title": "DFRobot wiki · SEN0019"
+      }
+    ],
+    "introduce": "DFRobot 红外数字避障传感器（SEN0019） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。NPN 常开：平时输出高电平，检测到目标时输出低电平（低电平有效）。wiki 建议 5V±2% 供电；若用 5V，请确认输出高电平不超过 3.3V 或加分压/电平转换。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"红外数字避障传感器（SEN0019）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0019_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0019_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0042",
+    "master": "mPython,mPython_V3",
+    "title": "数字防跌落传感器（SEN0042）",
+    "word": "数字防跌落传感器（SEN0042）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0042_数字防跌落传感器",
+        "title": "DFRobot wiki · SEN0042"
+      }
+    ],
+    "introduce": "DFRobot 数字防跌落传感器（SEN0042） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。检测距离：2–10cm 输出低电平，<2cm 或 >10cm 输出高电平。高电平约 VCC−0.6V，请用 3.3V 供电。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字防跌落传感器（SEN0042）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0042_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0042_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0185",
+    "master": "mPython,mPython_V3",
+    "title": "数字霍尔磁传感器（SEN0185）",
+    "word": "数字霍尔磁传感器（SEN0185）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0185_数字霍尔磁传感器",
+        "title": "DFRobot wiki · SEN0185"
+      }
+    ],
+    "introduce": "DFRobot 数字霍尔磁传感器（SEN0185） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。平时输出低电平，检测到磁性时输出高电平（同时板载 LED 亮）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字霍尔磁传感器（SEN0185）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0185_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0185_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0192",
+    "master": "mPython,mPython_V3",
+    "title": "微波运动传感器（SEN0192）",
+    "word": "微波运动传感器（SEN0192）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0192__Microwave_sensor微波传感器模块",
+        "title": "DFRobot wiki · SEN0192"
+      }
+    ],
+    "introduce": "DFRobot 微波运动传感器（SEN0192） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。5V±0.25V 供电；检测到移动物体时输出由高变低约 0.5s。5V 高电平可能超过掌控板 IO 耐压，请先确认并做分压/电平转换。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"微波运动传感器（SEN0192）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0192_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0192_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0223",
+    "master": "mPython,mPython_V3",
+    "title": "电导开关传感器（SEN0223）",
+    "word": "电导开关传感器（SEN0223）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0223_电导开关传感器Conductivity_Switch_Sensor",
+        "title": "DFRobot wiki · SEN0223"
+      }
+    ],
+    "introduce": "DFRobot 电导开关传感器（SEN0223） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。两个电极接触导电物体时输出高电平，离开时输出低电平。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"电导开关传感器（SEN0223）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0223_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0223_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0239",
+    "master": "mPython,mPython_V3",
+    "title": "漫反射红外线光电开关（SEN0239）",
+    "word": "漫反射红外线光电开关（SEN0239）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0239_漫反射红外线光电开关",
+        "title": "DFRobot wiki · SEN0239"
+      }
+    ],
+    "introduce": "DFRobot 漫反射红外线光电开关（SEN0239） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。数字输出：0 = 范围内无检测物，1 = 范围内有检测物；供电 3–5V，检测范围 0–2m。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"漫反射红外线光电开关（SEN0239）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0239_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0239_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0032",
+    "master": "mPython,mPython_V3",
+    "title": "数字蜂鸣器模块（DFR0032）",
+    "word": "数字蜂鸣器模块（DFR0032）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0032_数字蜂鸣器模块",
+        "title": "DFRobot wiki · DFR0032"
+      }
+    ],
+    "introduce": "DFRobot 数字蜂鸣器模块（DFR0032） 独立自制扩展：数字输出接口（接口）默认 P8，可选 P0–P16、P19、P20。高电平发声、低电平停止；wiki 标供电 +5V DC，接入前请确认模块实际供电/电平不超过掌控板 IO 耐压。 驱动内联，无需额外 Python 库。",
+    "type": "Actuator_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 230,
+      "g": 126,
+      "b": 34
+    },
+    "xml": "<category name=\"数字蜂鸣器模块（DFR0032）\" colour=\"#E67E22\">\n    <block type=\"dfr_dfr0032_set\">\n      <field name=\"PIN\">8</field>\n      <field name=\"STATE\">1</field>\n    </block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0227",
+    "master": "mPython,mPython_V3",
+    "title": "SHT20 I2C 防水型温湿传感器（SEN0227）",
+    "word": "SHT20 I2C 防水型温湿传感器（SEN0227）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0227_SHT20_I2C_防水型温湿传感器",
+        "title": "DFRobot wiki · SEN0227"
+      }
+    ],
+    "introduce": "DFRobot SHT20 I2C 防水型温湿传感器（SEN0227） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。地址 0x40；无保持命令 0xF3/0xF5，温度/湿度各读 3 字节（第 3 字节 CRC 不校验）。防水探头，I2C 默认 SCL=P19、SDA=P20。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"SHT20 I2C 防水型温湿传感器（SEN0227）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0227_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0227_temperature\"></block>\n    <block type=\"dfr_sen0227_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0330",
+    "master": "mPython,mPython_V3",
+    "title": "SHT30 温湿度传感器（Breakout）（SEN0330）",
+    "word": "SHT30 温湿度传感器（Breakout）（SEN0330）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0330_SHT30_温湿度传感器",
+        "title": "DFRobot wiki · SEN0330"
+      }
+    ],
+    "introduce": "DFRobot SHT30 温湿度传感器（Breakout）（SEN0330） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。Breakout 6Pin，2.15–5.5V；地址 0x44/0x45 自动探测；需要自己接 I2C 上拉（模块未带时）。I2C 默认 SCL=P19、SDA=P20。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"SHT30 温湿度传感器（Breakout）（SEN0330）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0330_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0330_temperature\"></block>\n    <block type=\"dfr_sen0330_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0331",
+    "master": "mPython,mPython_V3",
+    "title": "SHT31 温湿度传感器（Breakout）（SEN0331）",
+    "word": "SHT31 温湿度传感器（Breakout）（SEN0331）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0331_SHT31_温湿度传感器",
+        "title": "DFRobot wiki · SEN0331"
+      }
+    ],
+    "introduce": "DFRobot SHT31 温湿度传感器（Breakout）（SEN0331） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。Breakout 6Pin，2.15–5.5V；地址 0x44/0x45 自动探测；与 SEN0334 Gravity 版为同一芯片的不同板型。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"SHT31 温湿度传感器（Breakout）（SEN0331）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0331_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0331_temperature\"></block>\n    <block type=\"dfr_sen0331_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0332",
+    "master": "mPython,mPython_V3",
+    "title": "SHT31-DIS-F 温湿度传感器（SEN0332）",
+    "word": "SHT31-DIS-F 温湿度传感器（SEN0332）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0332_SHT31-DIS-F_温湿度传感器",
+        "title": "DFRobot wiki · SEN0332"
+      }
+    ],
+    "introduce": "DFRobot SHT31-DIS-F 温湿度传感器（SEN0332） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。Breakout 6Pin，2.15–5.5V；地址 0x44/0x45 自动探测；DIS-F 为带防护膜的版本。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"SHT31-DIS-F 温湿度传感器（SEN0332）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0332_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0332_temperature\"></block>\n    <block type=\"dfr_sen0332_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0333",
+    "master": "mPython,mPython_V3",
+    "title": "SHT35 温湿度传感器（Breakout）（SEN0333）",
+    "word": "SHT35 温湿度传感器（Breakout）（SEN0333）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0333_SHT35_温湿度传感器",
+        "title": "DFRobot wiki · SEN0333"
+      }
+    ],
+    "introduce": "DFRobot SHT35 温湿度传感器（Breakout）（SEN0333） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。Breakout 6Pin，2.15–5.5V；地址 0x44/0x45 自动探测；SHT35 精度高于 SHT31，协议同 SHT3x。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"SHT35 温湿度传感器（Breakout）（SEN0333）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0333_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0333_temperature\"></block>\n    <block type=\"dfr_sen0333_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_toy0054",
+    "master": "mPython,mPython_V3",
+    "title": "Si7021 温湿度传感器（TOY0054）",
+    "word": "Si7021 温湿度传感器（TOY0054）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_TOY0054_Si7021_Temperature_and_humidity_Sensor",
+        "title": "DFRobot wiki · TOY0054"
+      }
+    ],
+    "introduce": "DFRobot Si7021 温湿度传感器（TOY0054） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。Gadgeteer/排针模块；地址 0x40；1.9–3.6V，接 3.3V；温度/湿度命令 0xE3/0xE5，读取时按 0x40 默认地址，I2C 非默认引脚也可用。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Si7021 温湿度传感器（TOY0054）\" colour=\"#0087BD\">\n    <block type=\"dfr_toy0054_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_toy0054_temperature\"></block>\n    <block type=\"dfr_toy0054_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0497",
+    "master": "mPython,mPython_V3",
+    "title": "DHT20 I2C 温湿度传感器（SEN0497）",
+    "word": "DHT20 I2C 温湿度传感器（SEN0497）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0497_Gravity__IIC_Temperature_Humidity_Sensor_DHT20_",
+        "title": "DFRobot wiki · SEN0497"
+      }
+    ],
+    "introduce": "DFRobot DHT20 I2C 温湿度传感器（SEN0497） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 地址 0x38；上电后需 ≥80ms，更新时发送 0xAC 0x33 0x00 触发测量并读 7 字节；湿度=raw/2²⁰×100，温度=raw/2²⁰×200−50。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"DHT20 I2C 温湿度传感器（SEN0497）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0497_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0497_temperature\"></block>\n    <block type=\"dfr_sen0497_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0097",
+    "master": "mPython,mPython_V3",
+    "title": "BH1750 数字环境光传感器（SEN0097）",
+    "word": "BH1750 数字环境光传感器（SEN0097）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0097_BH1750数字环境光传感器",
+        "title": "DFRobot wiki · SEN0097"
+      }
+    ],
+    "introduce": "DFRobot BH1750 数字环境光传感器（SEN0097） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 地址 0x23（ADDR 接高可到 0x5C；本扩展只用默认 0x23）；连续高分辨率模式，等待 180ms 读取；照度 = raw / 1.2，范围 1–65535 lx，精度约 ±20%。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"BH1750 数字环境光传感器（SEN0097）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0097_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0097_lux\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0206",
+    "master": "mPython,mPython_V3",
+    "title": "MLX90614 红外测温传感器（SEN0206/SEN0263）（SEN0206）",
+    "word": "MLX90614 红外测温传感器（SEN0206/SEN0263）（SEN0206）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0206_SEN0263_IR_Thermometer_Sensor-MLX90614_红外温度传感器",
+        "title": "DFRobot wiki · SEN0206"
+      }
+    ],
+    "introduce": "DFRobot MLX90614 红外测温传感器（SEN0206/SEN0263）（SEN0206） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 地址 0x5A；RAM 0x06 为物体温度、0x07 为环境温度；原始值 ×0.02 − 273.15（℃）。SEN0206 视场 35°，SEN0263 视场 5°；3.3–5V 供电。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"MLX90614 红外测温传感器（SEN0206/SEN0263）（SEN0206）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0206_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0206_object\"></block>\n    <block type=\"dfr_sen0206_ambient\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0212",
+    "master": "mPython,mPython_V3",
+    "title": "TCS34725 颜色传感器（SEN0212）",
+    "word": "TCS34725 颜色传感器（SEN0212）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0212_Color_Sensor-TCS34725_颜色传感器",
+        "title": "DFRobot wiki · SEN0212"
+      }
+    ],
+    "introduce": "DFRobot TCS34725 颜色传感器（SEN0212） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 地址 0x29；ATIME=0xEB（约 50ms）、增益 4×；读 8 字节得到 Clear/Red/Green/Blue 16 位原始值。模块 LED 脚悬空/高电平亮、低电平灭，本扩展不控制 LED；检测距离约 3–10mm。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"TCS34725 颜色传感器（SEN0212）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0212_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0212_clear\"></block>\n    <block type=\"dfr_sen0212_red\"></block>\n    <block type=\"dfr_sen0212_green\"></block>\n    <block type=\"dfr_sen0212_blue\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0291",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity I2C 数字功率计（INA219）（SEN0291）",
+    "word": "Gravity I2C 数字功率计（INA219）（SEN0291）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0291__Gravity_I2C数字功率计",
+        "title": "DFRobot wiki · SEN0291"
+      }
+    ],
+    "introduce": "DFRobot Gravity I2C 数字功率计（INA219）（SEN0291） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。INA219；默认地址 0x45，自动探测 0x45/0x44/0x41/0x40；按模块 R100（0.1Ω）采样电阻换算，电流=分流电压/0.1Ω。配置寄存器 0x399F（32V、±320mV、12-bit）；量程约 0–26V、±8A（以模块额定为准）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity I2C 数字功率计（INA219）（SEN0291）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0291_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0291_voltage\"></block>\n    <block type=\"dfr_sen0291_current\"></block>\n    <block type=\"dfr_sen0291_power\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0032",
+    "master": "mPython,mPython_V3",
+    "title": "ADXL345 三轴加速度传感器（SEN0032）",
+    "word": "ADXL345 三轴加速度传感器（SEN0032）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0032_ADXL345_三轴加速度角度传感器",
+        "title": "DFRobot wiki · SEN0032"
+      }
+    ],
+    "introduce": "DFRobot ADXL345 三轴加速度传感器（SEN0032） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 地址 0x53（SDO 接 GND）；置 0x2D=0x08 进入测量，默认 ±2g（10-bit），换算 0.00390625 g/LSB；X/Y/Z 单位 g。传感器轴方向与模块安装方向有关。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"ADXL345 三轴加速度传感器（SEN0032）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0032_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0032_x\"></block>\n    <block type=\"dfr_sen0032_y\"></block>\n    <block type=\"dfr_sen0032_z\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0224",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity I2C LIS2DH 三轴加速度传感器（SEN0224）",
+    "word": "Gravity I2C LIS2DH 三轴加速度传感器（SEN0224）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0224_Gravity__I2C_LIS2DH_三轴加速度传感器",
+        "title": "DFRobot wiki · SEN0224"
+      }
+    ],
+    "introduce": "DFRobot Gravity I2C LIS2DH 三轴加速度传感器（SEN0224） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。LIS2DH12；地址 0x18/0x19 自动探测；CTRL_REG1=0x57（100Hz，XYZ 使能）、CTRL_REG4=0x80（BDU，±2g）；换算 1mg/LSB = 0.001 g/LSB。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity I2C LIS2DH 三轴加速度传感器（SEN0224）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0224_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0224_x\"></block>\n    <block type=\"dfr_sen0224_y\"></block>\n    <block type=\"dfr_sen0224_z\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0374",
+    "master": "mPython,mPython_V3",
+    "title": "BNO055 智能 9 轴姿态传感器（SEN0374）",
+    "word": "BNO055 智能 9 轴姿态传感器（SEN0374）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0374_BNO055_Intelligent_9_axis_sensor_module",
+        "title": "DFRobot wiki · SEN0374"
+      }
+    ],
+    "introduce": "DFRobot BNO055 智能 9 轴姿态传感器（SEN0374） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。I2C 地址 0x28/0x29 自动探测；切到 NDOF 融合模式（OPR_MODE 0x3D=0x0C）；读 0x1A 起 6 字节为 heading/roll/pitch（1/16°），温度 0x34（1℃）。需上电后等待并做磁校准，姿态精度以实测为准。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"BNO055 智能 9 轴姿态传感器（SEN0374）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0374_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0374_heading\"></block>\n    <block type=\"dfr_sen0374_roll\"></block>\n    <block type=\"dfr_sen0374_pitch\"></block>\n    <block type=\"dfr_sen0374_temperature\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0311",
+    "master": "mPython,mPython_V3",
+    "title": "A02YYUW 防水超声波传感器（SEN0311）",
+    "word": "A02YYUW 防水超声波传感器（SEN0311）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0311_A02YYUW_防水超声波传感器",
+        "title": "DFRobot wiki · SEN0311"
+      }
+    ],
+    "introduce": "DFRobot A02YYUW 防水超声波传感器（SEN0311） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），9600 bps；可在积木里改接口。9600bps 8N1；每 100/500ms 主动输出 4 字节帧：0xFF + DATA_H + DATA_L + SUM，距离=(H<<8|L) mm；3–450cm（30–4500mm）。RX 悬空/高电平为处理值（500ms），上电前拉低为实时值（100ms）。3.3–5V 供电。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"A02YYUW 防水超声波传感器（SEN0311）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0311_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0311_distance\"></block>\n    <block type=\"dfr_sen0311_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0312",
+    "master": "mPython,mPython_V3",
+    "title": "ME007YS 防水超声波传感器（SEN0312）",
+    "word": "ME007YS 防水超声波传感器（SEN0312）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0312_ME007YS_防水超声波传感器",
+        "title": "DFRobot wiki · SEN0312"
+      }
+    ],
+    "introduce": "DFRobot ME007YS 防水超声波传感器（SEN0312） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），9600 bps；可在积木里改接口。9600bps 8N1；0xFF + DATA_H + DATA_L + SUM，距离=(H<<8|L) mm；量程 28–450cm（280–4500mm），盲区 0–28cm；3.3–5V 供电，平均电流 <8mA。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"ME007YS 防水超声波传感器（SEN0312）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0312_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0312_distance\"></block>\n    <block type=\"dfr_sen0312_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0313",
+    "master": "mPython,mPython_V3",
+    "title": "A01NYUB 防水超声波传感器（SEN0313）",
+    "word": "A01NYUB 防水超声波传感器（SEN0313）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0313_A01NYUB_防水超声波传感器",
+        "title": "DFRobot wiki · SEN0313"
+      }
+    ],
+    "introduce": "DFRobot A01NYUB 防水超声波传感器（SEN0313） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），9600 bps；可在积木里改接口。9600bps 8N1；0xFF + DATA_H + DATA_L + SUM，距离=(H<<8|L) mm；量程 28–750cm（280–7500mm），分辨率 1mm；3.3–5V 供电。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"A01NYUB 防水超声波传感器（SEN0313）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0313_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0313_distance\"></block>\n    <block type=\"dfr_sen0313_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0153",
+    "master": "mPython,mPython_V3",
+    "title": "URM07-UART 单探头超声波传感器（SEN0153）",
+    "word": "URM07-UART 单探头超声波传感器（SEN0153）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0153_URM07-UART单探头超低功耗超声波测距传感器",
+        "title": "DFRobot wiki · SEN0153"
+      }
+    ],
+    "introduce": "DFRobot URM07-UART 单探头超声波传感器（SEN0153） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），19200 bps；可在积木里改接口。19200bps 8N1，固定地址 0x11（封装在驱动中）；发送 55 AA 11 00 02 12，读 8 字节应答，距离=高字节×256+低字节，单位 cm；量程 20–750cm。3.0–5.5V 供电，超低功耗。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"URM07-UART 单探头超声波传感器（SEN0153）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0153_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0153_distance\"></block>\n    <block type=\"dfr_sen0153_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0150",
+    "master": "mPython,mPython_V3",
+    "title": "URM06-UART 大功率超声波测距模块（SEN0150）",
+    "word": "URM06-UART 大功率超声波测距模块（SEN0150）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0150_URM06-UART_大功率超声波测距模块",
+        "title": "DFRobot wiki · SEN0150"
+      }
+    ],
+    "introduce": "DFRobot URM06-UART 大功率超声波测距模块（SEN0150） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），19200 bps；可在积木里改接口。19200bps 8N1，固定地址 0x11；命令 55 AA 11 00 02 12，应答 8 字节，距离为 mm（wiki：0x1234 = 4660mm）；3.3V TTL 串口，但模块需 6–12V / 2A 独立供电，请与掌控板共地并确认电平。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"URM06-UART 大功率超声波测距模块（SEN0150）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0150_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0150_distance\"></block>\n    <block type=\"dfr_sen0150_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0243",
+    "master": "mPython,mPython_V3",
+    "title": "URM08-UART 防水超声波测距传感器（SEN0243）",
+    "word": "URM08-UART 防水超声波测距传感器（SEN0243）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0243_URM08-UART_Waterproof_Sonar_Range_Finder",
+        "title": "DFRobot wiki · SEN0243"
+      }
+    ],
+    "introduce": "DFRobot URM08-UART 防水超声波测距传感器（SEN0243） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），19200 bps；可在积木里改接口。19200bps 8N1，固定地址 0x11；命令 55 AA 11 00 02 12，应答 8 字节，距离为 cm；模块需 6–12V 独立供电，TTL 串口与掌控板共地。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"URM08-UART 防水超声波测距传感器（SEN0243）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0243_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0243_distance\"></block>\n    <block type=\"dfr_sen0243_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0259",
+    "master": "mPython,mPython_V3",
+    "title": "TF Mini LiDAR ToF 激光测距（12m）（SEN0259）",
+    "word": "TF Mini LiDAR ToF 激光测距（12m）（SEN0259）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0259_TF_Mini_LiDAR_ToF__激光测距传感器",
+        "title": "DFRobot wiki · SEN0259"
+      }
+    ],
+    "introduce": "DFRobot TF Mini LiDAR ToF 激光测距（12m）（SEN0259） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），115200 bps；可在积木里改接口。TFmini：115200bps（出厂默认；如被上位机改过波特率需自行改回）；9 字节帧 0x59 0x59 DistL DistH StrengthL StrengthH TempL TempH SUM，距离单位 cm，0.3–12m；4.5–6V 供电（5V 外接），UART TTL 与掌控板共地。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"TF Mini LiDAR ToF 激光测距（12m）（SEN0259）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0259_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0259_distance\"></block>\n    <block type=\"dfr_sen0259_strength\"></block>\n    <block type=\"dfr_sen0259_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0309",
+    "master": "mPython,mPython_V3",
+    "title": "TFmini Plus 激光测距传感器（12m）（SEN0309）",
+    "word": "TFmini Plus 激光测距传感器（12m）（SEN0309）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn//SKU_SEN0309_TF_Mini_LiDAR_ToF__激光测距传感器_TFmini_Plus__ToF__激光测距_12m_",
+        "title": "DFRobot wiki · SEN0309"
+      }
+    ],
+    "introduce": "DFRobot TFmini Plus 激光测距传感器（12m）（SEN0309） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），115200 bps；可在积木里改接口。TFmini Plus：wiki 页与 TFmini 共用协议（0x59 0x59 帧、距离 cm、0.1–12m）；使用 UART 115200bps（若模块被配置成其它波特率需改回）；4.5–6V 供电与共地。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"TFmini Plus 激光测距传感器（12m）（SEN0309）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0309_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0309_distance\"></block>\n    <block type=\"dfr_sen0309_strength\"></block>\n    <block type=\"dfr_sen0309_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0177",
+    "master": "mPython,mPython_V3",
+    "title": "PM2.5 激光粉尘传感器（SEN0177）",
+    "word": "PM2.5 激光粉尘传感器（SEN0177）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0177_PM2.5激光粉尘传感器",
+        "title": "DFRobot wiki · SEN0177"
+      }
+    ],
+    "introduce": "DFRobot PM2.5 激光粉尘传感器（SEN0177） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），9600 bps；可在积木里改接口。PMS 系列 32 字节帧：0x42 0x4D + 帧长 + 数据 + 校验和（前 30 字节累加）；PM1.0/PM2.5/PM10（CF=1）在 data[4..9]，单位 μg/m³；9600bps 8N1。wiki 要求 4.95–5.05V 供电且电流较大，请独立 5V 供电并共地；TTL 电平以模块版本为准。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"PM2.5 激光粉尘传感器（SEN0177）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0177_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0177_pm1\"></block>\n    <block type=\"dfr_sen0177_pm25\"></block>\n    <block type=\"dfr_sen0177_pm10\"></block>\n    <block type=\"dfr_sen0177_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0220",
+    "master": "mPython,mPython_V3",
+    "title": "红外二氧化碳传感器（0–50000ppm）（SEN0220）",
+    "word": "红外二氧化碳传感器（0–50000ppm）（SEN0220）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0220_Infrared_CO2_Sensor_0-50000ppm_Wide_Range__二氧化碳传感器模块",
+        "title": "DFRobot wiki · SEN0220"
+      }
+    ],
+    "introduce": "DFRobot 红外二氧化碳传感器（0–50000ppm）（SEN0220） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），9600 bps；可在积木里改接口。9600bps；发送 9 字节命令 FF 01 86 00 00 00 00 00 79，等 450ms 读 9 字节应答，浓度 = 应答[2]<<8 | 应答[3]，单位 ppm，量程 0–50000ppm；预热约 3 分钟。4.5–5.5V / 平均 <85mA，请 5V 独立供电并共地。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"红外二氧化碳传感器（0–50000ppm）（SEN0220）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0220_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0220_co2\"></block>\n    <block type=\"dfr_sen0220_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0013",
+    "master": "mPython,mPython_V3",
+    "title": "Sharp GP2Y0A02YK 红外测距传感器（20–150cm）（SEN0013）",
+    "word": "Sharp GP2Y0A02YK 红外测距传感器（20–150cm）（SEN0013）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0013_Sharp_GP2Y0A02YK_红外测距传感器__20~150cm_",
+        "title": "DFRobot wiki · SEN0013"
+      }
+    ],
+    "introduce": "DFRobot Sharp GP2Y0A02YK 红外测距传感器（20–150cm）（SEN0013） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 公式：距离(cm)=65×V^-1.10（由曲线拟合）；4.5–5.5V 供电、模拟输出。信号可能超过 3.3V，接掌控板前请分压/限幅；结果按标称 20–150cm 钳位，仅作趋势/参考。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Sharp GP2Y0A02YK 红外测距传感器（20–150cm）（SEN0013）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0013_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0013_value\"></block>\n    <block type=\"dfr_sen0013_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0014",
+    "master": "mPython,mPython_V3",
+    "title": "Sharp GP2Y0A21 红外测距传感器（10–80cm）（SEN0014）",
+    "word": "Sharp GP2Y0A21 红外测距传感器（10–80cm）（SEN0014）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0014_Sharp_GP2Y0A21_红外测距传感器_10~80cm_",
+        "title": "DFRobot wiki · SEN0014"
+      }
+    ],
+    "introduce": "DFRobot Sharp GP2Y0A21 红外测距传感器（10–80cm）（SEN0014） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 公式（10 位 ADC）：距离(mm)=67870/(value−3)−40，本扩展换算成 cm 并把 12 位 raw 折算为 10 位；10–80cm。4.5–5.5V 供电，输出可能超 3.3V，请先分压；结果按标称范围钳位。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Sharp GP2Y0A21 红外测距传感器（10–80cm）（SEN0014）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0014_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0014_value\"></block>\n    <block type=\"dfr_sen0014_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0143",
+    "master": "mPython,mPython_V3",
+    "title": "Sharp GP2D120X 红外测距传感器（4–30cm）（SEN0143）",
+    "word": "Sharp GP2D120X 红外测距传感器（4–30cm）（SEN0143）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0143_SHARP_GP2D120X红外距离传感器__4-30cm_",
+        "title": "DFRobot wiki · SEN0143"
+      }
+    ],
+    "introduce": "DFRobot Sharp GP2D120X 红外测距传感器（4–30cm）（SEN0143） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 公式（10 位 ADC）：距离(cm)=2076/(value−11)，本扩展把 12 位 raw 折算为 10 位；4–30cm。4.5–5.5V 供电，输出可能超 3.3V，请先分压；结果按标称范围钳位。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Sharp GP2D120X 红外测距传感器（4–30cm）（SEN0143）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0143_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0143_value\"></block>\n    <block type=\"dfr_sen0143_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0085",
+    "master": "mPython,mPython_V3",
+    "title": "Sharp GP2Y0A710K 红外测距传感器（100–550cm）（SEN0085）",
+    "word": "Sharp GP2Y0A710K 红外测距传感器（100–550cm）（SEN0085）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0085_Sharp_GP2Y0A710K__100-550cm_红外测距传感器",
+        "title": "DFRobot wiki · SEN0085"
+      }
+    ],
+    "introduce": "DFRobot Sharp GP2Y0A710K 红外测距传感器（100–550cm）（SEN0085） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 公式（10 位 ADC）：距离(cm)=28250/(value−229.5)，本扩展把 12 位 raw 折算为 10 位；100–550cm。模块 4.5–5.5V 供电、PH2.0-5P；输出可能超 3.3V，请先分压；结果按标称范围钳位。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Sharp GP2Y0A710K 红外测距传感器（100–550cm）（SEN0085）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0085_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0085_value\"></block>\n    <block type=\"dfr_sen0085_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0165",
+    "master": "mPython,mPython_V3",
+    "title": "Analog ORP Meter 模拟 ORP 计（SEN0165）",
+    "word": "Analog ORP Meter 模拟 ORP 计（SEN0165）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0165_Analog_ORP_Meter_模拟ORP计",
+        "title": "DFRobot wiki · SEN0165"
+      }
+    ],
+    "introduce": "DFRobot Analog ORP Meter 模拟 ORP 计（SEN0165） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 公式（OFFSET=0、V=5V）：ORP=2000−(10 位 ADC 值)×5000/1024，单位 mV；本扩展把 12 位 raw 折算为 10 位。需用标准液/偏移量校准；wiki 特别提醒：接上 ORP 电极时严禁按 calibration 键，否则会损坏电极。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Analog ORP Meter 模拟 ORP 计（SEN0165）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0165_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0165_value\"></block>\n    <block type=\"dfr_sen0165_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0169",
+    "master": "mPython,mPython_V3",
+    "title": "Analog pH Meter Pro 模拟 pH 计专业版（SEN0169）",
+    "word": "Analog pH Meter Pro 模拟 pH 计专业版（SEN0169）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0169_Analog_pH_Meter_Pro_模拟pH计专业版",
+        "title": "DFRobot wiki · SEN0169"
+      }
+    ],
+    "introduce": "DFRobot Analog pH Meter Pro 模拟 pH 计专业版（SEN0169） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。wiki 示例公式：pH=3.5×V+Offset（Offset=0）；本扩展按 3.3V ADC 的电压换算并钳位 0–14。专业版需要先用 pH 7.00 / 4.00 / 9.18 标准液调板上电位器校准，未校准时读数只作参考；wiki 的 5V 公式在 3.3V ADC 下需对应调整，使用前请自行验证。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Analog pH Meter Pro 模拟 pH 计专业版（SEN0169）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0169_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0169_value\"></block>\n    <block type=\"dfr_sen0169_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0244",
+    "master": "mPython,mPython_V3",
+    "title": "模拟 TDS 传感器（SEN0244）",
+    "word": "模拟 TDS 传感器（SEN0244）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0244_模拟TDS传感器",
+        "title": "DFRobot wiki · SEN0244"
+      }
+    ],
+    "introduce": "DFRobot 模拟 TDS 传感器（SEN0244） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。DFRobot 公式：TDS=(133.42V³−255.86V²+857.39V)×0.5，单位 ppm，量程 0–1000ppm；本扩展未做温度补偿（按 25℃ 近似）。信号板 3.3–5.5V 供电、模拟输出 0–2.3V；探头不能用于 >55℃ 的水。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟 TDS 传感器（SEN0244）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0244_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0244_value\"></block>\n    <block type=\"dfr_sen0244_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0061",
+    "master": "mPython,mPython_V3",
+    "title": "JoyStick 摇杆模块（DFR0061）",
+    "word": "JoyStick 摇杆模块（DFR0061）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0061_JoyStick摇杆模块",
+        "title": "DFRobot wiki · DFR0061"
+      }
+    ],
+    "introduce": "DFRobot JoyStick 摇杆模块（DFR0061） 独立自制扩展：X/Y 轴用模拟接口（仅 P0–P3），Z 按键用数字接口；默认 X=P0、Y=P1、Z=P8，都可在积木里改。Gravity 模拟 x2 + 数字 x1；X/Y 轴 ADC 原始值 0–4095（中位约 2048），Z 按键 0/1（按下为高电平）；3.3–5V 供电。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"JoyStick 摇杆模块（DFR0061）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0061_update\">\n      <field name=\"X\">0</field>\n      <field name=\"Y\">1</field>\n      <field name=\"Z\">8</field>\n    </block>\n    <block type=\"dfr_dfr0061_x\"></block>\n    <block type=\"dfr_dfr0061_y\"></block>\n    <block type=\"dfr_dfr0061_z\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0332",
+    "master": "mPython,mPython_V3",
+    "title": "FAN Module 风扇模块（DFR0332）",
+    "word": "FAN Module 风扇模块（DFR0332）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0332_FAN_Module风扇模块",
+        "title": "DFRobot wiki · DFR0332"
+      }
+    ],
+    "introduce": "DFRobot FAN Module 风扇模块（DFR0332） 独立自制扩展：PWM 接口（接口）默认 P8，可选 P0–P16。wiki 标 3–6V 供电、PWM 控制；本扩展用 mPython 的 MPythonPin(pin, PinMode.PWM).write_analog(0–1023) 输出占空比；扇叶/电流较大时请外部供电并共地，3.3V 供电时转速可能偏低。 驱动内联，无需额外 Python 库。",
+    "type": "Actuator_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 230,
+      "g": 126,
+      "b": 34
+    },
+    "xml": "<category name=\"FAN Module 风扇模块（DFR0332）\" colour=\"#E67E22\">\n    <block type=\"dfr_dfr0332_set\">\n      <field name=\"PIN\">8</field>\n      <field name=\"DUTY\">512</field>\n    </block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0144",
+    "master": "mPython,mPython_V3",
+    "title": "Relay Shield for Arduino V2.1（4 路继电器）（DFR0144）",
+    "word": "Relay Shield for Arduino V2.1（4 路继电器）（DFR0144）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0144_Relay_Shield_for_Arduino_V2.1",
+        "title": "DFRobot wiki · DFR0144"
+      }
+    ],
+    "introduce": "DFRobot Relay Shield for Arduino V2.1（4 路继电器）（DFR0144） 独立自制扩展：数字控制接口 P0–P16/P19/P20；默认 P2/P7/P8/P10（对应 Arduino D2/D7/D8/D10）。⚠ Arduino Relay Shield V2.1（4 路，数字口 2/7/8/10），需 7–12V 外部供电；wiki 的控制电平是 Arduino 5V 数字口，掌控板 3.3V 直接驱动是否可靠未验证，建议加电平转换并先用低压小负载试验。wiki 样例：高电平触发、低电平释放（以实物/实测为准）。强电负载请断电接线并由成人操作。 驱动内联，无需额外 Python 库。",
+    "type": "Actuator_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 230,
+      "g": 126,
+      "b": 34
+    },
+    "xml": "<category name=\"Relay Shield for Arduino V2.1（4 路继电器）（DFR0144）\" colour=\"#E67E22\">\n    <block type=\"dfr_dfr0144_ch1\">\n      <field name=\"PIN\">2</field>\n      <field name=\"STATE\">1</field>\n    </block>\n    <block type=\"dfr_dfr0144_ch2\">\n      <field name=\"PIN\">7</field>\n      <field name=\"STATE\">1</field>\n    </block>\n    <block type=\"dfr_dfr0144_ch3\">\n      <field name=\"PIN\">8</field>\n      <field name=\"STATE\">1</field>\n    </block>\n    <block type=\"dfr_dfr0144_ch4\">\n      <field name=\"PIN\">10</field>\n      <field name=\"STATE\">1</field>\n    </block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0236",
+    "master": "mPython,mPython_V3",
+    "title": "BME280 环境传感器（温度/湿度/气压）（SEN0236）",
+    "word": "BME280 环境传感器（温度/湿度/气压）（SEN0236）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0236_BME280_Environmental_Sensor",
+        "title": "DFRobot wiki · SEN0236"
+      }
+    ],
+    "introduce": "DFRobot BME280 环境传感器（温度/湿度/气压）（SEN0236） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。3.3–5V；地址 0x76/0x77 自动探测；芯片 ID 0x60；BME280 标准补偿公式（温度/气压同 BMP280，湿度按 H1–H6）。默认 SCL=P19、SDA=P20。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"BME280 环境传感器（温度/湿度/气压）（SEN0236）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0236_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0236_temperature\"></block>\n    <block type=\"dfr_sen0236_humidity\"></block>\n    <block type=\"dfr_sen0236_pressure\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0372",
+    "master": "mPython,mPython_V3",
+    "title": "BMP280 数字气压温度传感器模块（SEN0372）",
+    "word": "BMP280 数字气压温度传感器模块（SEN0372）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0372_BMP280_Digital_pressure_sensor_module",
+        "title": "DFRobot wiki · SEN0372"
+      }
+    ],
+    "introduce": "DFRobot BMP280 数字气压温度传感器模块（SEN0372） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。3.3–5.5V；I2C 0x76/0x77 自动探测；与 Gravity BMP280（SEN0226）同芯片、同一驱动算法，仅板型不同（Breakout）。默认 SCL=P19、SDA=P20。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"BMP280 数字气压温度传感器模块（SEN0372）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0372_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0372_temperature\"></block>\n    <block type=\"dfr_sen0372_pressure\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_toy0058",
+    "master": "mPython,mPython_V3",
+    "title": "BMP180 大气压强传感器（TOY0058）",
+    "word": "BMP180 大气压强传感器（TOY0058）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_TOY0058_BMP180_大气压强传感器",
+        "title": "DFRobot wiki · TOY0058"
+      }
+    ],
+    "introduce": "DFRobot BMP180 大气压强传感器（TOY0058） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。wiki 标 5V 供电（模块带稳压；I2C 电平需确认与 3.3V 主控兼容）；固定地址 0x77；OSR=0 单次测量，温度/气压按 BMP180 数据手册浮点补偿（气压单位 Pa→hPa）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"BMP180 大气压强传感器（TOY0058）\" colour=\"#0087BD\">\n    <block type=\"dfr_toy0058_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_toy0058_temperature\"></block>\n    <block type=\"dfr_toy0058_pressure\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_toy0045",
+    "master": "mPython,mPython_V3",
+    "title": "TMP100 数字温度传感器（Gadgeteer）（TOY0045）",
+    "word": "TMP100 数字温度传感器（Gadgeteer）（TOY0045）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_TOY0045_TMP100_Temperature_Sensor_Gadgeteer_Compatible_",
+        "title": "DFRobot wiki · TOY0045"
+      }
+    ],
+    "introduce": "DFRobot TMP100 数字温度传感器（Gadgeteer）（TOY0045） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。2.7–5.5V；I2C 地址 0x48–0x4F（A0/A1/A2 跳线），驱动自动扫描；配置为 12 位连续转换（0.0625℃/LSB），带符号补码。wiki 标精度 ±2℃（-25~85℃）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"TMP100 数字温度传感器（Gadgeteer）（TOY0045）\" colour=\"#0087BD\">\n    <block type=\"dfr_toy0045_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_toy0045_temperature\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0251",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity BMP388 气压温度传感器（SEN0251）",
+    "word": "Gravity BMP388 气压温度传感器（SEN0251）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0251_Gravity__BMP388_Barometric_Pressure_Sensors_气压温度传感器",
+        "title": "DFRobot wiki · SEN0251"
+      }
+    ],
+    "introduce": "DFRobot Gravity BMP388 气压温度传感器（SEN0251） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。3.3–5.5V；地址 0x76/0x77（SDO）自动探测；芯片 ID 0x50；采用 Bosch BMP3 整数补偿公式（PX4 实现），forced 单次测量（OSR=×1），300–1250 hPa。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity BMP388 气压温度传感器（SEN0251）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0251_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0251_temperature\"></block>\n    <block type=\"dfr_sen0251_pressure\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0371",
+    "master": "mPython,mPython_V3",
+    "title": "BMP388 数字气压传感器模块（SEN0371）",
+    "word": "BMP388 数字气压传感器模块（SEN0371）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0371_BMP388_Digital_pressure_sensor_module",
+        "title": "DFRobot wiki · SEN0371"
+      }
+    ],
+    "introduce": "DFRobot BMP388 数字气压传感器模块（SEN0371） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。3.3–5.5V；默认 I2C 地址 0x76（wiki 标注），驱动同样兼容 0x77；芯片 ID 0x50；与 SEN0251 同芯片同驱动算法，Breakout 板型。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"BMP388 数字气压传感器模块（SEN0371）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0371_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0371_temperature\"></block>\n    <block type=\"dfr_sen0371_pressure\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0250",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity BMI160 6 轴惯性运动传感器（SEN0250）",
+    "word": "Gravity BMI160 6 轴惯性运动传感器（SEN0250）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0250_Gravity__BMI160_6轴惯性运动传感器",
+        "title": "DFRobot wiki · SEN0250"
+      }
+    ],
+    "introduce": "DFRobot Gravity BMI160 6 轴惯性运动传感器（SEN0250） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。3.2–6V；I2C 地址 0x69（SDO 接 VCC，wiki 默认）/0x68（SDO 接地）自动探测；±2g（16384 LSB/g）与 ±125°/s（262.4 LSB/°/s），100Hz 正常模式；芯片 ID 0xD1。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity BMI160 6 轴惯性运动传感器（SEN0250）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0250_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0250_ax\"></block>\n    <block type=\"dfr_sen0250_ay\"></block>\n    <block type=\"dfr_sen0250_az\"></block>\n    <block type=\"dfr_sen0250_gx\"></block>\n    <block type=\"dfr_sen0250_gy\"></block>\n    <block type=\"dfr_sen0250_gz\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0318",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity CCS811 数字空气质量传感器（SEN0318）",
+    "word": "Gravity CCS811 数字空气质量传感器（SEN0318）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0318_Gravity_CCS811数字空气质量传感器",
+        "title": "DFRobot wiki · SEN0318"
+      }
+    ],
+    "introduce": "DFRobot Gravity CCS811 数字空气质量传感器（SEN0318） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。3.3–5.5V；I2C 0x5A（默认）/0x5B 自动探测；芯片需预热约 15s；驱动首次更新会启动应用模式并等待 1.1s（1s 采样周期），之后读 0x02 起 8 字节。eCO2 400–8000ppm、TVOC 0–1100ppb；芯片有 I2C 时钟延展，wiki 提醒部分主控不兼容。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity CCS811 数字空气质量传感器（SEN0318）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0318_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0318_eco2\"></block>\n    <block type=\"dfr_sen0318_tvoc\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0228",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity 数字环境光传感器（VEML7700）（SEN0228）",
+    "word": "Gravity 数字环境光传感器（VEML7700）（SEN0228）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0228_Gravity_Digital_Ambient_Light_Sensor数字环境光传感器",
+        "title": "DFRobot wiki · SEN0228"
+      }
+    ],
+    "introduce": "DFRobot Gravity 数字环境光传感器（VEML7700）（SEN0228） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。3.3–5V；I2C 0x10；配置 ALS_CONF_0=0x0000（100ms、×1 增益、使能），分辨率 0.0672 lx/ct（按 Adafruit VEML7700 库 resolution 0.0042 × (800/100) × (2/1)）；wiki 标量程 0–120klx、精度 0.0036 lx/ct（数据手册旧值）。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity 数字环境光传感器（VEML7700）（SEN0228）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0228_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0228_lux\"></block>\n    <block type=\"dfr_sen0228_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0303",
+    "master": "mPython,mPython_V3",
+    "title": "VEML6075 紫外线传感器（SEN0303）",
+    "word": "VEML6075 紫外线传感器（SEN0303）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0303_VEML6075_UV_sensor_module_VEML6075紫外线传感器",
+        "title": "DFRobot wiki · SEN0303"
+      }
+    ],
+    "introduce": "DFRobot VEML6075 紫外线传感器（SEN0303） 独立自制扩展：I2C 接口选 SCL/SDA 引脚（默认 P19/P20，可在积木里改），器件地址由驱动自动处理。3.3–5V；I2C 0x10，ID 寄存器 0x0C=0x26；CONF=0x0018（100ms、high dynamic、使能）；按 Adafruit/MicroPython 系数：UVA=raw-2.22·C1-1.33·C2，UVB=raw-2.95·C1-1.74·C2，UVI=(UVA·0.001461+UVB·0.002591)/2；系数为经验值，实际强度需按光源校准。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"VEML6075 紫外线传感器（SEN0303）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0303_update\">\n      <field name=\"SCL\">19</field>\n      <field name=\"SDA\">20</field>\n    </block>\n    <block type=\"dfr_sen0303_uva\"></block>\n    <block type=\"dfr_sen0303_uvb\"></block>\n    <block type=\"dfr_sen0303_uvi\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0161",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity 模拟 pH 计 V2（SEN0161-V2）",
+    "word": "Gravity 模拟 pH 计 V2（SEN0161-V2）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0161-V2_Gravity__Analog_pH_Meter_V2_模拟pH计V2",
+        "title": "DFRobot wiki · SEN0161-V2"
+      }
+    ],
+    "introduce": "DFRobot Gravity 模拟 pH 计 V2（SEN0161-V2） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。3.3–5.5V 供电、0–3.0V 输出，可直接接掌控板 P0–P3。默认曲线取自 DFRobot_PH 库（1.500V≈pH7.0、2.032V≈pH4.0，未做电极校准）；实测前需用 4.0/7.0 标准液校准，本驱动不写 EEPROM。精度 ±0.1@25℃。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity 模拟 pH 计 V2（SEN0161-V2）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0161_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0161_value\"></block>\n    <block type=\"dfr_sen0161_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0189",
+    "master": "mPython,mPython_V3",
+    "title": "浊度传感器（SEN0189）",
+    "word": "浊度传感器（SEN0189）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0189__Turbidity_sensor浊度传感器模块",
+        "title": "DFRobot wiki · SEN0189"
+      }
+    ],
+    "introduce": "DFRobot 浊度传感器（SEN0189） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。3.3–5V 供电；模块 A/D 开关拨到 A；模拟输出随浊度增大而减小。5V 供电时输出 0–4.5V（清水约 4.1V），掌控板 ADC 仅 3.3V，5V 使用需分压；wiki 注明 3.3V 供电时标定曲线不适用、只宜作相对比较，因此本扩展只给电压/原始值，不输出 NTU。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"浊度传感器（SEN0189）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0189_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0189_value\"></block>\n    <block type=\"dfr_sen0189_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0308",
+    "master": "mPython,mPython_V3",
+    "title": "Gravity 模拟防水土壤湿度传感器（SEN0308）",
+    "word": "Gravity 模拟防水土壤湿度传感器（SEN0308）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0308_Gravity_模拟防水土壤湿度传感器",
+        "title": "DFRobot wiki · SEN0308"
+      }
+    ],
+    "introduce": "DFRobot Gravity 模拟防水土壤湿度传感器（SEN0308） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。3.3–5.5V 供电、0–2.9V 输出，可直接接 ADC。wiki 的 UNO 示例 AirValue=570、WaterValue=0 是 10 位 ADC 值；掌控板为 12 位（0–4095），请在实际空气/水中各读一次自行定标，本扩展输出电压与原始值。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Gravity 模拟防水土壤湿度传感器（SEN0308）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0308_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0308_value\"></block>\n    <block type=\"dfr_sen0308_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0214",
+    "master": "mPython,mPython_V3",
+    "title": "20A 电流传感器（ACS712）（SEN0214）",
+    "word": "20A 电流传感器（ACS712）（SEN0214）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0214__20A电流传感器",
+        "title": "DFRobot wiki · SEN0214"
+      }
+    ],
+    "introduce": "DFRobot 20A 电流传感器（ACS712）（SEN0214） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。ACS712-20A：+5V 供电，输出 2.5V 零点、100mV/A（±20A DC / 17A RMS AC），0.5–4.5V。掌控板 ADC 上限 3.3V，5V 供电输出会超量程，必须先分压再按分压比重新换算；本公式是未分压的 2.5V 零点参考，仅说明换算关系。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"20A 电流传感器（ACS712）（SEN0214）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0214_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0214_value\"></block>\n    <block type=\"dfr_sen0214_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0257",
+    "master": "mPython,mPython_V3",
+    "title": "水压传感器（SEN0257）",
+    "word": "水压传感器（SEN0257）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0257__Water_pressure_sensor水压传感器",
+        "title": "DFRobot wiki · SEN0257"
+      }
+    ],
+    "introduce": "DFRobot 水压传感器（SEN0257） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。Gravity 水压传感器：+5V 供电，0.5–4.5V 对应 0–1.6MPa；掌控板 ADC 仅 3.3V，5V 供电需分压并重新换算，零点 0.5V 也可能需校准。介质限无腐蚀性液体/气体，IP68 探头，精度 0.5%~1%FS。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"水压传感器（SEN0257）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0257_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0257_value\"></block>\n    <block type=\"dfr_sen0257_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0262",
+    "master": "mPython,mPython_V3",
+    "title": "电流转电压传感器（SEN0262）",
+    "word": "电流转电压传感器（SEN0262）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0262__Current_to_Voltage_Converter电流转电压传感器",
+        "title": "DFRobot wiki · SEN0262"
+      }
+    ],
+    "introduce": "DFRobot 电流转电压传感器（SEN0262） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。3.3–5.5V 供电，0–25mA 线性转 0–3V，可直接接掌控板 ADC（4–20mA 对应 0.48–2.4V）。精度 ±0.5%FS@16bit、±2%FS@10bit；wiki 建议先用万用表实测 ADC 参考电压校准。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"电流转电压传感器（SEN0262）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0262_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0262_value\"></block>\n    <block type=\"dfr_sen0262_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0256",
+    "master": "mPython,mPython_V3",
+    "title": "TS01 红外线温度传感器（0–3V）（SEN0256）",
+    "word": "TS01 红外线温度传感器（0–3V）（SEN0256）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0256_TS01红外线温度传感器0-3V",
+        "title": "DFRobot wiki · SEN0256"
+      }
+    ],
+    "introduce": "DFRobot TS01 红外线温度传感器（0–3V）（SEN0256） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。TS01 红外测温：5–24V 直流供电（需外接供电并与掌控板共地），输出 0–3V；wiki 公式 T=U/3×340−70，若读数明显不对可把 340 改成 450；精度 ±0.5~±4℃。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"TS01 红外线温度传感器（0–3V）（SEN0256）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0256_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0256_value\"></block>\n    <block type=\"dfr_sen0256_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0249",
+    "master": "mPython,mPython_V3",
+    "title": "模拟锥形 pH 计（SEN0249）",
+    "word": "模拟锥形 pH 计（SEN0249）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0249_模拟锥形pH计",
+        "title": "DFRobot wiki · SEN0249"
+      }
+    ],
+    "introduce": "DFRobot 模拟锥形 pH 计（SEN0249） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。锥形 pH 计：信号板 +5.0V 供电、输出 0–4.0V（0–10pH）；掌控板 ADC 仅 3.3V，直接接会超量程，需先分压并按分压比重算，再按 4.0/7.0 标准液校准（wiki 有 OFFSET 调零）；公式 3.5×V 是未分压、OFFSET=0 的参考换算。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"模拟锥形 pH 计（SEN0249）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0249_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0249_value\"></block>\n    <block type=\"dfr_sen0249_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0293",
+    "master": "mPython,mPython_V3",
+    "title": "薄膜压力传感器 SEN0293（<20g 触发，20g–10kg+）（SEN0293）",
+    "word": "薄膜压力传感器 SEN0293（<20g 触发，20g–10kg+）（SEN0293）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0293_SEN0294_SEN0295_SEN0296_SEN0297_SEN0298_SEN0299__薄膜压力传感器",
+        "title": "DFRobot wiki · SEN0293"
+      }
+    ],
+    "introduce": "DFRobot 薄膜压力传感器 SEN0293（<20g 触发，20g–10kg+）（SEN0293） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。薄膜压力传感器（SEN0293–SEN0299 系列）：压敏电阻，wiki 示例用 10kΩ 下拉构成分压（Vcc=5V）；压力越大电阻越小，只适合定性测量。本公式按 3.3V 供电 + 10kΩ 下推：R=(3.3−V)×10/V（kΩ）；用 5V 供电需按 5V 重算并注意 ADC 量程。各型号量程/触发力见 wiki。 SEN0293：厚 0.35mm，<20g 触发，量程 20g~10kg 或更大。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"薄膜压力传感器 SEN0293（&lt;20g 触发，20g–10kg+）（SEN0293）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0293_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0293_value\"></block>\n    <block type=\"dfr_sen0293_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0294",
+    "master": "mPython,mPython_V3",
+    "title": "薄膜压力传感器 SEN0294（20g 触发，20g–6kg）（SEN0294）",
+    "word": "薄膜压力传感器 SEN0294（20g 触发，20g–6kg）（SEN0294）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0293_SEN0294_SEN0295_SEN0296_SEN0297_SEN0298_SEN0299__薄膜压力传感器",
+        "title": "DFRobot wiki · SEN0294"
+      }
+    ],
+    "introduce": "DFRobot 薄膜压力传感器 SEN0294（20g 触发，20g–6kg）（SEN0294） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。薄膜压力传感器（SEN0293–SEN0299 系列）：压敏电阻，wiki 示例用 10kΩ 下拉构成分压（Vcc=5V）；压力越大电阻越小，只适合定性测量。本公式按 3.3V 供电 + 10kΩ 下推：R=(3.3−V)×10/V（kΩ）；用 5V 供电需按 5V 重算并注意 ADC 量程。各型号量程/触发力见 wiki。 SEN0294：厚 0.4mm，20g 触发，量程 20g~6kg。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"薄膜压力传感器 SEN0294（20g 触发，20g–6kg）（SEN0294）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0294_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0294_value\"></block>\n    <block type=\"dfr_sen0294_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0295",
+    "master": "mPython,mPython_V3",
+    "title": "薄膜压力传感器 SEN0295（20g 触发）（SEN0295）",
+    "word": "薄膜压力传感器 SEN0295（20g 触发）（SEN0295）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0293_SEN0294_SEN0295_SEN0296_SEN0297_SEN0298_SEN0299__薄膜压力传感器",
+        "title": "DFRobot wiki · SEN0295"
+      }
+    ],
+    "introduce": "DFRobot 薄膜压力传感器 SEN0295（20g 触发）（SEN0295） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。薄膜压力传感器（SEN0293–SEN0299 系列）：压敏电阻，wiki 示例用 10kΩ 下拉构成分压（Vcc=5V）；压力越大电阻越小，只适合定性测量。本公式按 3.3V 供电 + 10kΩ 下推：R=(3.3−V)×10/V（kΩ）；用 5V 供电需按 5V 重算并注意 ADC 量程。各型号量程/触发力见 wiki。 SEN0295：厚 0.4mm，20g 触发，量程见 wiki 参数表。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"薄膜压力传感器 SEN0295（20g 触发）（SEN0295）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0295_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0295_value\"></block>\n    <block type=\"dfr_sen0295_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0296",
+    "master": "mPython,mPython_V3",
+    "title": "薄膜压力传感器 SEN0296（20g–10kg）（SEN0296）",
+    "word": "薄膜压力传感器 SEN0296（20g–10kg）（SEN0296）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0293_SEN0294_SEN0295_SEN0296_SEN0297_SEN0298_SEN0299__薄膜压力传感器",
+        "title": "DFRobot wiki · SEN0296"
+      }
+    ],
+    "introduce": "DFRobot 薄膜压力传感器 SEN0296（20g–10kg）（SEN0296） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。薄膜压力传感器（SEN0293–SEN0299 系列）：压敏电阻，wiki 示例用 10kΩ 下拉构成分压（Vcc=5V）；压力越大电阻越小，只适合定性测量。本公式按 3.3V 供电 + 10kΩ 下推：R=(3.3−V)×10/V（kΩ）；用 5V 供电需按 5V 重算并注意 ADC 量程。各型号量程/触发力见 wiki。 SEN0296：厚 0.45mm，20g 触发，量程 20g~10kg。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"薄膜压力传感器 SEN0296（20g–10kg）（SEN0296）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0296_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0296_value\"></block>\n    <block type=\"dfr_sen0296_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0297",
+    "master": "mPython,mPython_V3",
+    "title": "薄膜压力传感器 SEN0297（30g 触发）（SEN0297）",
+    "word": "薄膜压力传感器 SEN0297（30g 触发）（SEN0297）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0293_SEN0294_SEN0295_SEN0296_SEN0297_SEN0298_SEN0299__薄膜压力传感器",
+        "title": "DFRobot wiki · SEN0297"
+      }
+    ],
+    "introduce": "DFRobot 薄膜压力传感器 SEN0297（30g 触发）（SEN0297） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。薄膜压力传感器（SEN0293–SEN0299 系列）：压敏电阻，wiki 示例用 10kΩ 下拉构成分压（Vcc=5V）；压力越大电阻越小，只适合定性测量。本公式按 3.3V 供电 + 10kΩ 下推：R=(3.3−V)×10/V（kΩ）；用 5V 供电需按 5V 重算并注意 ADC 量程。各型号量程/触发力见 wiki。 SEN0297：厚 0.3mm，30g 触发，量程见 wiki 参数表。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"薄膜压力传感器 SEN0297（30g 触发）（SEN0297）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0297_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0297_value\"></block>\n    <block type=\"dfr_sen0297_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0298",
+    "master": "mPython,mPython_V3",
+    "title": "薄膜压力传感器 SEN0298（30g 触发）（SEN0298）",
+    "word": "薄膜压力传感器 SEN0298（30g 触发）（SEN0298）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0293_SEN0294_SEN0295_SEN0296_SEN0297_SEN0298_SEN0299__薄膜压力传感器",
+        "title": "DFRobot wiki · SEN0298"
+      }
+    ],
+    "introduce": "DFRobot 薄膜压力传感器 SEN0298（30g 触发）（SEN0298） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。薄膜压力传感器（SEN0293–SEN0299 系列）：压敏电阻，wiki 示例用 10kΩ 下拉构成分压（Vcc=5V）；压力越大电阻越小，只适合定性测量。本公式按 3.3V 供电 + 10kΩ 下推：R=(3.3−V)×10/V（kΩ）；用 5V 供电需按 5V 重算并注意 ADC 量程。各型号量程/触发力见 wiki。 SEN0298：厚 0.3mm，30g 触发，量程见 wiki 参数表。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"薄膜压力传感器 SEN0298（30g 触发）（SEN0298）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0298_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0298_value\"></block>\n    <block type=\"dfr_sen0298_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0299",
+    "master": "mPython,mPython_V3",
+    "title": "薄膜压力传感器 SEN0299（<20g 触发，20g–10kg+）（SEN0299）",
+    "word": "薄膜压力传感器 SEN0299（<20g 触发，20g–10kg+）（SEN0299）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0293_SEN0294_SEN0295_SEN0296_SEN0297_SEN0298_SEN0299__薄膜压力传感器",
+        "title": "DFRobot wiki · SEN0299"
+      }
+    ],
+    "introduce": "DFRobot 薄膜压力传感器 SEN0299（<20g 触发，20g–10kg+）（SEN0299） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。薄膜压力传感器（SEN0293–SEN0299 系列）：压敏电阻，wiki 示例用 10kΩ 下拉构成分压（Vcc=5V）；压力越大电阻越小，只适合定性测量。本公式按 3.3V 供电 + 10kΩ 下推：R=(3.3−V)×10/V（kΩ）；用 5V 供电需按 5V 重算并注意 ADC 量程。各型号量程/触发力见 wiki。 SEN0299：厚 0.35mm，<20g 触发，量程 20g~10kg 或更大。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"薄膜压力传感器 SEN0299（&lt;20g 触发，20g–10kg+）（SEN0299）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0299_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0299_value\"></block>\n    <block type=\"dfr_sen0299_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0231",
+    "master": "mPython,mPython_V3",
+    "title": "甲醛传感器（DAC 模式）（SEN0231）",
+    "word": "甲醛传感器（DAC 模式）（SEN0231）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0231_甲醛传感器",
+        "title": "DFRobot wiki · SEN0231"
+      }
+    ],
+    "introduce": "DFRobot 甲醛传感器（DAC 模式）（SEN0231） 独立自制扩展：模拟接口可选 P0–P3（ADC），可在积木里改。甲醛传感器（DAC 模式）：3.3–6V 供电，把板上 SW 拨到 DAC；0.4V=0ppm、2.0V=5ppm 线性，输出 0.4–2.0V 可直接接 ADC；预热 ≤3 分钟。wiki 推荐 UART 模式（9600）精度更高，本扩展采用其 DAC 模式。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"甲醛传感器（DAC 模式）（SEN0231）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0231_update\">\n      <field name=\"PIN\">0</field>\n    </block>\n    <block type=\"dfr_sen0231_value\"></block>\n    <block type=\"dfr_sen0231_raw\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0289",
+    "master": "mPython,mPython_V3",
+    "title": "数字晃动传感器（SEN0289）",
+    "word": "数字晃动传感器（SEN0289）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0289__数字晃动传感器",
+        "title": "DFRobot wiki · SEN0289"
+      }
+    ],
+    "introduce": "DFRobot 数字晃动传感器（SEN0289） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。3.3–5.0V；静止输出高电平（1），沿模块箭头方向（+Y→Y-）甩动时输出低电平脉冲（0），单方向敏感；状态 1=静止、0=检测到晃动。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"数字晃动传感器（SEN0289）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0289_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0289_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0017",
+    "master": "mPython,mPython_V3",
+    "title": "Mini 寻线传感器（SEN0017）",
+    "word": "Mini 寻线传感器（SEN0017）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0017_Mini寻线传感器",
+        "title": "DFRobot wiki · SEN0017"
+      }
+    ],
+    "introduce": "DFRobot Mini 寻线传感器（SEN0017） 独立自制扩展：数字接口可选 P0–P16、P19、P20，可在积木里改。3–5V；黑线输出低电平（0），白底输出高电平（1）；探测距离 1–2cm；状态 1=白/无黑线、0=检测到黑线。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"Mini 寻线传感器（SEN0017）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0017_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0017_state\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0721",
+    "master": "mPython,mPython_V3",
+    "title": "8421 Encoder - Vertical（垂直版 16 档编码开关）（DFR0721）",
+    "word": "8421 Encoder - Vertical（垂直版 16 档编码开关）（DFR0721）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0721_8421_Encoder-Vertical",
+        "title": "DFRobot wiki · DFR0721"
+      }
+    ],
+    "introduce": "DFRobot 8421 Encoder - Vertical（垂直版 16 档编码开关）（DFR0721） 独立自制扩展：8421 编码器的 8/4/2/1 四个输出引脚（默认 P8/P9/P10/P11，可在积木里改）。DFR0721 垂直版：16 档（0–F），8/4/2/1 四路输出，公共端 C 接 VCC、X 接 GND；无上拉时读数可能不稳，可按 wiki/硬件加 10k 上拉或下拉。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"8421 Encoder - Vertical（垂直版 16 档编码开关）（DFR0721）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0721_update\">\n      <field name=\"P8\">8</field>\n      <field name=\"P4\">9</field>\n      <field name=\"P2\">10</field>\n      <field name=\"P1\">11</field>\n    </block>\n    <block type=\"dfr_dfr0721_code\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0722",
+    "master": "mPython,mPython_V3",
+    "title": "8421 Encoder - Horizontal（水平版 16 档编码开关）（DFR0722）",
+    "word": "8421 Encoder - Horizontal（水平版 16 档编码开关）（DFR0722）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0722_8421_Encoder-Horizontal",
+        "title": "DFRobot wiki · DFR0722"
+      }
+    ],
+    "introduce": "DFRobot 8421 Encoder - Horizontal（水平版 16 档编码开关）（DFR0722） 独立自制扩展：8421 编码器的 8/4/2/1 四个输出引脚（默认 P8/P9/P10/P11，可在积木里改）。DFR0722 水平版：16 档（0–F），8/4/2/1 四路输出，公共端 C 接 VCC、X 接 GND；无上拉时读数可能不稳，可按 wiki/硬件加 10k 上拉或下拉。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"8421 Encoder - Horizontal（水平版 16 档编码开关）（DFR0722）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0722_update\">\n      <field name=\"P8\">8</field>\n      <field name=\"P4\">9</field>\n      <field name=\"P2\">10</field>\n      <field name=\"P1\">11</field>\n    </block>\n    <block type=\"dfr_dfr0722_code\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_dfr0067",
+    "master": "mPython,mPython_V3",
+    "title": "DHT11 数字温湿度传感器 V2（DFR0067）",
+    "word": "DHT11 数字温湿度传感器 V2（DFR0067）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_DFR0067_DHT11数字温湿度传感器V2",
+        "title": "DFRobot wiki · DFR0067"
+      }
+    ],
+    "introduce": "DFRobot DHT11 数字温湿度传感器 V2（DFR0067） 独立自制扩展：DHT 单总线数据引脚（默认 P8，可选 P0–P16、P19、P20，可在积木里改）。DHT11（V2）：0–50℃（±2℃）、20–90%RH（±5%RH），分辨率 1℃/1%RH。wiki 标 +5V 供电；建议 3.3V 供电（多数模块 3.3V 可工作），避免 5V 数据线超过掌控板 IO 电平；数据线通常需 4.7–10kΩ 上拉（模块多自带）。依赖固件内置 dht 模块，读取间隔建议 ≥1s。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"DHT11 数字温湿度传感器 V2（DFR0067）\" colour=\"#0087BD\">\n    <block type=\"dfr_dfr0067_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_dfr0067_temperature\"></block>\n    <block type=\"dfr_dfr0067_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0137",
+    "master": "mPython,mPython_V3",
+    "title": "高精度 DHT22 温湿度传感器（SEN0137）",
+    "word": "高精度 DHT22 温湿度传感器（SEN0137）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0137_高精度DHT22温湿度传感器",
+        "title": "DFRobot wiki · SEN0137"
+      }
+    ],
+    "introduce": "DFRobot 高精度 DHT22 温湿度传感器（SEN0137） 独立自制扩展：DHT 单总线数据引脚（默认 P8，可选 P0–P16、P19、P20，可在积木里改）。DHT22：3.3–5V，-40–80℃（±0.5℃）、0–100%RH（±2%RH），分辨率 0.1℃/0.1%RH。默认接 P8；数据线通常需 4.7–10kΩ 上拉（模块/底板自带时可不加）。依赖固件内置 dht 模块，读取间隔建议 ≥2s。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"高精度 DHT22 温湿度传感器（SEN0137）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0137_update\">\n      <field name=\"PIN\">8</field>\n    </block>\n    <block type=\"dfr_sen0137_temperature\"></block>\n    <block type=\"dfr_sen0137_humidity\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0328",
+    "master": "mPython,mPython_V3",
+    "title": "TF03 ToF 激光测距（100m）（SEN0328）",
+    "word": "TF03 ToF 激光测距（100m）（SEN0328）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0328___SKU_SEN0329_TF03__ToF__激光测距_100m__TF03__ToF__激光测距_180m_",
+        "title": "DFRobot wiki · SEN0328"
+      }
+    ],
+    "introduce": "DFRobot TF03 ToF 激光测距（100m）（SEN0328） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），115200 bps；可在积木里改接口。TF03 100m：115200bps 8N1，LVTTL（0–3.3V）；9 字节帧 0x59 0x59 DIST_L DIST_H 4 保留字节 SUM（前 8 字节和低 8 位），距离 cm；量程 0.1–100m（90% 反射率）；5–24V 供电（LVTTL 通信电平）；默认主动输出。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"TF03 ToF 激光测距（100m）（SEN0328）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0328_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0328_distance\"></block>\n    <block type=\"dfr_sen0328_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0329",
+    "master": "mPython,mPython_V3",
+    "title": "TF03 ToF 激光测距（180m）（SEN0329）",
+    "word": "TF03 ToF 激光测距（180m）（SEN0329）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0328___SKU_SEN0329_TF03__ToF__激光测距_100m__TF03__ToF__激光测距_180m_",
+        "title": "DFRobot wiki · SEN0329"
+      }
+    ],
+    "introduce": "DFRobot TF03 ToF 激光测距（180m）（SEN0329） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），115200 bps；可在积木里改接口。TF03 180m：与 100m 版同协议（115200bps、0x59 0x59、9 字节帧、距离 cm）；量程 0.1–180m（90% 反射率，强光下 130m）；5–24V 供电、LVTTL（0–3.3V）通信电平；默认主动输出。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"TF03 ToF 激光测距（180m）（SEN0329）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0329_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0329_distance\"></block>\n    <block type=\"dfr_sen0329_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0238",
+    "master": "mPython,mPython_V3",
+    "title": "DE-LIDAR TF02 ToF 激光测距（22m）（SEN0238）",
+    "word": "DE-LIDAR TF02 ToF 激光测距（22m）（SEN0238）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0238_DE-LIDAR_TF02_ToF__Laser_Rangefinder__22m_",
+        "title": "DFRobot wiki · SEN0238"
+      }
+    ],
+    "introduce": "DFRobot DE-LIDAR TF02 ToF 激光测距（22m）（SEN0238） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），115200 bps；可在积木里改接口。wiki 现标题为 TF02（22m）：默认 115200bps（TF 系列常规默认值，wiki 未单列），9 字节帧 0x59 0x59 DistL DistH StrengthL StrengthH TempL TempH SUM，距离 cm、强度为相对值；量程 0.4–22m（40–2200cm），4.5–6V 供电、TTL 0–3.3V；若测量超出 40–2200cm 读数会异常。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"DE-LIDAR TF02 ToF 激光测距（22m）（SEN0238）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0238_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0238_distance\"></block>\n    <block type=\"dfr_sen0238_strength\"></block>\n    <block type=\"dfr_sen0238_valid\"></block>\n</category>",
+    "system": 64
+  },
+  {
+    "id": "dfrobot_sen0306",
+    "master": "mPython,mPython_V3",
+    "title": "24GHz 微波测距雷达（SEN0306）",
+    "word": "24GHz 微波测距雷达（SEN0306）",
+    "url": [
+      {
+        "url": "https://wiki.dfrobot.com.cn/_SKU_SEN0306__24GHz微波测距雷达",
+        "title": "DFRobot wiki · SEN0306"
+      }
+    ],
+    "introduce": "DFRobot 24GHz 微波测距雷达（SEN0306） 独立自制扩展：UART 接口 TX/RX（默认 TX=P16、RX=P15），57600 bps；可在积木里改接口。24GHz FMCW 微波测距：57600bps、3.3V TTL；4–8V 供电（>100mA）；默认距离帧 0xFF 0xFF 0xFF + 距离高/低（cm）+ 0x00 0x00 0x00，量程 0.5–20m，刷新 10Hz。wiki 的「距离+频谱」模式（模式选择端口 6 接地）帧长不同，本驱动只解析默认距离帧。 驱动内联，无需额外 Python 库。",
+    "type": "sensor_extension",
+    "third_party": false,
+    "edition": "",
+    "other": 1,
+    "color": {
+      "r": 0,
+      "g": 135,
+      "b": 189
+    },
+    "xml": "<category name=\"24GHz 微波测距雷达（SEN0306）\" colour=\"#0087BD\">\n    <block type=\"dfr_sen0306_update\">\n      <field name=\"TX\">16</field>\n      <field name=\"RX\">15</field>\n    </block>\n    <block type=\"dfr_sen0306_distance\"></block>\n    <block type=\"dfr_sen0306_valid\"></block>\n</category>",
+    "system": 64
+  }
+]

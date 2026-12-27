@@ -1,0 +1,48 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="ledong_mqtt_main" x="40" y="40">
+    <comment pinned="false" h="170" w="460">填写 Wi-Fi，以及 IoT 平台设备 MQTT 配置中的客户端 ID、用户名、密码和 Topic.topic；服务器地址和端口已固定。程序连接后每 5 秒读取一次 SHT20 温湿度并上报；首次使用请确认掌控板固件已包含 smart_home_mqtt 与 SHT20 驱动。</comment>
+    <next>
+      <block type="mpython_init_wifi" id="ledong_mqtt_wifi">
+        <value name="ssid">
+          <shadow type="text" id="ledong_mqtt_ssid"><field name="TEXT"></field></shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id="ledong_mqtt_wifi_password"><field name="TEXT"></field></shadow>
+        </value>
+        <next>
+          <block type="smart_home_mqtt_init" id="ledong_mqtt_init">
+            <value name="CLIENT_ID">
+              <shadow type="text" id="ledong_mqtt_client_id"><field name="TEXT">mpython_001</field></shadow>
+            </value>
+            <value name="USER">
+              <shadow type="text" id="ledong_mqtt_user"><field name="TEXT"></field></shadow>
+            </value>
+            <value name="PASSWORD">
+              <shadow type="text" id="ledong_mqtt_password"><field name="TEXT"></field></shadow>
+            </value>
+            <value name="TOPIC_KEY">
+              <shadow type="text" id="ledong_mqtt_topic_key"><field name="TEXT"></field></shadow>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="ledong_mqtt_loop">
+                <statement name="DO">
+                  <block type="smart_home_sht20_report" id="ledong_mqtt_report">
+                    <next>
+                      <block type="mpython_sleep_ms" id="ledong_mqtt_wait">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="ledong_mqtt_interval"><field name="NUM">5</field></shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

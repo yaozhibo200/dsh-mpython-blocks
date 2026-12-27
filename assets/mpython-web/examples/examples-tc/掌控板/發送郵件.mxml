@@ -1,0 +1,37 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="BEO8l:kGtOzrW_)!R[VM" x="138" y="62">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="mpython3_email_send" id="_w,]xdcQ*o1[DO+kc[KY">
+        <field name="SMTP_SERVER">4</field>
+        <value name="myusername">
+          <shadow type="text" id="TLVH66oT(1@!vk~$(gF4">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="mypassword">
+          <shadow type="text" id="yeUym0so4*Djf}|(X{F7">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="target_email">
+          <shadow type="text" id="e=n=l5Nx^av2{byDnZh^">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="subject">
+          <shadow type="text" id="`WA6@|C7tL;T3c-u_xO|">
+            <field name="TEXT">掌控板Email</field>
+          </shadow>
+        </value>
+        <value name="text">
+          <shadow type="text" id="wU?X{uz4{17yeZl:@s?w">
+            <field name="TEXT">邮件来自掌控板。</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,143 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="%o20nKJ#GUZFExme8H%l">flag</variable>
+    <variable id="g|E:}?I]={.1YC^?2MQv">switch1</variable>
+    <variable id="|mb(Pa$|BL=-j5bZwBxf">label1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="()(3s]104u(wUblpp|;#" x="-312" y="-437">
+    <next>
+      <block type="variables_set" id="}QKl=C7fqww/m?;}L[:M">
+        <field name="VAR" id="%o20nKJ#GUZFExme8H%l">flag</field>
+        <value name="VALUE">
+          <block type="logic_boolean" id="7k+pKk4Q0Imbb|#8BE_H">
+            <field name="BOOL">FALSE</field>
+          </block>
+        </value>
+        <next>
+          <block type="new1956_gui_switch" id="{qVGtupCTFg^9:]`qaMY">
+            <value name="name">
+              <block type="variables_get" id="?KA-nf4=PS8a3+VR`{BQ">
+                <field name="VAR" id="g|E:}?I]={.1YC^?2MQv">switch1</field>
+              </block>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="d(1.mSjxq(;B^Y:nCU-y">
+                <field name="NUM">80</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="ShHw@v#XZ3Pqzo!3@cH2">
+                <field name="NUM">80</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <shadow type="math_number" id="ixm?b#m!jyGlFB}u]u^x">
+                <field name="NUM">80</field>
+              </shadow>
+            </value>
+            <value name="height">
+              <shadow type="math_number" id="3v]D-Lb%VMGP+H:cc_70">
+                <field name="NUM">40</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="new1956_gui_label" id="P5QJ^p;Fuz).e^6|W^[#">
+                <field name="size">32</field>
+                <field name="color">#000000</field>
+                <field name="font_mode">CROP</field>
+                <value name="name">
+                  <block type="variables_get" id="JE-D3Ge5NNFaC?(9NFQ0">
+                    <field name="VAR" id="|mb(Pa$|BL=-j5bZwBxf">label1</field>
+                  </block>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="r]Iwic{**eBSrafz)F4p">
+                    <field name="TEXT">开关已关闭</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="!C31^UIFX%+8UwiF~QkC">
+                    <field name="NUM">40</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="Z6Gd%R1n1J.5I6Ljnd]h">
+                    <field name="NUM">180</field>
+                  </shadow>
+                </value>
+                <value name="width">
+                  <shadow type="math_number" id="y0vU[A/2k1$WHe|6eT;I">
+                    <field name="NUM">220</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="new1956_gui_switch_event_happened" id="[bp7vz}jh4Z`~2gt9L1?" x="-313" y="-237">
+    <field name="action">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="]NS!77P:93|:sn)aY0r3">
+        <field name="VAR" id="g|E:}?I]={.1YC^?2MQv">switch1</field>
+      </block>
+    </value>
+    <next>
+      <block type="variables_set" id="cgp{tty2~%#0oON$FEt]">
+        <field name="VAR" id="%o20nKJ#GUZFExme8H%l">flag</field>
+        <value name="VALUE">
+          <block type="logic_negate" id="3hesVa%aA$iNFv)!:lS,">
+            <value name="BOOL">
+              <block type="variables_get" id=".q}@{r8g(S~T9Km?[Uv:">
+                <field name="VAR" id="%o20nKJ#GUZFExme8H%l">flag</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="controls_if" id="]#68}j|5k.StZ9Fyvege">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="variables_get" id="cp]%I3=jtAQ!-n``N]S)">
+                <field name="VAR" id="%o20nKJ#GUZFExme8H%l">flag</field>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="new1956_gui_label_set_text" id="Lwnj=AN#*d~[5B$[rXGi">
+                <field name="color">#000000</field>
+                <value name="name">
+                  <block type="variables_get" id="^VV-WJ/2tGZ{B1J:u-Lv">
+                    <field name="VAR" id="|mb(Pa$|BL=-j5bZwBxf">label1</field>
+                  </block>
+                </value>
+                <value name="text">
+                  <shadow type="text" id="pYh(lM-tj.v!(6Jq26~l">
+                    <field name="TEXT">开关已打开</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="new1956_gui_label_set_text" id="YEn;|u%GH4t%hc?HDi~?">
+                <field name="color">#000000</field>
+                <value name="name">
+                  <block type="variables_get" id="p}/V7}DZKaQ1NXIiw:Dg">
+                    <field name="VAR" id="|mb(Pa$|BL=-j5bZwBxf">label1</field>
+                  </block>
+                </value>
+                <value name="text">
+                  <shadow type="text" id=":@pFw//)uDB{VNuOp0Qa">
+                    <field name="TEXT">开关已关闭</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

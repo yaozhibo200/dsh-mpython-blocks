@@ -1,0 +1,128 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="5G7(O8UGuzlZ-lNM)s:{">jvli</variable>
+    <variable id="A.2}^{wMiZRSzGo;87qZ">yindiao</variable>
+  </variables>
+  <block type="hunan_mpython3_button_event" id="QDE,flB@zy4+.B7^$VHo" x="-187" y="-262">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_repeat_until" id=",.*._,R(D5qs9erS/=TP">
+        <value name="BOOL">
+          <block type="hunan_mpython_button_pressed" id="4ZHU~O%i+iF-r)TXL77j">
+            <field name="button">b</field>
+            <field name="action">PRESSED</field>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="variables_set" id="p{WBMfNiqBPpYUu,#5$U">
+            <field name="VAR" id="5G7(O8UGuzlZ-lNM)s:{">jvli</field>
+            <value name="VALUE">
+              <block type="hunan_mpython_bluebit_ultrasonic" id="?%)5$~]%5|R%sPh6@{]p"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="y;tX_^v2nEed0u@iS$%L">
+                <value name="message">
+                  <shadow type="text" id="pZa^o+}CwC^^~aq)13ER">
+                    <field name="TEXT">距离</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="[Zpvrl.M^Cw|dTS{;EY,">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_display_DispChar_5lines" id="g^7wPeL(K:1.vvF.*|WV">
+                    <value name="message">
+                      <shadow type="text" id="]z`rI[+GC*[P?9Y:-+Jc">
+                        <field name="TEXT">距离</field>
+                      </shadow>
+                      <block type="variables_get" id="/?+z9pjaPLRC*mR#[e~q">
+                        <field name="VAR" id="5G7(O8UGuzlZ-lNM)s:{">jvli</field>
+                      </block>
+                    </value>
+                    <value name="DispChar_5lines">
+                      <shadow type="hunan_mpython_4_lines" id="C;`jj/l+62=Gzvs2+r0V">
+                        <field name="line">2</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_if" id=":-*KL;GIt_ep:,!h/,=_">
+                        <value name="IF0">
+                          <block type="hunan_logic_compare" id="z_X3fa0sOxeYsE)oy)-V">
+                            <field name="OP">LT</field>
+                            <value name="A">
+                              <block type="variables_get" id="3(e/Yz^~%1p7O{v`$vC~">
+                                <field name="VAR" id="5G7(O8UGuzlZ-lNM)s:{">jvli</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="{$P42eL}G_t_=vfr^WVg">
+                                <field name="NUM">33</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="variables_set" id="8;L{nF4HT#_qWGaMvv`I">
+                            <field name="VAR" id="A.2}^{wMiZRSzGo;87qZ">yindiao</field>
+                            <value name="VALUE">
+                              <block type="hunan_map" id="7;JK8!6AGO?gPaSt@wLy">
+                                <value name="VALUE">
+                                  <shadow type="math_number" id="3J;W1}8A`5$dD.}c(r77">
+                                    <field name="NUM">512</field>
+                                  </shadow>
+                                  <block type="variables_get" id="c%iwji2uOBy59~aNi?]u">
+                                    <field name="VAR" id="5G7(O8UGuzlZ-lNM)s:{">jvli</field>
+                                  </block>
+                                </value>
+                                <value name="FROMLOW">
+                                  <shadow type="math_number" id="wv}P=}.Xh:F{:%(F51L9">
+                                    <field name="NUM">2</field>
+                                  </shadow>
+                                </value>
+                                <value name="FROMHIGH">
+                                  <shadow type="math_number" id="?$$W`m|}zS@H%YQo=jnB">
+                                    <field name="NUM">33</field>
+                                  </shadow>
+                                </value>
+                                <value name="TOLOW">
+                                  <shadow type="math_number" id="Bsm)=p-}t)~FYv*@Kp@S">
+                                    <field name="NUM">998</field>
+                                  </shadow>
+                                </value>
+                                <value name="TOHIGH">
+                                  <shadow type="math_number" id="pXoSd-Pfnx,=AOqmE0V4">
+                                    <field name="NUM">131</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_music_pitch" id="GZ;n#[W1+Msb-.!%pd)w">
+                                <value name="tone_frequency">
+                                  <shadow type="math_number" id="}TFsOw3o|E+,YE1C9.h:">
+                                    <field name="NUM">200</field>
+                                  </shadow>
+                                  <block type="variables_get" id="oEORFFdE*|VPolrw-Qy^">
+                                    <field name="VAR" id="A.2}^{wMiZRSzGo;87qZ">yindiao</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

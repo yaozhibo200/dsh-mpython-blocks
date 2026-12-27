@@ -1,0 +1,45 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="/-i9w(?G5*RQgU1}aV^K" x="113" y="-162">
+    <next>
+      <block type="controls_repeat_forever" id="}cEBnqZ5IMo1O@tRj`)y">
+        <statement name="DO">
+          <block type="mpython_display_fill" id="~Jc1gP{)!eTjS_5Iwh05">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="pj])mqQ$EDI{W*uV{2?H">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="A}@LSv7TbGe[!k^(Lc@#">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="-wV6g]z|(*Nl(ji:GCaY">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id="A$2#5!WFOzTMV!nXDn=S">
+                    <mutation items="1"></mutation>
+                    <value name="ADD0">
+                      <block type="ledong_read_analog_SoilMoisture" id="KFu5Yoz~e9Ycl9ozX:aF">
+                        <value name="allPin">
+                          <shadow type="read_analog_pin" id="F64jfj+|+OLlN_ruj|]D">
+                            <field name="read_analog_pin">0</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="A_ChvL)bC?x{g/,`!}:!"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

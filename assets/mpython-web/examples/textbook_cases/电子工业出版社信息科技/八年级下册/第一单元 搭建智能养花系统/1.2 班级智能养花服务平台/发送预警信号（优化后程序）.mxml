@@ -1,0 +1,165 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="}rioeT3cYUBzq;lQx~rO">flag</variable>
+  </variables>
+  <block type="mpython3_init_wifi" id="#dzB3TfcaAbPfwN*LZ%!" x="112" y="-337">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="mpython_mqtt_setup" id="m8Z.kl+h}Com[)wJN$Z0">
+        <value name="client_id">
+          <shadow type="text" id="DymoI=rXe;+-GB[:4xo4">
+            <field name="TEXT">1</field>
+          </shadow>
+        </value>
+        <value name="server">
+          <shadow type="text" id="|6Q;,Vo1MiYO5_Wk9OyD">
+            <field name="TEXT">192.168.1.40</field>
+          </shadow>
+        </value>
+        <value name="port">
+          <shadow type="math_number" id="Hl9N@oooXB~h1{)ZCIjI">
+            <field name="NUM">1883</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mqtt_connect" id="hY.!05$B1P-sFupWrvcX">
+            <next>
+              <block type="variables_set" id="D`M_}exL$;QVnBB3rpOg">
+                <field name="VAR" id="}rioeT3cYUBzq;lQx~rO">flag</field>
+                <value name="VALUE">
+                  <block type="logic_boolean" id="_,`QQT|a+zb3iH[PT2dD">
+                    <field name="BOOL">TRUE</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="8Eme]IhIe)E=9F)o`K~u">
+                    <statement name="DO">
+                      <block type="controls_if" id="^R`,4jBGQur{RsC%gqy^">
+                        <value name="IF0">
+                          <block type="logic_compare" id="Emhjh{}fgMPG+^F!}b2E">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="variables_get" id=",zb!rz#qzOkQ?ZI)rC)u">
+                                <field name="VAR" id="}rioeT3cYUBzq;lQx~rO">flag</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_boolean" id="jW]ib,7u=k7?jy2oi9m{">
+                                <field name="BOOL">TRUE</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="controls_if" id="@[~A1|;h]XU2?GK?TXK%">
+                            <value name="IF0">
+                              <block type="logic_compare" id=";l3DQEhdIAs)m9$v#(14">
+                                <field name="OP">LT</field>
+                                <value name="A">
+                                  <block type="SoilMoisture_LeDong_read_soil" id="uYNq!XY8vwy%VdTkP!U3">
+                                    <value name="read_analog_P">
+                                      <shadow type="ledong_analog_pin" id="B]jpbs*tI)~$v)DC=WeR">
+                                        <field name="ledong_analog_pin">0</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="8_!)-b3uq6j]kJf._,%u">
+                                    <field name="NUM">30</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="mqtt_publish" id="t[^l@0E-*:0L,@YAZ`_X">
+                                <value name="msg">
+                                  <shadow type="text" id="]o(9+T?,dBwobL@M{tH7">
+                                    <field name="TEXT">water</field>
+                                  </shadow>
+                                </value>
+                                <value name="topic">
+                                  <shadow type="text" id="yE,#5qWT;2#EzB`XmPdf">
+                                    <field name="TEXT">control</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="variables_set" id="Vs|@P#}{`X2a)k2SOn)5">
+                                    <field name="VAR" id="}rioeT3cYUBzq;lQx~rO">flag</field>
+                                    <value name="VALUE">
+                                      <block type="logic_boolean" id="zCt5/)|IHMHpfrkm,F.Y">
+                                        <field name="BOOL">FALSE</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="controls_if" id="~jeFS*$1kBtEeqXt;S{!">
+                            <value name="IF0">
+                              <block type="logic_compare" id="Wzon4KN4)*IB9BZsx1J-">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="f.WnpK|FOc:QJIRAmSg;">
+                                    <field name="VAR" id="}rioeT3cYUBzq;lQx~rO">flag</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_boolean" id="D![QdM^P?8pxGoVHVZQ.">
+                                    <field name="BOOL">FALSE</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="controls_if" id="Y]dIbwM+LLT4oPHlR!9j">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="|+YVBc@4xuKz3MipautT">
+                                    <field name="OP">GTE</field>
+                                    <value name="A">
+                                      <block type="SoilMoisture_LeDong_read_soil" id="G7]R9FJeAwQtMskD0DvM">
+                                        <value name="read_analog_P">
+                                          <shadow type="ledong_analog_pin" id="c/kbma}*r,XaDyvZ;qDZ">
+                                            <field name="ledong_analog_pin">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="%D2E[S@b(`:_2U/y^gKo">
+                                        <field name="NUM">30</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="variables_set" id="@r)d-)PAN@_oaE!F](Jg">
+                                    <field name="VAR" id="}rioeT3cYUBzq;lQx~rO">flag</field>
+                                    <value name="VALUE">
+                                      <block type="logic_boolean" id="/Vb76-2q[j}ih/d9/Xn.">
+                                        <field name="BOOL">TRUE</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </statement>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

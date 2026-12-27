@@ -1,0 +1,77 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="RVe]0Dr}fr,m[|!zIq(c" x="-563" y="-337">
+    <next>
+      <block type="controls_repeat_forever" id="];%vwY*7H2!=cAcjlS3K">
+        <statement name="DO">
+          <block type="controls_if" id="6KJKxPiciAe}6832bGSE">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="logic_compare" id="6YX$2;rnXi970}+K%a1h">
+                <field name="OP">LTE</field>
+                <value name="A">
+                  <block type="mpython_bluebit_ultrasonic" id="?0(J$w`cyX.0A|6*:s)3"></block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="y/BbT0hts+t`947@IR0P">
+                    <field name="NUM">20</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="ledon_m1m2_Forward" id="LPnzv4UpB;@*ytyyVq[^">
+                <field name="m1m2">1</field>
+                <value name="on">
+                  <shadow type="math_number" id="(/liIOwQb-/W6SLJ;#rk">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="ledon_m1m2_Forward" id="aqy5dPd|-}`)]~`Nksb}">
+                    <field name="m1m2">2</field>
+                    <value name="on">
+                      <shadow type="math_number" id="E$@zXO6-TJzxP*.u$NEK">
+                        <field name="NUM">60</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="ledon_m1m2_Forward" id="XFe;2KNKD-M0L%-a}!Tr">
+                <field name="m1m2">1</field>
+                <value name="on">
+                  <shadow type="math_number" id="7ugOtcO)5;E#jEUd`4fu">
+                    <field name="NUM">60</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="ledon_m1m2_Forward" id="nP?7#EL(u4!IOp{4]vEE">
+                    <field name="m1m2">2</field>
+                    <value name="on">
+                      <shadow type="math_number" id="YDS}/*t6f%w[7}~(,Mef">
+                        <field name="NUM">60</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="mpython_sleep_ms" id="T81;w6SNv745-eE+iV/_">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="S#IyWmc-)F|!Cd($=r[#">
+                    <field name="NUM">0.1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,149 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="3r!@2g^F2#3xRe$.ud.t" x="-733" y="-594">
+    <next>
+      <block type="mpython3_init_wifi" id="1$^/5f}HuY9I2rFuHbWi">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mqtt_setup" id=")IT?#|Q8X_NStUv14B@C">
+            <value name="Server">
+              <shadow type="text" id="o4h.qX_}Z@}KROox0f=~">
+                <field name="TEXT">182.254.130.180</field>
+              </shadow>
+            </value>
+            <value name="Client_ID">
+              <shadow type="text" id="2)!0?_C;R5)ii?+{mst{">
+                <field name="TEXT">664fa81baa7fe777</field>
+              </shadow>
+            </value>
+            <value name="Iot_id">
+              <shadow type="text" id="%ZC94jIF/`?6n)$dCV94">
+                <field name="TEXT">SyWH2Af2sV</field>
+              </shadow>
+            </value>
+            <value name="Iot_pwd">
+              <shadow type="text" id="|Oh)^P.Gb{u|N!(S`13h">
+                <field name="TEXT">BJfSnAzni4</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mqtt_last_will" id="we%,q-hf99+A#$q=*4)y">
+                <value name="topic">
+                  <shadow type="text" id="nAS(([R{NAI6c]5nG@mw">
+                    <field name="TEXT">rJO1km2oN</field>
+                  </shadow>
+                </value>
+                <value name="msg">
+                  <shadow type="text" id="2NiY{~1M6;C=k):@W[Gv">
+                    <field name="TEXT">I am offline</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mqtt_connect" id="*Xq?wM]6.sGPd*I4_w@/">
+                    <next>
+                      <block type="mqtt_publish" id="86g{8A~2^.SpD^xWL+=d">
+                        <value name="msg">
+                          <shadow type="text" id="2uoU8B4T|5?MHXx**pb6">
+                            <field name="TEXT">hello</field>
+                          </shadow>
+                        </value>
+                        <value name="topic">
+                          <shadow type="text" id="QzNo5?g,FU%,cN$Z/)C#">
+                            <field name="TEXT">rJO1km2oN</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mqtt_publish" id="e:4S!l%@GtvXyn-8NfdC">
+                            <value name="msg">
+                              <shadow type="text" id="+yQ2K;nS}5!kPQ1OY:9c">
+                                <field name="TEXT">world</field>
+                              </shadow>
+                            </value>
+                            <value name="topic">
+                              <shadow type="text" id="~9~h;F[B_#Pvx2OxLnWG">
+                                <field name="TEXT">Sku3s8TiE</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mqtt_received_from_topic" id="m?@,A[f-z=pN`yPLQoIv">
+                                <field name="topic">rJO1km2oN</field>
+                                <statement name="DO">
+                                  <block type="mpython_clear_dispchar_5lines" id="FkwtQs:mZb;SnAkwbd4j">
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="/j;DCXDxrx8;Av42^5.$">
+                                        <field name="mpython_4_lines">1</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="#Ecc9nA{n~ynSQ%P7o:=">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="Nj)P8@+wjF,y6W.ti6U$">
+                                            <field name="mpython_4_lines">1</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                                            <field name="TEXT">Hello, world!</field>
+                                          </shadow>
+                                          <block type="mqtt_message" id="Nduatj#CHp7|=nX+ebP="></block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_Show" id="mOt@f|$z)_d/d6Gsy[l)"></block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mqtt_received_from_topic" id="-?@qR!M{39)9u/[f)mi~">
+                                    <field name="topic">Sku3s8TiE</field>
+                                    <statement name="DO">
+                                      <block type="mpython_clear_dispchar_5lines" id="|Kq2:_kNod;vlk./j53=">
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="eP?tq!nK|vs$LU{QQUF[">
+                                            <field name="mpython_4_lines">2</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_DispChar_5lines" id="0s1(Zjld~OG5?X{4V;GG">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="1LR*[W`Aet:;MbU_!RVs">
+                                                <field name="mpython_4_lines">2</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                                                <field name="TEXT">Hello, world!</field>
+                                              </shadow>
+                                              <block type="mqtt_message" id="*@U#4hg9](tyh5W#e,Vc"></block>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_Show" id="#0T{3hY9,yY-FO%uMnRn"></block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

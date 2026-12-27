@@ -1,0 +1,55 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id="QDE,flB@zy4+.B7^$VHo" x="-488" y="-387">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_repeat_until" id=",.*._,R(D5qs9erS/=TP">
+        <value name="BOOL">
+          <block type="hunan_mpython_button_pressed" id="4ZHU~O%i+iF-r)TXL77j">
+            <field name="button">b</field>
+            <field name="action">PRESSED</field>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="hunan_mpython_display_DispChar_5lines" id="y;tX_^v2nEed0u@iS$%L">
+            <value name="message">
+              <shadow type="text" id="pZa^o+}CwC^^~aq)13ER">
+                <field name="TEXT">光线强度</field>
+              </shadow>
+            </value>
+            <value name="DispChar_5lines">
+              <shadow type="hunan_mpython_4_lines" id="[Zpvrl.M^Cw|dTS{;EY,">
+                <field name="line">1</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="g^7wPeL(K:1.vvF.*|WV">
+                <value name="message">
+                  <shadow type="text" id="]z`rI[+GC*[P?9Y:-+Jc">
+                    <field name="TEXT">距离</field>
+                  </shadow>
+                  <block type="hunan_mpython_read_light" id=";Eq2w14c4HpYw}}w_evH"></block>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="C;`jj/l+62=Gzvs2+r0V">
+                    <field name="line">3</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_wait_seconds" id="{Muj/.P#Crb~$~:W!uvp">
+                    <value name="TIME">
+                      <shadow type="math_number" id="oKMoOK5%iEST^,#`Sl|2">
+                        <field name="NUM">0.5</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

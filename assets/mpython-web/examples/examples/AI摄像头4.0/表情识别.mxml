@@ -1,0 +1,104 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="AIcamera_v4_init" id="fuqN3uv6vbn5gj=yzBMf" x="-288" y="-87">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="60]j]]~+CF:gu}5BfnXm">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="Xy/80$l:G`Q9%TkxPqO[">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_ai_init" id="0fYz]`K*@f1Oqe$ahR[]">
+        <field name="choice_ai">28</field>
+        <next>
+          <block type="controls_repeat_forever" id="JK29E+^V=a~dzjFBpL9}">
+            <statement name="DO">
+              <block type="AIcamera_v4_ai_recognize" id="*E}x@$QL;CLW~@E1logj">
+                <field name="choice_ai">28</field>
+                <next>
+                  <block type="controls_if" id="wI]TV^td+6T^2+5#e~P}">
+                    <mutation else="1"></mutation>
+                    <value name="IF0">
+                      <block type="logic_compare" id="@LhKljY7{]cb}vPHgCA}">
+                        <field name="OP">NEQ</field>
+                        <value name="A">
+                          <block type="AIcamera_v4_face_expression_get_res" id="W?f-tp[]QrUIGC`N-`kv">
+                            <field name="type">expression</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="logic_null" id="sY+r`Eo,j^9f6SHgFgzm"></block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="text_print" id="jwQthJ^*(xdSx5llYnRY">
+                        <value name="TEXT">
+                          <shadow type="text" id="pHTzqN9cKr;30d2sQwqa">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="text_append_text" id="@Ai]M~UK:Zvr^T}4iYjZ">
+                            <value name="text_abc">
+                              <shadow type="text" id="^*:Cn_[-ooqvb3$HAJL,">
+                                <field name="TEXT">表情id：</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text" id="`w3k{d}$AtS5t+En)#/f">
+                                <field name="TEXT">def</field>
+                              </shadow>
+                              <block type="AIcamera_v4_face_expression_get_res" id="lZ53D]W[F#}CNUrQ1h13">
+                                <field name="type">expression</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="text_print" id="kmT4amvD3/2v1T3wnd,t">
+                            <value name="TEXT">
+                              <shadow type="text">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="text_append_text" id="_N=u?/%%[?UMN_8I%@I+">
+                                <value name="text_abc">
+                                  <shadow type="text" id="O{K*oX.EMu8}Vau`wd?x">
+                                    <field name="TEXT">表情名称：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text" id="zo5YK,N3Vxj?{Pmc_8mH">
+                                    <field name="TEXT">def</field>
+                                  </shadow>
+                                  <block type="AIcamera_v4_face_expression_get_res" id="XlkEEh;G0)LpN-G5ZzM|">
+                                    <field name="type">expression_str</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <statement name="ELSE">
+                      <block type="text_print" id="Kp2W0|~zoyZA%t*yqgZ0">
+                        <value name="TEXT">
+                          <shadow type="text" id="TF*+KD:wfXA?R%W;swvQ">
+                            <field name="TEXT">没有识别到</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

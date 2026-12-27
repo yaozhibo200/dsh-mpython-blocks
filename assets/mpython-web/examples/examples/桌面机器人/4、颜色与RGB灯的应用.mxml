@@ -1,0 +1,133 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_tablerobot_color_sensor_set_led" id="Ca-VPwx3n8G8@ts(gou6" x="238" y="188">
+    <field name="choose1">True</field>
+    <next>
+      <block type="mpython_tablerobot_color_sensor_init" id="dGGnLlAocMsS5c^~#LLN">
+        <field name="choose1">init</field>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_tablerobot_button_event" id="$^S|,L)f*F(U@kk^Kra." x="238" y="263">
+    <statement name="DO">
+      <block type="controls_repeat_forever" id="+!K3hfxm0)7G:0cd8{xn">
+        <statement name="DO">
+          <block type="controls_if" id="0q`I$+:~UFyLXOJf[~b[">
+            <mutation elseif="2" else="1"></mutation>
+            <value name="IF0">
+              <block type="mpython_tablerobot_color_sensor_color_judge" id="fed6[bsGUZ*;h;wPNpqF">
+                <field name="color">2</field>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_tablerobot_hand_color_set_color_1" id="R7F?0Yo?YcCv3(c!,WA0">
+                <field name="choose">1</field>
+                <field name="COLOUR">#33ff33</field>
+                <next>
+                  <block type="mpython_tablerobot_hand_color_set_color_1" id="YS[nY$5OsVj5PBNf8uM.">
+                    <field name="choose">2</field>
+                    <field name="COLOUR">#33ff33</field>
+                    <next>
+                      <block type="mpython_sleep_ms" id="S!PqYu2kH{M*CgT=Ic_i">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="FlC_5vq4SC{PW4JcyR2m">
+                            <field name="NUM">0.1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <value name="IF1">
+              <block type="mpython_tablerobot_color_sensor_color_judge" id="uBTPkcML|}x@_qn~RZXq">
+                <field name="color">1</field>
+              </block>
+            </value>
+            <statement name="DO1">
+              <block type="mpython_tablerobot_hand_color_set_color_1" id="zYR]^kyv7;A-;V+ulbgp">
+                <field name="choose">1</field>
+                <field name="COLOUR">#ff0000</field>
+                <next>
+                  <block type="mpython_tablerobot_hand_color_set_color_1" id="zwnIr;84Yhpnl)$*G6F{">
+                    <field name="choose">2</field>
+                    <field name="COLOUR">#ff0000</field>
+                    <next>
+                      <block type="mpython_sleep_ms" id="}3D_Q#Gf@Z-=58#/t5=n">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="dSJf[P(;+AvWlLIlFctE">
+                            <field name="NUM">0.1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <value name="IF2">
+              <block type="mpython_tablerobot_color_sensor_color_judge" id="^S)40$iK-4Gh_m103VK#">
+                <field name="color">3</field>
+              </block>
+            </value>
+            <statement name="DO2">
+              <block type="mpython_tablerobot_hand_color_set_color_1" id="u1Ru1NEr9as/}@n.haZr">
+                <field name="choose">1</field>
+                <field name="COLOUR">#3333ff</field>
+                <next>
+                  <block type="mpython_tablerobot_hand_color_set_color_1" id="i1--@{A3Rny^zo|7WV7c">
+                    <field name="choose">2</field>
+                    <field name="COLOUR">#3333ff</field>
+                    <next>
+                      <block type="mpython_sleep_ms" id="oKp!wUQ3XC9f#%hf*Hh@">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="^O47*?s(@!Q!hR8f8b,5">
+                            <field name="NUM">0.1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="mpython_tablerobot_hand_color_clear" id="o-KhD~J[r{YtJYc1Zr/F">
+                <field name="choose1">1</field>
+                <next>
+                  <block type="mpython_tablerobot_hand_color_clear" id="Z$tII?4n{nsw)QxwJj~0">
+                    <field name="choose1">2</field>
+                    <next>
+                      <block type="mpython_sleep_ms" id="/,dJS^sT6:Bnxn]]CI8}">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="OQaFbkC.9{t6db6#bD3p">
+                            <field name="NUM">0.1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="mpython_sleep_ms" id="q;X:a25ND-H,^Lyh/XWE">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="6p59epT|7if+pNpN|k$G">
+                    <field name="NUM">0.1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

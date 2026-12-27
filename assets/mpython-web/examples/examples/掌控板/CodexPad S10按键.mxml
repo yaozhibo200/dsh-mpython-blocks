@@ -1,0 +1,316 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_codexpad_init" id="s10_init" x="20" y="20">
+    <next>
+      <block type="mpython_codexpad_connect" id="s10_connect">
+        <field name="MAC"></field>
+        <next>
+          <block type="controls_repeat_forever" id="s10_forever">
+            <statement name="DO">
+              <block type="mpython_codexpad_poll" id="s10_poll">
+                <next>
+                  <block type="controls_if" id="s10_ready">
+                    <value name="IF0">
+                      <block type="mpython_codexpad_connection" id="s10_connection">
+                        <field name="STATE">ready</field>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="controls_if" id="s10_button_button_up_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_up_state">
+                            <field name="BUTTON">BUTTON_UP</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_up_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_up_text"><field name="TEXT">按下：上</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_down_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_down_state">
+                            <field name="BUTTON">BUTTON_DOWN</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_down_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_down_text"><field name="TEXT">按下：下</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_left_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_left_state">
+                            <field name="BUTTON">BUTTON_LEFT</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_left_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_left_text"><field name="TEXT">按下：左</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_right_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_right_state">
+                            <field name="BUTTON">BUTTON_RIGHT</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_right_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_right_text"><field name="TEXT">按下：右</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_square_x_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_square_x_state">
+                            <field name="BUTTON">BUTTON_SQUARE_X</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_square_x_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_square_x_text"><field name="TEXT">按下：X</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_triangle_y_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_triangle_y_state">
+                            <field name="BUTTON">BUTTON_TRIANGLE_Y</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_triangle_y_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_triangle_y_text"><field name="TEXT">按下：Y</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_cross_a_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_cross_a_state">
+                            <field name="BUTTON">BUTTON_CROSS_A</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_cross_a_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_cross_a_text"><field name="TEXT">按下：A</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_circle_b_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_circle_b_state">
+                            <field name="BUTTON">BUTTON_CIRCLE_B</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_circle_b_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_circle_b_text"><field name="TEXT">按下：B</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_l1_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_l1_state">
+                            <field name="BUTTON">BUTTON_L1</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_l1_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_l1_text"><field name="TEXT">按下：L1</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_l2_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_l2_state">
+                            <field name="BUTTON">BUTTON_L2</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_l2_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_l2_text"><field name="TEXT">按下：L2</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_l3_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_l3_state">
+                            <field name="BUTTON">BUTTON_L3</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_l3_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_l3_text"><field name="TEXT">按下：L3</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_r1_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_r1_state">
+                            <field name="BUTTON">BUTTON_R1</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_r1_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_r1_text"><field name="TEXT">按下：R1</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_r2_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_r2_state">
+                            <field name="BUTTON">BUTTON_R2</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_r2_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_r2_text"><field name="TEXT">按下：R2</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_r3_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_r3_state">
+                            <field name="BUTTON">BUTTON_R3</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_r3_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_r3_text"><field name="TEXT">按下：R3</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_select_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_select_state">
+                            <field name="BUTTON">BUTTON_SELECT</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_select_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_select_text"><field name="TEXT">按下：SELECT</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_start_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_start_state">
+                            <field name="BUTTON">BUTTON_START</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_start_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_start_text"><field name="TEXT">按下：START</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                      <block type="controls_if" id="s10_button_button_home_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="s10_button_button_home_state">
+                            <field name="BUTTON">BUTTON_HOME</field>
+                            <field name="STATE">pressed</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="s10_button_button_home_print">
+                            <value name="TEXT">
+                              <block type="text" id="s10_button_button_home_text"><field name="TEXT">按下：HOME</field></block>
+                            </value>
+                          </block>
+                        </statement>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                        </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,28 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="XY@bX~U/jdF0GRMQHztX" x="-287" y="-380">
+    <next>
+      <block type="ble_setup_ibeacon" id="Lj*`V*Qp8(X:OGW6)^~+">
+        <value name="UUID">
+          <shadow type="ble_uuid" id="6|.oSa{S1z}WplTjyBt%">
+            <field name="VALUE">'01122334-4556-6778-899a-abbccddeeff0'</field>
+          </shadow>
+        </value>
+        <value name="major">
+          <shadow type="math_number" id="G[cek#LWl!jGl+G[:.zY">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+        <value name="minor">
+          <shadow type="math_number" id="x0ksEwI8#7W{s2Ya;cPP">
+            <field name="NUM">2</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="ble_ibeacon_advertise" id="AcQumZsd`77%`MinoiL-">
+            <field name="toggle">True</field>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

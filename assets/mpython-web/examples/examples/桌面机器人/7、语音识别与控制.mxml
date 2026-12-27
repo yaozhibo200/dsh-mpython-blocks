@@ -1,0 +1,64 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_init_wifi" id="}7=}Gb=CAi:sRg$JUXH;" x="146" y="-749">
+    <value name="ssid">
+      <shadow type="text" id="u4!k!zuKe_-2C|#}%gv%">
+        <field name="TEXT">LabPlus</field>
+      </shadow>
+    </value>
+    <value name="password">
+      <shadow type="text" id="Fie@Cs;+FZA-?X{OPL|=">
+        <field name="TEXT">labplus123456</field>
+      </shadow>
+    </value>
+  </block>
+  <block type="mpython_tablerobot_button_event" id="*#GnnW[b0/Pl8}rP;L8;" x="163" y="-637">
+    <statement name="DO">
+      <block type="mpython_display_fill" id="48^XKChdDtU{9vwTgFEd">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="fQJYT;/]:s(aYj/1Sj_O">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="wom!/_iIeDw)8rbE]a{O">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="wEizxL%`BC/sHY8Q7]@H">
+                <field name="TEXT">开始录音</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_audio_start_recording" id="VHJ7b$*TYkS8:2*^B;$~">
+                <value name="volume">
+                  <shadow type="math_number" id="g3s*dSX,|B2?Al/SulgL">
+                    <field name="NUM">2</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_audio_discern_recording" id="ef/-nm:3|{Zzh+Q0mPtl">
+                    <value name="variables">
+                      <block type="mpython_audio_recording_result" id="r9423Q/YSz*Fw}Ku]0*X"></block>
+                    </value>
+                    <next>
+                      <block type="text_print" id="21[rUQ7dy7;FMrqq__JU">
+                        <value name="TEXT">
+                          <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id=")Co~vp!RSqe]%mcx!!;~">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="mpython_audio_discern_recording_result" id="r}^{+0cL`%1#NZH[w70P"></block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

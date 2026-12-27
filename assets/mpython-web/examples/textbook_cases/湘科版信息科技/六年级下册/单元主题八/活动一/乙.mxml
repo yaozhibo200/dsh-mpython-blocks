@@ -1,0 +1,98 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="^:2Wi,x?@yv00kpr9RlW" x="-37" y="312">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="l:V+vhL^/?dJ4kf`x%6e">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="xAOu~4*W7~cGag|qM=U=">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="17)U:~ju9+p@~Uc%F6gb"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_siot_init" id=";gg42#s8CQ!cb4|DK5lH">
+                <value name="CLIENT_ID">
+                  <shadow type="text" id="lW2#1qwUBb99/v5ALA0U">
+                    <field name="TEXT">yi</field>
+                  </shadow>
+                </value>
+                <value name="SERVER">
+                  <shadow type="text" id="2{X0Ybt-+hy2hssj#XtL">
+                    <field name="TEXT">192.168.1.150</field>
+                  </shadow>
+                </value>
+                <value name="IOT_USER">
+                  <shadow type="text" id="O;*j7,1ACXOg72N-g|Ai">
+                    <field name="TEXT">siot</field>
+                  </shadow>
+                </value>
+                <value name="IOT_PWD">
+                  <shadow type="text" id="Pf#:h*i9Sg$DdmoUpsIz">
+                    <field name="TEXT">zhangkong</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_connect" id="/zejoa@Q@`Tq-]r}msh8">
+                    <next>
+                      <block type="hunan_dengdaizhidao" id="@S4|Ax1d]?~}]bNDD(zw">
+                        <value name="BOOL">
+                          <block type="hunan_mpython_siot_isconnected" id="oE_VF]Y-MX@s1QBAo!C^"></block>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_siot_subscribe" id="#{hLW-rD}BoDKQD{-Mm+">
+                            <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="tJCR5yq/gfZP^[Qlfl|a">
+                                <field name="TEXT">远程/开关</field>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_siot_receive_msg" id="vV@wN^gty6yc-S}.:#5}" x="-38" y="687">
+    <field name="TOPIC">远程/开关</field>
+    <value name="msg">
+      <shadow type="text" id="BQ8%VOzp*4cDi#v?h;0k">
+        <field name="TEXT">on</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="hunan_mpython_set_rgb_list_color" id="!kd^y,Yx}lc#lG*C1:UP">
+        <field name="COLOUR">#ffffff</field>
+        <value name="num">
+          <shadow type="hunan_mpython_rgb_list" id="{O}_j2-5U0ONQaJ5XW+z">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_siot_receive_msg" id="moQ5^yL?ZtY28WB`]IPg" x="-38" y="812">
+    <field name="TOPIC">远程/开关</field>
+    <value name="msg">
+      <shadow type="text" id="I3m-:y#G9*iy}/^;:i*e">
+        <field name="TEXT">off</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="hunan_mpython_off_rgb_list" id="CHr}7(1FEpkjo+fU_8OZ">
+        <value name="num">
+          <shadow type="hunan_mpython_rgb_list" id="zUz0EF-Vc|eIay2{nvLV">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

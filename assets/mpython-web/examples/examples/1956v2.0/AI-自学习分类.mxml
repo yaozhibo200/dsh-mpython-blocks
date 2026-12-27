@@ -1,0 +1,115 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="_1956v2_ai_self_learning_init" id="uV`q(;nP%dx)?hEMU4g`" x="163" y="138">
+    <value name="class_num">
+      <block type="math_number" id="vR8g,Dj7e}E$(ja*:N62">
+        <field name="NUM">3</field>
+      </block>
+    </value>
+    <value name="sample_num">
+      <block type="math_number" id="mcJO=@Sv8{$U[T.Z%-J5">
+        <field name="NUM">2</field>
+      </block>
+    </value>
+    <next>
+      <block type="_1956v2_ai_self_learning_set_labels" id="oDUbaE!mQg/yxe+dQA=5">
+        <value name="label">
+          <block type="dict_ai_labels" id="|dD`P*Qa{g+j1k@d_5be">
+            <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+            <value name="ADD0">
+              <block type="text" id="t=d+As?MK{#ve~%[7MsK">
+                <field name="TEXT">苹果</field>
+              </block>
+            </value>
+            <value name="ADD1">
+              <block type="text" id="^GNXY|#iIlV:nhNL~dC-">
+                <field name="TEXT">香蕉</field>
+              </block>
+            </value>
+            <value name="ADD2">
+              <block type="text" id="LP/}AJa{cpccn~0,d[q@">
+                <field name="TEXT">西瓜</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="_1956v2_ai_self_learning_train" id="h{wB3v/:^=Ub16yEJ`aI">
+            <next>
+              <block type="_1956v2_ai_self_learning_save_model" id="o8~4HSj/(h/!`XOx4vTQ">
+                <value name="path">
+                  <shadow type="text" id="Mpe6pE(w}QpDLBgk;31X">
+                    <field name="TEXT">/data/AI_DATA/self_learning/</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="_1956v2_ai_self_learning_load_model" id="9saL9V!Ir,*QiWlko$L(">
+                    <value name="path">
+                      <shadow type="text" id="/QK{D%[}0exj_-Sv%(gN">
+                        <field name="TEXT">/data/AI_DATA/self_learning/</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="controls_repeat_forever" id="ET0/F1]-9#wwa*d[~e~4">
+                        <statement name="DO">
+                          <block type="_1956v2_ai_self_learning_recognize" id="4wGXe-yl;YkQG3mGq9Xf">
+                            <next>
+                              <block type="text_print" id="(!cy766-7QmD+p.F^SS6">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="_1956v2_ai_self_learning_get_res" id="5BrAU?Z5o,AHB#u/}s=`">
+                                    <field name="type">category</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="s`iDivij1]Y`{|E0t3Cz">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="l3;alu)7AXkL}#6f;[:f">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="_1956v2_ai_self_learning_get_res" id="oYHs|fo,*m*QbOwylZs(">
+                                        <field name="type">id</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="w%%BoN.sGnA:p1gU,g$C">
+                                        <value name="TEXT">
+                                          <shadow type="text">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="_1956v2_ai_self_learning_get_res" id="JR5QK%M2u|,3%1EVGM2j">
+                                            <field name="type">score</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_sleep_ms" id="V5/^YHEi2zQ3^un/e?9a">
+                                            <field name="ms_us">s</field>
+                                            <value name="duration">
+                                              <shadow type="math_number" id="sc^wA7VY_[D`TEUGLBw=">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

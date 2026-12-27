@@ -1,0 +1,89 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="XT#_*q=uq~R.bt|09S1A">i</variable>
+  </variables>
+  <block type="mpython_main" id="websocket-main" x="-420" y="-360">
+    <next>
+      <block type="mpython3_init_wifi" id="websocket-wifi">
+        <field name="ssid"></field>
+        <field name="password"></field>
+        <next>
+          <block type="mpython_websockets_connect" id="websocket-connect">
+            <value name="URI">
+              <shadow type="text" id="websocket-uri">
+                <field name="TEXT">wss://echo.websocket.org</field>
+              </shadow>
+            </value>
+            <value name="URI_PATH">
+              <shadow type="text" id="websocket-uri-path">
+                <field name="TEXT"></field>
+              </shadow>
+            </value>
+            <value name="FILE_PATH">
+              <shadow type="text" id="websocket-file-path">
+                <field name="TEXT"></field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_for" id="/@t+$f~fF7$WARR;vuEJ">
+                    <field name="VAR" id="XT#_*q=uq~R.bt|09S1A">i</field>
+                    <value name="FROM">
+                      <shadow type="math_number" id="aR=@MB}wxe+U-r?^NWHs">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                    <value name="TO">
+                      <shadow type="math_number" id="rne{.!5#93UH`x(g;Cdh">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <value name="BY">
+                      <shadow type="math_number" id="SsrSkbfF1D_b!~!P4ZB6">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                    <statement name="DO">
+                      <block type="mpython_websockets_send" id="rFW$ym/4+cskGMa9wPj^">
+                        <value name="DATA">
+                          <shadow type="text" id="MXYWGra/+z1|Pw4XN26V">
+                            <field name="TEXT">hello from mPython</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="text_print" id="websocket-print">
+                            <value name="TEXT">
+                              <block type="mpython_bytes_decode" id="]7cPEmL[Vk$u,;f{KfVD">
+                                <value name="bytes_decode">
+                                  <shadow type="text" id="]8nJv:}VZL,Z7(NiYoi_">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_websockets_recv" id="websocket-recv"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="::8Rc`%.%kDI65gS;G93">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="gIkdwz@sn-M~yl6Z!22o">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_websockets_close" id="websocket-close"></block>
+                    </next>
+                  </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

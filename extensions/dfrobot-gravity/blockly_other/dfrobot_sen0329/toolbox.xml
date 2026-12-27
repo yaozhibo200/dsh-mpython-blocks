@@ -1,0 +1,8 @@
+<category name="TF03 ToF 激光测距（180m）（SEN0329）" colour="#0087BD">
+    <block type="dfr_sen0329_update">
+      <field name="TX">16</field>
+      <field name="RX">15</field>
+    </block>
+    <block type="dfr_sen0329_distance"></block>
+    <block type="dfr_sen0329_valid"></block>
+</category>

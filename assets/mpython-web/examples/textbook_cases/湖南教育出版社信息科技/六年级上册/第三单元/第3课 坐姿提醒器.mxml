@@ -1,0 +1,315 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="1+m^K]7|D4q8H)5]`5G;">my_jishu</variable>
+  </variables>
+  <block type="mpython_main" id="/-i9w(?G5*RQgU1}aV^K" x="138" y="-137">
+    <next>
+      <block type="variables_set" id="?;I$k(w#x@_DGFaJ9K+E">
+        <field name="VAR" id="1+m^K]7|D4q8H)5]`5G;">my_jishu</field>
+        <value name="VALUE">
+          <block type="math_number" id="|AfwaQSF/m3~m}Y.-/Ok">
+            <field name="NUM">0</field>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_bluebit_mp3_1_init" id="}MdBo7(mw=.$-alvZ6Oh">
+            <field name="COMNUM">1</field>
+            <value name="mp3_tx">
+              <shadow type="uart_tx_pin" id="IAJSNqPt:O^iN^m5ma/t">
+                <field name="uart_tx_pin">16</field>
+              </shadow>
+            </value>
+            <value name="mp3_rx">
+              <shadow type="mp3_uart_rx_pin" id="2G~kHL2)9C,3O8ZGmxZ,">
+                <field name="uart_rx_pin">-</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_bluebit_mp3_1_volume" id="5caOS43tt5QKrzuzTe*[">
+                <field name="COMNUM">1</field>
+                <value name="volume_level">
+                  <shadow type="math_number" id="1De+ZpRG.u)d42|~Jrg*">
+                    <field name="NUM">15</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_bluebit_mp3_1_play_song" id="tlWFf=qiQTj1N5WOplOQ">
+                    <field name="COMNUM">1</field>
+                    <value name="song_order">
+                      <shadow type="math_number" id="-ez%Efpq6NR-a}mcOvmn">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="controls_repeat_forever" id="}cEBnqZ5IMo1O@tRj`)y">
+                        <statement name="DO">
+                          <block type="mpython_display_fill" id="66l22hrYuu!fyd%o,VEJ">
+                            <field name="display_fill">fill(0)</field>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id="l1|_J*BN?@d8Hv2p(C6q">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="v(7z}GRJx4*E-bT0-1?t">
+                                    <field name="mpython_4_lines">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="Y97.yr:z8mlLm4}?vXc3">
+                                    <field name="TEXT">Hello, world!</field>
+                                  </shadow>
+                                  <block type="text_join" id="lre*w/Y=-!KXz}:HE/+,">
+                                    <mutation items="2"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="Fug%;BAv)/pmWbC@mZ[I">
+                                        <field name="TEXT">检测距离：</field>
+                                      </block>
+                                    </value>
+                                    <value name="ADD1">
+                                      <block type="mpython_bluebit_ultrasonic" id="DC?_N:Q0z-`cbFJqiK[I"></block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="Ox/ht63M/iDMFP`(y5i)">
+                                    <next>
+                                      <block type="controls_if" id="E/N)q.ZMV[Z$:]}3pTQb">
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="H$tD$/*@NOfp%{xbs5*)">
+                                            <field name="OP">GTE</field>
+                                            <value name="A">
+                                              <block type="mpython_bluebit_ultrasonic" id="tdqe6|K$L3/u~HKFW0fq"></block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="57w;TtC]Qjq^1-[iJCHh">
+                                                <field name="NUM">50</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_sleep_ms" id="mR,T$@57:H/{4;Y|*8{;">
+                                            <field name="ms_us">s</field>
+                                            <value name="duration">
+                                              <shadow type="math_number" id="NP55u+E0@LYgViM.y_ql">
+                                                <field name="NUM">10</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="controls_if" id="NLa2.-vT]94HT~jJ}i?H">
+                                                <value name="IF0">
+                                                  <block type="logic_compare" id="By5VXU8-?{k0c0U13qMw">
+                                                    <field name="OP">GTE</field>
+                                                    <value name="A">
+                                                      <block type="mpython_bluebit_ultrasonic" id="J{#Z6)$y0#u)m7*=;.)q"></block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="math_number" id=";/ahpM3*z4?EY_X%rEL@">
+                                                        <field name="NUM">50</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="mpython_bluebit_mp3_1_play_song" id="MsBFK`,vXd}E_1gWsIlR">
+                                                    <field name="COMNUM">1</field>
+                                                    <value name="song_order">
+                                                      <shadow type="math_number" id="ym*9q#S=rxV,g$)q02db">
+                                                        <field name="NUM">2</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="math_change" id="3eL*]x]4Suw*K0[ej=CH">
+                                                        <field name="VAR" id="1+m^K]7|D4q8H)5]`5G;">my_jishu</field>
+                                                        <value name="DELTA">
+                                                          <shadow type="math_number" id="mAr%:HHW0CB4O#lgHiM{">
+                                                            <field name="NUM">1</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="controls_if" id="^wY1Uf98KVHqT33]6#O~">
+                                            <value name="IF0">
+                                              <block type="logic_compare" id="]0n!~Q_)~7)VN|qlKOg:">
+                                                <field name="OP">LT</field>
+                                                <value name="A">
+                                                  <block type="mpython_bluebit_ultrasonic" id="YT-;5[v1I5iP]!eL-GFM"></block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="Xi2QBwryr,*O[=,f4N`(">
+                                                    <field name="NUM">33</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="mpython_sleep_ms" id="p6gF#V1S8t%0J%w32(9,">
+                                                <field name="ms_us">s</field>
+                                                <value name="duration">
+                                                  <shadow type="math_number" id="#$UAp(ZtR;TN,[nfquT8">
+                                                    <field name="NUM">10</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="controls_if" id="dKO@L=m023R-zmAgdWI*">
+                                                    <value name="IF0">
+                                                      <block type="logic_compare" id="|^Z+J?|01|hBdWhtL4!A">
+                                                        <field name="OP">LT</field>
+                                                        <value name="A">
+                                                          <block type="mpython_bluebit_ultrasonic" id="]n84I(#$_NqzV84^r{YA"></block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="f`|C11N++e9rrq,.Bd7/">
+                                                            <field name="NUM">33</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="mpython_bluebit_mp3_1_play_song" id=",*#/rG{K1Qy/j1A]FJ@(">
+                                                        <field name="COMNUM">1</field>
+                                                        <value name="song_order">
+                                                          <shadow type="math_number" id="4f7f2oAj=.4D%[f{ClTm">
+                                                            <field name="NUM">3</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="math_change" id="iW+N.`S,sximHky/xU0`">
+                                                            <field name="VAR" id="1+m^K]7|D4q8H)5]`5G;">my_jishu</field>
+                                                            <value name="DELTA">
+                                                              <shadow type="math_number" id="Jx`viZ*ZIH-753NAngBw">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </statement>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                            <next>
+                                              <block type="controls_if" id="b+#fPKks[Mp!=RKqEZd[">
+                                                <value name="IF0">
+                                                  <block type="logic_operation_2" id="jR($m:is`]?G[IP|(G/$">
+                                                    <field name="OP">AND</field>
+                                                    <value name="A">
+                                                      <block type="logic_compare" id="8?ez~V_#8]Gze2BU_6,3">
+                                                        <field name="OP">GTE</field>
+                                                        <value name="A">
+                                                          <block type="mpython_bluebit_ultrasonic" id="/hiW=Baqqt_ciDhL4XUr"></block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="y$mc^_qqUi;KZT[(Vd]G">
+                                                            <field name="NUM">33</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="logic_compare" id="CVVY,VwFY|W8/W6F7Mq.">
+                                                        <field name="OP">LT</field>
+                                                        <value name="A">
+                                                          <block type="mpython_bluebit_ultrasonic" id="QZrF+kkBx[]Hh{h^DYAZ"></block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="}-k@Lf%:/h+*RT8ZY[|v">
+                                                            <field name="NUM">50</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="variables_set" id="p8w6=cmv.TFsdTMe]t[M">
+                                                    <field name="VAR" id="1+m^K]7|D4q8H)5]`5G;">my_jishu</field>
+                                                    <value name="VALUE">
+                                                      <block type="math_number" id="G}[a9~6$FrQ]?xauvv%k">
+                                                        <field name="NUM">0</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_bluebit_mp3_1_volume" id="%LM0`TvTRbiunlweg1G!">
+                                                        <field name="COMNUM">1</field>
+                                                        <value name="volume_level">
+                                                          <shadow type="math_number" id="Sh1[2W4f89fze^j`O+TM">
+                                                            <field name="NUM">15</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="controls_if" id="SdqqgV7@(XA|D%*@A48_">
+                                                    <value name="IF0">
+                                                      <block type="logic_compare" id="rPH(ja_+;q?b6itj-CtO">
+                                                        <field name="OP">GTE</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id="iOEiThyNjh%dM;8#SD6X">
+                                                            <field name="VAR" id="1+m^K]7|D4q8H)5]`5G;">my_jishu</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="V~=vPY(t]]H=sLfz*]w,">
+                                                            <field name="NUM">3</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="mpython_bluebit_mp3_1_volume" id="W_1Ge:9f:)%Yx.3Vu)RX">
+                                                        <field name="COMNUM">1</field>
+                                                        <value name="volume_level">
+                                                          <shadow type="math_number" id="`H.w};~kCaR*VA1,kuE9">
+                                                            <field name="NUM">30</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_bluebit_mp3_1_play_song" id="t+:N?R`8(h]SJ4Q6**~:">
+                                                            <field name="COMNUM">1</field>
+                                                            <value name="song_order">
+                                                              <shadow type="math_number" id="V.jpQ.AI_Sjdx~4=_xE8">
+                                                                <field name="NUM">4</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </statement>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

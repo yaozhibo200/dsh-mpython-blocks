@@ -1,0 +1,220 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="aqara_link_temperature_var">temperature_c</variable>
+    <variable id="aqara_link_humidity_var">humidity_pct</variable>
+    <variable id="aqara_link_last_action_var">last_curtain_action</variable>
+  </variables>
+  <block type="mpython_main" id="aqara_link_main" x="30" y="30">
+    <comment pinned="false" h="180" w="520">教学示例：先填写 Wi-Fi 和项目密钥，并把 DEVICE_CODE 替换为当前项目的设备短编号。Aqara 读数新鲜度可能未知，请先现场确认窗帘状态并人工监督。温度≥28℃关闭窗帘，≤26℃打开窗帘，中间区间保持最近提交动作；湿度≥70%只在控制台提示，不控制窗帘。每 60 秒读取一次，不可用作安全联锁或无人值守控制。</comment>
+    <next>
+      <block type="mpython_init_wifi" id="aqara_link_wifi">
+        <value name="ssid">
+          <shadow type="text" id="aqara_link_wifi_ssid"><field name="TEXT"></field></shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id="aqara_link_wifi_password"><field name="TEXT"></field></shadow>
+        </value>
+        <next>
+          <block type="aqara_project_init" id="aqara_link_project_init">
+            <value name="KEY">
+              <shadow type="text" id="aqara_link_project_key"><field name="TEXT"></field></shadow>
+            </value>
+            <next>
+              <block type="variables_set" id="aqara_link_action_initial">
+                <field name="VAR" id="aqara_link_last_action_var">last_curtain_action</field>
+                <value name="VALUE">
+                  <shadow type="text" id="aqara_link_action_unknown"><field name="TEXT">unknown</field></shadow>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="aqara_link_poll_loop">
+                    <statement name="DO">
+                      <block type="variables_set" id="aqara_link_temperature_read">
+                        <field name="VAR" id="aqara_link_temperature_var">temperature_c</field>
+                        <value name="VALUE">
+                          <block type="aqara_project_temperature_humidity" id="aqara_link_temperature">
+                            <value name="ENDPOINT">
+                              <shadow type="text" id="aqara_link_temperature_endpoint"><field name="TEXT">DEVICE_CODE</field></shadow>
+                            </value>
+                            <field name="METRIC">temperature_c</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="aqara_link_temperature_not_none_control">
+                            <value name="IF0">
+                              <block type="logic_compare" id="aqara_link_temperature_not_none">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="aqara_link_temperature_guard_value">
+                                    <field name="VAR" id="aqara_link_temperature_var">temperature_c</field>
+                                  </block>
+                                </value>
+                                <value name="B"><block type="logic_null" id="aqara_link_temperature_none"></block></value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="controls_if" id="aqara_link_temperature_high_control">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="aqara_link_temperature_high_compare">
+                                    <field name="OP">GTE</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="aqara_link_temperature_high_value">
+                                        <field name="VAR" id="aqara_link_temperature_var">temperature_c</field>
+                                      </block>
+                                    </value>
+                                    <value name="B"><shadow type="math_number" id="aqara_link_temperature_high"><field name="NUM">28</field></shadow></value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="controls_if" id="aqara_link_close_not_repeated_control">
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="aqara_link_close_not_repeated_compare">
+                                        <field name="OP">NEQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="aqara_link_close_last_action">
+                                            <field name="VAR" id="aqara_link_last_action_var">last_curtain_action</field>
+                                          </block>
+                                        </value>
+                                        <value name="B"><shadow type="text" id="aqara_link_close_action_text"><field name="TEXT">close</field></shadow></value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="aqara_project_command" id="aqara_link_curtain_close">
+                                        <field name="ACTION">close</field>
+                                        <value name="ENDPOINT">
+                                          <shadow type="text" id="aqara_link_curtain_endpoint_close"><field name="TEXT">DEVICE_CODE</field></shadow>
+                                        </value>
+                                        <next>
+                                          <block type="variables_set" id="aqara_link_record_close">
+                                            <field name="VAR" id="aqara_link_last_action_var">last_curtain_action</field>
+                                            <value name="VALUE"><shadow type="text" id="aqara_link_close_record_text"><field name="TEXT">close</field></shadow></value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="controls_if" id="aqara_link_temperature_low_control">
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="aqara_link_temperature_low_compare">
+                                        <field name="OP">LTE</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="aqara_link_temperature_low_value">
+                                            <field name="VAR" id="aqara_link_temperature_var">temperature_c</field>
+                                          </block>
+                                        </value>
+                                        <value name="B"><shadow type="math_number" id="aqara_link_temperature_low"><field name="NUM">26</field></shadow></value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="controls_if" id="aqara_link_open_not_repeated_control">
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="aqara_link_open_not_repeated_compare">
+                                            <field name="OP">NEQ</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="aqara_link_open_last_action">
+                                                <field name="VAR" id="aqara_link_last_action_var">last_curtain_action</field>
+                                              </block>
+                                            </value>
+                                            <value name="B"><shadow type="text" id="aqara_link_open_action_text"><field name="TEXT">open</field></shadow></value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="aqara_project_command" id="aqara_link_curtain_open">
+                                            <field name="ACTION">open</field>
+                                            <value name="ENDPOINT">
+                                              <shadow type="text" id="aqara_link_curtain_endpoint_open"><field name="TEXT">DEVICE_CODE</field></shadow>
+                                            </value>
+                                            <next>
+                                              <block type="variables_set" id="aqara_link_record_open">
+                                                <field name="VAR" id="aqara_link_last_action_var">last_curtain_action</field>
+                                                <value name="VALUE"><shadow type="text" id="aqara_link_open_record_text"><field name="TEXT">open</field></shadow></value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="variables_set" id="aqara_link_humidity_read">
+                                <field name="VAR" id="aqara_link_humidity_var">humidity_pct</field>
+                                <value name="VALUE">
+                                  <block type="aqara_project_temperature_humidity" id="aqara_link_humidity">
+                                    <value name="ENDPOINT">
+                                      <shadow type="text" id="aqara_link_humidity_endpoint"><field name="TEXT">DEVICE_CODE</field></shadow>
+                                    </value>
+                                    <field name="METRIC">humidity_pct</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="controls_if" id="aqara_link_humidity_not_none_control">
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="aqara_link_humidity_not_none">
+                                        <field name="OP">NEQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="aqara_link_humidity_guard_value">
+                                            <field name="VAR" id="aqara_link_humidity_var">humidity_pct</field>
+                                          </block>
+                                        </value>
+                                        <value name="B"><block type="logic_null" id="aqara_link_humidity_none"></block></value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="controls_if" id="aqara_link_humidity_warning">
+                                        <mutation else="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="aqara_link_humidity_high_compare">
+                                            <field name="OP">GTE</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="aqara_link_humidity_high_value">
+                                                <field name="VAR" id="aqara_link_humidity_var">humidity_pct</field>
+                                              </block>
+                                            </value>
+                                            <value name="B"><shadow type="math_number" id="aqara_link_humidity_high"><field name="NUM">70</field></shadow></value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="text_print" id="aqara_link_humidity_warning_print">
+                                            <value name="TEXT"><shadow type="text" id="aqara_link_humidity_warning_text"><field name="TEXT">湿度偏高</field></shadow></value>
+                                          </block>
+                                        </statement>
+                                        <statement name="ELSE">
+                                          <block type="text_print" id="aqara_link_humidity_reading_print">
+                                            <value name="TEXT">
+                                              <block type="variables_get" id="aqara_link_humidity_print_value">
+                                                <field name="VAR" id="aqara_link_humidity_var">humidity_pct</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="aqara_link_poll_wait">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration"><shadow type="math_number" id="aqara_link_poll_seconds"><field name="NUM">60</field></shadow></value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

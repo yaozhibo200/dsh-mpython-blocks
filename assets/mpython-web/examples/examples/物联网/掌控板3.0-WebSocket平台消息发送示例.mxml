@@ -1,0 +1,61 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="relay-sender-main" x="-420" y="-360">
+    <next>
+      <block type="mpython3_init_wifi" id="relay-sender-wifi">
+        <field name="ssid"></field>
+        <field name="password"></field>
+        <next>
+          <block type="mpython_ws_relay_connect" id="relay-sender-connect">
+            <value name="URL">
+              <shadow type="text" id="relay-sender-url">
+                <field name="TEXT">wss://iot.mpython.cn/ws/relay</field>
+              </shadow>
+            </value>
+            <value name="PROJECT_KEY">
+              <shadow type="text" id="relay-sender-key">
+                <field name="TEXT">YOUR_PROJECT_KEY</field>
+              </shadow>
+            </value>
+            <value name="CHANNEL">
+              <shadow type="text" id="relay-sender-channel">
+                <field name="TEXT">classroom-1</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_repeat_ext" id="relay-sender-loop">
+                <value name="TIMES">
+                  <shadow type="math_number" id="relay-sender-loop-count">
+                    <field name="NUM">999999</field>
+                  </shadow>
+                </value>
+                <statement name="DO">
+                  <block type="mpython_ws_relay_send" id="relay-sender-send">
+                    <value name="DATA">
+                      <shadow type="text" id="relay-sender-message">
+                        <field name="TEXT">hello from sender</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="relay-sender-delay">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="relay-sender-delay-value">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpython_ws_relay_close" id="relay-sender-close"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

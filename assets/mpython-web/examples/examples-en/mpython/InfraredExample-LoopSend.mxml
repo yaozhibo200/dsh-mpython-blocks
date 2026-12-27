@@ -1,0 +1,68 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="c%iEUVR^K`J_UqLZ~D5]">ir_buff</variable>
+  </variables>
+  <block type="mpython_main" id="jR8lj{4X+p$gsaNTD*O^" x="-262" y="-337">
+    <next>
+      <block type="variables_set" id="o-wc.IV7%eK9@4jtYgp!">
+        <field name="VAR" id="c%iEUVR^K`J_UqLZ~D5]">ir_buff</field>
+        <value name="VALUE">
+          <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number" id="Z94C!g(t$o?;Q=rZ{khs">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="mpython_parrot_ir_encode_nec" id="3H5kp+oT4EVOgV0Exi}S">
+            <value name="user_code">
+              <shadow type="math_number" id="2u(DD1PCji(x/2D:jmW[">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+            <value name="command_code">
+              <shadow type="math_number" id="?jEW]O_n%Yn[^k@~KlBj">
+                <field name="NUM">85</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="|%SHe|@.DD_mNT/sI#~m">
+            <statement name="DO">
+              <block type="mpython_parrot_ir_send" id="]b[_36[%$$R|z[9D^cmP">
+                <field name="repeat_en">1</field>
+                <value name="buff">
+                  <block type="variables_get" id="GCk)Cb,1onKP]TrGi._w">
+                    <field name="VAR" id="c%iEUVR^K`J_UqLZ~D5]">ir_buff</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_sleep_ms" id="n?uSv4nb%Q?4(Qb=Ik#^">
+                    <field name="ms_us">s</field>
+                    <value name="duration">
+                      <shadow type="math_number" id=":3=_(fbcRu_hI%@fHEej">
+                        <field name="NUM">3</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_parrot_ir_stop_send" id="o+9-laNh}m=r)-a1Dpc}">
+                        <next>
+                          <block type="mpython_sleep_ms" id="(RID.9Xw0w__Xm]|]7kJ">
+                            <field name="ms_us">s</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="5#:[G/,Mgb@0$r]Y$_qF">
+                                <field name="NUM">3</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

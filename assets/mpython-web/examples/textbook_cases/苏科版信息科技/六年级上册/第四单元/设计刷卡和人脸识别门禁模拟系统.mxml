@@ -1,0 +1,311 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="L#J=s../h`^)(|E/~E`T">audio_file_1</variable>
+    <variable id="bAMU~|dreEd*,QMafm+j">audio_file_2</variable>
+  </variables>
+  <block type="mpython_main" id="4OkTGXQD=NC2$bZH;#l!" x="238" y="-62">
+    <next>
+      <block type="process_control_servo" id="C73jlS]=|%7YAP^|t{7Q">
+        <value name="servo_angle">
+          <shadow type="math_number" id="[x`PoA_kQ5Q$JH4lAcT5">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="process_control_AIcamera_uart_init" id="Lf.I`ony0cF-0P~oCI#E">
+            <next>
+              <block type="process_control_AIcamera_face_recognization_init" id="-[y_?_#xD{uD7:xsp.oC">
+                <value name="face_num">
+                  <block type="math_number" id="OTM5($,2u_0%{@Y/M@#B">
+                    <field name="NUM">1</field>
+                  </block>
+                </value>
+                <value name="accuracy">
+                  <block type="math_number" id="oA=OqtKP`Z}jM]Is$yPJ">
+                    <field name="NUM">80</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_init_wifi" id="rpnw{UcZEY]Gn^zX,B4n">
+                    <value name="ssid">
+                      <shadow type="text" id="yMO|uzr9Xsx%aR;-R6`?">
+                        <field name="TEXT"></field>
+                      </shadow>
+                    </value>
+                    <value name="password">
+                      <shadow type="text" id="E1{CgJvVVD{UX-$CFrkg">
+                        <field name="TEXT"></field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="?M:uB,n:.Hoy](5k5Rsb">
+                        <field name="VAR" id="L#J=s../h`^)(|E/~E`T">audio_file_1</field>
+                        <value name="VALUE">
+                          <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                            <field name="NUM">0</field>
+                          </shadow>
+                          <block type="text" id="XGN%S*$53.KoeJHz3SZW">
+                            <field name="TEXT">tts1.pcm</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="`A/6f8K}hzoN1:5mFkQo">
+                            <field name="VAR" id="bAMU~|dreEd*,QMafm+j">audio_file_2</field>
+                            <value name="VALUE">
+                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                <field name="NUM">0</field>
+                              </shadow>
+                              <block type="text" id="KXN0iN7pp8=c;CoeQIb4">
+                                <field name="TEXT">tts2.pcm</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="xunfei_speech_tts" id="+U0LH)d}[#2N0De.qaYT">
+                                <value name="APPID">
+                                  <shadow type="text" id="{*I,VjA7_OP!H*y]7N/]">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                </value>
+                                <value name="APISecret">
+                                  <shadow type="text" id="/}:eP9LQ/Q6Nb:7cI2A[">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                </value>
+                                <value name="APIKey">
+                                  <shadow type="text" id="UBo#tca,M!qX-a/H+U52">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                </value>
+                                <value name="Text">
+                                  <shadow type="text" id=":8FV_5pxZjCXE}$=CJPd">
+                                    <field name="TEXT">开启刷卡识别和人脸识别</field>
+                                  </shadow>
+                                </value>
+                                <value name="AudioFile">
+                                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="fs6XWo[2/%5YIjJ/H7l?">
+                                    <field name="VAR" id="L#J=s../h`^)(|E/~E`T">audio_file_1</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="xunfei_speech_tts" id="=:SR6Elq0HmpF~u1Lxgz">
+                                    <value name="APPID">
+                                      <shadow type="text" id="hpZj:Pk]V,]kX1Z{j33j">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                    </value>
+                                    <value name="APISecret">
+                                      <shadow type="text" id="T,Jhk[fJ6mUhM`Y+gUW3">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                    </value>
+                                    <value name="APIKey">
+                                      <shadow type="text" id="(#$?bH%R#$~9z{pL?Z~N">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                    </value>
+                                    <value name="Text">
+                                      <shadow type="text" id="jF`S)vFjPY+%`nGaJ782">
+                                        <field name="TEXT">识别成功，门开了</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="AudioFile">
+                                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="variables_get" id="@7Zz}@E{~E$A-5Z~Q@!_">
+                                        <field name="VAR" id="bAMU~|dreEd*,QMafm+j">audio_file_2</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_audio_init" id="/7PO][9X.CjK}`$OBu/:">
+                                        <next>
+                                          <block type="mpython_audio_set_volume" id="rK!W%?nf%@tNDr0!?Ph6">
+                                            <value name="volume">
+                                              <shadow type="math_number" id="ATqf.Z37a;o/M)EwPm1Z">
+                                                <field name="NUM">100</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_audio_play" id="ufU7Kbd,9-z}1uinU=$q">
+                                                <value name="url">
+                                                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id=")K)#k^M7vPROGU:z40dt">
+                                                    <field name="VAR" id="L#J=s../h`^)(|E/~E`T">audio_file_1</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_audio_deinit" id="Zn=@I78VtME5HLJkFO#l">
+                                                    <next>
+                                                      <block type="controls_repeat_forever" id="UmjBz%]uDZ~yvMM:4C@]">
+                                                        <statement name="DO">
+                                                          <block type="mpython_AIcamera_face_recognization_recognize" id="}G1Ot_nV@KzboS*Z2rMs">
+                                                            <next>
+                                                              <block type="process_control_newrfid_scan" id="r)mCouBo(VOY6,r)27Iz">
+                                                                <next>
+                                                                  <block type="controls_if" id="8riTg.CCutj]tWMATWGr">
+                                                                    <value name="IF0">
+                                                                      <block type="logic_operation_2" id="ZFr@wx^--~YojJe^7OqM">
+                                                                        <field name="OP">OR</field>
+                                                                        <value name="A">
+                                                                          <block type="logic_operation_2" id="Ln5ZtsN+UP*#`()[Ojr9">
+                                                                            <field name="OP">AND</field>
+                                                                            <value name="A">
+                                                                              <block type="logic_compare" id="OoO_^[}=l}HxMo4Z7aQE">
+                                                                                <field name="OP">NEQ</field>
+                                                                                <value name="A">
+                                                                                  <block type="mpython_AIcamera_face_recognization_recognize_result" id="YRzuz-O184bUf/A|KrC8">
+                                                                                    <field name="result">0</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="logic_null" id="De17=}Gi%f^kX%(dyxz-"></block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="logic_compare" id="%aFCGU0Rb1+cky*=I{}G">
+                                                                                <field name="OP">NEQ</field>
+                                                                                <value name="A">
+                                                                                  <block type="mpython_AIcamera_face_recognization_recognize_result" id="Z3CqDWosz1-PRmi^R#i^">
+                                                                                    <field name="result">0</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="math_number" id="zgE`YJ1MwtCs@du2ie{I">
+                                                                                    <field name="NUM">-1</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="B">
+                                                                          <block type="logic_operation_2" id="oe,u!DkA7dT.5sR`0@yQ">
+                                                                            <field name="OP">AND</field>
+                                                                            <value name="A">
+                                                                              <block type="process_control_newrfid_scan_assignment" id="0w,!$B;w0rNC3]t6y8yS"></block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="logic_compare" id="3Z2MoEVJMUGZ?Aj++PY3">
+                                                                                <field name="OP">EQ</field>
+                                                                                <value name="A">
+                                                                                  <block type="process_control_newrfid_getserial" id="Eccu66oZ{Yr@xSxd0g,N"></block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="math_number" id="c(JJ8]V!N:AyyP4)]XA{">
+                                                                                    <field name="NUM">3171247834</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                    <statement name="DO0">
+                                                                      <block type="process_control_servo" id="S-l?.$3Z`^.MfkR9dXhq">
+                                                                        <value name="servo_angle">
+                                                                          <shadow type="math_number" id=";~=c+o.02Ah#Ov!;VL1H">
+                                                                            <field name="NUM">90</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="mpython_audio_init" id=":wA*ND4GX%Vfr9Y~o9(*">
+                                                                            <next>
+                                                                              <block type="mpython_audio_set_volume" id="2Z*H+A8nO9!mr(Tnnnr_">
+                                                                                <value name="volume">
+                                                                                  <shadow type="math_number" id="BBcLnY.$%6ze@^Ha*U1T">
+                                                                                    <field name="NUM">100</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <next>
+                                                                                  <block type="mpython_audio_play" id=")M{H7i`LYU4%[(+=J+{!">
+                                                                                    <value name="url">
+                                                                                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                                                                                        <field name="TEXT"></field>
+                                                                                      </shadow>
+                                                                                      <block type="variables_get" id="IT7gAxydP3~5F?2]F4i9">
+                                                                                        <field name="VAR" id="bAMU~|dreEd*,QMafm+j">audio_file_2</field>
+                                                                                      </block>
+                                                                                    </value>
+                                                                                    <next>
+                                                                                      <block type="mpython_audio_deinit" id="ejY^D$53|B2@(n+@yxaQ">
+                                                                                        <next>
+                                                                                          <block type="mpython_sleep_ms" id="T=hA_Akl)sj@%S]5aj6l">
+                                                                                            <field name="ms_us">s</field>
+                                                                                            <value name="duration">
+                                                                                              <shadow type="math_number" id="O1:NBN8wSr7{8AU(xi%J">
+                                                                                                <field name="NUM">3</field>
+                                                                                              </shadow>
+                                                                                            </value>
+                                                                                            <next>
+                                                                                              <block type="process_control_servo" id="kY+TQeGGE=9}Hb[zl*:Q">
+                                                                                                <value name="servo_angle">
+                                                                                                  <shadow type="math_number" id="F[xp2IMr5htbzFUEx2oD">
+                                                                                                    <field name="NUM">0</field>
+                                                                                                  </shadow>
+                                                                                                </value>
+                                                                                              </block>
+                                                                                            </next>
+                                                                                          </block>
+                                                                                        </next>
+                                                                                      </block>
+                                                                                    </next>
+                                                                                  </block>
+                                                                                </next>
+                                                                              </block>
+                                                                            </next>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </statement>
+                                                                    <next>
+                                                                      <block type="mpython_sleep_ms" id="~ReV0NuEbXaoM~YZakoi">
+                                                                        <field name="ms_us">s</field>
+                                                                        <value name="duration">
+                                                                          <shadow type="math_number" id="ruWc%%Bh1e%`-gs%iFFu">
+                                                                            <field name="NUM">0.5</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </statement>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,46 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_init_wifi" id="|Qtx7Fm%mMCim%*6[Tt1" x="-1096" y="-1323">
+    <value name="ssid">
+      <shadow type="text" id="iETL6#ld=X/n-v.nwL_k">
+        <field name="TEXT">office</field>
+      </shadow>
+    </value>
+    <value name="password">
+      <shadow type="text" id="uzp_qYy)h,*5A6QVOvDk">
+        <field name="TEXT">wearemaker</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_audio_init" id="BzZ|nClAu;JDbj)Poy8:">
+        <next>
+          <block type="mpython_audio_set_volume" id="~:A_[1r-m;hl=%BfQ2_Q">
+            <value name="volume">
+              <shadow type="math_number" id="L?FoNl94a2XGOjDK=ED/">
+                <field name="NUM">100</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_Interrupt_AB" id="|J+Pm-$~~6))y7$Y8.!u" x="-1088" y="-1161">
+    <field name="button">button_a</field>
+    <field name="action">down</field>
+    <statement name="DO">
+      <block type="mpython_audio_play_choose" id="dmfkD|=Hs-L$!iA{!rPf">
+        <field name="cmd">'http://cdn.makeymonkey.com/test/32_%E6%8B%94%E8%90%9D%E5%8D%9C.mp3'</field>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython_Interrupt_AB" id="a2.X_o)+BBl_~)9..p^p" x="-1087" y="-1012">
+    <field name="button">button_b</field>
+    <field name="action">down</field>
+    <statement name="DO">
+      <block type="mpython_audio_cmd" id="eNvx[;k[W0OxT8^EX0C]">
+        <field name="cmd">pause</field>
+      </block>
+    </statement>
+  </block>
+</xml>

@@ -1,0 +1,257 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="lS4;gM#7)]if5nNCrtk5">s</variable>
+    <variable id=",TeJ/jqwl/qbE-}0(v`B">msg</variable>
+    <variable id="Uw^]+R0uG5ehx1[C/MMS">status</variable>
+    <variable id="b@[UvNn*Z@_UoXoNbHCQ">blink</variable>
+    <variable id="tG=YCbDw{h{FRx:fS9!.">mouth</variable>
+  </variables>
+  <block type="educore_wifi" id=";kT*G)#Q|Y:YtJ~s[q%L" x="-538" y="-338">
+    <value name="ssid">
+      <shadow type="text" id="*omv(WSLy?J7Bc=4v8d]">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="(/jzLkgX5FI@|}G!^~I#">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="9L`5}O+19Q:vJ!/l3r~m">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_web_smartcamera_init" id="b{sIe7nF/f5!r%S#!H(d">
+        <value name="_id">
+          <shadow type="text" id="AQ0ecf,~YYabIRaiV!B1">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="K3%kA/]ZNyFK{xZlCc-*">
+            <statement name="DO">
+              <block type="variables_set" id="[[yr?;D6p]9gb[5v(u3%">
+                <field name="VAR" id=",TeJ/jqwl/qbE-}0(v`B">msg</field>
+                <value name="VALUE">
+                  <block type="educore_web_smartcamera_face_result" id="IepJ|~329@-TBHBOSK!P"></block>
+                </value>
+                <next>
+                  <block type="variables_set" id="E-z.L2Ptm`SYhi,e;L]j">
+                    <field name="VAR" id="Uw^]+R0uG5ehx1[C/MMS">status</field>
+                    <value name="VALUE">
+                      <block type="dict_key_value" id="E~HOLr-bRrAHcnahr_,_">
+                        <value name="dict_name">
+                          <shadow type="text_dict" id=")va[f@bn-]B4_(KgnU.v">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="variables_get" id="Q^TVBqdKU,!.]Sf9~X_)">
+                            <field name="VAR" id=",TeJ/jqwl/qbE-}0(v`B">msg</field>
+                          </block>
+                        </value>
+                        <value name="dict_items">
+                          <shadow type="text" id="wu?nG;xo6CfZ[E(KT*_c">
+                            <field name="TEXT">status</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="{P=i+;0dUf+wtb-{MC4m">
+                        <field name="VAR" id="b@[UvNn*Z@_UoXoNbHCQ">blink</field>
+                        <value name="VALUE">
+                          <block type="dict_key_value" id="#qy`ynIONtt#F30.sW]o">
+                            <value name="dict_name">
+                              <shadow type="text_dict">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="variables_get" id="or0f`)?`k|qlPQd}Vy8R">
+                                <field name="VAR" id=",TeJ/jqwl/qbE-}0(v`B">msg</field>
+                              </block>
+                            </value>
+                            <value name="dict_items">
+                              <shadow type="text" id="2q6a}aLl$bwak[.0!,0x">
+                                <field name="TEXT">blink</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="kFl/_Fml$on$NZ!OzK=w">
+                            <field name="VAR" id="tG=YCbDw{h{FRx:fS9!.">mouth</field>
+                            <value name="VALUE">
+                              <block type="dict_key_value" id="50?8F4mKIgK]c%g%^?lR">
+                                <value name="dict_name">
+                                  <shadow type="text_dict">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="3?jS#MZ?HT2bK)2svAGt">
+                                    <field name="VAR" id=",TeJ/jqwl/qbE-}0(v`B">msg</field>
+                                  </block>
+                                </value>
+                                <value name="dict_items">
+                                  <shadow type="text" id="qwpmfr^=P-:Eqwb-Cb!0">
+                                    <field name="TEXT">mouth_open</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="controls_if" id=";|%KfsV}S4|%%;k*K!r{">
+                                <value name="IF0">
+                                  <block type="logic_operation_2" id="_R*1-o6WKoWww4q!^sZk">
+                                    <field name="OP">AND</field>
+                                    <value name="A">
+                                      <block type="logic_compare" id=")_Lsf!FdR|oSNsB_+xDU">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="`q!w:P7SsPn?;=O.qZA~">
+                                            <field name="VAR" id="Uw^]+R0uG5ehx1[C/MMS">status</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="^jZx/C}gR-}iYu=rrxe`">
+                                            <field name="NUM">1</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="logic_operation_2" id="nzrb#WELk`{dm)h//VRb">
+                                        <field name="OP">AND</field>
+                                        <value name="A">
+                                          <block type="logic_compare" id="LYXGOjWp7nIS0yJ+a%Qz">
+                                            <field name="OP">GT</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="bRNy(v,:CuqQW5IwUeUu">
+                                                <field name="VAR" id="b@[UvNn*Z@_UoXoNbHCQ">blink</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="bl|]Zta@QIY`,Hs*fW{@">
+                                                <field name="NUM">1</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="logic_compare" id="vU4*=0a=B6=,)!(KzIB3">
+                                            <field name="OP">GT</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="}(*H:nouTPC|]:#b%lZZ">
+                                                <field name="VAR" id="tG=YCbDw{h{FRx:fS9!.">mouth</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="g@e(B_kDJO7PK;/f8BK2">
+                                                <field name="NUM">1</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="procedures_callnoreturn" id="e.#reEY{^__A=`2(Nf!a">
+                                    <mutation name="open"></mutation>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mpython_sleep_ms" id="4l.*wk7tF3FhH@mT;aQ`">
+                                    <field name="ms_us">ms</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="ORngM7BHPI2)c449=C0f">
+                                        <field name="NUM">200</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="procedures_defnoreturn" id="N#ZEZ[~:Bevio2wrc/gY" x="-537" y="113">
+    <field name="NAME">open</field>
+    <statement name="STACK">
+      <block type="educore_servo_init" id="1JKZZgj}L8}{=0AYZX]+">
+        <value name="name">
+          <block type="variables_get" id="y=7C5uDjm_C9.Xi~16I)">
+            <field name="VAR" id="lS4;gM#7)]if5nNCrtk5">s</field>
+          </block>
+        </value>
+        <value name="pin">
+          <shadow type="ledong_v2_all" id="._r*|Fkj%5`_f{P8o/3F">
+            <field name="ledong_v2_all">1</field>
+          </shadow>
+        </value>
+        <value name="modules">
+          <block type="educore_servo" id="AQ]F4-q3@IgOdlEsUjFs">
+            <value name="name">
+              <block type="variables_get" id="kSY]cN.WW=mI_;.)-m|O">
+                <field name="VAR" id="lS4;gM#7)]if5nNCrtk5">s</field>
+              </block>
+            </value>
+            <value name="angle">
+              <shadow type="math_number" id="-NS}Jbf9fwn0LP/_,?`{">
+                <field name="NUM">180</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_sleep_ms" id=".rX+?H[s/}iTn@O?PWhf">
+            <field name="ms_us">s</field>
+            <value name="duration">
+              <shadow type="math_number" id="-(1X%$`8]l,#0:-+t5d_">
+                <field name="NUM">1.5</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="educore_servo_init" id=";VvGp?5K-_%TOy~G:FVs">
+                <value name="name">
+                  <block type="variables_get" id="z@{E(*IhE|$atevv`j#v">
+                    <field name="VAR" id="lS4;gM#7)]if5nNCrtk5">s</field>
+                  </block>
+                </value>
+                <value name="pin">
+                  <shadow type="ledong_v2_all" id="Sw%=WhM|R(::S|mx4AUC">
+                    <field name="ledong_v2_all">1</field>
+                  </shadow>
+                </value>
+                <value name="modules">
+                  <block type="educore_servo" id="i=!lS2V[~YIkT*vv[ui|">
+                    <value name="name">
+                      <block type="variables_get" id="8NlpU8{%#vuZW.cS#3L$">
+                        <field name="VAR" id="lS4;gM#7)]if5nNCrtk5">s</field>
+                      </block>
+                    </value>
+                    <value name="angle">
+                      <shadow type="math_number" id="_jgqUpddmX7xc3Pr(_~L">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

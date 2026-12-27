@@ -1,0 +1,40 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id=":`@S@/yUaCpoj261.b?E" x="-138" y="-138">
+    <next>
+      <block type="mpython_bluebit_max30102_init" id=";69k.wsv/oSx3608wu5c"></block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="K7/W$FDfSOp-wK3UD/d]" x="-138" y="-13">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_max30102_measurement" id="LSL:U_{xf7u%J[@*xQBo">
+        <next>
+          <block type="text_print" id="_~v!Y1Cq$SL=?)eawL|7">
+            <value name="TEXT">
+              <shadow type="text" id="]8Q1|eUzf0%%6kGiKRCJ">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="mpython_bluebit_max30102_result" id="%lJ@_G)hh8SpF#D^RGt#">
+                <field name="select">max30102.ir_D</field>
+              </block>
+            </value>
+            <next>
+              <block type="text_print" id="u5X0*N(+vvYoMi?M@j)8">
+                <value name="TEXT">
+                  <shadow type="text">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="mpython_bluebit_max30102_result" id="!AIAyL3|,Er}KBpWz~`/">
+                    <field name="select">max30102.red_D</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

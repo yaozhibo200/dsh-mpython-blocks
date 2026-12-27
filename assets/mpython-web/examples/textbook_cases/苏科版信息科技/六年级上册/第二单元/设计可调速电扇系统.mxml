@@ -1,0 +1,119 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="DDQuVzXrAgp!Zv_Hh0$M">speed</variable>
+  </variables>
+  <block type="mpython_main" id="1!5G/_8qa)1^RjTUh+8-" x="-487" y="-612">
+    <next>
+      <block type="process_control_screen_init" id="-*?*tV/0=|5.0(p/rr3u">
+        <next>
+          <block type="controls_repeat_forever" id="Fn?9m_y):;E2hVeEf6w)">
+            <statement name="DO">
+              <block type="variables_set" id="P|~`KQ{_XmNx1ouZ=#sL">
+                <field name="VAR" id="DDQuVzXrAgp!Zv_Hh0$M">speed</field>
+                <value name="VALUE">
+                  <block type="math_convert" id="+dV(4ir|^qaUzAkGr][?">
+                    <field name="TYPE0">int</field>
+                    <value name="INPUT0">
+                      <block type="process_control_read_analog_RotateDimmer" id="%-k`1?z%;?/6BX:zT*B."></block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="process_control_screen_show" id="M==BJSp61qJzqS=|ps_(">
+                    <field name="size">1</field>
+                    <value name="str">
+                      <shadow type="text" id="Wd7P}wQtPKuk1DDqN@F_">
+                        <field name="TEXT">信息科技示教板</field>
+                      </shadow>
+                      <block type="text_join" id="hM5,Rhi%}GDW~@sBzQNV">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id="~?1*PLOq;u`MoYYszHCe">
+                            <field name="TEXT">电位器返回值：</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="process_control_read_analog_RotateDimmer" id="25^));i$VGF6ps,K*nqc"></block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id="1jsaN5/]/S)[;f+bnm8i">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="!bg.;R1NNqd.?5/%]F_O">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="process_control_screen_show" id="]6@-6s*fP:FTMJnlgA{7">
+                        <field name="size">1</field>
+                        <value name="str">
+                          <shadow type="text">
+                            <field name="TEXT">信息科技示教板</field>
+                          </shadow>
+                          <block type="text_join" id="Yh;#v{|Lo(]Ovg784SrN">
+                            <mutation items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="c#dvhRfVq5e%yDW7/69?">
+                                <field name="TEXT">风扇转速控制参数</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="variables_get" id="AJ*j`$GAD1o)p;Xz=:4#">
+                                <field name="VAR" id="DDQuVzXrAgp!Zv_Hh0$M">speed</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="x">
+                          <shadow type="math_number" id="3*jKCEc~Z@qmpDhglWNJ">
+                            <field name="NUM">10</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="$J{K|)qxEuNYwP+j$:/p">
+                            <field name="NUM">70</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="process_control_motor_m1" id="nL}ShnobG8i,N}@1yI0q">
+                            <field name="direction"></field>
+                            <value name="speed">
+                              <shadow type="math_number" id="TZy[;z9dJuy.5M;#Y{x0">
+                                <field name="NUM">60</field>
+                              </shadow>
+                              <block type="variables_get" id="]{aN3[:f)~TB3aJ$,!]D">
+                                <field name="VAR" id="DDQuVzXrAgp!Zv_Hh0$M">speed</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="Hn^+]1|;/j10HLCD4:,@">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="RAUXM9bsd(Jau6^qS,)x">
+                                    <field name="NUM">0.1</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="process_control_screen_clear" id="E-zxKqaLJfS7^*H?}bSH"></block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

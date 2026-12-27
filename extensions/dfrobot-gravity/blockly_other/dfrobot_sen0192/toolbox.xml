@@ -1,0 +1,6 @@
+<category name="微波运动传感器（SEN0192）" colour="#0087BD">
+    <block type="dfr_sen0192_update">
+      <field name="PIN">8</field>
+    </block>
+    <block type="dfr_sen0192_state"></block>
+</category>

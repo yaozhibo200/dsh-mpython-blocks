@@ -1,0 +1,280 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="zop9yjy.5CjIdZ~IM/Dr">flag</variable>
+  </variables>
+  <block type="mpython_main" id="5`k6i{.Q~J#joPM(zi4:" x="-312" y="-287">
+    <next>
+      <block type="ledon_m1m2_off" id="~#(4hoDp]BP#d_n#M,tv">
+        <field name="m1m2">2</field>
+        <next>
+          <block type="variables_set" id="jqM+Nj$OOyc8=oFssNEh">
+            <field name="VAR" id="zop9yjy.5CjIdZ~IM/Dr">flag</field>
+            <value name="VALUE">
+              <block type="math_number" id="L4$Zaw}J|,Qq5FRX=~;n">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id=":E@$}skrW}Bz[+aAm`Y6">
+                <statement name="DO">
+                  <block type="mpython_display_fill" id="kSzNi9:(l_8l9O_`(h#*">
+                    <field name="display_fill">fill(0)</field>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="q5|Vqs8PS78QxQOOJpX}">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="pM1wFX3a6p?nzqd@U5;H">
+                            <field name="mpython_4_lines">1</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="XP=c0/YMk#}=a*V1{=A8">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="text_join" id="FuyZx|r9Nsu%24.-2p(9">
+                            <mutation items="1"></mutation>
+                            <value name="ADD0">
+                              <block type="ledong_get_force_measure" id="GU}cTzMQ{YAKGTCkkn9d"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_Show" id="slmTaehDt~bJ*@x!CCi*">
+                            <next>
+                              <block type="controls_if" id="]2l%8[J@!J^uWM;cL}y^">
+                                <value name="IF0">
+                                  <block type="mpython_button_pressed" id="pNQWUp{+_lf+G^w}5:Xz">
+                                    <field name="BUTTON">a</field>
+                                    <field name="category">is_pressed</field>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="mpython_servo_angle0" id="TOS57uo`u8]$Ne?[w4)+">
+                                    <value name="pwm_pin">
+                                      <shadow type="set_analog" id="eY%5}2dzsxzXw=Eh^*XQ">
+                                        <field name="set_analog">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="servo_angle">
+                                      <shadow type="math_number" id=":^kWfN^`HM/HFn;WwZp2">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="variables_set" id="?VIG(Rg+1B(7Xw~7^Aej">
+                                        <field name="VAR" id="zop9yjy.5CjIdZ~IM/Dr">flag</field>
+                                        <value name="VALUE">
+                                          <block type="math_number" id="DSf?I}dsOxTOvv#f_kSq">
+                                            <field name="NUM">1</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="controls_if" id="zKK~XnQP6C@`5b_H5.y6">
+                                    <mutation elseif="1"></mutation>
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="/(34@@_7XOZyXUGh+aB2">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id=")1~N{rIr:*2H]uZT+HPy">
+                                            <field name="VAR" id="zop9yjy.5CjIdZ~IM/Dr">flag</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="Mc!v+qm?w6~(];U=KAx0">
+                                            <field name="NUM">1</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="mpython_sleep_ms" id="|V8_5SG9*MkkbG9Kmff/">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="/3_{3AT3+I$2`oWzw0X:">
+                                            <field name="NUM">3</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="controls_if" id="JBH,E4J|xyus%eOqPaEp">
+                                            <mutation else="1"></mutation>
+                                            <value name="IF0">
+                                              <block type="logic_compare" id="PMd!)O0,BXM~fvd0Hkdj">
+                                                <field name="OP">GTE</field>
+                                                <value name="A">
+                                                  <block type="ledong_get_force_measure" id="*[PK.yN;Z(g6}s_U`Wm2"></block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="f~Gm]zk5@Ksp2P3c94NK">
+                                                    <field name="NUM">4</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="mpython_servo_angle0" id="7ad2=vvD*.9dK.QFo6d0">
+                                                <value name="pwm_pin">
+                                                  <shadow type="set_analog" id="jBl=5bR5fTeit;#*aXMY">
+                                                    <field name="set_analog">0</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="servo_angle">
+                                                  <shadow type="math_number" id=";^$DAH~5I^2Td[xwg{9N">
+                                                    <field name="NUM">0</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="microbit_music_pitch" id="Iscsc+[p1o$DTy].yNpF">
+                                                    <value name="pitch">
+                                                      <shadow type="mpython_music_tone" id="%xhE.UQSzLl(P@bY,2iK">
+                                                        <field name="music_tone">131</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="duration">
+                                                      <shadow type="math_number" id="Wu$jHq5bz|z8,fnMf*z9">
+                                                        <field name="NUM">1000</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="pin">
+                                                      <shadow type="mpython_music_pin_p6" id="%N[QjG!x47JJQ(=Gh.;~">
+                                                        <field name="music_pin">6</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="ledon_m1m2_off" id="B.~w+Zj]nAZhm#kq}738">
+                                                        <field name="m1m2">2</field>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                            <statement name="ELSE">
+                                              <block type="variables_set" id="j-HcfYL0Dem,lp2ALO}f">
+                                                <field name="VAR" id="zop9yjy.5CjIdZ~IM/Dr">flag</field>
+                                                <value name="VALUE">
+                                                  <block type="math_number" id="F8i:1g`*]-!_fz)LdEG|">
+                                                    <field name="NUM">0</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_servo_angle0" id="ax@(qfh:]-_*t@C+o[^@">
+                                                    <value name="pwm_pin">
+                                                      <shadow type="set_analog" id="vKsNbCxHct(|X:q0tD;F">
+                                                        <field name="set_analog">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="servo_angle">
+                                                      <shadow type="math_number" id="-_D(OH3w1(,F3hzN9r3m">
+                                                        <field name="NUM">90</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="microbit_music_stop" id="#:%0W?yisc]h9ID?ld$[">
+                                                        <value name="pin">
+                                                          <shadow type="mpython_music_pin_p6" id="9xL?B;d21V4k#XR45sC/">
+                                                            <field name="music_pin">6</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_sleep_ms" id="fa:?fPj?niVvRt7=n#iq">
+                                                            <field name="ms_us">s</field>
+                                                            <value name="duration">
+                                                              <shadow type="math_number" id="U249gcIX{1sI*q$k|SbV">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="ledon_m1m2_Forward" id="i=u+]a3FX67x:j;jVDDE">
+                                                                <field name="m1m2">2</field>
+                                                                <value name="on">
+                                                                  <shadow type="math_number" id="P8[DdXv7av=q!B-O0#5V">
+                                                                    <field name="NUM">50</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="mpython_sleep_ms" id="cgXx~KrgH{`nv:sVI4F{">
+                                                                    <field name="ms_us">s</field>
+                                                                    <value name="duration">
+                                                                      <shadow type="math_number" id="a~T;_Y5rfs0u~C1[%@93">
+                                                                        <field name="NUM">2</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="ledon_m1m2_off" id="PSIgT~M*(B0m2yr1Ld?V">
+                                                                        <field name="m1m2">2</field>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <value name="IF1">
+                                      <block type="logic_compare" id="Syghbde|SwS}OQzMH3/4">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="|e=#0}tG$]/LjyCgi;qR">
+                                            <field name="VAR" id="zop9yjy.5CjIdZ~IM/Dr">flag</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="^-Jkq_E2M4c=S!P`F8`N">
+                                            <field name="NUM">0</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO1">
+                                      <block type="ledon_m1m2_off" id="`QW-X%aRdPg0KV3?laS/">
+                                        <field name="m1m2">2</field>
+                                        <next>
+                                          <block type="mpython_servo_angle0" id=")Pz2?C7g5cS%8K-Mv-|a">
+                                            <value name="pwm_pin">
+                                              <shadow type="set_analog" id="x-pn|Tg#JEeJPL-l#1L7">
+                                                <field name="set_analog">0</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="servo_angle">
+                                              <shadow type="math_number" id="FZTpV=K;URNOal:Yi]{t">
+                                                <field name="NUM">90</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

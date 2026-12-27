@@ -1,0 +1,202 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="^?,oz}t-A/5]YPI9|),{">color_count</variable>
+  </variables>
+  <block type="AIcamera_v4_init" id="bXi#2On|;@Q/1v%~jX,+" x="-612" y="-987">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="kZDKr~GrD?TD}q}UEr3(">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="O6J4Zt-l.F^i3(qXqQ(a">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_color_recognize_init2" id="8NRf}Ge?|lQwjNK8x*QQ">
+        <comment pinned="false" h="80" w="160">红色、绿色、蓝色LAB阈值</comment>
+        <value name="lab">
+          <block type="lists_create_with" id="7FaZ`*2D%dv:Eu%l_7UA" inline="false">
+            <mutation items="3"></mutation>
+            <value name="ADD0">
+              <shadow type="text_list" id="+~*Y?9LEzdO{xvntZ8;v">
+                <field name="TEXT">40, 90, 15, 127, 15, 127</field>
+              </shadow>
+            </value>
+            <value name="ADD1">
+              <shadow type="text_list" id="C!C;8~4aC_u#IVKjr$_D">
+                <field name="TEXT">10, 80, -88, -8, 25, 100</field>
+              </shadow>
+            </value>
+            <value name="ADD2">
+              <shadow type="text_list" id="ZA]m{5=3cHRW1Ly$}JRR">
+                <field name="TEXT">0, 40, 0, 90, -128, -20</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="?oj`=u+(:)R,8eXJD)Fl">
+            <statement name="DO">
+              <block type="AIcamera_v4_color_recognize_run" id="DUawemmfU@Il|/5?.a=o">
+                <next>
+                  <block type="variables_set" id="VS8,eVw}rx/{uJWx]iI6">
+                    <field name="VAR" id="^?,oz}t-A/5]YPI9|),{">color_count</field>
+                    <value name="VALUE">
+                      <block type="AIcamera_v4_color_recognize_get_res" id="`vRV`9cXo^kns(KM9IXG">
+                        <field name="type">color_count</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="mh/nP@2kCDrzx#|v1Q`b">
+                        <value name="IF0">
+                          <block type="AIcamera_v4_color_recognize_get_res" id="TfdyBS~S}JLon-6A?|jd">
+                            <field name="type">flag</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="zG{!IYCXLF0(K2*.2ME]">
+                            <value name="TEXT">
+                              <shadow type="text" id="h)~O%KH@~owtyEbzF*CP">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="variables_get" id=";lDd)`emCuJ+_o]*jc[4">
+                                <field name="VAR" id="^?,oz}t-A/5]YPI9|),{">color_count</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="#mV%5}W~,Fcs/WkP4=Sm">
+                                <value name="TEXT">
+                                  <shadow type="text" id="9p7dzbzc)FRp|o9n+ffU">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="text_add" id="!f*PgXWP`rK6=z{{SIn$">
+                                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id=";pXheDCS|yfTXd#])wgk">
+                                        <field name="TEXT">色块1数量</field>
+                                      </block>
+                                    </value>
+                                    <value name="ADD1">
+                                      <block type="text_join" id="]HNsvPh^60$yi1X1Ayw+">
+                                        <mutation items="1"></mutation>
+                                        <value name="ADD0">
+                                          <block type="list_order_item" id="5GbB3ytSLuO{E9gl;|R~">
+                                            <field name="list_order">[</field>
+                                            <value name="list_name">
+                                              <shadow type="text_list" id="n#0J|#=)=DO]`H-/9,,*">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="variables_get" id="^yZ+0i:yRkS1@%/D4F3(">
+                                                <field name="VAR" id="^?,oz}t-A/5]YPI9|),{">color_count</field>
+                                              </block>
+                                            </value>
+                                            <value name="list_order_item">
+                                              <shadow type="math_number" id="r-K#z5ZsGIauU*M%HsXg">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="_td0@k;d{^5P2IC-/c0S">
+                                    <value name="TEXT">
+                                      <shadow type="text">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="text_add" id="lz8^h;tYo[dQV;XjzE$8">
+                                        <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id=")pHio;+9MjWly:3ff|xU">
+                                            <field name="TEXT">色块2数量</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="text_join" id="Zjno#T0o]K9oV%B4gYh$">
+                                            <mutation items="1"></mutation>
+                                            <value name="ADD0">
+                                              <block type="list_order_item" id="4Ch:8kV(1u4;*{*Q5s09">
+                                                <field name="list_order">[</field>
+                                                <value name="list_name">
+                                                  <shadow type="text_list" id="3f|v^?_wu(k?Oi!z8m`1">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="`rueXsDFtrq?Q6dC)I(^">
+                                                    <field name="VAR" id="^?,oz}t-A/5]YPI9|),{">color_count</field>
+                                                  </block>
+                                                </value>
+                                                <value name="list_order_item">
+                                                  <shadow type="math_number" id="A_MnmN4HQX6`mdqto8H^">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="?Uke!;|,X9!XL?Mu(fC/">
+                                        <value name="TEXT">
+                                          <shadow type="text">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="text_add" id="(:V5zW$2i%1xH`FKwa~2">
+                                            <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="l[b%N3]Wxs]CXCmKlT41">
+                                                <field name="TEXT">色块3数量</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="text_join" id="=th6?1AIH^xXLA$WKS[y">
+                                                <mutation items="1"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="list_order_item" id="huT28(=CT!f$yO7PW(*!">
+                                                    <field name="list_order">[</field>
+                                                    <value name="list_name">
+                                                      <shadow type="text_list">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="5NffZd^]/ryD_o.R:{/-">
+                                                        <field name="VAR" id="^?,oz}t-A/5]YPI9|),{">color_count</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="list_order_item">
+                                                      <shadow type="math_number" id="S4z{~E7T`+[vNmpc-$Sz">
+                                                        <field name="NUM">2</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,217 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="S%}lwULanx;a?3(mh2?M">yu_yin</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="Se3h.NdU0uZ^}7}bYAbL" x="-612" y="163">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="X_m:Poz{og%gVnUV_Yb+">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="`1dF,Y.tkOWlY1kLMlNQ">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="T[MzB~q)h,@Tg123*8Zr"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id=")T/W?#W.gG6[.kqQ+5JG">
+                <value name="message">
+                  <shadow type="text" id="JQ)twpd.CIwqi?8gPe(H">
+                    <field name="TEXT">Wi-Fi连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="Zqua:D05{JKa7;u6G)vu">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_display_DispChar_5lines" id="L5?.6y2Q9x.8W,,?^+}8">
+                    <value name="message">
+                      <shadow type="text" id="dWxh:TJ#z^]FD2|H._qb">
+                        <field name="TEXT">按A键开始识别</field>
+                      </shadow>
+                    </value>
+                    <value name="DispChar_5lines">
+                      <shadow type="hunan_mpython_4_lines" id="#=[LXq|l5F6?ad=,HUaE">
+                        <field name="line">2</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="8s@2Hxm}9pq9z1d)[h5L">
+                        <field name="VAR" id="S%}lwULanx;a?3(mh2?M">yu_yin</field>
+                        <value name="VALUE">
+                          <block type="mpython_audio_recording_result" id="0p-rCW@-?HZ`3w@7uS}S"></block>
+                        </value>
+                        <next>
+                          <block type="hunan_loop" id="U/0P_i6iF5^z:nc$@frx">
+                            <statement name="DO">
+                              <block type="hunan_if" id="Z+w:#s)dR1GGX;,r1.zg">
+                                <value name="IF0">
+                                  <block type="hunan_mpython_button_pressed" id="Ah#]{t:Fh(}wXO5=^NM6">
+                                    <field name="button">a</field>
+                                    <field name="action">PRESSED</field>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="mpython_audio_start_recording" id="NzFW%b%-7baw70DZVs`C">
+                                    <value name="volume">
+                                      <shadow type="math_number" id="}fQ,hqDoVxI*s=ete5XS">
+                                        <field name="NUM">2</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_audio_discern_recording" id="wR|!r$)OcL#Vju5fV[K^">
+                                        <value name="variables">
+                                          <block type="mpython_audio_recording_result" id="swEx/`xC};W_:dAT-SvW"></block>
+                                        </value>
+                                        <next>
+                                          <block type="variables_set" id="U{J7RKD}W`ZGieT;H0rB">
+                                            <field name="VAR" id="S%}lwULanx;a?3(mh2?M">yu_yin</field>
+                                            <value name="VALUE">
+                                              <block type="mpython_audio_discern_recording_result" id="AcVNfHjiG%)TS9Qep8.k"></block>
+                                            </value>
+                                            <next>
+                                              <block type="hunan_mpython_display_DispChar_5lines" id="=r`E[j*{|ULL-Rrzj7*u">
+                                                <value name="message">
+                                                  <shadow type="text" id=")d3pB^]INk/wLQ^~9{:A">
+                                                    <field name="TEXT">按A键开始识别</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="JBEfzj+9n47L4[:,Xbh#">
+                                                    <field name="VAR" id="S%}lwULanx;a?3(mh2?M">yu_yin</field>
+                                                  </block>
+                                                </value>
+                                                <value name="DispChar_5lines">
+                                                  <shadow type="hunan_mpython_4_lines" id="*Zi5pF#RXA$E_6rU{_TZ">
+                                                    <field name="line">3</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="hunan_if" id="i@U63(w]$0)QrGx_y5U2">
+                                    <value name="IF0">
+                                      <block type="hunan_logic_compare" id="[}WxQ7|1a]0n.X1{Z].R">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <shadow type="math_number" id="Stct[YZb:@xiE4J?DT;X">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="UoomS2Ta^Vyc*RS,z#VN">
+                                            <field name="VAR" id="S%}lwULanx;a?3(mh2?M">yu_yin</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="n;Tlt$YH8f[;a2ESF_BM">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                          <block type="text" id="2xCRbw$x*thCbddU08$+">
+                                            <field name="TEXT">塑料瓶</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="hunan_mpython_set_rgb_list_color" id="l$.kj8W7X#t;a[ji|,;S">
+                                        <field name="COLOUR">#000099</field>
+                                        <value name="num">
+                                          <shadow type="hunan_mpython_rgb_list" id="[!ZZ.-{~dGgT9QZy8?Wx">
+                                            <field name="rgb_list">-1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="hunan_if" id="aFfpV@,pkF693mVx(JFg">
+                                        <value name="IF0">
+                                          <block type="hunan_logic_compare" id="8p%C^jFm?QF[_X6pE8u#">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <shadow type="math_number">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="variables_get" id="_t3guv2U;4)Nu)m}_hnf">
+                                                <field name="VAR" id="S%}lwULanx;a?3(mh2?M">yu_yin</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                              <block type="text" id="1h1%%K,KO_}]la5W{U(/">
+                                                <field name="TEXT">苹果皮</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="hunan_mpython_set_rgb_list_color" id="RTjBodXn3y(xHmBG6U|s">
+                                            <field name="COLOUR">#009900</field>
+                                            <value name="num">
+                                              <shadow type="hunan_mpython_rgb_list" id="9odq3]3dkBsD9[Ogfb6r">
+                                                <field name="rgb_list">-1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="hunan_if" id="Qn7M]y?lfDQ~5-cuDau1">
+                                            <value name="IF0">
+                                              <block type="hunan_logic_compare" id=".NYX=^SDbV6mc8vd22NC">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="P~f?#9Y{1F!pv,0VQ_/`">
+                                                    <field name="VAR" id="S%}lwULanx;a?3(mh2?M">yu_yin</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">0</field>
+                                                  </shadow>
+                                                  <block type="text" id="nySeprPvGbFli#1dZ%T7">
+                                                    <field name="TEXT">电池</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="hunan_mpython_set_rgb_list_color" id="Pw,ViQY(~SaSOa(j;|{v">
+                                                <field name="COLOUR">#ff0000</field>
+                                                <value name="num">
+                                                  <shadow type="hunan_mpython_rgb_list" id="m7ipl!sr=bf(H!H{)7To">
+                                                    <field name="rgb_list">-1</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

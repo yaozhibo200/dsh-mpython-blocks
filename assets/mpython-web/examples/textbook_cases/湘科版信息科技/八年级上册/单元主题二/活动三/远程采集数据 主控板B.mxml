@@ -1,0 +1,67 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="YOu)=TEk%R!9@(8]28$J" x="-213" y="-462">
+    <next>
+      <block type="hunan_mpython_radio_on_off" id="7`(~WfvNklkh1=UJKf[E">
+        <field name="on_off">on</field>
+        <next>
+          <block type="hunan_mpython_radio_channel" id="{zgwz-u|r8.S{@rj8cl-">
+            <value name="channel">
+              <shadow type="math_number" id="|kgt/ID+U:}0vAuB,@+u">
+                <field name="NUM">13</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="^pplc|vC;EBOR~D!1@Fu">
+                <value name="message">
+                  <shadow type="text" id="`p,-OTp51Jrvu9K~jvWr">
+                    <field name="TEXT">与北方向的夹角：</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="cW}*K3!$.p;jnOhnN,,,">
+                    <field name="line">2</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_repeat_until" id="$cZ@v6yUO+/ht)r*#LCq">
+                    <value name="BOOL">
+                      <block type="hunan_mpython_button_pressed" id="!VVS}x~__Kl`1QeN}z+F">
+                        <field name="button">b</field>
+                        <field name="action">PRESSED</field>
+                      </block>
+                    </value>
+                    <statement name="DO">
+                      <block type="hunan_wait_seconds" id=",@uP%}Q1-yv0JfL`H`kI">
+                        <value name="TIME">
+                          <shadow type="math_number" id="QvVl!+%u]LVz*anI.,ha">
+                            <field name="NUM">0.3</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_display_DispChar_5lines" id="bW9Qe9./H3|=:l|7fuc5">
+                            <value name="message">
+                              <shadow type="text" id="Y`(dmN5.1:D]!OR1@[=A">
+                                <field name="TEXT">与北方向的夹角：</field>
+                              </shadow>
+                              <block type="hunan_mpython_radio_rec" id="g#K!uK(=UB`{7U0^?mo6"></block>
+                            </value>
+                            <value name="DispChar_5lines">
+                              <shadow type="hunan_mpython_4_lines" id="i@|TCYqxeQ]QjiPn1hu,">
+                                <field name="line">3</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

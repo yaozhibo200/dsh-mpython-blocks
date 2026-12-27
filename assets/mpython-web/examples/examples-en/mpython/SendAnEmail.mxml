@@ -1,0 +1,40 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_try_connect_wifi" id="ZJv[*D^y;-~V_Qq@}kY{" x="213" y="138">
+    <field name="ssid">office</field>
+    <field name="password">wearemaker</field>
+    <field name="times">5</field>
+    <next>
+      <block type="mpython3_email_send" id="L#SKPKd9}`}Z884.ky.B">
+        <field name="SMTP_SERVER">4</field>
+        <value name="myusername">
+          <shadow type="text" id="`MY/]{mhrH-^nGs:+gXV">
+            <field name="TEXT">zengliju60@qq.com</field>
+          </shadow>
+          <block type="new1956_email_DEFAULT_EMAIL" id="dEU{hUD1rMXk-0E(t9aA"></block>
+        </value>
+        <value name="mypassword">
+          <shadow type="text" id="^?33TC;Yv=!]$636PUEz">
+            <field name="TEXT">ofpzckttmyjhbgab</field>
+          </shadow>
+          <block type="new1956_email_DEFAULT_PASSWORD" id="U,?*]6$[#D;%JV`MD(5["></block>
+        </value>
+        <value name="target_email">
+          <shadow type="text" id="t_=O-J`b)h$BMKj9XU0E">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="subject">
+          <shadow type="text" id="iAl?XsWNM/JORk1IU0aP">
+            <field name="TEXT">掌控版Email</field>
+          </shadow>
+        </value>
+        <value name="text">
+          <shadow type="text" id="cE.gBdgeWGa4og28(TsO">
+            <field name="TEXT">邮件来自掌控板。</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

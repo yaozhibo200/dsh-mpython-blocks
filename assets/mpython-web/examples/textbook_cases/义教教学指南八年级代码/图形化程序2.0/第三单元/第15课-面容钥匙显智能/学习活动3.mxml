@@ -1,0 +1,150 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="lS4;gM#7)]if5nNCrtk5">s</variable>
+    <variable id=",TeJ/jqwl/qbE-}0(v`B">msg</variable>
+  </variables>
+  <block type="educore_wifi" id="8|!o9PFe4uiGmNsW-D^?" x="13" y="13">
+    <value name="ssid">
+      <shadow type="text" id="XejMwpnC`b,SSdbj1Jhz">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="T9lsD*|A2}1K,6xqZn$*">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="5yl$iV}`KkP*d)Ml2h*_">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_web_smartcamera_init" id="b{sIe7nF/f5!r%S#!H(d">
+        <value name="_id">
+          <shadow type="text" id="AQ0ecf,~YYabIRaiV!B1">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="K3%kA/]ZNyFK{xZlCc-*">
+            <statement name="DO">
+              <block type="variables_set" id="[[yr?;D6p]9gb[5v(u3%">
+                <field name="VAR" id=",TeJ/jqwl/qbE-}0(v`B">msg</field>
+                <value name="VALUE">
+                  <block type="educore_web_smartcamera_face_result" id="IepJ|~329@-TBHBOSK!P"></block>
+                </value>
+                <next>
+                  <block type="controls_if" id=";|%KfsV}S4|%%;k*K!r{">
+                    <value name="IF0">
+                      <block type="logic_compare" id=")_Lsf!FdR|oSNsB_+xDU">
+                        <field name="OP">EQ</field>
+                        <value name="A">
+                          <block type="dict_key_value" id="E~HOLr-bRrAHcnahr_,_">
+                            <value name="dict_name">
+                              <shadow type="text_dict" id=")va[f@bn-]B4_(KgnU.v">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="variables_get" id="Q^TVBqdKU,!.]Sf9~X_)">
+                                <field name="VAR" id=",TeJ/jqwl/qbE-}0(v`B">msg</field>
+                              </block>
+                            </value>
+                            <value name="dict_items">
+                              <shadow type="text" id="wu?nG;xo6CfZ[E(KT*_c">
+                                <field name="TEXT">status</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="^jZx/C}gR-}iYu=rrxe`">
+                            <field name="NUM">1</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="procedures_callnoreturn" id="AJQdi]=M|zb5nfmY$I]{">
+                        <mutation name="open"></mutation>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="procedures_defnoreturn" id="4:b@](uc*L;?uv}BX}pb" x="13" y="288">
+    <field name="NAME">open</field>
+    <statement name="STACK">
+      <block type="educore_servo_init" id=",_gmzR19tdlm|,Se7]2L">
+        <value name="name">
+          <block type="variables_get" id="UhIGevFrD4om~/3a1a%2">
+            <field name="VAR" id="lS4;gM#7)]if5nNCrtk5">s</field>
+          </block>
+        </value>
+        <value name="pin">
+          <shadow type="ledong_v2_all" id="AO/yI6X[=K4i::b`(CmO">
+            <field name="ledong_v2_all">1</field>
+          </shadow>
+        </value>
+        <value name="modules">
+          <block type="educore_servo" id="d=SwHlJ:GiYPptb4Ag0W">
+            <value name="name">
+              <block type="variables_get" id="-O:,U`R6;TJ,KZ[q8fdD">
+                <field name="VAR" id="lS4;gM#7)]if5nNCrtk5">s</field>
+              </block>
+            </value>
+            <value name="angle">
+              <shadow type="math_number" id="0e,.Wo.^VcGx3=MBlBX3">
+                <field name="NUM">180</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_sleep_ms" id="^iu)w.3aD~.c4R3/mjE9">
+            <field name="ms_us">s</field>
+            <value name="duration">
+              <shadow type="math_number" id="aL?/lzw`1o15/;SCMFa|">
+                <field name="NUM">1.5</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="educore_servo_init" id="IhOb|8jYX!4e)GD;dmwy">
+                <value name="name">
+                  <block type="variables_get" id="%10rB|BqPrEnR:t1w9xF">
+                    <field name="VAR" id="lS4;gM#7)]if5nNCrtk5">s</field>
+                  </block>
+                </value>
+                <value name="pin">
+                  <shadow type="ledong_v2_all" id="3_=E`F,(`.nA.$*(.31/">
+                    <field name="ledong_v2_all">1</field>
+                  </shadow>
+                </value>
+                <value name="modules">
+                  <block type="educore_servo" id="`Hwr4)lq%|n/,ThR3F4{">
+                    <value name="name">
+                      <block type="variables_get" id="BxvB(br3YCcOp^{=E+a+">
+                        <field name="VAR" id="lS4;gM#7)]if5nNCrtk5">s</field>
+                      </block>
+                    </value>
+                    <value name="angle">
+                      <shadow type="math_number" id="w5f0C},J]?$(A1,:x=5D">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

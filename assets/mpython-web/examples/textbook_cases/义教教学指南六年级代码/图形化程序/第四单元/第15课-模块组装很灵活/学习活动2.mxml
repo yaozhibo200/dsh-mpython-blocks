@@ -1,0 +1,69 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="RVe]0Dr}fr,m[|!zIq(c" x="-562" y="-237">
+    <next>
+      <block type="RGB_LED_init" id="9YeM/YP44TD_wI4(/G%$">
+        <field name="neopixel_name">my_rgb</field>
+        <value name="analogP_IO">
+          <shadow type="pwm_pin" id="5^qLW!jS!;M1O;pq3Y~H">
+            <field name="pwm_pin">13</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="fjcTWE6,_D]`bb):@/[y">
+            <statement name="DO">
+              <block type="RGB_LED_all" id="?Z7SJXw2JcUlo|pXRR?x">
+                <field name="neopixel_name">my_rgb</field>
+                <value name="r">
+                  <shadow type="math_number" id="z00`B{VTk7f={3Z_1hup">
+                    <field name="NUM">255</field>
+                  </shadow>
+                </value>
+                <value name="g">
+                  <shadow type="math_number" id="HT?D1C7Xd^CxU1)b#qjl">
+                    <field name="NUM">255</field>
+                  </shadow>
+                </value>
+                <value name="b">
+                  <shadow type="math_number" id="4nvz3W3YDO@Wb%mEL/hn">
+                    <field name="NUM">255</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="RGB_LED_show" id="`SpSW`0DV!]hDFO9$!{Z">
+                    <field name="neopixel_name">my_rgb</field>
+                    <next>
+                      <block type="mpython_sleep_ms" id="+daO#:ZUz,ByavpF@|`(">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="[0ixd$GRMDn$}|8#xx$3">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="RGB_LED_off" id="W[saAhz@|Y=IuHB0j?0v">
+                            <field name="neopixel_name">my_rgb</field>
+                            <next>
+                              <block type="mpython_sleep_ms" id="RKuRSkMQwsggm*V;Gc^5">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="BzA}+}3[.8[#J9GD0$Xj">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

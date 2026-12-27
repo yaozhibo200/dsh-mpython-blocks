@@ -1,0 +1,210 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="[o!WGJBKGu=3HqgB{Y]J">wendu</variable>
+    <variable id="f[6zoO1p*?P}lsEgbvn+">zhuansu</variable>
+  </variables>
+  <block type="mpython_main" id="(?OG7lZSlsXmoVFOGPG-" x="-363" y="-588">
+    <next>
+      <block type="process_control_screen_init" id="Ub1HVilc9Lfg@@GOn-Ff">
+        <next>
+          <block type="controls_repeat_forever" id="HqfS7S|S?{jL]Nv+sJ$o">
+            <statement name="DO">
+              <block type="variables_set" id="0GIC#+{k!VLT{WJLUr^?">
+                <field name="VAR" id="[o!WGJBKGu=3HqgB{Y]J">wendu</field>
+                <value name="VALUE">
+                  <block type="math_convert" id="Ae!@h`C5Z$,/#sz6_2Oo">
+                    <field name="TYPE0">int</field>
+                    <value name="INPUT0">
+                      <block type="process_control_hum_tem" id="{tVg9DrHFA`e=p6ToZ+/">
+                        <field name="hum_tem">temperature</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="process_control_screen_clear" id="`*O@Q_}Np~Gb-3D?wN,+">
+                    <next>
+                      <block type="process_control_screen_show" id="F.%WuYL@P]:csBbvU9[D">
+                        <field name="size">1</field>
+                        <value name="str">
+                          <shadow type="text">
+                            <field name="TEXT">信息科技示教板</field>
+                          </shadow>
+                          <block type="text_append_text" id="i%VuFYT^-385R}jwd|=.">
+                            <value name="text_abc">
+                              <shadow type="text" id="5{V(!3Sm;l~NrU!)%.d;">
+                                <field name="TEXT">T:</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text">
+                                <field name="TEXT">def</field>
+                              </shadow>
+                              <block type="variables_get" id="%^(0a)-4rR;PLDBChk?A">
+                                <field name="VAR" id="[o!WGJBKGu=3HqgB{Y]J">wendu</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="x">
+                          <shadow type="math_number" id="(nsZYKF7o[Yd|^LQmbuS">
+                            <field name="NUM">10</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="l-O]6TWO1|1?$YAfoC}P">
+                            <field name="NUM">10</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="W@S8,9zhn2P6D!{kZgk+">
+                            <field name="VAR" id="f[6zoO1p*?P}lsEgbvn+">zhuansu</field>
+                            <value name="VALUE">
+                              <block type="math_arithmetic" id="z[W]l},DC^[Nw1%.RcwI">
+                                <field name="OP">MULTIPLY</field>
+                                <value name="A">
+                                  <shadow type="math_number" id="5-CJXBFV43|zqM4HDH8=">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="bZ]#vEBox*ZEZ.n^*r5E">
+                                    <field name="OP">MINUS</field>
+                                    <value name="A">
+                                      <shadow type="math_number" id="*14mBp$mRy+E`fqk|i-j">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="variables_get" id="Z5%TKFIcIFz1%y*Em~ta">
+                                        <field name="VAR" id="[o!WGJBKGu=3HqgB{Y]J">wendu</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="b~?ozg3I-p)Rp24.9hBB">
+                                        <field name="NUM">15</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <shadow type="math_number" id="oN*W5GX1oPUx_C{j!5yJ">
+                                    <field name="NUM">4</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="controls_if" id="W`bI,cJVmQysp`@p#P5n">
+                                <mutation elseif="1"></mutation>
+                                <value name="IF0">
+                                  <block type="logic_compare" id="7iN(|ADvD_[$HwV+U4zs">
+                                    <field name="OP">LT</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="4p5)F?)KLlb^)S/?]((2">
+                                        <field name="VAR" id="f[6zoO1p*?P}lsEgbvn+">zhuansu</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="d4?o-XxM*E8mB3ze=5Q@">
+                                        <field name="NUM">0</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="process_control_motor_m1" id=";rt!@M+xrH_#4mTQjwv/">
+                                    <field name="direction"></field>
+                                    <value name="speed">
+                                      <shadow type="math_number" id="-vt/T{B)eZUnCoEw*@Hl">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <value name="IF1">
+                                  <block type="logic_compare" id="d|M`~5x37~VJV)w1j*m(">
+                                    <field name="OP">GT</field>
+                                    <value name="A">
+                                      <block type="variables_get" id=")d-k=qnPBnEZfuXQAXgI">
+                                        <field name="VAR" id="f[6zoO1p*?P}lsEgbvn+">zhuansu</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="k$@+mEDV_+2dq0wtziZ+">
+                                        <field name="NUM">100</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO1">
+                                  <block type="process_control_motor_m1" id="r(*Bfu1u)G[h6`}kwK5L">
+                                    <field name="direction"></field>
+                                    <value name="speed">
+                                      <shadow type="math_number" id="45mN#f6Bem?^6=4-x6I@">
+                                        <field name="NUM">100</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="process_control_screen_show" id="$h)^CO5dRTK+mYwK:=V9">
+                                    <field name="size">1</field>
+                                    <value name="str">
+                                      <shadow type="text" id="i,K%p.e]lN6(``Q`_y:l">
+                                        <field name="TEXT">信息科技示教板</field>
+                                      </shadow>
+                                      <block type="text_append_text" id="9OY!`9+3h`55#)=fol%C">
+                                        <value name="text_abc">
+                                          <shadow type="text" id="|C5WgXtnn~_fQ5YMt$/t">
+                                            <field name="TEXT">ZhuanSu:</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="append_text">
+                                          <shadow type="text" id="Z0E9w=i~3nD]:fS!;oNn">
+                                            <field name="TEXT">def</field>
+                                          </shadow>
+                                          <block type="variables_get" id=";M2im8$6!*90w/!|irBy">
+                                            <field name="VAR" id="f[6zoO1p*?P}lsEgbvn+">zhuansu</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="x">
+                                      <shadow type="math_number" id="Som.5*~42k(t3~~E_-)1">
+                                        <field name="NUM">10</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="2Tuf20hI%@P-2R4uw/;P">
+                                        <field name="NUM">30</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="process_control_motor_m1" id="+(t~E`vO~Kn#xe:E}j~n">
+                                        <field name="direction"></field>
+                                        <value name="speed">
+                                          <shadow type="math_number" id="W`M0{E:er`F,l1(}N{_5">
+                                            <field name="NUM">100</field>
+                                          </shadow>
+                                          <block type="variables_get" id="Trn8)vgG:LvWMENu;dBD">
+                                            <field name="VAR" id="f[6zoO1p*?P}lsEgbvn+">zhuansu</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

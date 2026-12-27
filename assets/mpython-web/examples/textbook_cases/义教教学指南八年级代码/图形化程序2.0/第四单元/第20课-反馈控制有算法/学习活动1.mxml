@@ -1,0 +1,502 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="Z/;6h6LsT*yN*(JOYm=?">city_code</variable>
+    <variable id="r1r=dD*FpowH9*,_onZ0">key</variable>
+    <variable id=":AjKm](=#:v,F4;n8@V2">data</variable>
+    <variable id="42YEM`0$$8J=MAqJ{{uY">hum_max</variable>
+    <variable id="#^f.GF6S5R%M+%T1niL7">tq1</variable>
+    <variable id="jq6r14|!4mlX%EVtd%3T">hum_min</variable>
+    <variable id="EC1{*.VmZ|eAPSrq9hll">tq2</variable>
+    <variable id="[t7|z7w@/wAXCe2wcPOq">hum</variable>
+    <variable id="Zvq/ZX^^L]QE4G[D|}:R">tq</variable>
+    <variable id="A~03c%AkPYn(-zfi;?)O">lgt</variable>
+  </variables>
+  <block type="educore_wifi" id="?O)8CD6-7ibPVUIJsi}|" x="-613" y="-62">
+    <value name="ssid">
+      <shadow type="text" id="Ql1]Uyo;L$7#N:?sO1`o">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="MY))Y[[(A._GBCS1:6t{">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="mxi.{b)PS.P,p4Yj;{zX">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="variables_set" id="oX_N?Syfd/W1)#4O-h9}">
+        <field name="VAR" id="Z/;6h6LsT*yN*(JOYm=?">city_code</field>
+        <value name="VALUE">
+          <block type="text" id="+;^x1Xrf6aVLis3(}xA{">
+            <field name="TEXT">CH010100</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="sG1pCI,;iQ$(^qewpjof">
+            <field name="VAR" id="r1r=dD*FpowH9*,_onZ0">key</field>
+            <value name="VALUE">
+              <block type="text" id="JamXxRpmbcU!5R2QZZ=A">
+                <field name="TEXT">cws921gkkqpqsjcg</field>
+              </block>
+            </value>
+            <next>
+              <block type="educore_urequests_get_post" id="r:H$Hj2h1R9;n[]0L=u/">
+                <field name="method">get</field>
+                <value name="url">
+                  <shadow type="text" id="YMR*[A|q1$RsE6ncmNtk">
+                    <field name="TEXT">http://api.yytianqi.com/forecast7d?city=</field>
+                  </shadow>
+                  <block type="text_add" id="Ete.0([UpqLl#m}n-zNT">
+                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="4"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="uX1I+L16.%acK4E`!ovb">
+                        <field name="TEXT">http://api.yytianqi.com/forecast7d?city=</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="text_join" id="OZ|Z/YFii73xUs)@ifPQ">
+                        <mutation items="1"></mutation>
+                        <value name="ADD0">
+                          <block type="variables_get" id="}SNtjF]A{P;DL*-~BI$4">
+                            <field name="VAR" id="Z/;6h6LsT*yN*(JOYm=?">city_code</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="ADD2">
+                      <block type="text" id="GoouTZPbBMoXwX+$jPbK">
+                        <field name="TEXT">&amp;key=</field>
+                      </block>
+                    </value>
+                    <value name="ADD3">
+                      <block type="variables_get" id="mFY;?2/*46whd*g/x=Ie">
+                        <field name="VAR" id="r1r=dD*FpowH9*,_onZ0">key</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_if" id="k?bGrqO;oX,f5Q{pU8O,">
+                    <value name="IF0">
+                      <block type="logic_compare" id="OVBl::J+TlK{YR$`I@=v">
+                        <field name="OP">EQ</field>
+                        <value name="A">
+                          <block type="educore_response_attribute" id="j?~Wg)q)iE.A22wFN*P;">
+                            <field name="response_attribute">status_code</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="9BymQ]%p7ee1lrftKt/)">
+                            <field name="NUM">200</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="variables_set" id="liE}4alW6e+M}XBknxrV">
+                        <field name="VAR" id=":AjKm](=#:v,F4;n8@V2">data</field>
+                        <value name="VALUE">
+                          <block type="mpython_ujson_loads" id="K*.L^6tHIySj-apz,N0N">
+                            <value name="data">
+                              <shadow type="text" id="w,jXav^:NXx[`@1U[@1I">
+                                <field name="TEXT">{"Age":8}</field>
+                              </shadow>
+                              <block type="educore_response" id="u?;a3@h[HPPM|y9d]!I|">
+                                <field name="response">text</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="oRNMPS-Dr;@xn|-qShST">
+                            <field name="VAR" id="#^f.GF6S5R%M+%T1niL7">tq1</field>
+                            <value name="VALUE">
+                              <block type="dict_key_value" id="gGX)~QB^82;c*hhIQ#rl">
+                                <value name="dict_name">
+                                  <shadow type="text_dict" id="/w`S:)HWkrn3DX.}msDl">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="list_order_item" id="X5(Cyiedv0}.feir(_q_">
+                                    <field name="list_order">[</field>
+                                    <value name="list_name">
+                                      <shadow type="text_list" id="w;%M)o9sqk)gZOus{P1^">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="dict_key_value" id="uiKuXZ)7?Hw#DttI2fX}">
+                                        <value name="dict_name">
+                                          <shadow type="text_dict" id="z;BXAnla~mUCK{)l(Kj1">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="dict_key_value" id="VI#ZHC?9zvyFd]Tc_ZZK">
+                                            <value name="dict_name">
+                                              <shadow type="text_dict" id="zyM0AUu^b+=1+?ka492U">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="variables_get" id="4;BF0W1(]RaR?_dTvOb]">
+                                                <field name="VAR" id=":AjKm](=#:v,F4;n8@V2">data</field>
+                                              </block>
+                                            </value>
+                                            <value name="dict_items">
+                                              <shadow type="text" id="%p%E)}by*c!OEuDE:M!g">
+                                                <field name="TEXT">data</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="dict_items">
+                                          <shadow type="text" id="kmoC@T9:R#);mHn[H}vI">
+                                            <field name="TEXT">list</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="list_order_item">
+                                      <shadow type="math_number" id=".@c#.?qMWwKM,SfmY9L-">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="dict_items">
+                                  <shadow type="text" id="zM9x)s]Nta1EDr[NQ]}_">
+                                    <field name="TEXT">tq1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set" id="LJ2LZh`rtyQ,+x^wa(fG">
+                                <field name="VAR" id="EC1{*.VmZ|eAPSrq9hll">tq2</field>
+                                <value name="VALUE">
+                                  <block type="dict_key_value" id="md]Jg!9T`ntSVl8yU4[:">
+                                    <value name="dict_name">
+                                      <shadow type="text_dict" id="7xu=gq5@`mpbPk*EM]q=">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="list_order_item" id="LI~Jct;10N*PHTRcta?1">
+                                        <field name="list_order">[</field>
+                                        <value name="list_name">
+                                          <shadow type="text_list">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="dict_key_value" id="5%3gJjjZ80zyYS^Rq%Y%">
+                                            <value name="dict_name">
+                                              <shadow type="text_dict">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="dict_key_value" id="-2]t:ClnLR|SYTn=|=jq">
+                                                <value name="dict_name">
+                                                  <shadow type="text_dict">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="DquL2[K2Bv5D-3csMxXQ">
+                                                    <field name="VAR" id=":AjKm](=#:v,F4;n8@V2">data</field>
+                                                  </block>
+                                                </value>
+                                                <value name="dict_items">
+                                                  <shadow type="text" id="Wi*5(+4jY7|Vrkx`|O?]">
+                                                    <field name="TEXT">data</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="dict_items">
+                                              <shadow type="text" id="u3^+^L1evv?|`:K#]{)l">
+                                                <field name="TEXT">list</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="list_order_item">
+                                          <shadow type="math_number" id="{:yJ+77zLL6{f8q0dz_/">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="dict_items">
+                                      <shadow type="text" id=")+t9$/N4r?4BU.o28sXw">
+                                        <field name="TEXT">tq2</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_return_list" id="g9Z3R~wlCsC6ZaIo^UFi">
+                                    <value name="list_name">
+                                      <block type="variables_get" id="1:DLhai#sdnzG:15*X_;">
+                                        <field name="VAR" id="Zvq/ZX^^L]QE4G[D|}:R">tq</field>
+                                      </block>
+                                    </value>
+                                    <value name="list_items">
+                                      <shadow type="text_list" id="1Nr~zmuYe:#TWfHv!KX7">
+                                        <field name="TEXT">0, 0, 0</field>
+                                      </shadow>
+                                      <block type="lists_create_with" id="e*8|D%lb7#;%E[;7P]gq">
+                                        <mutation items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="variables_get" id="xMn:quN?AHS(!s!fQ22E">
+                                            <field name="VAR" id="#^f.GF6S5R%M+%T1niL7">tq1</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="variables_get" id="S,h@yMKPA55$)?B$$@$x">
+                                            <field name="VAR" id="EC1{*.VmZ|eAPSrq9hll">tq2</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="variables_set" id=":)hjrS?pUX~rTOD7F1TS">
+                        <field name="VAR" id="42YEM`0$$8J=MAqJ{{uY">hum_max</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="s=!PI?T3E0QNy8L+~O*}">
+                            <field name="NUM">3000</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="=36{`O.TdlTXJV3Eh#4A">
+                            <field name="VAR" id="jq6r14|!4mlX%EVtd%3T">hum_min</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="mEZvVAyT0kG,_Oxh3F4v">
+                                <field name="NUM">2000</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="controls_repeat_forever" id="US/eS7zF,g|YXlHayHZ?">
+                                <statement name="DO">
+                                  <block type="variables_set" id="d_w%L^dvWKJM2dbjyesa">
+                                    <field name="VAR" id="[t7|z7w@/wAXCe2wcPOq">hum</field>
+                                    <value name="VALUE">
+                                      <block type="educore_soil_moisture_init" id="/fwexl@T~AK(2f*_O@oK">
+                                        <value name="pin">
+                                          <shadow type="ledong_v2_analog" id="#hgjW)Z!u0Q^k$~]E#r=">
+                                            <field name="ledong_v2_analog">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="variables_set" id="R@dw19pcr1|ic70g_@f4">
+                                        <field name="VAR" id="A~03c%AkPYn(-zfi;?)O">lgt</field>
+                                        <value name="VALUE">
+                                          <block type="educore_board_light_init" id=".`#Hm!ZlxHXkcz`e~3{j">
+                                            <value name="modules">
+                                              <block type="educore_board_light_read" id="aYV~2])lTPx^Ej+_=0KW"></block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="controls_if" id="9[RFl^*J:J9g+ItG:gQG">
+                                            <mutation elseif="1" else="1"></mutation>
+                                            <value name="IF0">
+                                              <block type="logic_compare" id="`op[3|9:FCX!;i]-qf:7">
+                                                <field name="OP">GT</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id="{$*CEMZahNZe=jk[TBSw">
+                                                    <field name="VAR" id="[t7|z7w@/wAXCe2wcPOq">hum</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="variables_get" id="61N[.APZfK[`iTvVY^0w">
+                                                    <field name="VAR" id="42YEM`0$$8J=MAqJ{{uY">hum_max</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="educore_oled_print" id="HP5IOaMmJS8cShS3e/OJ">
+                                                <value name="txt">
+                                                  <shadow type="text" id="aws|/]wxt]{EzwZZYUe$">
+                                                    <field name="TEXT">不灌溉</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                            <value name="IF1">
+                                              <block type="logic_compare" id="J9mlhCDZ0vp~x6aJ6]{L">
+                                                <field name="OP">GT</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id="d;r:t|T0?B2cvi0a)DwW">
+                                                    <field name="VAR" id="[t7|z7w@/wAXCe2wcPOq">hum</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="variables_get" id="rl0$|%`4LC1=F`ZiKVu.">
+                                                    <field name="VAR" id="jq6r14|!4mlX%EVtd%3T">hum_min</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO1">
+                                              <block type="controls_if" id="6Y(e5]]5::jB(GPb2YQA">
+                                                <mutation else="1"></mutation>
+                                                <value name="IF0">
+                                                  <block type="logic_operation" id="pv4i`Gjq,Oi09_|psUoM">
+                                                    <field name="OP">OR</field>
+                                                    <value name="A">
+                                                      <block type="list_item_exist" id="w?@kt64`.%38(c)!WEI_">
+                                                        <value name="list_name">
+                                                          <shadow type="text_list" id="@}$$5TK!Ax899^)ISQR3">
+                                                            <field name="TEXT"></field>
+                                                          </shadow>
+                                                          <block type="list_order_item" id="fOqm;@dFAH6)NSx}%i[k">
+                                                            <field name="list_order">[</field>
+                                                            <value name="list_name">
+                                                              <shadow type="text_list" id="l(0ojISbLMCQBR|s^jy!">
+                                                                <field name="TEXT"></field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="hS[BT~#o54K~mSF*IAuN">
+                                                                <field name="VAR" id="Zvq/ZX^^L]QE4G[D|}:R">tq</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="list_order_item">
+                                                              <shadow type="math_number" id="BH_`wASH}`],D+-*~OH~">
+                                                                <field name="NUM">0</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="list_item">
+                                                          <shadow type="text" id="i#~,{,JoNZdc0t+rVu:Y">
+                                                            <field name="TEXT">雨</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="list_item_exist" id="Mg8e2,nS)mNCb7s#}3[L">
+                                                        <value name="list_name">
+                                                          <shadow type="text_list">
+                                                            <field name="TEXT"></field>
+                                                          </shadow>
+                                                          <block type="list_order_item" id="H[H*TTRUX$i#yj?{efe?">
+                                                            <field name="list_order">[</field>
+                                                            <value name="list_name">
+                                                              <shadow type="text_list">
+                                                                <field name="TEXT"></field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="TkzHpiJ)-;WsjCw6]0I-">
+                                                                <field name="VAR" id="Zvq/ZX^^L]QE4G[D|}:R">tq</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="list_order_item">
+                                                              <shadow type="math_number" id="C5j04/5/?^,DAz[u2Mv5">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="list_item">
+                                                          <shadow type="text" id="EK~Vo$1ZFZ_E|{Dgv.~r">
+                                                            <field name="TEXT">雨</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="educore_oled_print" id="R$$3~U=qgZnjA292SU](">
+                                                    <value name="txt">
+                                                      <shadow type="text" id="q}=zu%FN}}*Bcg:mjJK:">
+                                                        <field name="TEXT">不灌溉</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <statement name="ELSE">
+                                                  <block type="educore_oled_print" id="jryuTB/Z0$6%JZjBh$b|">
+                                                    <value name="txt">
+                                                      <shadow type="text" id="j*l{S|18$4yHxZH-Z,Y)">
+                                                        <field name="TEXT">灌溉</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="controls_if" id="~tsNg}(u;W3B,3?n)H*~">
+                                                    <mutation else="1"></mutation>
+                                                    <value name="IF0">
+                                                      <block type="logic_compare" id="z}uP1R2_GFECbS4O@V((">
+                                                        <field name="OP">GT</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id="s}zl[==}Q09)!Z*vInB3">
+                                                            <field name="VAR" id="A~03c%AkPYn(-zfi;?)O">lgt</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="K!)Bo4m]H7_{UDY3{,,9">
+                                                            <field name="NUM">1200</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="variables_set" id="[py=InFAVL1_)PM%Tt9(">
+                                                        <field name="VAR" id="jq6r14|!4mlX%EVtd%3T">hum_min</field>
+                                                        <value name="VALUE">
+                                                          <block type="math_number" id="ae^uv8M8#gj??B*ME:*v">
+                                                            <field name="NUM">2500</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </statement>
+                                                    <statement name="ELSE">
+                                                      <block type="variables_set" id="b=^]7dPtENd3hK-Ty6W8">
+                                                        <field name="VAR" id="jq6r14|!4mlX%EVtd%3T">hum_min</field>
+                                                        <value name="VALUE">
+                                                          <block type="math_number" id="f4e@{4xQq-75VD;^0lY:">
+                                                            <field name="NUM">2000</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </statement>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                            <statement name="ELSE">
+                                              <block type="educore_oled_print" id="C.5P:b[}K=*5}OY@aq:-">
+                                                <value name="txt">
+                                                  <shadow type="text" id="Qk,Ra#T.Y4?s/XZtwfkZ">
+                                                    <field name="TEXT">灌溉</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

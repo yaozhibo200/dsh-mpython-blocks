@@ -1,0 +1,6 @@
+<category name="数字触摸传感器（DFR0030）" colour="#0087BD">
+    <block type="dfr_dfr0030_update">
+      <field name="PIN">8</field>
+    </block>
+    <block type="dfr_dfr0030_state"></block>
+</category>

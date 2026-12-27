@@ -1,0 +1,197 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="UrVSvW9T|mH.:)1|io-7">btn1</variable>
+    <variable id="GvTKF)[_Q]ZI?c4[w+t6">textarea1</variable>
+    <variable id="g$:qrXfQ2|={o=^;dw{2">label2</variable>
+    <variable id=":]Bq/fHLJJKb?FL+ZPM)">label1</variable>
+  </variables>
+  <block type="_1956v2_gui_textarea_init" id="H}=73#t$H9oY,~.nn%I`" x="137" y="-288">
+    <field name="font">36</field>
+    <field name="color">#333333</field>
+    <field name="bg_color">#ffffff</field>
+    <field name="txt_mode">True</field>
+    <value name="name">
+      <block type="variables_get" id="J(6tnYb_$1Mu1ge+U{J3">
+        <field name="VAR" id="GvTKF)[_Q]ZI?c4[w+t6">textarea1</field>
+      </block>
+    </value>
+    <value name="x">
+      <shadow type="math_number" id="AVk:gIV28xwFdaXaKe/d">
+        <field name="NUM">20</field>
+      </shadow>
+    </value>
+    <value name="y">
+      <shadow type="math_number" id="tXr-koL3MEHUJ7Y7e^+%">
+        <field name="NUM">20</field>
+      </shadow>
+    </value>
+    <value name="w">
+      <shadow type="math_number" id="J:DYGWqB5R+B8S[#([Eo">
+        <field name="NUM">300</field>
+      </shadow>
+    </value>
+    <value name="h">
+      <shadow type="math_number" id="M{I.Ey_kif:2Ptp9#B%H">
+        <field name="NUM">70</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="_1956v2_gui_textarea_set_placeholder" id="}6Ib-ubY!R,qJH7b@%H(">
+        <value name="name">
+          <block type="variables_get" id="A6UE+SAl_H9`)AT1;Rjp">
+            <field name="VAR" id="GvTKF)[_Q]ZI?c4[w+t6">textarea1</field>
+          </block>
+        </value>
+        <value name="txt">
+          <shadow type="text" id="T`73U@I-WPp=#@UR/,Nv">
+            <field name="TEXT">请输入内容</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="_1956v2_gui_label_init" id="DjBOT#ZWoT8-b.X(YVy0">
+            <field name="font">30</field>
+            <field name="color">#ffffff</field>
+            <field name="mode">clip</field>
+            <value name="name">
+              <block type="variables_get" id="i@Y%uLFok|[|1}vJ,G$F">
+                <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+              </block>
+            </value>
+            <value name="txt">
+              <shadow type="text" id="eP95MT^CcVrfQo*|:$X6">
+                <field name="TEXT">按下按钮获取输入框内容：</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="#Xo*5DDg0:fe2c$;KpwF">
+                <field name="NUM">20</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="0(gmK)SSlSMQb)Wq1#y=">
+                <field name="NUM">120</field>
+              </shadow>
+            </value>
+            <value name="w">
+              <shadow type="math_number" id=".beGp);|.I2#fhTIsK;q">
+                <field name="NUM">480</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="_1956v2_gui_btn_init" id="+yYRNE#:2}M(vCa3uwKH">
+                <field name="font">36</field>
+                <field name="color">#ffffff</field>
+                <field name="bg_color">#33a3ff</field>
+                <value name="name">
+                  <block type="variables_get" id="{)c4LeIb:ur7At[m,=VB">
+                    <field name="VAR" id="UrVSvW9T|mH.:)1|io-7">btn1</field>
+                  </block>
+                </value>
+                <value name="txt">
+                  <shadow type="text" id="(B2LwHi8AM[(8tSfXLoH">
+                    <field name="TEXT">获取</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="/u_^fzXpd9[5dBntbewr">
+                    <field name="NUM">20</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="|59CD4gB3IzP6@p*sQmF">
+                    <field name="NUM">170</field>
+                  </shadow>
+                </value>
+                <value name="w">
+                  <shadow type="math_number" id="$5xa=aeOnyrPgrv5Vxq|">
+                    <field name="NUM">120</field>
+                  </shadow>
+                </value>
+                <value name="h">
+                  <shadow type="math_number" id="#pnF]A7@NThACGbi2)8%">
+                    <field name="NUM">60</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="_1956v2_gui_label_init" id="H;et[UWR*MILv%:*gqUk">
+                    <field name="font">36</field>
+                    <field name="color">#ffffff</field>
+                    <field name="mode">wrap</field>
+                    <value name="name">
+                      <block type="variables_get" id="T+na;;g6WG?l7ug;*fyq">
+                        <field name="VAR" id="g$:qrXfQ2|={o=^;dw{2">label2</field>
+                      </block>
+                    </value>
+                    <value name="txt">
+                      <shadow type="text" id="a5T1z7zSSn-8V6GF3V#a">
+                        <field name="TEXT">输入框内容为：</field>
+                      </shadow>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id=";z_[]Pr471ho}D*LpW)4">
+                        <field name="NUM">20</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="A62Gwu}Rs0%FUSQ-Z0-/">
+                        <field name="NUM">240</field>
+                      </shadow>
+                    </value>
+                    <value name="w">
+                      <shadow type="math_number" id=":A5!`OSJ,-*Qf{h!K+_3">
+                        <field name="NUM">480</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="_1956v2_gui_btn_event" id="JOb)`J([Xr*USs20DfTr" x="138" y="-13">
+    <field name="event_type">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="i_AQF4-pq`/(]Y5.w8Xs">
+        <field name="VAR" id="UrVSvW9T|mH.:)1|io-7">btn1</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="_1956v2_gui_label_set_name" id="i.eRKvG|,P*.Hp{i@(`g">
+        <field name="font">36</field>
+        <value name="name">
+          <block type="variables_get" id="my`}|SaGAxn91rV`lAqQ">
+            <field name="VAR" id="g$:qrXfQ2|={o=^;dw{2">label2</field>
+          </block>
+        </value>
+        <value name="txt">
+          <shadow type="text" id="-#)z6GlBC.kf|C0v/ihI">
+            <field name="TEXT">输入框内容为：</field>
+          </shadow>
+          <block type="text_append_text" id="l*!4-gW{dg:#AFJFAjsb">
+            <value name="text_abc">
+              <shadow type="text" id="7Z|)RL:@Y6,ZQq[85xid">
+                <field name="TEXT">输入框内容为：</field>
+              </shadow>
+            </value>
+            <value name="append_text">
+              <shadow type="text" id="q@7o{fE=eqVJBU5c46]q">
+                <field name="TEXT">def</field>
+              </shadow>
+              <block type="_1956v2_gui_textarea_get_txt" id=":^@e,rMfu{%4(eN9pPd9">
+                <value name="name">
+                  <block type="variables_get" id="tmt2F`sX{}W0([~yL#ye">
+                    <field name="VAR" id="GvTKF)[_Q]ZI?c4[w+t6">textarea1</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+</xml>

@@ -1,0 +1,117 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="P_~tdVd?#{]Yls5]I4,S">label1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="sDAS0;vF%4r*e]-}I1rJ" x="13" y="13">
+    <next>
+      <block type="new1956_gui_label" id="IEke25X_wT_W}l,5/Iuh">
+        <field name="size">14</field>
+        <field name="color">#000000</field>
+        <field name="font_mode">CROP</field>
+        <value name="name">
+          <block type="variables_get" id="Nm!s-Gi`iJKhxWG1XbqA">
+            <field name="VAR" id="P_~tdVd?#{]Yls5]I4,S">label1</field>
+          </block>
+        </value>
+        <value name="title">
+          <shadow type="text" id="sY01yJ~X+Y{?$ZI4@z9w">
+            <field name="TEXT">接收到消息：---------</field>
+          </shadow>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="tU7LL_+#r5it)!$YvUxt">
+            <field name="NUM">40</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="Pmz@6-}j)(5+8lnQV9Ha">
+            <field name="NUM">140</field>
+          </shadow>
+        </value>
+        <value name="width">
+          <shadow type="math_number" id="jcAv0?|ZGiY)=ihq;[pF">
+            <field name="NUM">220</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_siot_connect_1956" id="w)/zAnf|w,X]#?yX,Ruf">
+            <value name="CLIENT_ID">
+              <shadow type="text" id="b^p5A{bwdNJ#@lW?7#?!">
+                <field name="TEXT">device2</field>
+              </shadow>
+            </value>
+            <value name="SERVER">
+              <shadow type="text" id="Ny/KUr.n}y*X2tl%Drz6">
+                <field name="TEXT">192.168.50.238</field>
+              </shadow>
+            </value>
+            <value name="IOT_USER">
+              <shadow type="text" id="]3}eH+:=L.-`*90qyA$%">
+                <field name="TEXT">siot</field>
+              </shadow>
+            </value>
+            <value name="IOT_PWD">
+              <shadow type="text" id="%J/kn;JRn]F]tNQe;8zB">
+                <field name="TEXT">siot</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_siot_subscribe_1956" id="mptPHR;lv6(x$8_eUXUz">
+                <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="I#@em%6R+`VCO1F9%FIT">
+                    <field name="TEXT">my_topic</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_siot_receive_from_1956" id="7sv@Jsc.WdT+lG+jJ4-{" x="12" y="288">
+    <field name="TOPIC">my_topic</field>
+    <next>
+      <block type="text_print" id="%Uh#c43:?Ju~TuzR:_CX">
+        <value name="TEXT">
+          <block type="mpython_siot_message_1956" id="=!VK~pKkCksXT0$`eBJr"></block>
+        </value>
+        <next>
+          <block type="new1956_gui_label_set_text" id="GQ=-Tq:R?,J-Ca1w+0X)">
+            <field name="color">#000000</field>
+            <value name="name">
+              <block type="variables_get" id="zdUZ#oOU15JSfFDe6q-N">
+                <field name="VAR" id="P_~tdVd?#{]Yls5]I4,S">label1</field>
+              </block>
+            </value>
+            <value name="text">
+              <shadow type="text" id="K`x;^-bjAFwDEY81,?qG">
+                <field name="TEXT">新标签1</field>
+              </shadow>
+              <block type="text_append_text" id="!2T`.dqjuzx]~IIe@(Wm">
+                <value name="text_abc">
+                  <shadow type="text" id="4o}Eo,9;lYTr!44{a:Mg">
+                    <field name="TEXT">接收到消息：</field>
+                  </shadow>
+                </value>
+                <value name="append_text">
+                  <shadow type="text" id="Oo9ji_zxA%wHC9:IjX9X">
+                    <field name="TEXT">def</field>
+                  </shadow>
+                  <block type="text_join" id="W=QFe^9(ELQb$I9[Qiwv">
+                    <mutation items="1"></mutation>
+                    <value name="ADD0">
+                      <block type="mpython_siot_message_1956" id="#7?F}%nDe5Ih;5[3^Xzl"></block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

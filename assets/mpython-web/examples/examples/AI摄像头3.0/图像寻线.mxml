@@ -1,0 +1,82 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="G6-frex}RHQbS;ygL1f!" x="12" y="-687">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="Y.4mCp)+:JC|K6~W#aq=">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="/r.00+$y[/;Bz|kN9[`-">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="==y6~!*)%S%UFK8a*Tu@">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_find_line_init" id="!2V4P%FrcWca[nB!i*JX">
+            <next>
+              <block type="controls_repeat_forever" id="sqSH4_O~MHrP/AV?_RY!">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_v831_find_line_recognize" id="v5xl6oTmyC$JwJn|}Y6E">
+                    <next>
+                      <block type="controls_if" id="6/#Fo@Xs8ZpUKLTtqwT+">
+                        <value name="IF0">
+                          <block type="logic_compare" id="tDWszB$$z2EH~U!O0Bck">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="mpython_AIcamera_v831_find_line_result" id="2A^Fx?t[B@$,zU%e$=XR">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="34*Ak/B:%vg|4`=7gn|("></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="^1RF?icNP^([3V}pD!O:">
+                            <value name="TEXT">
+                              <shadow type="text" id="dE:k{zbUZN+agOgvc3-s">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_v831_find_line_result" id="}C9#7orRB[Kv6x?PEB=r">
+                                <field name="result">2</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="o;6]V/aMPNy||9C3n@5e">
+                                <value name="TEXT">
+                                  <shadow type="text" id="mx||K(WtZ=p=`-GvO|xS">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_v831_find_line_result" id="O#o43KdVV23rEG_j:|)5">
+                                    <field name="result">5</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms" id="d%u++_TLy.hSy=35i19n">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="yTx,[/PgWDl4H`MZ:`to">
+                                <field name="NUM">20</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

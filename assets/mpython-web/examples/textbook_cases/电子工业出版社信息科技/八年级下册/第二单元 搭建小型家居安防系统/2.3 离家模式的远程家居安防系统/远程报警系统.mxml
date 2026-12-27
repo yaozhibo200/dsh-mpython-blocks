@@ -1,0 +1,116 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="W[rmThPl.sAs3:cRNxxI" x="-187" y="-163">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="mqtt_labplusiot_setup" id=",0s%ieRYy-TLKWL}L*Bu">
+        <value name="client_id">
+          <shadow type="text" id="/Lh%*BQpy3r5DR%OfTkn">
+            <field name="TEXT">375b569805</field>
+          </shadow>
+        </value>
+        <value name="user">
+          <shadow type="text" id="RZ*RO0U5U~fu+4{J?h]u">
+            <field name="TEXT">375b5u5GjO</field>
+          </shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id="lAm.rrTNX@wP99pPfi4]">
+            <field name="TEXT">375b5Cflvb</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mqtt_connect" id="tTqrXR(=L.:T!fpW]Jc3">
+            <next>
+              <block type="controls_repeat_forever" id="UzlFnxWylpRJ0(jb4P!$">
+                <statement name="DO">
+                  <block type="controls_if" id="U^HD46k3%e;X*tcbuq6a">
+                    <mutation else="1"></mutation>
+                    <value name="IF0">
+                      <block type="mpython_bluebit_read_digital_PIR" id="!CXoZ?Ig[XPV0gk9-@J;">
+                        <value name="allPin">
+                          <shadow type="ledong_all_pin" id="%:UA.{:M_e^DsVEFI,K*">
+                            <field name="ledong_all_pin">0</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mqtt_publish" id="4n^R}5$Y/;4+lv}aVf|t">
+                        <value name="msg">
+                          <shadow type="text" id="(f!kSla!$^0DSrBX6|6j">
+                            <field name="TEXT">hello</field>
+                          </shadow>
+                          <block type="text_append_text" id="sT1Z08*OxfjQyOz}C_U,">
+                            <value name="text_abc">
+                              <shadow type="text" id="aIZl1sfdeNiKdPn2:%;V">
+                                <field name="TEXT">human：</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text" id=")[rGgS~,`sJYR*FkH63}">
+                                <field name="TEXT">110</field>
+                              </shadow>
+                              <block type="math_number" id="+o`||++!VEYh^|.n5}Bv">
+                                <field name="NUM">110</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="topic">
+                          <shadow type="text" id="J-7,rL{Jwq/-{YjQNJjl">
+                            <field name="TEXT">375b5kkBYM</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                    <statement name="ELSE">
+                      <block type="mqtt_publish" id="O;Saf%c)CCrd2p9Fq[B{">
+                        <value name="msg">
+                          <shadow type="text" id="G*${_S7FYgvy8MyZ(m*e">
+                            <field name="TEXT">hello</field>
+                          </shadow>
+                          <block type="text_append_text" id="wr`)X|;1y*tE7MX1(-ov">
+                            <value name="text_abc">
+                              <shadow type="text" id="(TB/,Xe++:}FRVfu.E:D">
+                                <field name="TEXT">human：</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text" id="~=dtqsZk3cGWtlYTW_u*">
+                                <field name="TEXT">0</field>
+                              </shadow>
+                              <block type="math_number" id="/Db_YOCsaJCaD@W9e3Gk">
+                                <field name="NUM">0</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="topic">
+                          <shadow type="text" id="~!iMa]T(1}Mf:G~Sehla">
+                            <field name="TEXT">375b5kkBYM</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_sleep_ms" id="YseG*o8(+6!WXAmE{Ykd">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="Wm(4`,;D@,ssfCm(/EN{">
+                            <field name="NUM">0.5</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

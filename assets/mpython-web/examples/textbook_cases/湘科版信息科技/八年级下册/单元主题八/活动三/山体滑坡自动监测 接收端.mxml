@@ -1,0 +1,115 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="-=[W]oeXtGzBt57qv6Ss" x="-238" y="-462">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="RkML_nq[UkMs_dU[n?.x">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="PEqO2@uu?{(`l8R*%}fq">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="b3LhCd,9|Q)Z+O~mfuys"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="1J4tC!CbA,in[wT)FtG;">
+                <value name="message">
+                  <shadow type="text" id="mz5{.zx3~0xK_N7r}9]W">
+                    <field name="TEXT">WiFi连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="*H(0-GbC}=9VCF|?w3}e">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="Kf445VFOKb2Y`!EAz#D-">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="Kwp~?D]2fWe08ahQvg^N">
+                        <field name="TEXT">Receive</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="a@5jiz2+LGVI`.6Ghd@n">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="P1qN#ZP1~mO@VjXl$gC2">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="A97}C|msQ6)phAlt)I}:">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="-zZ;ALBWWHM^7v;?N]I!">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="TP[b)1cPv!E6]1f-#);H">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="6K|xx_NBsxgIM3P0Vj2Q"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="+j!@Q:~,`5jYJF%V)O3)">
+                                <value name="message">
+                                  <shadow type="text" id="uA68vl3VCisiu+R[3`,#">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="S.vxhrUQU_ffKO:u;HiF">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_siot_subscribe" id="CrnOX0]{%||[_9(+r=BU">
+                                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id=".!W;qB4JZq*jMRyFI-Y(">
+                                        <field name="TEXT">灾害/滑坡</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_siot_receive_msg" id="@-g*iZS#uvhrQcfG(Q1+" x="-237" y="12">
+    <field name="TOPIC">灾害/滑坡</field>
+    <value name="msg">
+      <shadow type="text" id="[sOZ,9G5ELTaJm|[9$c~">
+        <field name="TEXT">危害发生</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="hunan_repeat_until" id="bIWcvGD0A;#@tQ%HIU*R">
+        <value name="BOOL">
+          <block type="hunan_mpython_button_pressed" id="dGoQC02I6[fkQwaC)jRo">
+            <field name="button">a</field>
+            <field name="action">PRESSED</field>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="hunan_microbit_music_play_built_in" id="P5+U=N^v(@}bc^4;I9[2">
+            <field name="melody">DADADADUM</field>
+            <field name="REPEAT_MODE">PLAY_ONCE</field>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

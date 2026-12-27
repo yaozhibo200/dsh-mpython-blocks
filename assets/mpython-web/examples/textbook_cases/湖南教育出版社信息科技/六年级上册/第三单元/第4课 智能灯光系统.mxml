@@ -1,0 +1,285 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="1+m^K]7|D4q8H)5]`5G;">my_guangxian</variable>
+    <variable id="+3w,OMV=IOb/mX^gS/ap">my_shengyin</variable>
+    <variable id=")c7^hMSlj6!!!#Otk!30">my_zhuangtai</variable>
+  </variables>
+  <block type="mpython_main" id="/-i9w(?G5*RQgU1}aV^K" x="237" y="-112">
+    <next>
+      <block type="variables_set" id="?;I$k(w#x@_DGFaJ9K+E">
+        <field name="VAR" id="1+m^K]7|D4q8H)5]`5G;">my_guangxian</field>
+        <value name="VALUE">
+          <block type="math_number" id="|AfwaQSF/m3~m}Y.-/Ok">
+            <field name="NUM">500</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="D52LnYWaX9DNs9DVfD6}">
+            <field name="VAR" id="+3w,OMV=IOb/mX^gS/ap">my_shengyin</field>
+            <value name="VALUE">
+              <block type="math_number" id="p|@BRs0-(X/Bk@`Po)a_">
+                <field name="NUM">1000</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="-77Rq_})Y5RW.(cMRkOU">
+                <field name="VAR" id=")c7^hMSlj6!!!#Otk!30">my_zhuangtai</field>
+                <value name="VALUE">
+                  <block type="text" id="Cn%Puse~X@?;*I/}RJQT">
+                    <field name="TEXT">灭灯</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_off_rgb_list" id=",`5)$GmxNg/zu1`K$F=u">
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="O=#hH`^2GGV.[=I=~DMa">
+                        <field name="rgb_list">-1</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="controls_repeat_forever" id="}cEBnqZ5IMo1O@tRj`)y">
+                        <statement name="DO">
+                          <block type="mpython_display_fill" id="~Jc1gP{)!eTjS_5Iwh05">
+                            <field name="display_fill">fill(0)</field>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id="pj])mqQ$EDI{W*uV{2?H">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="A}@LSv7TbGe[!k^(Lc@#">
+                                    <field name="mpython_4_lines">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="-wV6g]z|(*Nl(ji:GCaY">
+                                    <field name="TEXT">Hello, world!</field>
+                                  </shadow>
+                                  <block type="text_join" id="8pGPT,7TrNl4199uH(lk">
+                                    <mutation items="2"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="yq,UZ4XTa-E/]qC$MYwM">
+                                        <field name="TEXT">楼道光照：</field>
+                                      </block>
+                                    </value>
+                                    <value name="ADD1">
+                                      <block type="mpython_read_light" id="[%k24GvyFKYCO@K^suX_"></block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id="x+i`TRJTFf=Pv7!xZnQ@">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="WeJMlY*u`|;Ad;?-=`9k">
+                                        <field name="mpython_4_lines">2</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text" id="}4NNT.pT$BsrSXP:(vH4">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="text_join" id="~YUMb,kKgZpTZ`3PO2MK">
+                                        <mutation items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="PHYj[Kk_^t9lhvjxD:B[">
+                                            <field name="TEXT">楼道声音：</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="mpython_read_sound" id="QALtIbgyGK5NjG[5:h3M"></block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="Vi6mX.5NJT%`;*!,lW=y">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="CIO=Na^EzmB}uAf8Qy(N">
+                                            <field name="mpython_4_lines">3</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text" id="$O~IzA~UN3Q`__X0O]8C">
+                                            <field name="TEXT">Hello, world!</field>
+                                          </shadow>
+                                          <block type="text_join" id="zsF2oBWX6kt14MUO}C/a">
+                                            <mutation items="2"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="]RMu.36s{r[@FVPO:c6A">
+                                                <field name="TEXT">楼道是否有人：</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="mpython_bluebit_read_digital_PIR" id="[HyuB+Z/Q*wq^M.pXi2%">
+                                                <value name="allPin">
+                                                  <shadow type="all_pin" id="^xyvEc.kLWIXZOQbAJC%">
+                                                    <field name="all_pin">0</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_Show" id="(so,aew~ud@a[R=Eb3BZ">
+                                            <next>
+                                              <block type="controls_if" id="BA(7(g;QImwYmA+T}{5C">
+                                                <mutation else="1"></mutation>
+                                                <value name="IF0">
+                                                  <block type="logic_compare" id="B@j-QD!vx/g~EtNZzZg3">
+                                                    <field name="OP">GT</field>
+                                                    <value name="A">
+                                                      <block type="mpython_read_light" id="#MZ/-O|tIFkWI(mx0s.s"></block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="variables_get" id=",$@4,vtg$t{7hhzpHTNB">
+                                                        <field name="VAR" id="1+m^K]7|D4q8H)5]`5G;">my_guangxian</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="controls_if" id="BKO1WoQy15U|0]/V*G_X">
+                                                    <value name="IF0">
+                                                      <block type="logic_compare" id="LEj7T-yYphmo^b@TyTvt">
+                                                        <field name="OP">EQ</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id=":wgF$YxOO48cQ=IN51m`">
+                                                            <field name="VAR" id=")c7^hMSlj6!!!#Otk!30">my_zhuangtai</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="text" id="uA.fSACL6y.mwa@e$H;r">
+                                                            <field name="TEXT">亮灯</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="mpython_off_rgb_list" id="lvRB7^Vm9`TXv4XPM:((">
+                                                        <value name="num">
+                                                          <shadow type="mpython_rgb_list" id="T0#`?.)cVE+|5icW;AfE">
+                                                            <field name="rgb_list">-1</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="variables_set" id="X];?|H/dS*;S.UrJa/4|">
+                                                            <field name="VAR" id=")c7^hMSlj6!!!#Otk!30">my_zhuangtai</field>
+                                                            <value name="VALUE">
+                                                              <block type="text" id="jfbUYSn+7dlb,e~5~#0A">
+                                                                <field name="TEXT">灭灯</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </statement>
+                                                  </block>
+                                                </statement>
+                                                <statement name="ELSE">
+                                                  <block type="controls_if" id="=00HvS[XZwk.sofKXJT4">
+                                                    <value name="IF0">
+                                                      <block type="logic_operation_2" id="eZ1}QUbs{bz?fo3h;XId">
+                                                        <field name="OP">AND</field>
+                                                        <value name="A">
+                                                          <block type="logic_compare" id="wjg5qB,r73z3X]eXxCBt">
+                                                            <field name="OP">GT</field>
+                                                            <value name="A">
+                                                              <block type="mpython_read_sound" id="M@);oqt`m_K`ne1%J1CM"></block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="variables_get" id="`27/s=nP76(+O]PF)t=R">
+                                                                <field name="VAR" id="+3w,OMV=IOb/mX^gS/ap">my_shengyin</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="mpython_bluebit_read_digital_PIR" id="$/sRqI:IOHmwD0[%_-Tm">
+                                                            <value name="allPin">
+                                                              <shadow type="all_pin" id="j9ANnsZBqfmutBLk{z,U">
+                                                                <field name="all_pin">0</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="mpython_set_rgb_list_color" id="h%)NEXD/}/4w!~D,w3`D">
+                                                        <field name="COLOUR">#ff0000</field>
+                                                        <value name="num">
+                                                          <shadow type="mpython_rgb_list" id="pryt[YS8EGi%]OBj;h+O">
+                                                            <field name="rgb_list">-1</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="variables_set" id="hVKe=$JS2*`swS*.k2:h">
+                                                            <field name="VAR" id=")c7^hMSlj6!!!#Otk!30">my_zhuangtai</field>
+                                                            <value name="VALUE">
+                                                              <block type="text" id="J;wrkS8*[]-_Q4kTmNhv">
+                                                                <field name="TEXT">亮灯</field>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_sleep_ms" id="U,,@sSVI|$D8p.f|9Ndf">
+                                                                <field name="ms_us">s</field>
+                                                                <value name="duration">
+                                                                  <shadow type="math_number" id="-AtP4!X;w=47HoJw=OO2">
+                                                                    <field name="NUM">60</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="mpython_off_rgb_list" id="Ud(e=R*y2v{a}AGS47qx">
+                                                                    <value name="num">
+                                                                      <shadow type="mpython_rgb_list" id="w[WcVf*sm?Nr3=%06/-,">
+                                                                        <field name="rgb_list">-1</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="variables_set" id="k0v#Eo?8@Agc:2J?MO]D">
+                                                                        <field name="VAR" id=")c7^hMSlj6!!!#Otk!30">my_zhuangtai</field>
+                                                                        <value name="VALUE">
+                                                                          <block type="text" id="]S]`b/s+aRT.z-~3;Cg=">
+                                                                            <field name="TEXT">灭灯</field>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </statement>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

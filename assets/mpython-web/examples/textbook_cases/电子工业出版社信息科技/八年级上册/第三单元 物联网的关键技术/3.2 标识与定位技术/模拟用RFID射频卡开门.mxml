@@ -1,0 +1,54 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="]iHGPdTN`%}{khJL0=$+" x="-113" y="-262">
+    <statement name="DO">
+      <block type="mpython_bluebit_newrfid_scan" id="~F#^BelcOBB]Jv.)b)2l">
+        <next>
+          <block type="controls_if" id="hr?@:g.|O|6:1o#ON_o/">
+            <value name="IF0">
+              <block type="mpython_bluebit_newrfid_scan_assignment" id="ua)R.=8bj:Z,3vU,9vmf"></block>
+            </value>
+            <statement name="DO0">
+              <block type="controls_if" id="rYP}(U`h`_lHZ?6LYs[[">
+                <mutation else="1"></mutation>
+                <value name="IF0">
+                  <block type="logic_compare" id="(-P|odS@-dr_NPmhCWn6">
+                    <field name="OP">EQ</field>
+                    <value name="A">
+                      <block type="mpython_bluebit_newrfid_getserial" id="=X3:t0OxrmQy$-j2bUY}"></block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="+,DCfDksB3Vfy5l6/Mdy">
+                        <field name="NUM">36383229</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="mpython_set_rgb_list_color" id="Jl|9Bl(x[@snLSpPd%k}">
+                    <field name="COLOUR">#33cc00</field>
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="Wh$F^i-||4.zs)@Uvsp.">
+                        <field name="rgb_list">-1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <statement name="ELSE">
+                  <block type="mpython_set_rgb_list_color" id="yC]eO^y-woTfjT9=!?ge">
+                    <field name="COLOUR">#ff0000</field>
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="FgUCNI`cHAbH!fpGt$6-">
+                        <field name="rgb_list">-1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

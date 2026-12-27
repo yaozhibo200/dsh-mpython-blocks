@@ -1,0 +1,117 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_button_event" id="XlTVQ1mGq}~!!3k3@_r)" x="13" y="13">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_newrfid_scan" id="+n99`I|V1o~flIY*kFz1">
+        <next>
+          <block type="controls_if" id="0^:7liqDhX9DQ*r!sDWv">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="mpython_bluebit_newrfid_scan_assignment" id="4aUAmk3UYWA{n2-=,NSc"></block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_bluebit_newrfid_set" id="V5pCrFMUo66EIr$wP:e+">
+                <next>
+                  <block type="mpython_bluebit_newrfid_money" id="I:l=7Y8Rj+JDMSjW40Z~">
+                    <field name="select">increment</field>
+                    <value name="num">
+                      <shadow type="math_number" id="CJ$Ccno**!}S}FE3+uWm">
+                        <field name="NUM">100</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="text_print" id="5`~4u,X/=*(45$A={{U*">
+                        <value name="TEXT">
+                          <shadow type="text" id=".I-W|Uqc5Ih`TfMI.%(P">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="text" id="LS}MvR:gF$m4F!4HuBMt">
+                            <field name="TEXT">已充值:  100元</field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="text_print" id="!pPU1dKZV%Xz4CD`XoaF">
+                <value name="TEXT">
+                  <shadow type="text">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="text" id="|dz.]4VRzlc%{(hkVLK^">
+                    <field name="TEXT">未检测到射频卡</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="`dH;47l7cdy~P8At78L`" x="13" y="338">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_newrfid_scan" id="zVAmzE$hc?Sk]*^^^Kt_">
+        <next>
+          <block type="controls_if" id="4rlAnSw!Ptx_{?q#L%HL">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="mpython_bluebit_newrfid_scan_assignment" id="EE?Wn[Y-M`$xKCkw-x#g"></block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_bluebit_newrfid_money" id="qJjaonPgX,[MA5)CgiSr">
+                <field name="select">decrement</field>
+                <value name="num">
+                  <shadow type="math_number" id="J,bOeY}L):u(V%u.R96v">
+                    <field name="NUM">2</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="text_print" id="u.b|s!1Ks2a:6b#TNFvJ">
+                    <value name="TEXT">
+                      <shadow type="text" id="Q:~9F1M.S#ZZ_5Dr=x.5">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="text_append_text" id="SMR9{emelY1wwh9S+bz)">
+                        <value name="text_abc">
+                          <shadow type="text" id="A86eUtnOFqL)7;#n3*Bg">
+                            <field name="TEXT">当前余额：</field>
+                          </shadow>
+                        </value>
+                        <value name="append_text">
+                          <shadow type="text" id="FIw)b.zZ(=+N8jaFY^8J">
+                            <field name="TEXT">def</field>
+                          </shadow>
+                          <block type="mpython_bluebit_newrfid_get" id="^h57*0f26J~v6,B96d7H"></block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="text_print" id="cp]QYP|rw7iriff2sfm}">
+                <value name="TEXT">
+                  <shadow type="text">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="text" id="X9ywam_q/TVjH~FtmD^$">
+                    <field name="TEXT">未检测到射频卡</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,30 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="RVe]0Dr}fr,m[|!zIq(c" x="-888" y="-538">
+    <next>
+      <block type="mpython_bluebit_mp3_1_init" id="n(V[.,?T/{Kqlp_U+nBq">
+        <field name="COMNUM">1</field>
+        <value name="mp3_tx">
+          <shadow type="ledong_v2_all" id="T-NJ+S_mS=7G72w!x(Ig">
+            <field name="ledong_v2_all">1</field>
+          </shadow>
+        </value>
+        <value name="mp3_rx">
+          <shadow type="mp3_uart_rx_pin" id=";.mu9)|6u=vpD_V3xg/3">
+            <field name="uart_rx_pin">-</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_bluebit_mp3_1_play_song" id="[d7FsS.Y)C(7[Cu%8D^U">
+            <field name="COMNUM">1</field>
+            <value name="song_order">
+              <shadow type="math_number" id="en.%,!htJrr=|91lkU5i">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

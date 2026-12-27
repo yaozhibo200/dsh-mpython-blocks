@@ -1,0 +1,131 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id=",S^07U%|#Q68j}7-Invx">my_dict</variable>
+    <variable id="yP_77Hi/:FUY@nSgyD:b">clo_id</variable>
+  </variables>
+  <block type="mpython_main" id="60=z$4C:J%?nv5r_|aMK" x="-413" y="-512">
+    <next>
+      <block type="educore_rfid_init" id="CSKKUUq2Uu}b:1c:^YWL">
+        <value name="sda">
+          <shadow type="ledong_pin" id="NY{`t.pYp0jhri-bxgN%">
+            <field name="ledong_pin">1</field>
+          </shadow>
+        </value>
+        <value name="scl">
+          <shadow type="ledong_pin_1" id="/#H{t+_56jR1%uXdgCgi">
+            <field name="ledong_pin_1">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="dict_create_with" id="hq*6Y5ZiCQ7)t4S)%pnP">
+            <value name="dict_name">
+              <block type="variables_get" id="wD=9V0IWKmP4CP}MOCV6">
+                <field name="VAR" id=",S^07U%|#Q68j}7-Invx">my_dict</field>
+              </block>
+            </value>
+            <value name="dict_items">
+              <shadow type="text_dict" id="NUq`I^+:r;]g^nO_eI~|">
+                <field name="TEXT">"Age":8</field>
+              </shadow>
+              <block type="dict_create_with_items_insert" id="^Vmwoev3Eu1vRUvlPOBq">
+                <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                <field name="KEY0">3034289594</field>
+                <field name="KEY1">3034853034</field>
+                <field name="KEY2">3022556266</field>
+                <value name="ADD0">
+                  <block type="text" id="mfwQ$mY)0cRQ@U~ayr=o">
+                    <field name="TEXT">小智</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="text" id="i[Fq$(kz{_IUE}H/b-Zi">
+                    <field name="TEXT">小慧</field>
+                  </block>
+                </value>
+                <value name="ADD2">
+                  <block type="text" id="a,yhZ6i|Q*P/H1$+GoHl">
+                    <field name="TEXT">小华</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="GJCbF+B::b?d,Cuyj7Yy">
+                <statement name="DO">
+                  <block type="educore_rfid_scanning" id="rZdgdC%l5@6OVKQEJtL?">
+                    <field name="type"></field>
+                    <next>
+                      <block type="variables_set" id="SkT|Aa%Iw*|l}nB0]zEz">
+                        <field name="VAR" id="yP_77Hi/:FUY@nSgyD:b">clo_id</field>
+                        <value name="VALUE">
+                          <block type="text_join" id="IaBul.#TM6I0{X;S5C|T">
+                            <mutation items="1"></mutation>
+                            <value name="ADD0">
+                              <block type="educore_rfid_serial_number" id="7|tPv];%X4RG#|yMpiO."></block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="o(7:b[6VShp}lU0,g{w8">
+                            <value name="IF0">
+                              <block type="dict_key_exist" id="ywA(dQK,AGCw%?2i~MZp">
+                                <value name="dict_name">
+                                  <shadow type="text_dict" id="97yDT).7A8_(;q_N?x$U">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="NSTT@$(F6A(_^B[CR~%f">
+                                    <field name="VAR" id=",S^07U%|#Q68j}7-Invx">my_dict</field>
+                                  </block>
+                                </value>
+                                <value name="dict_items">
+                                  <shadow type="text" id="tej9V6zfL[dBoq2tr)wt">
+                                    <field name="TEXT">Age</field>
+                                  </shadow>
+                                  <block type="variables_get" id=")E,Oz`xfV_+5KDj]{JrF">
+                                    <field name="VAR" id="yP_77Hi/:FUY@nSgyD:b">clo_id</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="educore_oled_print" id="Dw|32HxYOE;j*]ctOFeC">
+                                <value name="txt">
+                                  <shadow type="text" id="X#t^c;|UJ-*T1ht(e@(6">
+                                    <field name="TEXT">Hello,\n world!</field>
+                                  </shadow>
+                                  <block type="dict_key_value" id="yN4y]:/ewR7{;TP2))_N">
+                                    <value name="dict_name">
+                                      <shadow type="text_dict" id="_a7t-+/vr8Nq*T@d@;I5">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="variables_get" id="Kc]QIY(c]f.Kaq1%@q_U">
+                                        <field name="VAR" id=",S^07U%|#Q68j}7-Invx">my_dict</field>
+                                      </block>
+                                    </value>
+                                    <value name="dict_items">
+                                      <shadow type="text" id="^Pw%ok=?nDU4b[z)4Ju]">
+                                        <field name="TEXT">Age</field>
+                                      </shadow>
+                                      <block type="variables_get" id="i=MHZ0B(t~Mf.W9+/m_z">
+                                        <field name="VAR" id="yP_77Hi/:FUY@nSgyD:b">clo_id</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

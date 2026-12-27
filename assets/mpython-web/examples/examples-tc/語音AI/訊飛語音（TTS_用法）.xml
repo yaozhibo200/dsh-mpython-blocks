@@ -1,0 +1,96 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="W9l,a{!NW|@{$`FbM1Uk" x="-140" y="-158">
+    <next>
+      <block type="mpython3_init_wifi" id="jMb_9_hRzGVvP^[oMN2E">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="variables_set" id="SjCRnb|n}X:;(9NFL4VL">
+            <field name="VAR">poem</field>
+            <value name="VALUE">
+              <shadow type="math_number">
+                <field name="NUM">0</field>
+              </shadow>
+              <block type="text" id="^8qm0(,;kI,$,6R4}Un%">
+                <field name="TEXT">《长歌行》，青青园中葵，朝露待日晞。阳春布德泽，万物生光辉。常恐秋节至，焜黄华叶衰。百川东到海，何时复西归？少壮不努力，老大徒伤悲。</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="sKM(BZU|K*{?FLZ_yN[%">
+                <field name="VAR">audio_file</field>
+                <value name="VALUE">
+                  <shadow type="math_number">
+                    <field name="NUM">0</field>
+                  </shadow>
+                  <block type="text" id="B=JNLT?xSk=23jzHYf9w">
+                    <field name="TEXT">tts.pcm</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="xunfei_speech_tts" id="-CV86[2J6hN5IqU`9UXs">
+                    <value name="APPID">
+                      <shadow type="text" id="F]lL)|$;)~Sne^SvB,jA">
+                        <field name="TEXT">5c86471e</field>
+                      </shadow>
+                    </value>
+                    <value name="APISecret">
+                      <shadow type="text" id="_A|YOWRzbotQJ$BQSuYk">
+                        <field name="TEXT">f147c78367f14d5f5e6bad9cfed6c263</field>
+                      </shadow>
+                    </value>
+                    <value name="APIKey">
+                      <shadow type="text" id="=^Ph^l/2mj,1rv(48l6J">
+                        <field name="TEXT">9ede20bb3c3ef894a4eaad2267535785</field>
+                      </shadow>
+                    </value>
+                    <value name="Text">
+                      <shadow type="text">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="variables_get" id="!#v^L2u4jl;Cf;]:[+U*">
+                        <field name="VAR">poem</field>
+                      </block>
+                    </value>
+                    <value name="AudioFile">
+                      <shadow type="text">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="variables_get" id="0r:~US)oYryir_#F,/}h">
+                        <field name="VAR">audio_file</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_audio_init" id="3pyII:+f[S]kC2IZMA8i">
+                        <next>
+                          <block type="mpython_audio_set_volume" id="KT=M[Uor+O4z()}x`Rp?">
+                            <value name="volume">
+                              <shadow type="math_number" id="?p[{IZTjw+eb+@rchndy">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_audio_play" id="=rmj{t^Pi6DGG;LkK~zi">
+                                <value name="url">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="UfN!9.uBj6RH#NjF*@]G">
+                                    <field name="VAR">audio_file</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

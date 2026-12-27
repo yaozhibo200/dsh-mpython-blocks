@@ -1,0 +1,186 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id=";1-b@l(Z$4{VFs_0^]{G">yingshezhi</variable>
+    <variable id="hx)`ej8iwSJI*bKZHFL)">liangduzhi</variable>
+  </variables>
+  <block type="hunan_mpython3_button_event" id="O7ocg7OF{4p+L6:z]Fl6" x="-737" y="-462">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_dengdaizhidao" id="hokZsTvJ[fW9h2e+jcNr">
+        <value name="BOOL">
+          <block type="hunan_logic_compare" id="!$DRR3,MHu5;p2ZoKx]:">
+            <field name="OP">GT</field>
+            <value name="A">
+              <shadow type="math_number" id="{PI4t*qd2BAax(KkiH5s">
+                <field name="NUM">1</field>
+              </shadow>
+              <block type="hunan_mpython_read_light" id="_$s3X[GgTW6`rt6g94Om"></block>
+            </value>
+            <value name="B">
+              <shadow type="math_number" id="wfOGfh256p|c^6AdH[mc">
+                <field name="NUM">20</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="hunan_microbit_music_play_built_in" id="qlmrf*:80]Qpshk~^+1l">
+            <field name="melody">BIRTHDAY</field>
+            <field name="REPEAT_MODE">LOOP_BACKGROUND</field>
+            <next>
+              <block type="hunan_repeat_until" id="[hEEn^g8auncS=[)%+Os">
+                <value name="BOOL">
+                  <block type="hunan_logic_compare" id="y?/NGWku*VwRj..6FUee">
+                    <field name="OP">LTE</field>
+                    <value name="A">
+                      <shadow type="math_number" id="g!w8_Rehn5`?s;4/ry$5">
+                        <field name="NUM">1</field>
+                      </shadow>
+                      <block type="hunan_mpython_read_light" id="`C]+EWBF]354)EpX31@a"></block>
+                    </value>
+                    <value name="B">
+                      <shadow type="math_number" id="F_?E%D5c/e5{[6vq*y$5">
+                        <field name="NUM">20</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO">
+                  <block type="variables_set" id="y/@7UZ]9I!opX:%g9i]k">
+                    <field name="VAR" id=";1-b@l(Z$4{VFs_0^]{G">yingshezhi</field>
+                    <value name="VALUE">
+                      <block type="hunan_map" id="~y4aD8kAT)`5yu8ZAvd`">
+                        <value name="VALUE">
+                          <shadow type="math_number" id="9CtD/S,g_`V9wR6WQb:5">
+                            <field name="NUM">512</field>
+                          </shadow>
+                          <block type="hunan_mpython_read_sound" id="9dupi=fyt0?h},Snm:Et"></block>
+                        </value>
+                        <value name="FROMLOW">
+                          <shadow type="math_number" id="+bSt1R;AU)Z%dZRo`9kj">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                        <value name="FROMHIGH">
+                          <shadow type="math_number" id="khR;@Kh%bDsVl2T]?jw*">
+                            <field name="NUM">4095</field>
+                          </shadow>
+                        </value>
+                        <value name="TOLOW">
+                          <shadow type="math_number" id="C7^t4nldA|!uqM)?4D}H">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                        <value name="TOHIGH">
+                          <shadow type="math_number" id="8$Wllg.j)|rLIyk+yw[t">
+                            <field name="NUM">9</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="8Hq3^Zg*7kRJr(6chR~_">
+                        <field name="VAR" id="hx)`ej8iwSJI*bKZHFL)">liangduzhi</field>
+                        <value name="VALUE">
+                          <block type="hunan_math_round" id="4J3nE3KEJw^o6Kvd}t,d">
+                            <value name="NUM">
+                              <shadow type="math_number" id="?[tajML}qXveZ6ZIK_]M">
+                                <field name="NUM">3.1</field>
+                              </shadow>
+                              <block type="variables_get" id="p|b+{=^+Ac!K`CLdReN^">
+                                <field name="VAR" id=";1-b@l(Z$4{VFs_0^]{G">yingshezhi</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_display_DispChar" id="UA(t+cF8*yi(||[_^Win">
+                            <value name="message">
+                              <shadow type="text" id="Qss:[DL_[BCwZ?#$GW2H">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="variables_get" id="(v0!B}vAh{,%uaR:ofkN">
+                                <field name="VAR" id="hx)`ej8iwSJI*bKZHFL)">liangduzhi</field>
+                              </block>
+                            </value>
+                            <value name="x">
+                              <shadow type="math_number" id="oC|BQ7kgC2j!Cu~)hi2-">
+                                <field name="NUM">42</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="bF{yYZ~c-C:sUpE^zghQ">
+                                <field name="NUM">22</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_set_rgb_brightness" id="w[w?mZ/xUoS*E7L/=]~k">
+                                <value name="BRIGHTNESS">
+                                  <shadow type="hunan_brightness_value_shadow" id="`R=QqbcI+oVIIb`G26`8">
+                                    <field name="BRIGHTNESS_VAL">9</field>
+                                  </shadow>
+                                  <block type="variables_get" id="8nVAtfk1KHd1;[o,3q:S">
+                                    <field name="VAR" id="hx)`ej8iwSJI*bKZHFL)">liangduzhi</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_set_rgb_list_color" id="kX$HIm;/pA*2nuE)=-C/">
+                                    <field name="COLOUR">#ff0000</field>
+                                    <value name="num">
+                                      <shadow type="hunan_mpython_rgb_list" id="r!ydA6r/Q8r_[7M#Ibh%">
+                                        <field name="rgb_list">0</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_mpython_set_rgb_list_color" id="MIE91C1Nnb]g`yop/s)Y">
+                                        <field name="COLOUR">#33cc00</field>
+                                        <value name="num">
+                                          <shadow type="hunan_mpython_rgb_list" id="RB^2zn@CV7^/~vX=iazP">
+                                            <field name="rgb_list">1</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="hunan_mpython_set_rgb_list_color" id="~T?JZ9{|vl~~XBMOO$1P">
+                                            <field name="COLOUR">#ffff00</field>
+                                            <value name="num">
+                                              <shadow type="hunan_mpython_rgb_list" id="{1x91O!yXdQE:ThN-VH=">
+                                                <field name="rgb_list">2</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="hunan_microbit_music_stop" id="IBL-z.,Yc{APexkxw#X_">
+                    <next>
+                      <block type="hunan_mpython_off_rgb_list" id="Y#9I.S5M+.^/R/tq,%TQ">
+                        <value name="num">
+                          <shadow type="hunan_mpython_rgb_list" id="Q]cy|l|C/XqC@W~+bxIc">
+                            <field name="rgb_list">-1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

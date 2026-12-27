@@ -1,0 +1,267 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="GmiCplBnf4WNe0[hHSFS">k</variable>
+    <variable id="[NBp0v8+hNHJJ0pMl]hl">sonic</variable>
+    <variable id=";5*ov531SCcXY=(a/w=f">sn</variable>
+    <variable id="H^_JU,i3+vnt+#h[A|#E">v</variable>
+  </variables>
+  <block type="educore_wifi" id=")PaoOCmPnyWQh[H#W`h2" x="-437" y="-412">
+    <value name="ssid">
+      <shadow type="text" id="5KQu;.M_f8].[glGJ@yU">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="v[-xD^ZWX3Uujv;Ph]aq">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="Jz1Ft.$ls4O:5JN;k-?x">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_mqtt_connect" id="R!m.L[HmHzS.zRb$P.GL">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="5"></mutation>
+        <field name="KEY2">client_id</field>
+        <field name="KEY3">user</field>
+        <field name="KEY4">psd</field>
+        <value name="ADD0">
+          <block type="text" id="A,FQ-!qaTk[Tx^Qv-]Kj">
+            <field name="TEXT">iot.mpython.cn</field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="math_number" id="XZZSRA}PdInIUs[TKHbZ">
+            <field name="NUM">1883</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text" id="1wnc5w/{vV/Nv%sY%jb@">
+            <field name="TEXT">5b47f14909</field>
+          </block>
+        </value>
+        <value name="ADD3">
+          <block type="text" id="5|S,|qEaJ5SzO;nNQ|+P">
+            <field name="TEXT">5b47fkYKD0</field>
+          </block>
+        </value>
+        <value name="ADD4">
+          <block type="text" id="CE#{-~3i:w+@t`Zw_4rv">
+            <field name="TEXT">5b47f9KEFp</field>
+          </block>
+        </value>
+        <next>
+          <block type="educore_rfid_init" id="Vyi|DfSW2(`Jq/*HR*+w">
+            <value name="sda">
+              <shadow type="ledong_v2_all" id="IE]zo{b;-$yVSaQlR(VC">
+                <field name="ledong_v2_all">1</field>
+              </shadow>
+            </value>
+            <value name="scl">
+              <shadow type="ledong_v2_all" id="m0*{:{rbk=Pq6K~*LW(G">
+                <field name="ledong_v2_all">0</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="variables_set" id="w%x{*-E|kiKuBK.h1JL_">
+                <field name="VAR" id="GmiCplBnf4WNe0[hHSFS">k</field>
+                <value name="VALUE">
+                  <block type="educore_board_button_init" id="yE@Qw;M^-w5Gmh(r{x)#">
+                    <field name="button">button.a</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set" id="Hrn7svbR3{t]Sif~+2X`">
+                    <field name="VAR" id="[NBp0v8+hNHJJ0pMl]hl">sonic</field>
+                    <value name="VALUE">
+                      <block type="educore_ultrasonic_init" id="M{swaJ?bx}Lcb$GvZL.b">
+                        <value name="sda">
+                          <shadow type="ledong_v2_all" id="$qPE*Bvd4NYp*Nk:-MG]">
+                            <field name="ledong_v2_all">20</field>
+                          </shadow>
+                        </value>
+                        <value name="scl">
+                          <shadow type="ledong_v2_all" id="l$L`[k{[bOCJ]gwu)aT#">
+                            <field name="ledong_v2_all">19</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="educore_oled_print" id="i_.jRcww|AW3r@Q^LWzb">
+                        <value name="txt">
+                          <shadow type="text" id="63oY-v=*9g#wL`!^o^2,">
+                            <field name="TEXT">等待扫描...</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="educore_rfid_scanning" id="6Cw=hAg#VJm`i/S+LURH">
+                            <field name="type"></field>
+                            <next>
+                              <block type="variables_set" id="+;l:C86EUzSVd6bnMFo]">
+                                <field name="VAR" id=";5*ov531SCcXY=(a/w=f">sn</field>
+                                <value name="VALUE">
+                                  <block type="educore_rfid_serial_number" id="BbM}ftv[ztT!=f$Lnh^Q"></block>
+                                </value>
+                                <next>
+                                  <block type="controls_repeat_forever" id="}|19YPoorWE6RvStOQV$">
+                                    <statement name="DO">
+                                      <block type="variables_set" id="*eJd:Z}pC+R_t^8o%mPk">
+                                        <field name="VAR" id="H^_JU,i3+vnt+#h[A|#E">v</field>
+                                        <value name="VALUE">
+                                          <block type="math_arithmetic" id="!^JVF,]Ne4W.k;BQ^.`,">
+                                            <field name="OP">MINUS</field>
+                                            <value name="A">
+                                              <shadow type="math_number" id="R~b~(vJivR+pJQd_TKFd">
+                                                <field name="NUM">100</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="5-nRJ4s|ux.*}Nfk%Aax">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="educore_ultrasonic" id="AWf,jIMQ#0JRqwH~^,2V">
+                                                <value name="name">
+                                                  <block type="variables_get" id="PW4xDJ0UYsly(te+Q)HW">
+                                                    <field name="VAR" id="[NBp0v8+hNHJJ0pMl]hl">sonic</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="educore_oled_print" id="zXroo8`@{?ip]7toW|kd">
+                                            <value name="txt">
+                                              <shadow type="text" id="X82-go]gI57OW.HaJjU}">
+                                                <field name="TEXT">等待扫描...</field>
+                                              </shadow>
+                                              <block type="text_add" id="_pafYRnd`ZC$2HT_!MTL">
+                                                <mutation xmlns="http://www.w3.org/1999/xhtml" items="4"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="text" id="=/Sl%K=Rr7I.[0V[s6k`">
+                                                    <field name="TEXT">奶牛编号: </field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="text_join" id="O}8/,!Io(C(A)IXUkq,R">
+                                                    <mutation items="1"></mutation>
+                                                    <value name="ADD0">
+                                                      <block type="variables_get" id="4!v^fqnUkL]ork-R,:ZY">
+                                                        <field name="VAR" id=";5*ov531SCcXY=(a/w=f">sn</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD2">
+                                                  <block type="text" id="(uM]#2jY(7?PVMUp6I!S">
+                                                    <field name="TEXT">\n产奶量: </field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD3">
+                                                  <block type="text_join" id="{#*-7PjQ+h:K3o:}X48m">
+                                                    <mutation items="1"></mutation>
+                                                    <value name="ADD0">
+                                                      <block type="variables_get" id="q3$4sog3a.Euz?5jP+mU">
+                                                        <field name="VAR" id="H^_JU,i3+vnt+#h[A|#E">v</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="controls_if" id="siT)Z:!N.mJHXz1+}XYu">
+                                                <value name="IF0">
+                                                  <block type="logic_compare" id="G;6+/e.v!5]l_/5^)mEf">
+                                                    <field name="OP">EQ</field>
+                                                    <value name="A">
+                                                      <block type="educore_board_button_status" id="o8l5CG*Y0s93TB73v!n3">
+                                                        <value name="name">
+                                                          <block type="variables_get" id="`f-udPO.uoUCmC5s?U3N">
+                                                            <field name="VAR" id="GmiCplBnf4WNe0[hHSFS">k</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="math_number" id="?-[|bZ+mxE%6RAki0V${">
+                                                        <field name="NUM">1</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="educore_mqtt_publish" id="gB}/iPvm@$VeXU/S:ft*">
+                                                    <value name="content">
+                                                      <shadow type="text" id="xp$qD#@mB^{GZ/f:t^/D">
+                                                        <field name="TEXT">hello</field>
+                                                      </shadow>
+                                                      <block type="text_add" id="aQ+3VS5#DxKPdxip#!Ja">
+                                                        <mutation xmlns="http://www.w3.org/1999/xhtml" items="4"></mutation>
+                                                        <value name="ADD0">
+                                                          <block type="text" id="dR!GS9VZ94V)OJIZ0[b5">
+                                                            <field name="TEXT">奶牛编号: </field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD1">
+                                                          <block type="text_join" id="34H3}5$5m{Bq8[JKbR,j">
+                                                            <mutation items="1"></mutation>
+                                                            <value name="ADD0">
+                                                              <block type="variables_get" id="V`MsqgN7g)p!IY^Q*Q]A">
+                                                                <field name="VAR" id=";5*ov531SCcXY=(a/w=f">sn</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD2">
+                                                          <block type="text" id="6/v^kf2[TH-$TQn:|t?U">
+                                                            <field name="TEXT">\n产奶量: </field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD3">
+                                                          <block type="text_join" id="gr+Pe)x9,.VoFxI-0At;">
+                                                            <mutation items="1"></mutation>
+                                                            <value name="ADD0">
+                                                              <block type="variables_get" id="U+geWOr@Zg{Gozf;HuHW">
+                                                                <field name="VAR" id="H^_JU,i3+vnt+#h[A|#E">v</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="topic">
+                                                      <shadow type="text" id="1_{1}^dFRcLeN+Pu=l2K">
+                                                        <field name="TEXT">5b47fWllPg</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,33 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="new1956_smtp_email_send" id="juG?~GwvXO}h-/I%KatC" x="138" y="-287">
+    <field name="SMTP_SERVER">4</field>
+    <value name="myusername">
+      <shadow type="text" id="cq#WfEiFWM.`3B;;asK.">
+        <field name="TEXT"></field>
+      </shadow>
+      <block type="new1956_email_DEFAULT_EMAIL" id="}UYZ64k^-X`7p3z:i[a,"></block>
+    </value>
+    <value name="mypassword">
+      <shadow type="text" id="ARd_0#%Df~:Qm?b9jtuD">
+        <field name="TEXT"></field>
+      </shadow>
+      <block type="new1956_email_DEFAULT_PASSWORD" id="VQX:y_?!@ixx]K1e*][U"></block>
+    </value>
+    <value name="target_email">
+      <shadow type="text" id="R]gDAfI0Thc|DRfdB[:D">
+        <field name="TEXT"></field>
+      </shadow>
+    </value>
+    <value name="subject">
+      <shadow type="text" id="@nofCGPs8lF8cv-!$H?v">
+        <field name="TEXT">掌控板Email</field>
+      </shadow>
+    </value>
+    <value name="text">
+      <shadow type="text" id=".wqaW,:4pbe0m3!f8KlQ">
+        <field name="TEXT">邮件来自掌控板。</field>
+      </shadow>
+    </value>
+  </block>
+</xml>

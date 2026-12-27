@@ -1,0 +1,177 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="kcuc]aIGm$=d(Q.}RlQ?">ID</variable>
+    <variable id="(G~3Cl#y^}?v$1Cm6wRO">index</variable>
+    <variable id="pSYd)?Q,lhm[jBf1U44d">score</variable>
+  </variables>
+  <block type="mpython_main" id="*1-@mvpex-c.V6yy;Xh$" x="338" y="-62">
+    <next>
+      <block type="mpython_return_list" id="dc!99iuKhL?NKXhbm;Ew">
+        <value name="list_name">
+          <block type="variables_get" id=")S#M#o}U*xJN~Y4U^pGj">
+            <field name="VAR" id="kcuc]aIGm$=d(Q.}RlQ?">ID</field>
+          </block>
+        </value>
+        <value name="list_items">
+          <shadow type="text_list" id="in{F5Tny?r^$8fN|/5X#">
+            <field name="TEXT">0, 0, 0</field>
+          </shadow>
+          <block type="text_list" id="fTg^hm@xW|+Vs`CT@oC]">
+            <field name="TEXT">'class1', 'class2', 'class3'</field>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_uart_init" id="pPbF=V_tn)Xd9N4`P2;x">
+            <value name="tx">
+              <shadow type="uart_tx_pin" id="hEOoZPf{8*d1fL.G+v|Y">
+                <field name="uart_tx_pin">16</field>
+              </shadow>
+            </value>
+            <value name="rx">
+              <shadow type="uart_rx_pin" id="|4CS#WDS=%wz3,}Bb[ze">
+                <field name="uart_rx_pin">15</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_AIcamera_v831_self_learning_classifier_init" id="?zu:q#K,.cE0T;vBL:)7">
+                <value name="class_num">
+                  <block type="math_number" id="to:m^_#$5ke+ryOgX}gk">
+                    <field name="NUM">2</field>
+                  </block>
+                </value>
+                <value name="sample_num">
+                  <block type="math_number" id="wF;nvnc^fDt@Rv1@A=rX">
+                    <field name="NUM">6</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_AIcamera_v831_self_learning_classifier_add_class_img" id="Rs/Kz!(ho:me}Hgg.MAd">
+                    <next>
+                      <block type="mpython_AIcamera_v831_self_learning_classifier_add_sample_img" id="PYaG4MhUWp$Hfn1U|xzc">
+                        <next>
+                          <block type="mpython_AIcamera_v831_self_learning_classifier_train" id="76?(Kz6To-GpfSrq387w">
+                            <next>
+                              <block type="mpython_AIcamera_v831_self_learning_classifier_save_model" id="(u(J`UmsqlfhalT~33[q">
+                                <value name="model_name">
+                                  <shadow type="text" id="EO{ecAN!m=n8X3@*l@_G">
+                                    <field name="TEXT">/root/self_learning_classifier/classes.bin</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="controls_repeat_forever" id="LdcZy;@j]%)-M]VKXxA*">
+                                    <statement name="DO">
+                                      <block type="mpython_AIcamera_v831_slc_recognize" id="xBNs#l#ki141.|HQQJlm">
+                                        <next>
+                                          <block type="variables_set" id="x7Gye|[zj?U5T]YH[_6o">
+                                            <field name="VAR" id="(G~3Cl#y^}?v$1Cm6wRO">index</field>
+                                            <value name="VALUE">
+                                              <block type="mpython_AIcamera_v831_self_learning_classifier_result" id="|dNwd%6faX^}s;,KrHc1">
+                                                <field name="result">0</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="variables_set" id="%~AE?C}%hW)g5SPs(8,~">
+                                                <field name="VAR" id="pSYd)?Q,lhm[jBf1U44d">score</field>
+                                                <value name="VALUE">
+                                                  <block type="mpython_AIcamera_v831_self_learning_classifier_result" id="!jX7=5zEQWMu7(+%djBb">
+                                                    <field name="result">1</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="controls_if" id="8w0sm=#6?#},QS}8hhV|">
+                                                    <value name="IF0">
+                                                      <block type="logic_operation" id="n)RZAG=BU%H!1_P0%,?A">
+                                                        <field name="OP">AND</field>
+                                                        <value name="A">
+                                                          <block type="logic_compare" id="Axui6s]nzk^{8EE|Zde#">
+                                                            <field name="OP">NEQ</field>
+                                                            <value name="A">
+                                                              <block type="variables_get" id="F+.Gjyh%mxq0W$I$7%Ru">
+                                                                <field name="VAR" id="(G~3Cl#y^}?v$1Cm6wRO">index</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="logic_null" id="R?[+6e9TrD$Yz=P+/3iv"></block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="logic_compare" id="!pwG#+p`IfzGy/5l/a)z">
+                                                            <field name="OP">NEQ</field>
+                                                            <value name="A">
+                                                              <block type="variables_get" id="tx^,-PrN?mpIouCP@OTj">
+                                                                <field name="VAR" id="pSYd)?Q,lhm[jBf1U44d">score</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="logic_null" id="}Xc@?w.*6_f@yBhk4uk$"></block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="text_print" id=":!,coaBXr[/Lf5_WdD{$">
+                                                        <value name="TEXT">
+                                                          <shadow type="text" id="f@Gys]W|+8udY-nMOIyT">
+                                                            <field name="TEXT"></field>
+                                                          </shadow>
+                                                          <block type="list_order_item" id="#?,Om|ucWEx}j5[c]{II">
+                                                            <field name="list_order">[</field>
+                                                            <value name="list_name">
+                                                              <shadow type="text_list" id="tFP^zbF/xM?[}`[0mDWB">
+                                                                <field name="TEXT"></field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="MZ;F}cfpE?TV0,^9}nL^">
+                                                                <field name="VAR" id="kcuc]aIGm$=d(Q.}RlQ?">ID</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="list_order_item">
+                                                              <shadow type="math_number" id="Ecgyj08y3[`Xe5TL*ge6">
+                                                                <field name="NUM">0</field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="RI-JnNGKN(#!J9vIW=[D">
+                                                                <field name="VAR" id="(G~3Cl#y^}?v$1Cm6wRO">index</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </statement>
+                                                    <next>
+                                                      <block type="mpython_sleep_ms" id="@X/gZ}UwLH#`pkgYT`Vg">
+                                                        <field name="ms_us">ms</field>
+                                                        <value name="duration">
+                                                          <shadow type="math_number" id="}Hy4TOD|PLatpQ(;4W).">
+                                                            <field name="NUM">20</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

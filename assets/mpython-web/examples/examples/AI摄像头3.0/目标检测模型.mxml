@@ -1,0 +1,140 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="Kj]E^CuuaaT8:uhr2_B5" x="-187" y="-612">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="YwT9zWU4mQ)e@KT#~,E+">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="@g4hanQi4RqD=d1JG94p">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="0I9vP7Y5j`Zyqqc?_r0i">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_model_yolo_init_model" id="ry_I#8qbRe/7[:6xY[,`">
+            <value name="labels">
+              <block type="text_list" id="t^#+8+r3G7xwiPG]9GLw">
+                <field name="TEXT">"label1","label2","label3"</field>
+              </block>
+            </value>
+            <value name="model_param">
+              <shadow type="text" id="?Kt|=OMJqVB$i#vR|}.r">
+                <field name="TEXT">/root/model/opt_int8.param</field>
+              </shadow>
+            </value>
+            <value name="model_bin">
+              <shadow type="text" id="{xEIAErBY7IWV4N4uDrO">
+                <field name="TEXT">/root/model/opt_int8.bin</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <block type="math_number" id="v:x^l|I88nN4E[,FRP2A">
+                <field name="NUM">224</field>
+              </block>
+            </value>
+            <value name="height">
+              <block type="math_number" id="@-y*V*v]|DSio;BVf*7m">
+                <field name="NUM">224</field>
+              </block>
+            </value>
+            <value name="anchors">
+              <block type="text_list" id="Q5gJ9YfS}8ee45k}Vlp3">
+                <field name="TEXT">4.069214876033057, 4.0495867768595035, 4.842875874125874, 4.626966783216783, 4.279592803030304, 4.3652935606060606, 5.198702830188679, 4.841686320754717, 4.55390625, 4.179166666666666</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="g[LJ%Q;2nF*Ry!,TRF=?">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_v831_model_yolo_recognize" id=".GUt];dqsk?`zYxwJ33K">
+                    <next>
+                      <block type="controls_if" id="^C$Ck+xE%_E~/RumzD4.">
+                        <value name="IF0">
+                          <block type="logic_compare" id="WU6e+v3_W1{X@s6Twk^c">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="mpython_AIcamera_v831_model_yolo_result" id="FeZ]())jq]5C%eT=~1qV">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="3vz]o^h4CCV7[p]c(c0G"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="controls_if" id="[O+.r#DlZqbbm`F1o/[G">
+                            <value name="IF0">
+                              <block type="logic_compare" id="/oYUZ?m^1oE??%k|~~iL">
+                                <field name="OP">GTE</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_v831_model_yolo_result" id="A}M@tr?BM(K!azp`zSGV">
+                                    <field name="result">2</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="uCiy]j4F.!kUp^.`PTr6">
+                                    <field name="NUM">0.5</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="(O=}RO9X@BQwU0?;YK(.">
+                                <value name="TEXT">
+                                  <shadow type="text" id="gejWSr+g6.ips2}A7qN`">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_v831_model_yolo_result" id="{BdC`S7+Dwj6UTZ/(}9p">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="OjlzV#y(Y5OmxFok)X[$">
+                                    <value name="TEXT">
+                                      <shadow type="text">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_v831_model_yolo_result" id="+tty:vK5aCpl@*e?Q-;d">
+                                        <field name="result">2</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="X|er$;,HX{3UhT|[{{AD">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="rK^xF5wTNAb.|97/HoPZ">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms" id="SeUU8]y4NCsq0@0myY!J">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="sC@x1wmtz6LCe@CGeM-E">
+                                <field name="NUM">10</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

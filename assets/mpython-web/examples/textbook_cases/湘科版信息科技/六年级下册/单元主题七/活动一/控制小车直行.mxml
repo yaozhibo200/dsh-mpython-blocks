@@ -1,0 +1,52 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id="5ZFc@}.Ep%}SEAxGbvn2" x="-587" y="-187">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_repeat_until" id="%5{Arpl|;QsKQeCNVP32">
+        <value name="BOOL">
+          <block type="hunan_logic_compare" id=";P_8yC)=%3#^;]QeUY!z">
+            <field name="OP">GTE</field>
+            <value name="A">
+              <shadow type="math_number" id="%$VcTabzRpn7M*;wHX#X">
+                <field name="NUM">1</field>
+              </shadow>
+              <block type="hunan_mpython_time_ticks" id="M!ikV_ypWJxr6t_};u=/"></block>
+            </value>
+            <value name="B">
+              <shadow type="math_number" id="*xg8G_8$0nA8SoHbir(K">
+                <field name="NUM">5000</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="hunan_ledon_m1m2_Forward_mPython" id="PIn)OKU~t+?;1|NGiC#y">
+            <field name="left_right_interface">M1</field>
+            <field name="status">CLOCKWISE</field>
+            <value name="on">
+              <shadow type="math_number" id="QttfXKIt2*E3x3oY{$US">
+                <field name="NUM">100</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_ledon_m1m2_Forward_mPython" id="rX:r.P#mESmtxP1KXwac">
+                <field name="left_right_interface">M2</field>
+                <field name="status">CLOCKWISE</field>
+                <value name="on">
+                  <shadow type="math_number" id=")B1B}bF_sF^+u(;/K5lo">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <next>
+          <block type="hunan_ledon_m1m2_off_mPython" id="#/*2zJ6(N~ev7Bk~:NPf"></block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

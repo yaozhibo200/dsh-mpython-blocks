@@ -1,0 +1,146 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="~%m$TtYJM7g9gRAXdK+r" x="-610" y="-68">
+    <next>
+      <block type="mpython_display_fill" id="Z$.#XKHaJI!zJ9Zx)u@N">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="r;gMIg%w:ds@Uu+:{MFS">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="h^^-dEcunxz)`$JH{~DQ">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="EpsN7{:LSYP83OBy-v)=">
+                <field name="TEXT">从机</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="=_f-gunOM!?dIW;W1.=c">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="@T]G|bVTLRMkP4HbO%d@">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="CO![MqD}]c#[aEDSUbI#">
+                    <field name="TEXT">未连接</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="o=fpf5bOrs%oxk2/E43v">
+                    <next>
+                      <block type="ble_setup_uart" id="yU?rcjB$,7w`d8t4_5EI">
+                        <value name="NAME">
+                          <shadow type="text" id="/pnTNVgztFdkoHRbNXF@">
+                            <field name="TEXT">IOT_Classroom</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="controls_repeat_forever" id="SfSfL_pjwPRcMA`Qb?pY">
+                            <statement name="DO">
+                              <block type="mpython_clear_dispchar_5lines" id="i_TD9q:]5`|~}.{T3DQD">
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="%J}S[r)+CSz7]v_sH]-u">
+                                    <field name="mpython_4_lines">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id="xi,8i_rX$f/]cE{IQ:8_">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="}B9-14p|h*[(K=6+DsG1">
+                                        <field name="mpython_4_lines">2</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text" id="{_42d2Vo,@]rk2Xrv||A">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="logic_ternary" id="f1B5_@WSlO=/D:ayF^A?">
+                                        <value name="IF">
+                                          <block type="ble_uart_is_connected" id="-pM|ixwc%t6)LJ+a*NJ{"></block>
+                                        </value>
+                                        <value name="THEN">
+                                          <block type="text" id="++2ORu*wEApV6~UQGl`?">
+                                            <field name="TEXT">已连接</field>
+                                          </block>
+                                        </value>
+                                        <value name="ELSE">
+                                          <block type="text" id="S]6Zs@kVV)lO9*cHsC%^">
+                                            <field name="TEXT">未连接</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="controls_if" id="c6pOKZ[(h2]N]R3M(-zu">
+                                        <value name="IF0">
+                                          <block type="ble_uart_is_connected" id="ZjLZ+LWH.XtH8)(BNlso"></block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="ble_uart_write" id="P#A~Bs]MI5r1(,}908:{">
+                                            <value name="DATA">
+                                              <block type="text_to_byte" id="T8JZp~~TrBgMW@C*`S;K">
+                                                <value name="TEXT">
+                                                  <shadow type="text" id="VbTiMWV.tbo~T^!/SXIb">
+                                                    <field name="TEXT">abc</field>
+                                                  </shadow>
+                                                  <block type="text_append_text" id="+!CU.fpq%PbK?~[{QLYW">
+                                                    <value name="text_abc">
+                                                      <shadow type="text" id="TD6GCV)b6;37%c8kU%=m">
+                                                        <field name="TEXT">声音</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="append_text">
+                                                      <shadow type="text" id=";9/4L!c|DN`gk36t8_A+">
+                                                        <field name="TEXT">def</field>
+                                                      </shadow>
+                                                      <block type="mpython_read_sound" id="i:a6hScd(1AW*@~*l3uX"></block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="mpython_display_Show" id="`{cBzfTPQu8E5CcHB{n$">
+                                            <next>
+                                              <block type="mpython_sleep_ms" id="1k,Lj!H?eBfv1nZ)4d4P">
+                                                <field name="ms_us">s</field>
+                                                <value name="duration">
+                                                  <shadow type="math_number" id="?eGg5|:$:J0y}=m-zjKB">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

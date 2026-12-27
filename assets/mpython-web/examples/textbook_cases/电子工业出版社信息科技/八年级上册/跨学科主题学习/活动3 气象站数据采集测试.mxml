@@ -1,0 +1,140 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="|xM:EY^{ov+*)QTzW{l!" x="-88" y="-213">
+    <next>
+      <block type="controls_repeat_forever" id="Xt]CEO:.%bfiZ.9@tiwf">
+        <statement name="DO">
+          <block type="mpython_display_fill" id="X}:Num`y:G;:@0-P,|fY">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar" id="2n%,kQ/?[WjeXp!G|dHV">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="x">
+                  <shadow type="math_number" id="7fvpTSTdHC4H?r|wSwln">
+                    <field name="NUM">17</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="+5D=4:c[ALu_1wez[1S$">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="e#]2g(6MS6enVJC*zd*6">
+                    <field name="TEXT">在线数字气象站</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="A^}H*dE5~GSLp+-?(2L!">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="PAEyUY=x?KdD!r)UMD.(">
+                        <field name="mpython_4_lines">2</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="pXR:mjh.E]i-?vbeBn%J">
+                        <field name="TEXT">Hello, world!</field>
+                      </shadow>
+                      <block type="text_append_text" id="dzzS[EL;h/hlN7zMUs#I">
+                        <value name="text_abc">
+                          <shadow type="text" id="@1yJnl/Vb(9XTn#`#5wD">
+                            <field name="TEXT">温度：</field>
+                          </shadow>
+                        </value>
+                        <value name="append_text">
+                          <shadow type="text" id="[YE7y;$:9/41R{MVp$)E">
+                            <field name="TEXT">def</field>
+                          </shadow>
+                          <block type="mpython_bluebit_hum_tem" id="jiSa=i^,n9RZd$wLJ[|J">
+                            <field name="hum_tem">temperature</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="!~t+GE6%qLsVxt84v6mM">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="[:y~pV+|0Oe:=P3,amPH">
+                            <field name="mpython_4_lines">3</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="D7j5@7W61]guftO:2msv">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="text_append_text" id="PQGAgOSNk~yW~-@U5AY}">
+                            <value name="text_abc">
+                              <shadow type="text" id="QN)B@)Co0?I41Xv@)BWi">
+                                <field name="TEXT">湿度：</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text">
+                                <field name="TEXT">def</field>
+                              </shadow>
+                              <block type="mpython_bluebit_hum_tem" id="lf34E(kpAX6YL)x6=L^]">
+                                <field name="hum_tem">humidity</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="g(29}w#.KO,}S:78feHX">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="a|^l=.mp7:5RJ9|XF2W=">
+                                <field name="mpython_4_lines">4</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="text_append_text" id="JH,|UXhrIkOm1!%d^ms5">
+                                <value name="text_abc">
+                                  <shadow type="text" id="#oUewJ+-0%cX/_HzJL4}">
+                                    <field name="TEXT">光照：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text" id="Vc{3]yq9|7?3C[8coL1q">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_read_light" id="IhRx}]k:|Q[Ik=;z~@U0"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="EM3C6I=^LcGp3{cO#9@%">
+                                <next>
+                                  <block type="mpython_sleep_ms" id="Qi=9%O?|b-UeUD);Abcu">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="WxPx9~*o+!x)m;SWS]2v">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

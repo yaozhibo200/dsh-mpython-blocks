@@ -1,0 +1,10 @@
+<category name="PM2.5 激光粉尘传感器（SEN0177）" colour="#0087BD">
+    <block type="dfr_sen0177_update">
+      <field name="TX">16</field>
+      <field name="RX">15</field>
+    </block>
+    <block type="dfr_sen0177_pm1"></block>
+    <block type="dfr_sen0177_pm25"></block>
+    <block type="dfr_sen0177_pm10"></block>
+    <block type="dfr_sen0177_valid"></block>
+</category>

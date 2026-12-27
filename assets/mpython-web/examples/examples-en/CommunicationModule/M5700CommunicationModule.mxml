@@ -1,0 +1,119 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="V;])BESjq@WeFQ1`MsH6">phone</variable>
+  </variables>
+  <block type="mpython_main" id="VQ`06KhLpW=3Wip2f|/L" x="-287" y="-262">
+    <next>
+      <block type="mpython_m5700_init" id="cZk6*bKXoj::_[U/mfnC">
+        <next>
+          <block type="variables_set" id="nChs-)BG]fsS=%@zi3~{">
+            <field name="VAR" id="V;])BESjq@WeFQ1`MsH6">phone</field>
+            <value name="VALUE">
+              <block type="math_number" id="02()M+[j8I5af?jPWI@K">
+                <field name="NUM">10086</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython2_button_event" id=",MdyMStV?U#W`BzKU{!i" x="-287" y="-112">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <statement name="DO">
+      <block type="mpython_display_fill" id=";4qFv{Eww.4bI=.m3u2f">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="Vdwe@_b*/;|JV+qBXffz">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="_PrA+1!B7o#Z7@8b.)8,">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="81#E_;h%/QF^v-e469pP">
+                <field name="TEXT">拨打电话：</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="w_cLL%6NFEF.#~=uC-ab">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="B+$2s_[t%Q+UqudY@PRw">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="gTd@ypFlfu!tCD:PJV*K">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id="ZGE/KWRI|5xKW,fA]sJ+">
+                    <mutation items="1"></mutation>
+                    <value name="ADD0">
+                      <block type="variables_get" id="u,6w(X??KJT%Z?{/$0ZQ">
+                        <field name="VAR" id="V;])BESjq@WeFQ1`MsH6">phone</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="r3rD:r2zO3yaJJlv|aXI">
+                    <next>
+                      <block type="mpython_m5700_call_phone" id="w{hXYsU{KbRz4+J|6pJd">
+                        <value name="phone">
+                          <shadow type="math_number" id="CTf2co9NT~a^PLg|##]9">
+                            <field name="NUM">13028814688</field>
+                          </shadow>
+                          <block type="variables_get" id="ctiE89x(ysRTsB|cVYwa">
+                            <field name="VAR" id="V;])BESjq@WeFQ1`MsH6">phone</field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython2_button_event" id="=a4kgB^PY@7vqxPGLza{" x="-287" y="188">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <statement name="DO">
+      <block type="mpython_display_fill" id=":O=UfKwBeZJ3*c@#Y9j#">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="NWEgt5yuFkM{?D8j57n-">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="6s4vK*R(|o;q!{nR+)zr">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="E8d$JS-C7hn)ovvvTC?_">
+                <field name="TEXT">挂断电话</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="Mr0kM0t4@qm]{j^ScV}p">
+                <next>
+                  <block type="mpython_m5700_hangup" id="u1Qx%qJmh]+jiB{ZdsQP"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

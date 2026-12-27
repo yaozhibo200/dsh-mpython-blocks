@@ -1,0 +1,231 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="!Nf[+S~xsI^yrA+d.n43" x="-667" y="-174">
+    <next>
+      <block type="mpython_init_file" id="0#mNc-p}f;ezO4cG;zsP">
+        <value name="file_path">
+          <shadow type="text" id=")2p@.5G/oYB^p8ye|4]D">
+            <field name="TEXT">1.txt</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_write_file" id="wf6$%hfDQseNmFJLFy#9">
+            <field name="separator">ENTER</field>
+            <value name="file_path">
+              <shadow type="text" id=":r9L7CjE-1ZSXU?L~m-^">
+                <field name="TEXT">1.txt</field>
+              </shadow>
+            </value>
+            <value name="data">
+              <shadow type="text" id="JK/.=?-+2H6M_AjIXepp">
+                <field name="TEXT">This's the first line,</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_write_file" id="pD}~OyGQ5ma`rG(7O2sg">
+                <field name="separator">ENTER</field>
+                <value name="file_path">
+                  <shadow type="text" id="d,J_,F.S~dO:]L9~wGjU">
+                    <field name="TEXT">1.txt</field>
+                  </shadow>
+                </value>
+                <value name="data">
+                  <shadow type="text" id="{.k@WIj=9^kQfN(i|$6.">
+                    <field name="TEXT">This's the second line,</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_write_file" id="*P0pYalPcScZ`Bxeylv$">
+                    <field name="separator">ENTER</field>
+                    <value name="file_path">
+                      <shadow type="text" id="+`KtGb6psg0N_y@,KDim">
+                        <field name="TEXT">1.txt</field>
+                      </shadow>
+                    </value>
+                    <value name="data">
+                      <shadow type="text" id="/]?E[pQoRRb^U`1c%22S">
+                        <field name="TEXT">This's the third line,</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_write_file" id="h_}%A.r#sH;z9RrVJDsM">
+                        <field name="separator">ENTER</field>
+                        <value name="file_path">
+                          <shadow type="text" id="f*260yxx`zGtDgLQABC~">
+                            <field name="TEXT">1.txt</field>
+                          </shadow>
+                        </value>
+                        <value name="data">
+                          <shadow type="text" id="o.d8,gc6|HtRH1A_c(Hg">
+                            <field name="TEXT">This's the last line.</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_return_list" id="+W`~5tKGu[di;Q)S%_(l">
+                            <value name="list_name">
+                              <block type="variables_get" id="yuvg^K$Cd)T5A6y^kk+g">
+                                <field name="VAR">my_list</field>
+                              </block>
+                            </value>
+                            <value name="list_items">
+                              <shadow type="text_list">
+                                <field name="TEXT">0, 0, 0</field>
+                              </shadow>
+                              <block type="file_to_list" id="BC^w$i6[[EEat0${S2|$">
+                                <field name="separator">ENTER</field>
+                                <value name="file_path">
+                                  <shadow type="text" id="xvs!wVYEjGPsA/q;X`+#">
+                                    <field name="TEXT">1.txt</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_fill" id="Xuow04,~ZaI}0/aEfH=D">
+                                <field name="display_fill">fill(0)</field>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id="2oAuV8[$lH3@fdaLoOt3">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="9Br9vi$B5M{IeVZ+IMOT">
+                                        <field name="mpython_4_lines">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="list_order_item" id="tcNf5FCpF(,VEc%GcZOW">
+                                        <field name="list_order">[</field>
+                                        <value name="list_name">
+                                          <shadow type="text_list">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="variables_get" id="]U.A)w87pV%mLIt}7?Tx">
+                                            <field name="VAR">my_list</field>
+                                          </block>
+                                        </value>
+                                        <value name="list_order_item">
+                                          <shadow type="math_number" id="}568q.k{dBIgNomhyKU#">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="j8f`NM]:q^1nFQ]]@?`{">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="*?;,3e:Z:*xR(QN{HI?o">
+                                            <field name="mpython_4_lines">16</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text">
+                                            <field name="TEXT">Hello, world!</field>
+                                          </shadow>
+                                          <block type="list_order_item" id="bu]RGO7uAfB+yR2j3xQ$">
+                                            <field name="list_order">[</field>
+                                            <value name="list_name">
+                                              <shadow type="text_list">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="variables_get" id="(@A!ckmA;mS1ydSD,nGv">
+                                                <field name="VAR">my_list</field>
+                                              </block>
+                                            </value>
+                                            <value name="list_order_item">
+                                              <shadow type="math_number" id="QRgY=*8ltgA5T}a=Eoj.">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_DispChar_5lines" id="{e_H6YDBFEU;V))uZ5?R">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="?B%ft)sPX)Pzv[,zR%i6">
+                                                <field name="mpython_4_lines">32</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text">
+                                                <field name="TEXT">Hello, world!</field>
+                                              </shadow>
+                                              <block type="list_order_item" id="6H:Ir6NQ1}tPVsb(+}/F">
+                                                <field name="list_order">[</field>
+                                                <value name="list_name">
+                                                  <shadow type="text_list">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="oH}U+yp;`Yi;~gvd*jaz">
+                                                    <field name="VAR">my_list</field>
+                                                  </block>
+                                                </value>
+                                                <value name="list_order_item">
+                                                  <shadow type="math_number" id="rlPSIZe~wv#IpJc(m8cd">
+                                                    <field name="NUM">2</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_DispChar_5lines" id="@rphWnU6Al|+NyL!()_^">
+                                                <field name="TEXTMODE">1</field>
+                                                <field name="AUTORETURN">False</field>
+                                                <value name="DispChar_5lines">
+                                                  <shadow type="mpython_4_lines" id="?m=9r~qiB-5!s5i.9+ai">
+                                                    <field name="mpython_4_lines">48</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="message">
+                                                  <shadow type="text">
+                                                    <field name="TEXT">Hello, world!</field>
+                                                  </shadow>
+                                                  <block type="list_order_item" id="07:p2|!xj}@y]1AefmfV">
+                                                    <field name="list_order">[</field>
+                                                    <value name="list_name">
+                                                      <shadow type="text_list">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="XiCs$Pti=K[=kBmypzQj">
+                                                        <field name="VAR">my_list</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="list_order_item">
+                                                      <shadow type="math_number" id="-Pk|hN,w(mA)ogDUZ*)L">
+                                                        <field name="NUM">3</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_display_Show" id="SEl-A`fhtfffiQ4a[,L+"></block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,56 @@
+<!--mPythonType:1-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpythons_FaceAI_gender_init" id="AU4.$+ukGpx.zL4t-LZC" x="-587" y="-537">
+    <value name="index">
+      <shadow type="math_number" id="N[/csD0]C8`6$@fHx]dx">
+        <field name="NUM">1</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="controls_repeat_forever" id="h[7gZH)#I{g@dxp3$A}J">
+        <statement name="DO">
+          <block type="mpythons_FaceAI_gender_run" id="_%03LhKf(?biJMz%jfYe">
+            <next>
+              <block type="controls_if" id="Y6n*uTIR21[xE.$J(t~l">
+                <value name="IF0">
+                  <block type="logic_compare" id="U:tId;(nZi[C*g9`xQVQ">
+                    <field name="OP">NEQ</field>
+                    <value name="A">
+                      <block type="mpythons_FaceAI_gender_return_1" id="!b33]?ki{FyVF2E*!C;W"></block>
+                    </value>
+                    <value name="B">
+                      <block type="logic_null" id="^NlouSSbf^jz}tD`/Smb"></block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="text_print" id="^]yuggN7TS(jJkJAQr!v">
+                    <value name="TEXT">
+                      <shadow type="text" id="6c_U?DqwKdLb-L7Q^H0k">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="mpythons_FaceAI_gender_return_0" id="TVJ#k4aPvnQ8x%FF?6fr"></block>
+                    </value>
+                    <next>
+                      <block type="text_print" id="4HaR$eM!7JC}a)#otAo[">
+                        <value name="TEXT">
+                          <shadow type="text" id="WkMxBV1_ly4J97dBV8_R">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="mpythons_FaceAI_gender_return_1" id="K_(b4QRFp:og1gZtz2$p"></block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpythons_FaceAI_recognition_vedio_break" id="lE01.yT|ooPzx,WSY[Cv"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

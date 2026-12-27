@@ -1,0 +1,299 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="{3g(E*m?C59%n*-W|:W(">btn1</variable>
+    <variable id="zh15pJ.5k_-?mgCMsE`X">btn2</variable>
+    <variable id="58H0KBv$HP;O_oab8-}E">container1</variable>
+    <variable id="[X(jC,`NJN3]?{eZeB=6">child1</variable>
+    <variable id="Rfau6TZjxn(tRtO=[.L]">child2</variable>
+    <variable id="`ZIE|yJn%21kkIk4O-W:">child3</variable>
+    <variable id="ok)Il%be~J6^jn2]p%Sx">child4</variable>
+  </variables>
+  <block type="mpython_main_1956" id="z:3|c[Tj^j^nQjIim,8I" x="113" y="88">
+    <next>
+      <block type="new1956_gui_btn" id=")v[(.VSp4u^~cbF]*%A6">
+        <field name="color">#000000</field>
+        <value name="name">
+          <block type="variables_get" id="[,iEU)zL@(G}n|YGpqv}">
+            <field name="VAR" id="{3g(E*m?C59%n*-W|:W(">btn1</field>
+          </block>
+        </value>
+        <value name="title">
+          <shadow type="text" id="-mz1^!0c;#3FeUWrnnGj">
+            <field name="TEXT">外部按钮1</field>
+          </shadow>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="Qf?;3X@tm*LS?lG8fTtK">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="6!hZiF~f@X{,a8fN@nu(">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="width">
+          <shadow type="math_number" id="N,$a,$*m_N;%mw09+o[^">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <value name="height">
+          <shadow type="math_number" id="HYAkRZ=$ntodrr,qT-4}">
+            <field name="NUM">40</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_btn" id="(~-/ucIjG;lWPflQjN!@">
+            <field name="color">#000000</field>
+            <value name="name">
+              <block type="variables_get" id="%6AbN!?/`.~p-t!e@AmK">
+                <field name="VAR" id="zh15pJ.5k_-?mgCMsE`X">btn2</field>
+              </block>
+            </value>
+            <value name="title">
+              <shadow type="text" id="`J!3A~04dTKDU}u*bB0!">
+                <field name="TEXT">外部按钮2</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="NG:E:uKXj#t;-0y/+#(~">
+                <field name="NUM">130</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="RsU]/)|pRd[.C;`hw+VG">
+                <field name="NUM">10</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <shadow type="math_number" id="#r@hoB}x7cJ||BWiKgJ)">
+                <field name="NUM">100</field>
+              </shadow>
+            </value>
+            <value name="height">
+              <shadow type="math_number" id="SMU4D8V_Th-eNp}k.rL5">
+                <field name="NUM">40</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="new1956_gui_container" id="GN+w%8?[J+;Zs$lf51/;">
+                <field name="color">#ffcc33</field>
+                <value name="name">
+                  <block type="variables_get" id="u[M35hB78R0VvZ}H#z::">
+                    <field name="VAR" id="58H0KBv$HP;O_oab8-}E">container1</field>
+                  </block>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="{{}1G54ckYJ]UPq6{n3W">
+                    <field name="NUM">10</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="fyE$Ff*a%j!?J4=J|^oH">
+                    <field name="NUM">80</field>
+                  </shadow>
+                </value>
+                <value name="width">
+                  <shadow type="math_number" id="g/_@dfFk=YlVXkoxy(Fg">
+                    <field name="NUM">220</field>
+                  </shadow>
+                </value>
+                <value name="height">
+                  <shadow type="math_number" id="`+qNsDKt`i,g$*2EH6wf">
+                    <field name="NUM">220</field>
+                  </shadow>
+                </value>
+                <value name="radius">
+                  <shadow type="math_number" id="5UTTxjJ~*]lgm6![Y|f5">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="new1956_gui_label" id="0cbFzc7z/Uay(}7.;0@.">
+                    <field name="size">14</field>
+                    <field name="color">#000000</field>
+                    <field name="font_mode">EXPAND</field>
+                    <value name="name">
+                      <block type="variables_get" id="r_/l`l2/88K,(aBcVFC+">
+                        <field name="VAR" id="[X(jC,`NJN3]?{eZeB=6">child1</field>
+                      </block>
+                    </value>
+                    <value name="title">
+                      <shadow type="text" id="+(v/h8Wiw{gUz5h:-FxG">
+                        <field name="TEXT">我是一个容器标签</field>
+                      </shadow>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id="bBK9aGt)f2lS749.5GBk">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="M:0{kcFc3~6J1:gp-`pK">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <value name="width">
+                      <shadow type="math_number" id="Z0TQRYaL8md-o!E-*5EC">
+                        <field name="NUM">220</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="new1956_gui_btn" id="b!BsAG^6}vr.V|83Tc/A">
+                        <field name="color">#000000</field>
+                        <value name="name">
+                          <block type="variables_get" id="MMHyJs@Lct+[9[Fx.g@`">
+                            <field name="VAR" id="Rfau6TZjxn(tRtO=[.L]">child2</field>
+                          </block>
+                        </value>
+                        <value name="title">
+                          <shadow type="text" id="mEmm)T2T=mDRQ5CC$/;!">
+                            <field name="TEXT">内部按钮1</field>
+                          </shadow>
+                        </value>
+                        <value name="x">
+                          <shadow type="math_number" id="(?B@?FN@(q)(m(m{;(+E">
+                            <field name="NUM">10</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="C1h6BV`=VD@f$9AySY!J">
+                            <field name="NUM">60</field>
+                          </shadow>
+                        </value>
+                        <value name="width">
+                          <shadow type="math_number" id="%d}pV)`lg}t.)oR9etj6">
+                            <field name="NUM">90</field>
+                          </shadow>
+                        </value>
+                        <value name="height">
+                          <shadow type="math_number" id="iwzguYxv(Yc{ivj[1R6U">
+                            <field name="NUM">30</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="new1956_gui_btn" id="MQUw`)f4)I#W,xH(c9E!">
+                            <field name="color">#000000</field>
+                            <value name="name">
+                              <block type="variables_get" id="6F~:5#PZ7Yv,)V_0]L,+">
+                                <field name="VAR" id="`ZIE|yJn%21kkIk4O-W:">child3</field>
+                              </block>
+                            </value>
+                            <value name="title">
+                              <shadow type="text" id="!8^b#B{=,cNxJJd~jS%h">
+                                <field name="TEXT">内部按钮2</field>
+                              </shadow>
+                            </value>
+                            <value name="x">
+                              <shadow type="math_number" id="9XrLI+Ew9#XvW-)+CqzF">
+                                <field name="NUM">120</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="fnqb_T[(U$Vyh,VKXnq,">
+                                <field name="NUM">60</field>
+                              </shadow>
+                            </value>
+                            <value name="width">
+                              <shadow type="math_number" id="ZeVq]%~.0ABHQdZ@a{x0">
+                                <field name="NUM">90</field>
+                              </shadow>
+                            </value>
+                            <value name="height">
+                              <shadow type="math_number" id="X,$:AF~V9WHs;yBOyN7v">
+                                <field name="NUM">30</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="new1956_gui_textarea" id="OtKQ}zs,.)`-SV-_Tz#i">
+                                <field name="txt_mode">True</field>
+                                <value name="name">
+                                  <block type="variables_get" id="^09zbr~SYa=r4N{A*he0">
+                                    <field name="VAR" id="ok)Il%be~J6^jn2]p%Sx">child4</field>
+                                  </block>
+                                </value>
+                                <value name="x">
+                                  <shadow type="math_number" id="9H:UQ}4}-3)I;yyn:EDD">
+                                    <field name="NUM">10</field>
+                                  </shadow>
+                                </value>
+                                <value name="y">
+                                  <shadow type="math_number" id="rE7`BLJyqK)f[IyTa76H">
+                                    <field name="NUM">110</field>
+                                  </shadow>
+                                </value>
+                                <value name="width">
+                                  <shadow type="math_number" id="kh`*HHn_SbDB|)=H%%ti">
+                                    <field name="NUM">200</field>
+                                  </shadow>
+                                </value>
+                                <value name="height">
+                                  <shadow type="math_number" id="*9~2;c+rXaD)vtdL;vUa">
+                                    <field name="NUM">45</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="new1956_gui_textarea_set_text" id="#kK%SUf12Oh/;m$UL@Lp">
+                                    <value name="name">
+                                      <block type="variables_get" id="9vt1Gk5N(UyAp|wwG)!@">
+                                        <field name="VAR" id="ok)Il%be~J6^jn2]p%Sx">child4</field>
+                                      </block>
+                                    </value>
+                                    <value name="text">
+                                      <shadow type="text" id="}7j~2E)#gGB1Q7{-Rcjc">
+                                        <field name="TEXT">内部输入框</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="new1956_gui_container_append" id="L)SvJ*q)d8CID1Ap*E:/">
+                                        <value name="name">
+                                          <block type="variables_get" id="B8^3gAYKj(bq5F;1XP]M">
+                                            <field name="VAR" id="58H0KBv$HP;O_oab8-}E">container1</field>
+                                          </block>
+                                        </value>
+                                        <value name="item_list">
+                                          <block type="gui_container_labels" id="ZRHAeAE)2MCZ%hY=|f?I">
+                                            <mutation xmlns="http://www.w3.org/1999/xhtml" items="4"></mutation>
+                                            <value name="ADD0">
+                                              <block type="variables_get" id="a`D,v.1f86@b=1{yiWbZ">
+                                                <field name="VAR" id="[X(jC,`NJN3]?{eZeB=6">child1</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="variables_get" id="si-TS*nCC?c?IR3xnUPN">
+                                                <field name="VAR" id="Rfau6TZjxn(tRtO=[.L]">child2</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD2">
+                                              <block type="variables_get" id="=K9SP/6r;IDl[hGyC)za">
+                                                <field name="VAR" id="`ZIE|yJn%21kkIk4O-W:">child3</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD3">
+                                              <block type="variables_get" id="qs8Q[8armD(3e2rCu^yj">
+                                                <field name="VAR" id="ok)Il%be~J6^jn2]p%Sx">child4</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

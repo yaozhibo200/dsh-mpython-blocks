@@ -1,0 +1,28 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="@dv)p$|x92_C$}QL:7}K" x="-147" y="-252">
+    <next>
+      <block type="mpython_display_fill" id="_qdi{54gL,;FRWA}$U``">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="0p)DBoC+S|%%Ralc22bk">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="}I_L}d|)D0:qqiwTeH}c">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="R88ENC4+HHa$OA(=_mue">
+                <field name="TEXT">创新中国</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="e5^ijq-3e{n#xx97kIi8"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

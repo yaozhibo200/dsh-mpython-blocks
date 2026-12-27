@@ -1,0 +1,154 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="}5Wf6l/]B9|WyFXnM/_9">sn_list</variable>
+    <variable id="Qw2)^a0$YuC$EZa1J/i1">sn</variable>
+    <variable id="E~)DK%(0`*mJDU.|kuFc">s</variable>
+  </variables>
+  <block type="educore_rfid_init" id="R(Ob(WjNiEEwp:Rq`5kE" x="-338" y="-287">
+    <value name="sda">
+      <shadow type="ledong_v2_all" id=";(kJCq)9?a7lMe)-+Oxl">
+        <field name="ledong_v2_all">9</field>
+      </shadow>
+    </value>
+    <value name="scl">
+      <shadow type="ledong_v2_all" id="uIw;:1=T0bu_.DqM{R{t">
+        <field name="ledong_v2_all">8</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_return_list" id="@r9k9T%pe@1A?DSnk7=;">
+        <value name="list_name">
+          <block type="variables_get" id="^_i(g2d[]gMqSXzEYa(:">
+            <field name="VAR" id="}5Wf6l/]B9|WyFXnM/_9">sn_list</field>
+          </block>
+        </value>
+        <value name="list_items">
+          <shadow type="text_list" id="k2c6apN@+t7:K%RyC@p:">
+            <field name="TEXT">0, 0, 0</field>
+          </shadow>
+          <block type="lists_create_with" id="m{*opLnriK~x@%ffO-]x">
+            <mutation items="2"></mutation>
+            <value name="ADD0">
+              <block type="text" id="wP@A2d65aEhAX:T75mN=">
+                <field name="TEXT">36384575</field>
+              </block>
+            </value>
+            <value name="ADD1">
+              <block type="text" id="%z[^~nvz)FYZRQfg?)Fn">
+                <field name="TEXT">1025599731</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="bP~1`aGv)h*(z}ltJFM:">
+            <statement name="DO">
+              <block type="educore_rfid_scanning" id="WBV=t?V0XfOEU?b[0)}r">
+                <field name="type"></field>
+                <next>
+                  <block type="variables_set" id="1Sr!rk55efU%R,~!NxHU">
+                    <field name="VAR" id="Qw2)^a0$YuC$EZa1J/i1">sn</field>
+                    <value name="VALUE">
+                      <block type="educore_rfid_serial_number" id="RH}.ICf%;oMSXA.AP08J"></block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="*tI?1SL%+3c,hHQ@c4-P">
+                        <value name="IF0">
+                          <block type="list_item_exist" id="%atSa_MJK?G+=1[CnHh1">
+                            <value name="list_name">
+                              <shadow type="text_list" id="Zo)?TVv1^T-El/7]KV6s">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="variables_get" id="V3GbP{oJf`#gf%9?TYp?">
+                                <field name="VAR" id="}5Wf6l/]B9|WyFXnM/_9">sn_list</field>
+                              </block>
+                            </value>
+                            <value name="list_item">
+                              <shadow type="text" id="h|#C/01S43={j2Khkb6c">
+                                <field name="TEXT">mPython</field>
+                              </shadow>
+                              <block type="variables_get" id="+ho9iYWgJQF639pz#1!_">
+                                <field name="VAR" id="Qw2)^a0$YuC$EZa1J/i1">sn</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="educore_servo_init" id="zDoM3n%4C=E1jJQ*Y7+6">
+                            <value name="name">
+                              <block type="variables_get" id="^*?-n^+(R^K5eywzZaZ?">
+                                <field name="VAR" id="E~)DK%(0`*mJDU.|kuFc">s</field>
+                              </block>
+                            </value>
+                            <value name="pin">
+                              <shadow type="ledong_v2_all" id="u0/Z[Rf~NA1u$=Ff^W?n">
+                                <field name="ledong_v2_all">1</field>
+                              </shadow>
+                            </value>
+                            <value name="modules">
+                              <block type="educore_servo" id="26]#=YN9l+V?y0}0M~r3">
+                                <value name="name">
+                                  <block type="variables_get" id="R6H.KA3pv,a`^x%L]NgU">
+                                    <field name="VAR" id="E~)DK%(0`*mJDU.|kuFc">s</field>
+                                  </block>
+                                </value>
+                                <value name="angle">
+                                  <shadow type="math_number" id="?GC`0zW$;9L%g4~ugl2c">
+                                    <field name="NUM">180</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="R[_6z4Uz41U[eYaAAqn4">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="rNDUhvDHYjnuF(r4{I7y">
+                                    <field name="NUM">3</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="educore_servo_init" id="JkyYDC)K^=LXz,qopdWM">
+                                    <value name="name">
+                                      <block type="variables_get" id=")I9}g0hRz{Q[{OS(FtF6">
+                                        <field name="VAR" id="E~)DK%(0`*mJDU.|kuFc">s</field>
+                                      </block>
+                                    </value>
+                                    <value name="pin">
+                                      <shadow type="ledong_v2_all" id="^EbChuEZmlLAdld~2,KV">
+                                        <field name="ledong_v2_all">1</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="modules">
+                                      <block type="educore_servo" id="JqVTs`*p,xf/jB:Jf{Th">
+                                        <value name="name">
+                                          <block type="variables_get" id="c.MI]6EPBt_1CB3ZofCB">
+                                            <field name="VAR" id="E~)DK%(0`*mJDU.|kuFc">s</field>
+                                          </block>
+                                        </value>
+                                        <value name="angle">
+                                          <shadow type="math_number" id="4pthC(6p-6^VlhyX*W+w">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

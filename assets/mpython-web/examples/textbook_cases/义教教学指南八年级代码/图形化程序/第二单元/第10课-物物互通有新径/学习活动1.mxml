@@ -1,0 +1,107 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="wg/PUC|S]ZhhAuL1VTyZ">msg</variable>
+  </variables>
+  <block type="educore_wifi" id="5d:k_]x6O88Jwh8#bxw/" x="-187" y="-212">
+    <value name="ssid">
+      <shadow type="text" id="_G??eoHm/;[,dsUHQwMp">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id=":7mO?U(PCTMDQYeB_|4C">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="3t3(4O(;ukq1/{!v]Aox">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_mqtt_connect" id="7.|Djo:Q96_2f*2Z53?7">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="5"></mutation>
+        <field name="KEY2">client_id</field>
+        <field name="KEY3">user</field>
+        <field name="KEY4">psd</field>
+        <value name="ADD0">
+          <block type="text" id="q1{91gLHiwn(nhVTxsXl">
+            <field name="TEXT">iot.mpython.cn</field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="math_number" id="~d[MjUDWiTE2*i?SL_5F">
+            <field name="NUM">1883</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text" id="oo:4X]w6)GzHeQSg+9L%">
+            <field name="TEXT">5b47fb0237</field>
+          </block>
+        </value>
+        <value name="ADD3">
+          <block type="text" id="VcU:eD(Rq-c|}D$mRO*z">
+            <field name="TEXT">5b47fEH1Yl</field>
+          </block>
+        </value>
+        <value name="ADD4">
+          <block type="text" id="jsV;^zdQdN:78%U`L#B7">
+            <field name="TEXT">5b47ftsQnd</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_if" id="w`Vg/VkWQhaX5tfbT4N:">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="educore_mqtt_connected" id="QT?^/;dIl);oa?WyC{Tt"></block>
+            </value>
+            <statement name="DO0">
+              <block type="educore_oled_print" id="FLU:R(-$lZe28)/~u%YN">
+                <value name="txt">
+                  <shadow type="text" id="IJYSpBRB7F*%xZ)Q(?d1">
+                    <field name="TEXT">已连接</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="educore_oled_print" id="{T{`dXz.^v9Rv=8/W?/0">
+                <value name="txt">
+                  <shadow type="text" id="XAr1mY}H~g~7$RNq6VS/">
+                    <field name="TEXT">未连接</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <next>
+              <block type="educore_mqtt_receive_event" id="t`x-oZuDZ]O.]5{f=nD,">
+                <field name="topic">5b47fVI4CX</field>
+                <statement name="DO">
+                  <block type="variables_set" id="k}w=}De6Q,55Bh`b~{IG">
+                    <field name="VAR" id="wg/PUC|S]ZhhAuL1VTyZ">msg</field>
+                    <value name="VALUE">
+                      <block type="educore_mqtt_message" id="9XCj5xOv]F0wE6$Rti|@"></block>
+                    </value>
+                    <next>
+                      <block type="educore_oled_print" id="$[!`hY(6d1r?O`;x5pkO">
+                        <value name="txt">
+                          <shadow type="text">
+                            <field name="TEXT">Hello,\n world!</field>
+                          </shadow>
+                          <block type="variables_get" id="%~vg%4cU*Du$iz-C`@%h">
+                            <field name="VAR" id="wg/PUC|S]ZhhAuL1VTyZ">msg</field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

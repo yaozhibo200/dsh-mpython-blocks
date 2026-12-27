@@ -1,0 +1,56 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="l)1(Xc7cgZ=`qBWzaOv`">wendu</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="]a%+_OVv8HQ;V%0;|w9O" x="-788" y="-537">
+    <next>
+      <block type="hunan_loop" id="G$]7SH{_HK1ofe[UWShP">
+        <statement name="DO">
+          <block type="variables_set" id="e+bm0jBXH,Gtkw}:Xa;B">
+            <field name="VAR" id="l)1(Xc7cgZ=`qBWzaOv`">wendu</field>
+            <value name="VALUE">
+              <block type="hunan_mpython_dh11_hum_tem" id="v~01ZjHBiy;PqZ[QXAgm">
+                <field name="hum_tem">temperature</field>
+                <value name="dh11_hum_tem_pin">
+                  <shadow type="dh11_hum_tem_pin" id="+zqKpLU=0Jg^|M;QeM;G">
+                    <field name="dh11_hum_tem_pin">13</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="!]DFz4dv^u[[wc)I){*A">
+                <value name="message">
+                  <shadow type="text" id="bsczsnDmR7]ZN!^HWbFx">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="hunan_text_join" id="w9DsiDVve8eE*RMaD8Ml">
+                    <value name="TEXT1">
+                      <shadow type="text" id="F6FEW/0{Ccnl).7x-vf:">
+                        <field name="TEXT">当前温度：</field>
+                      </shadow>
+                    </value>
+                    <value name="TEXT2">
+                      <shadow type="text" id="w9f_BFsO}q_=[[S~Q(y;">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="variables_get" id="JB{uyz=msOAX/k*dFY(;">
+                        <field name="VAR" id="l)1(Xc7cgZ=`qBWzaOv`">wendu</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="RwyDUd;}iKWSo=W.CX-R">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

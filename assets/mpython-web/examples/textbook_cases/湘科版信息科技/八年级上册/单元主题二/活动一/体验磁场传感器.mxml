@@ -1,0 +1,91 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="ptN1lBix_?zB$($QB+/0">zhi_nan_zhen</variable>
+  </variables>
+  <block type="hunan_mpython3_button_event" id="#Adu}TPr[nm?vqgt_?G2" x="363" y="-438">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_magnetic_init" id="=lxc4kJZRXe+/~l;x2g6">
+        <next>
+          <block type="hunan_mpython_magnetic_calibrate" id="YjWc;#Q%M)aS]3q@Gl@u">
+            <next>
+              <block type="hunan_mpython_magnetic_peeling" id=",I][jIDHW6C}s:i,`*P`">
+                <next>
+                  <block type="hunan_mpython_display_DispChar_5lines" id="]%E0,ltN2[@{C1t`8Zxp">
+                    <value name="message">
+                      <shadow type="text" id="ErRF@A~It!|{gvSgfM;~">
+                        <field name="TEXT">与北方向的夹角：</field>
+                      </shadow>
+                    </value>
+                    <value name="DispChar_5lines">
+                      <shadow type="hunan_mpython_4_lines" id="X_rBXa.MZs2U6r)-JZ_F">
+                        <field name="line">2</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_repeat_until" id="Nn#t3#i(#~eMZC(ioOy~">
+                        <value name="BOOL">
+                          <block type="hunan_mpython_button_pressed" id="2/k/gpQDBN9AIB5/vIS8">
+                            <field name="button">b</field>
+                            <field name="action">PRESSED</field>
+                          </block>
+                        </value>
+                        <statement name="DO">
+                          <block type="variables_set" id="DIg+%33*R,uA5?Yiz@X2">
+                            <field name="VAR" id="ptN1lBix_?zB$($QB+/0">zhi_nan_zhen</field>
+                            <value name="VALUE">
+                              <block type="hunan_string_to_number" id="yK98{7GShTMVQUgUlB2*">
+                                <field name="TYPE">int</field>
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT">1</field>
+                                  </shadow>
+                                  <block type="hunan_mpython_magnetic_get_heading" id="AW-aT_)L_UAlaUYlV{RD"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id=");Ll,x3/PQ1pjc+T]7?E">
+                                <value name="message">
+                                  <shadow type="text">
+                                    <field name="TEXT">与北方向的夹角：</field>
+                                  </shadow>
+                                  <block type="hunan_text_join" id="G8Io4.B:AzR}#@xS/0wR">
+                                    <value name="TEXT1">
+                                      <shadow type="text">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="variables_get" id="Vz@1F;;^2u~RVSR:F#D3">
+                                        <field name="VAR" id="ptN1lBix_?zB$($QB+/0">zhi_nan_zhen</field>
+                                      </block>
+                                    </value>
+                                    <value name="TEXT2">
+                                      <shadow type="text" id="3mHGUgyl-.k?S21jz,iu">
+                                        <field name="TEXT">度</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="fN+hD/dX(gEwY6S/*n75">
+                                    <field name="line">3</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

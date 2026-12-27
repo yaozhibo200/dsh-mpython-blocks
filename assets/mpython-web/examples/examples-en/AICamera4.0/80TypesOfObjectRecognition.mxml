@@ -1,0 +1,131 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="/[aACt,vu9n9Uzo@c|2m">class_id</variable>
+  </variables>
+  <block type="AIcamera_v4_init" id="7.anVX|i]:(r;f`zaRMP" x="-237" y="-188">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="!j0=:|ZKWSH69jO$k@V=">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="(0q8BAD/4[?wHJ8ctzKL">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_ai_init" id="0fYz]`K*@f1Oqe$ahR[]">
+        <field name="choice_ai">2</field>
+        <next>
+          <block type="controls_repeat_forever" id="JK29E+^V=a~dzjFBpL9}">
+            <statement name="DO">
+              <block type="AIcamera_v4_ai_recognize" id="*E}x@$QL;CLW~@E1logj">
+                <field name="choice_ai">2</field>
+                <next>
+                  <block type="variables_set" id="QPxMcU[vS:GGFJ!YpP]|">
+                    <field name="VAR" id="/[aACt,vu9n9Uzo@c|2m">class_id</field>
+                    <value name="VALUE">
+                      <block type="AIcamera_v4_80_yolo_recognize_get_res" id="yy=*Sir.DV0;=YC{$=?v">
+                        <field name="type">id</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="C8*qrd~k%^$BXcfDN$K?">
+                        <value name="IF0">
+                          <block type="logic_compare" id="H5!V/C0h2PXKf{+Ec][$">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="variables_get" id=",+AxBRDt.u$::JNh#1iI">
+                                <field name="VAR" id="/[aACt,vu9n9Uzo@c|2m">class_id</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="LyR~{i[(t|J/OyT#Jck?"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="jwQthJ^*(xdSx5llYnRY">
+                            <value name="TEXT">
+                              <shadow type="text" id="pHTzqN9cKr;30d2sQwqa">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="text_append_text" id="@Ai]M~UK:Zvr^T}4iYjZ">
+                                <value name="text_abc">
+                                  <shadow type="text" id="^*:Cn_[-ooqvb3$HAJL,">
+                                    <field name="TEXT">类别id：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text" id="`w3k{d}$AtS5t+En)#/f">
+                                    <field name="TEXT">def</field>
+                                  </shadow>
+                                  <block type="AIcamera_v4_80_yolo_recognize_get_res" id="@fE!Q6k=)a`Pt9RqpEq3">
+                                    <field name="type">id</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="!nWmv-HS7-W;2}A6Fh!?">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="text_append_text" id="Fdvi`oq^;x3,ZE0P0{k7">
+                                    <value name="text_abc">
+                                      <shadow type="text" id="|B9x)HAY_iPS2ii+619G">
+                                        <field name="TEXT">类别名称：</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="append_text">
+                                      <shadow type="text" id="lI^5s9y/X}M}M?~E`y-O">
+                                        <field name="TEXT">def</field>
+                                      </shadow>
+                                      <block type="AIcamera_v4_80_yolo_recognize_get_res" id="eEkxBL`vx^U$iXCUbe_m">
+                                        <field name="type">category_list</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="PF8j0A|iP9qJ2Z{WR~wH">
+                                    <value name="TEXT">
+                                      <shadow type="text">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="text_append_text" id="a)/Y(tW6RGrG?:{a.ovr">
+                                        <value name="text_abc">
+                                          <shadow type="text" id="E6@HM26+-WPc0Mezinv.">
+                                            <field name="TEXT">置信度：</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="append_text">
+                                          <shadow type="text" id="?vSn{JDh/WoMgaHS*wDs">
+                                            <field name="TEXT">def</field>
+                                          </shadow>
+                                          <block type="AIcamera_v4_80_yolo_recognize_get_res" id="E3uxo,@ikT13%bsY]D?j">
+                                            <field name="type">max_score</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

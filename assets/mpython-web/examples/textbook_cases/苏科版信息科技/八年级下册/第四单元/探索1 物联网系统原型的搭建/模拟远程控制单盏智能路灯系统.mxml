@@ -1,0 +1,159 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="FgXMTi9-OgSb!d_8/G%#" x="238" y="-662">
+    <next>
+      <block type="mpython3_init_wifi" id="Y[dStcU[@(h3Sv{CGa8*">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mqtt_labplusiot_setup" id="nNaw$qKzh{yqH~?qU0kT">
+            <value name="client_id">
+              <shadow type="text" id="W*=n-ED6y%N9|KhlS})f">
+                <field name="TEXT"></field>
+              </shadow>
+            </value>
+            <value name="user">
+              <shadow type="text" id="m4;sC8?4d(?QVL/6?}8p">
+                <field name="TEXT"></field>
+              </shadow>
+            </value>
+            <value name="password">
+              <shadow type="text" id="E[t#:M8N3w~:?WpRMPU9">
+                <field name="TEXT"></field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mqtt_connect" id="}vTZDSkeQZ5V)d!p^m(#">
+                <next>
+                  <block type="controls_if" id="HWJNf+g3:YPMJ;;eHHWd">
+                    <value name="IF0">
+                      <block type="mqtt_connected" id="8FAORD=U:esd[WHUlTO)"></block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_display_fill" id="|H.S8aeEh3w#$@%Q-.-)">
+                        <field name="display_fill">fill(0)</field>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="B{kjhU8a7g2WUnyFmJL7">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="%nRt*pm+#GR%fU*g6wiS">
+                                <field name="mpython_4_lines">1</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="9mvi/mq-U}i$_jmI*_FI">
+                                <field name="TEXT">物联网平台连接成功</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="{!DFVckZb2Y)h1Q!lYZ+"></block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="controls_repeat_forever" id="7vI[4!1@cFan,@72|}*U">
+                        <statement name="DO">
+                          <block type="mqtt_publish" id="{O#@],7reijbsaYQ-/F5">
+                            <value name="msg">
+                              <shadow type="text" id="|wCFBn$/5*0E=ED1=RXr">
+                                <field name="TEXT">hello</field>
+                              </shadow>
+                              <block type="mpython_read_light" id="P26@;/nb?jiz/t.E[.y="></block>
+                            </value>
+                            <value name="topic">
+                              <shadow type="text" id="]pO$=rwm?tumLM2Y$/d?">
+                                <field name="TEXT"></field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="H5[#un4J,ibUa8Dm!]*j">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="3vmSu?0[P`{uen[fZ0^~">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mqtt_received_from_topic" id="GU|ZUrYNi:RnVR}d(9Ne">
+                            <field name="topic"></field>
+                            <statement name="DO">
+                              <block type="text_print" id="57$@,0EiyLK;nb~t{zI+">
+                                <value name="TEXT">
+                                  <block type="mqtt_message" id="q(r7s#ox*Ma)ZVmp!5NB"></block>
+                                </value>
+                                <next>
+                                  <block type="controls_if" id="5X$dNdbzPM(H?|Wo_q=b">
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="-s/AOtA;v:|BnOsVSwcK">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="mqtt_message" id="~-Q1Wb(3QaSazyc(_@nt"></block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="text" id="1(Lud2|_A$aoh^^ZD`ty">
+                                            <field name="TEXT">on</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="mpython_set_rgb_list_color" id="h.*Jp$Ul,}7ckNB:+:yS">
+                                        <field name="COLOUR">#ffffff</field>
+                                        <value name="num">
+                                          <shadow type="mpython_rgb_list" id="SDD~N.Q=aOzyzyQ**~_b">
+                                            <field name="rgb_list">-1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="controls_if" id="{=Bq46`T|D7mGNdS~X~*">
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="_pB$AL:2v?R-2Fjc)Hxd">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="mqtt_message" id="I(y4@;7KmL@YJ|gK5xQ6"></block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="text" id="RJyh]!e_fwyGQkV-]4hA">
+                                                <field name="TEXT">off</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_off_rgb_list" id="(]izq3vC*P=46T5LCUqv">
+                                            <value name="num">
+                                              <shadow type="mpython_rgb_list" id="T|GkBE#v0/Ii%4AYRCqX">
+                                                <field name="rgb_list">-1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

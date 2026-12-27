@@ -1,0 +1,122 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="m,TiP[3|6S+Zec!~Npni">answer</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="*[L0~eNF0@QR!Z)o6r#o" x="-937" y="-812">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="VX}UN/,B0^^ydMcY#qus">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="CoMZQBkOG7F+v;x_:hem">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="wW%e}Zq*n=ueAix=z/!V"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="AAT-Z[PCa}_NpCgm(`p@">
+                <value name="message">
+                  <shadow type="text" id="@QDLwZ%Zjjn24i$2+eK2">
+                    <field name="TEXT">WIFI连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="$?2brqh7:~l8/)$|djRn">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="rhfJGk@?GxdI/,/112p7">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="jf]@uWm%Ie-/rA+!ZaA^">
+                        <field name="TEXT">cook</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="QhRacOgZXKPXCvbv|,M8">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="CKjeaT3CZ2[aAcna5mnq">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="/V}u)[%z~m+CvrV5o|?w">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="ZzuWOW/mwgU%4v?J.8FT">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="7J~+%-N]h$bjSvT:i(qU">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="}+z?}~P:A,*2|fCz`vK;"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="e3C~oH%D*PK@j^hj0M|.">
+                                <value name="message">
+                                  <shadow type="text" id="6T4@_ZR%bs#JCm:`]C06">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="*mu$!/y#he+WhiN,pn5-">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_loop" id="voP,hr(a2Ip-W+$ty+B0">
+                                    <statement name="DO">
+                                      <block type="hunan_input" id="r(C.zoH#RK?Cf5xn~/jJ">
+                                        <value name="text">
+                                          <shadow type="text" id="}[q+u.UC_iX;vHQ(T;(w">
+                                            <field name="TEXT">本次消费多少元？</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="variables_set" id="?[}K$/F=y^WMOnQn{Qh@">
+                                            <field name="VAR" id="m,TiP[3|6S+Zec!~Npni">answer</field>
+                                            <value name="VALUE">
+                                              <block type="hunan_input_res" id="=|NgB5?R,qQ;^QBXZ3Cq"></block>
+                                            </value>
+                                            <next>
+                                              <block type="hunan_mpython_siot_publish_to" id="w9}*pcS$OzP7)}?l4=HK">
+                                                <value name="MESSAGE">
+                                                  <shadow type="text">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="8q(Yo|Rq2uET@7[ioR3M">
+                                                    <field name="VAR" id="m,TiP[3|6S+Zec!~Npni">answer</field>
+                                                  </block>
+                                                </value>
+                                                <value name="TOPIC">
+                                                  <shadow type="text" id=".SRvtlX}v=e[S0Oq5-w(">
+                                                    <field name="TEXT">消费/价格</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

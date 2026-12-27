@@ -1,0 +1,93 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_2_uart_init" id="hGg4b;hx,xWg;3NU1J.I" x="-263" y="-237">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="vuUup5#CoW:Z7q#_;hDI">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="~lIc/tY+Rp$MTTS585:{">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_AIcamera_face_recognization_init" id="e{TH-3XtfUay*Rc2JIts">
+        <field name="choice">1</field>
+        <value name="face_num">
+          <block type="math_number" id="mrBv/7Okr@t;/bMX#`z`">
+            <field name="NUM">1</field>
+          </block>
+        </value>
+        <value name="accuracy">
+          <block type="math_number" id="2.+Q]o_)jQ{^M(~geGMH">
+            <field name="NUM">80</field>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_face_recognization_add_face" id="6fc[A1:3p4sNRk^3W*l$">
+            <next>
+              <block type="controls_repeat_forever" id="`q_:PJ~~_?F.W}^`;sta">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_face_recognization_recognize" id="!.|Q7EYCR^4s*)7o4~SR">
+                    <next>
+                      <block type="controls_if" id="]~eObDpiTNZ$#s@%Wi[B">
+                        <value name="IF0">
+                          <block type="logic_compare" id="$+:~A^anHi1h?xT10RRS">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="mpython_AIcamera_face_recognization_recognize_result" id="6-rWenH$4(O4n1q*JzhR">
+                                <field name="result">0</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="bFr1jBxk-x~2g`MBhJq0"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="gBPSqk5PcVHzOj~F,Vk~">
+                            <value name="TEXT">
+                              <shadow type="text" id="QGZag,=zaf[x_N8=tp-O">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_face_recognization_recognize_result" id="0T!(Q}??bD6Soa[NU#F1">
+                                <field name="result">0</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="Es1F767`=fKz^Q;=HtRh">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_face_recognization_recognize_result" id="LKf{w=D5C8bu8bb}fs#U">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms" id="E6(S-qeo!C=6TW*rt~g3">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="~q{t]8uTatQ,c]D7MD=,">
+                                <field name="NUM">20</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

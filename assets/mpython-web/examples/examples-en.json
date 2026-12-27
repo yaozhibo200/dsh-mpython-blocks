@@ -1,0 +1,1157 @@
+[
+  {
+    "name": "1956",
+    "path": "examples-en/1956",
+    "type": "directory",
+    "children": [
+      {
+        "name": "AI--BaiduSpeechRecognition.mxml",
+        "path": "examples-en/1956/AI--BaiduSpeechRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI--BaiduSpeechSynthesis.mxml",
+        "path": "examples-en/1956/AI--BaiduSpeechSynthesis.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI--FaceDetection.mxml",
+        "path": "examples-en/1956/AI--FaceDetection.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI--FaceRecognition.mxml",
+        "path": "examples-en/1956/AI--FaceRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI--MnistDigitalRecognition.mxml",
+        "path": "examples-en/1956/AI--MnistDigitalRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--button.mxml",
+        "path": "examples-en/1956/gui--button.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--chart.mxml",
+        "path": "examples-en/1956/gui--chart.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--checkbox.mxml",
+        "path": "examples-en/1956/gui--checkbox.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--container.mxml",
+        "path": "examples-en/1956/gui--container.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--drawingGraphics.mxml",
+        "path": "examples-en/1956/gui--drawingGraphics.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--drop-downList.mxml",
+        "path": "examples-en/1956/gui--drop-downList.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--inputBox.mxml",
+        "path": "examples-en/1956/gui--inputBox.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--instrument.mxml",
+        "path": "examples-en/1956/gui--instrument.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--Picture.mxml",
+        "path": "examples-en/1956/gui--Picture.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--progressBar.mxml",
+        "path": "examples-en/1956/gui--progressBar.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--slideBar.mxml",
+        "path": "examples-en/1956/gui--slideBar.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--switch.mxml",
+        "path": "examples-en/1956/gui--switch.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--table.mxml",
+        "path": "examples-en/1956/gui--table.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--textDisplay.mxml",
+        "path": "examples-en/1956/gui--textDisplay.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "IOT--ReceivingEnd.mxml",
+        "path": "examples-en/1956/IOT--ReceivingEnd.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "IOT--Server.mxml",
+        "path": "examples-en/1956/IOT--Server.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "mediapipe-face.mxml",
+        "path": "examples-en/1956/mediapipe-face.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "mediapipe-humanSkeleton.mxml",
+        "path": "examples-en/1956/mediapipe-humanSkeleton.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "OpencvUsingCamera.mxml",
+        "path": "examples-en/1956/OpencvUsingCamera.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "SendEmail.mxml",
+        "path": "examples-en/1956/SendEmail.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "WeatherInformation(WeatherandLifeIndex).mxml",
+        "path": "examples-en/1956/WeatherInformation(WeatherandLifeIndex).mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "AICamera3.1",
+    "path": "examples-en/AICamera3.1",
+    "type": "directory",
+    "children": [
+      {
+        "name": "AICamera3.1-20ClassRecognition.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-20ClassRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-AprilTagRecognition.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-AprilTagRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-ColorRecognition.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-ColorRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-DigitalRecognition.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-DigitalRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-faceDetection.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-faceDetection.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-faceRecognition.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-faceRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-FindColorBlocks.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-FindColorBlocks.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-ImageClassificationModel.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-ImageClassificationModel.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-ImageProcessing.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-ImageProcessing.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-LABColorExtraction.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-LABColorExtraction.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-ObjectDetectionModel.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-ObjectDetectionModel.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-QRCodeRecognition.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-QRCodeRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-RoadSignIdentification(Stop,TurnLeft,TurnRight).mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-RoadSignIdentification(Stop,TurnLeft,TurnRight).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-Self-LearningClassification-Recognition.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-Self-LearningClassification-Recognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-Self-learningClassification-training.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-Self-learningClassification-training.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-Self-learningClassification.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-Self-learningClassification.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AICamera3.1-ShootingVideoToSDCard.mxml",
+        "path": "examples-en/AICamera3.1/AICamera3.1-ShootingVideoToSDCard.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "AICamera4.0",
+    "path": "examples-en/AICamera4.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "80TypesOfObjectRecognition.mxml",
+        "path": "examples-en/AICamera4.0/80TypesOfObjectRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BarcodeRecognition.mxml",
+        "path": "examples-en/AICamera4.0/BarcodeRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BlinkingMouthDetection.mxml",
+        "path": "examples-en/AICamera4.0/BlinkingMouthDetection.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ColorRecognition(red,GreenAndBlue).mxml",
+        "path": "examples-en/AICamera4.0/ColorRecognition(red,GreenAndBlue).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ColorRecognition.mxml",
+        "path": "examples-en/AICamera4.0/ColorRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "DynamicGestureRecognition.mxml",
+        "path": "examples-en/AICamera4.0/DynamicGestureRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ExpressionRecognition.mxml",
+        "path": "examples-en/AICamera4.0/ExpressionRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "FaceDetection.mxml",
+        "path": "examples-en/AICamera4.0/FaceDetection.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "FaceRecognition.mxml",
+        "path": "examples-en/AICamera4.0/FaceRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "FallDetection.mxml",
+        "path": "examples-en/AICamera4.0/FallDetection.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "HumanPostureRecognition.mxml",
+        "path": "examples-en/AICamera4.0/HumanPostureRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "KeyPointsClassificationOfPalm.mxml",
+        "path": "examples-en/AICamera4.0/KeyPointsClassificationOfPalm.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "LicensePlateRecognition.mxml",
+        "path": "examples-en/AICamera4.0/LicensePlateRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "QRCodeIdentification.mxml",
+        "path": "examples-en/AICamera4.0/QRCodeIdentification.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Self-trainedModel-classificationModel.mxml",
+        "path": "examples-en/AICamera4.0/Self-trainedModel-classificationModel.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Self-trainingModel-objectDetection.mxml",
+        "path": "examples-en/AICamera4.0/Self-trainingModel-objectDetection.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "AIInteractiveBox",
+    "path": "examples-en/AIInteractiveBox",
+    "type": "directory",
+    "children": [
+      {
+        "name": "(ControlExperimentBox)MeteorologicalDisplay.mxml",
+        "path": "examples-en/AIInteractiveBox/(ControlExperimentBox)MeteorologicalDisplay.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "(ControlExperimentBox)UltrasonicAndInfraredControlBuzzer.xml",
+        "path": "examples-en/AIInteractiveBox/(ControlExperimentBox)UltrasonicAndInfraredControlBuzzer.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "(ControlTheExperimentBox)ButtonControlTheRgbLight.xml",
+        "path": "examples-en/AIInteractiveBox/(ControlTheExperimentBox)ButtonControlTheRgbLight.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "20CategoriesOfIdentification(allPeople).xml",
+        "path": "examples-en/AIInteractiveBox/20CategoriesOfIdentification(allPeople).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "20CategoriesOfIdentification.xml",
+        "path": "examples-en/AIInteractiveBox/20CategoriesOfIdentification.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "CameraDisplay.xml",
+        "path": "examples-en/AIInteractiveBox/CameraDisplay.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ColorTracking.xml",
+        "path": "examples-en/AIInteractiveBox/ColorTracking.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "FaceDetection+CoordinatePositioning.xml",
+        "path": "examples-en/AIInteractiveBox/FaceDetection+CoordinatePositioning.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "FaceDetection.xml",
+        "path": "examples-en/AIInteractiveBox/FaceDetection.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "HandwrittenNumbers.xml",
+        "path": "examples-en/AIInteractiveBox/HandwrittenNumbers.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "LCDScreenDrawing.xml",
+        "path": "examples-en/AIInteractiveBox/LCDScreenDrawing.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "SaveThePictureAndLoadIt.xml",
+        "path": "examples-en/AIInteractiveBox/SaveThePictureAndLoadIt.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "Bluetooth",
+    "path": "examples-en/Bluetooth",
+    "type": "directory",
+    "children": [
+      {
+        "name": "BLE-CentralEquipmentExample.xml",
+        "path": "examples-en/Bluetooth/BLE-CentralEquipmentExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE-IBeaconDeviceExample.xml",
+        "path": "examples-en/Bluetooth/BLE-IBeaconDeviceExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE-PeripheralDeviceExample.xml",
+        "path": "examples-en/Bluetooth/BLE-PeripheralDeviceExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE-PPTPageTurnPen.xml",
+        "path": "examples-en/Bluetooth/BLE-PPTPageTurnPen.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE-SerialPortTransientSlaveExample.xml",
+        "path": "examples-en/Bluetooth/BLE-SerialPortTransientSlaveExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE-SerialPortTransparentHostExample.xml",
+        "path": "examples-en/Bluetooth/BLE-SerialPortTransparentHostExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE-SimulateMouse.xml",
+        "path": "examples-en/Bluetooth/BLE-SimulateMouse.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "CommunicationModule",
+    "path": "examples-en/CommunicationModule",
+    "type": "directory",
+    "children": [
+      {
+        "name": "M5700CommunicationModule.mxml",
+        "path": "examples-en/CommunicationModule/M5700CommunicationModule.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "InformationTechnologyDemonstrationBoard",
+    "path": "examples-en/InformationTechnologyDemonstrationBoard",
+    "type": "directory",
+    "children": [
+      {
+        "name": "InformationTechnologyTeachingBoard-ColorRecognition.mxml",
+        "path": "examples-en/InformationTechnologyDemonstrationBoard/InformationTechnologyTeachingBoard-ColorRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "InformationTechnologyTeachingBoard-FaceDetection.mxml",
+        "path": "examples-en/InformationTechnologyDemonstrationBoard/InformationTechnologyTeachingBoard-FaceDetection.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "InformationTechnologyTeachingBoard-FaceRecognition.mxml",
+        "path": "examples-en/InformationTechnologyDemonstrationBoard/InformationTechnologyTeachingBoard-FaceRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "InformationTechnologyTeachingBoard-QRCodeIdentification.mxml",
+        "path": "examples-en/InformationTechnologyDemonstrationBoard/InformationTechnologyTeachingBoard-QRCodeIdentification.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "InformationTechnologyTeachingBoard-ScreenDisplay.mxml",
+        "path": "examples-en/InformationTechnologyDemonstrationBoard/InformationTechnologyTeachingBoard-ScreenDisplay.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "IOT",
+    "path": "examples-en/IOT",
+    "type": "directory",
+    "children": [
+      {
+        "name": "BlynkUsageExample.xml",
+        "path": "examples-en/IOT/BlynkUsageExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "EasyIotUsageExample.xml",
+        "path": "examples-en/IOT/EasyIotUsageExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "OneNETUsageExample.xml",
+        "path": "examples-en/IOT/OneNETUsageExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "SIoTUsageExamples.xml",
+        "path": "examples-en/IOT/SIoTUsageExamples.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "TinyWebIOUsageExample.xml",
+        "path": "examples-en/IOT/TinyWebIOUsageExample.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "YeelightUsageExample.xml",
+        "path": "examples-en/IOT/YeelightUsageExample.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "LeDong2.0",
+    "path": "examples-en/LeDong2.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "FaceDetection.mxml",
+        "path": "examples-en/LeDong2.0/FaceDetection.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "FaceRecognition--InsertFace.mxml",
+        "path": "examples-en/LeDong2.0/FaceRecognition--InsertFace.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "FaceRecognition-recognitionOfFaces.mxml",
+        "path": "examples-en/LeDong2.0/FaceRecognition-recognitionOfFaces.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "MotionDetection.mxml",
+        "path": "examples-en/LeDong2.0/MotionDetection.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "OfflineVoice--voiceRecognition.mxml",
+        "path": "examples-en/LeDong2.0/OfflineVoice--voiceRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "OfflineVoice--voiceSynthesis.mxml",
+        "path": "examples-en/LeDong2.0/OfflineVoice--voiceSynthesis.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "QRCodeIdentification.mxml",
+        "path": "examples-en/LeDong2.0/QRCodeIdentification.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-button.mxml",
+        "path": "examples-en/LeDong2.0/Screen-button.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-chart.mxml",
+        "path": "examples-en/LeDong2.0/Screen-chart.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-ProgressBar.mxml",
+        "path": "examples-en/LeDong2.0/Screen-ProgressBar.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-ShowText.mxml",
+        "path": "examples-en/LeDong2.0/Screen-ShowText.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-Table.mxml",
+        "path": "examples-en/LeDong2.0/Screen-Table.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-Tick.mxml",
+        "path": "examples-en/LeDong2.0/Screen-Tick.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "mpython",
+    "path": "examples-en/mpython",
+    "type": "directory",
+    "children": [
+      {
+        "name": "AccelerationApplication(level).xml",
+        "path": "examples-en/mpython/AccelerationApplication(level).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AnalogPointerClock.xml",
+        "path": "examples-en/mpython/AnalogPointerClock.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BaiduAIChatbot.mxml",
+        "path": "examples-en/mpython/BaiduAIChatbot.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BeautifulPictures.xml",
+        "path": "examples-en/mpython/BeautifulPictures.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Clock.mxml",
+        "path": "examples-en/mpython/Clock.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Compass(Director2.0).xml",
+        "path": "examples-en/mpython/Compass(Director2.0).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Compass.xml",
+        "path": "examples-en/mpython/Compass.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ControlBoardFactoryProcedures.py",
+        "path": "examples-en/mpython/ControlBoardFactoryProcedures.py",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ControlBoardRobotDog-RoboticArmExample.mxml",
+        "path": "examples-en/mpython/ControlBoardRobotDog-RoboticArmExample.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ControlBoardRobotDogCalibrationExample.mxml",
+        "path": "examples-en/mpython/ControlBoardRobotDogCalibrationExample.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ControlBoardRobotDogExample.mxml",
+        "path": "examples-en/mpython/ControlBoardRobotDogExample.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "DigitalTubeClock.mxml",
+        "path": "examples-en/mpython/DigitalTubeClock.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Exploration1.mxml",
+        "path": "examples-en/mpython/Exploration1.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Exploration2.mxml",
+        "path": "examples-en/mpython/Exploration2.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "FigureExample(continuousAcquisition).xml",
+        "path": "examples-en/mpython/FigureExample(continuousAcquisition).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "GraphExample(single-pointSampling).xml",
+        "path": "examples-en/mpython/GraphExample(single-pointSampling).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "InfraredExample-LoopSend.mxml",
+        "path": "examples-en/mpython/InfraredExample-LoopSend.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "InfraredExamples-InfraredLearning.xml",
+        "path": "examples-en/mpython/InfraredExamples-InfraredLearning.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "KnowTheWeather(weatherAndLifeIndex).xml",
+        "path": "examples-en/mpython/KnowTheWeather(weatherAndLifeIndex).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "KnowTheWeatherInMind(three-dayForecastForManyCities).xml",
+        "path": "examples-en/mpython/KnowTheWeatherInMind(three-dayForecastForManyCities).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Ledong-BeidouGPSModule.mxml",
+        "path": "examples-en/mpython/Ledong-BeidouGPSModule.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Ledong-HeartRateModule.mxml",
+        "path": "examples-en/mpython/Ledong-HeartRateModule.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Ledong-pm2.5Module.mxml",
+        "path": "examples-en/mpython/Ledong-pm2.5Module.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Ledong-VoiceRecognitionModule.mxml",
+        "path": "examples-en/mpython/Ledong-VoiceRecognitionModule.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Ledong-VoiceSynthesisModule.mxml",
+        "path": "examples-en/mpython/Ledong-VoiceSynthesisModule.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "MeasurementAngleAndHorizontal(three-axisAcceleration).xml",
+        "path": "examples-en/mpython/MeasurementAngleAndHorizontal(three-axisAcceleration).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "MultithreadingAndFunctions.xml",
+        "path": "examples-en/mpython/MultithreadingAndFunctions.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Music(touchKey).xml",
+        "path": "examples-en/mpython/Music(touchKey).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "MusicPlayback.mxml",
+        "path": "examples-en/mpython/MusicPlayback.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "PlayNetworkMP3.xml",
+        "path": "examples-en/mpython/PlayNetworkMP3.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "PlaySound.mxml",
+        "path": "examples-en/mpython/PlaySound.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "RadioUsageExample(receive).xml",
+        "path": "examples-en/mpython/RadioUsageExample(receive).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "RadioUsageExample(send).xml",
+        "path": "examples-en/mpython/RadioUsageExample(send).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ReadAndWriteTextFiles.xml",
+        "path": "examples-en/mpython/ReadAndWriteTextFiles.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ScissorsStoneCloth(needTwoBoards).xml",
+        "path": "examples-en/mpython/ScissorsStoneCloth(needTwoBoards).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ScreenOutput(InnovationChina).xml",
+        "path": "examples-en/mpython/ScreenOutput(InnovationChina).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "ScreenOutput(sensorInformation).xml",
+        "path": "examples-en/mpython/ScreenOutput(sensorInformation).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "SendAnEmail.mxml",
+        "path": "examples-en/mpython/SendAnEmail.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "SerialPortOutput(light).xml",
+        "path": "examples-en/mpython/SerialPortOutput(light).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "SynchronizeTimeFromTheNetwork.mxml",
+        "path": "examples-en/mpython/SynchronizeTimeFromTheNetwork.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "TheRelationshipBetweenSineAndCircle.xml",
+        "path": "examples-en/mpython/TheRelationshipBetweenSineAndCircle.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "TiltAndShake(DictionaryApplication).xml",
+        "path": "examples-en/mpython/TiltAndShake(DictionaryApplication).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "UDPMessagingExample(multi-boardInteraction).xml",
+        "path": "examples-en/mpython/UDPMessagingExample(multi-boardInteraction).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "WeatherStation(windDirection,WindSpeed).mxml",
+        "path": "examples-en/mpython/WeatherStation(windDirection,WindSpeed).mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "mpython3.0",
+    "path": "examples-en/mpython3.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "OfflineVoice--voiceRecognition.mxml",
+        "path": "examples-en/mpython3.0/OfflineVoice--voiceRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "OfflineVoice--voiceSynthesis.mxml",
+        "path": "examples-en/mpython3.0/OfflineVoice--voiceSynthesis.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-button.mxml",
+        "path": "examples-en/mpython3.0/Screen-button.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-chart.mxml",
+        "path": "examples-en/mpython3.0/Screen-chart.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-ProgressBar.mxml",
+        "path": "examples-en/mpython3.0/Screen-ProgressBar.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-ShowText.mxml",
+        "path": "examples-en/mpython3.0/Screen-ShowText.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-Table.mxml",
+        "path": "examples-en/mpython3.0/Screen-Table.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Screen-Tick.mxml",
+        "path": "examples-en/mpython3.0/Screen-Tick.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "pythonExample",
+    "path": "examples-en/pythonExample",
+    "type": "directory",
+    "children": [
+      {
+        "name": "PythonFaceRecognitionExpansion-EmotionRecognition.mxml",
+        "path": "examples-en/pythonExample/PythonFaceRecognitionExpansion-EmotionRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "PythonFaceRecognitionExpansion-FaceRecognition.mxml",
+        "path": "examples-en/pythonExample/PythonFaceRecognitionExpansion-FaceRecognition.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "PythonFaceRecognitionExpansion-genderRecognition.mxml",
+        "path": "examples-en/pythonExample/PythonFaceRecognitionExpansion-genderRecognition.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "SensorsAndFunctionalModules",
+    "path": "examples-en/SensorsAndFunctionalModules",
+    "type": "directory",
+    "children": [
+      {
+        "name": "ButtonSwitchOutputSensorInformation.xml",
+        "path": "examples-en/SensorsAndFunctionalModules/ButtonSwitchOutputSensorInformation.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "DigitalLightModule_DownFor5SecondsTriggerLight.xml",
+        "path": "examples-en/SensorsAndFunctionalModules/DigitalLightModule_DownFor5SecondsTriggerLight.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "I2CRFCard.mxml",
+        "path": "examples-en/SensorsAndFunctionalModules/I2CRFCard.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "PinControl(externalLED).xml",
+        "path": "examples-en/SensorsAndFunctionalModules/PinControl(externalLED).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "RotatingRainbowLights(onboardRGB).xml",
+        "path": "examples-en/SensorsAndFunctionalModules/RotatingRainbowLights(onboardRGB).xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "Tello",
+    "path": "examples-en/Tello",
+    "type": "directory",
+    "children": [
+      {
+        "name": "TelloRemoteControl.xml",
+        "path": "examples-en/Tello/TelloRemoteControl.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "TelloUsageExample.xml",
+        "path": "examples-en/Tello/TelloUsageExample.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "TTSAndSpeechSynthesis",
+    "path": "examples-en/TTSAndSpeechSynthesis",
+    "type": "directory",
+    "children": [
+      {
+        "name": "BaiduVoice(TTS_Usage).xml",
+        "path": "examples-en/TTSAndSpeechSynthesis/BaiduVoice(TTS_Usage).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BaiduVoice(VoiceRecognition).xml",
+        "path": "examples-en/TTSAndSpeechSynthesis/BaiduVoice(VoiceRecognition).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "IFlytekVoice(AudioSynthesis1).mxml",
+        "path": "examples-en/TTSAndSpeechSynthesis/IFlytekVoice(AudioSynthesis1).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "IFlytekVoice(AudioSynthesis2).mxml",
+        "path": "examples-en/TTSAndSpeechSynthesis/IFlytekVoice(AudioSynthesis2).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "IFlytekVoice(TTS_Usage).xml",
+        "path": "examples-en/TTSAndSpeechSynthesis/IFlytekVoice(TTS_Usage).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "IFlytekVoice(voiceRecognition).xml",
+        "path": "examples-en/TTSAndSpeechSynthesis/IFlytekVoice(voiceRecognition).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "IFlytekVoice(VoiceRecognition1).mxml",
+        "path": "examples-en/TTSAndSpeechSynthesis/IFlytekVoice(VoiceRecognition1).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "IFlytekVoice(VoiceRecognition2).mxml",
+        "path": "examples-en/TTSAndSpeechSynthesis/IFlytekVoice(VoiceRecognition2).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "VoiceRecognitionExample1.xml",
+        "path": "examples-en/TTSAndSpeechSynthesis/VoiceRecognitionExample1.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "VoiceRecognitionExample2.xml",
+        "path": "examples-en/TTSAndSpeechSynthesis/VoiceRecognitionExample2.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  }
+]

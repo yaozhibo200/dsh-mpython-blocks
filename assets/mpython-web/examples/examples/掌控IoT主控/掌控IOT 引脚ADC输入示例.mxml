@@ -1,0 +1,31 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="!$1|,9K~X40k{.NQ5aH!" x="88" y="137">
+    <statement name="DO">
+      <block type="text_print" id=",b[lC3AVtd$+%Lzysv;s">
+        <value name="TEXT">
+          <shadow type="text" id="1aBpqZl~?ocsFf3#X+Q_">
+            <field name="TEXT"></field>
+          </shadow>
+          <block type="mpython_read_analog" id="^x1y5k8~1gU|WJhcx:p]">
+            <value name="allPin">
+              <shadow type="mIoT_analog" id="}lLNcd%{Y?~7=BR:}OL}">
+                <field name="mIoT_analog">0</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_sleep_ms" id="}}$M$TRuT3qZKfq9zB+s">
+            <field name="ms_us">s</field>
+            <value name="duration">
+              <shadow type="math_number" id="0v~;/xPJWP#6iaTsqvw0">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

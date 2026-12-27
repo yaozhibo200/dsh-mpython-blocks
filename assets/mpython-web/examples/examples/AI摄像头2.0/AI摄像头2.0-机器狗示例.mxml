@@ -1,0 +1,116 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_amigo_initialize" id="O4_!,MX{2WL+LST/6f*(" x="137" y="-1162">
+    <next>
+      <block type="mpython_AI_Camera_dog_init" id="ujewS=:)`*S50a~g-AuO">
+        <next>
+          <block type="mpython_dog_AI_Camera_show_expression" id="jfDeM=:q0mv`s.Aj[{!*">
+            <field name="mode">2</field>
+            <next>
+              <block type="mpython_dog_uart_set_step" id="i%Tv51VW`)97gH#6~vH@">
+                <field name="mode">normal</field>
+                <next>
+                  <block type="mpython_dog_uart_action" id="CkZv[N#s?7@/84{YFs?F">
+                    <field name="action">reset()</field>
+                    <next>
+                      <block type="mpython_AMIGO_face_recognization_init" id="qvW5FJNcZ)0$9SX./G3L">
+                        <field name="choice">2</field>
+                        <value name="face_num">
+                          <block type="math_number" id="fme9autxY2dMo9TM+!1m">
+                            <field name="NUM">1</field>
+                          </block>
+                        </value>
+                        <value name="accuracy">
+                          <block type="math_number" id="YJsrlnvsAo[/vC#SM_+t">
+                            <field name="NUM">70</field>
+                          </block>
+                        </value>
+                        <value name="names">
+                          <block type="text_list" id="Jpz`=.(F!6/;P,Fu5dSx">
+                            <field name="TEXT">"Mr.1", "Mr.2", "Mr.3"</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_AMIGO_face_recognization_add_face" id="q%+gbb-zwnR4ZegA^Oj_" disabled="true">
+                            <next>
+                              <block type="controls_repeat_forever" id="vQOCzO1!E^%p*os9qT6{">
+                                <statement name="DO">
+                                  <block type="mpython_AMIGO_face_recognization_recognize" id="#8PA^+w1E6mGYN`6xv1$">
+                                    <next>
+                                      <block type="controls_if" id="/ILW!GckW60r{6|lj|Ov">
+                                        <mutation else="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="p_mxP%|y+mncG1DFiTD7">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="mpython_AMIGO_face_recognization_recognize_result" id="^q#c(@^f+N5-8fy|fg5.">
+                                                <field name="result">0</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="#!5r-`Z3nhv!Tid`2WeT">
+                                                <field name="NUM">0</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_dog_AI_Camera_show_expression" id="8sfOOMsv`zc3ow(p8,0W">
+                                            <field name="mode">3</field>
+                                            <next>
+                                              <block type="mpython_dog_uart_action" id="?/%^d)|j8Ft!/|lP}nx=">
+                                                <field name="action">action(16)</field>
+                                                <next>
+                                                  <block type="mpython_sleep_ms" id="Up_l1;Fzxh,5X5MYK.Hc">
+                                                    <field name="ms_us">s</field>
+                                                    <value name="duration">
+                                                      <shadow type="math_number" id="Ld/HP%:w_JrW`1[EYoOw">
+                                                        <field name="NUM">2</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_dog_uart_action" id=";R$$YCx}Ago99)[u(xk0">
+                                                        <field name="action">action(19)</field>
+                                                        <next>
+                                                          <block type="mpython_sleep_ms" id="2ewwD;oiQWL-;c*^;Ku(">
+                                                            <field name="ms_us">s</field>
+                                                            <value name="duration">
+                                                              <shadow type="math_number" id="];:YH^Cm%:JwO76:{v_3">
+                                                                <field name="NUM">3</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <statement name="ELSE">
+                                          <block type="mpython_dog_uart_action" id="-gGnf`#k#^aEd7-^wb~`">
+                                            <field name="action">reset()</field>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

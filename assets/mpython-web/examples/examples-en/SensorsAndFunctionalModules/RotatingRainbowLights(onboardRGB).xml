@@ -1,0 +1,81 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="hd?W[k}%]FRKT1zZc]TK" x="32" y="82">
+    <next>
+      <block type="variables_set" id="HCH*,q`NTBxwWater??L">
+        <field name="VAR">offset</field>
+        <value name="VALUE">
+          <shadow type="math_number" id="no4Qz?Z_a|+mNM*cT+KB">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_neopixel_init" id="{8`Wp0ArRQB19^2:3Sva">
+            <field name="neopixel_name">my_rgb</field>
+            <value name="analogP_IO">
+              <shadow type="pwm_pin" id="(DA^L8}dV|pd(Fn0ZTtW">
+                <field name="pwm_pin">7</field>
+              </shadow>
+            </value>
+            <value name="n">
+              <shadow type="math_number" id="K*0;+Z`7`+)*BgOTIF,F">
+                <field name="NUM">3</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="VhZi;:PQg@/j$$0q$poM">
+                <statement name="DO">
+                  <block type="mpython_neopixel_rainbow" id="-B8xKQWdLcxj[{|4YzQ6">
+                    <field name="neopixel_name">my_rgb</field>
+                    <value name="n">
+                      <shadow type="math_number" id="U#I0MXtoH~Z!^-/@=kqy">
+                        <field name="NUM">3</field>
+                      </shadow>
+                    </value>
+                    <value name="bright">
+                      <shadow type="math_number" id="o-mGd_oEcKANWQSwulnz">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <value name="offset">
+                      <shadow type="math_number">
+                        <field name="NUM">50</field>
+                      </shadow>
+                      <block type="variables_get" id="pvHJJPq:ucx)A@yEeC_I">
+                        <field name="VAR">offset</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="math_change" id="86x5f]|Er0?+Z9lxM@55">
+                        <field name="VAR">offset</field>
+                        <value name="DELTA">
+                          <shadow type="math_number" id="$w(%+VAL}[|WBSfCvRla">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_neopixel_show" id="qxDG7:sa|*YAS)57A#?h">
+                            <field name="neopixel_name">my_rgb</field>
+                            <next>
+                              <block type="mpython_sleep_ms" id="/9-k#r00RSHt@7jjF/)Q">
+                                <field name="ms_us">ms</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="D-od7ccLuIR^?g((%XnF">
+                                    <field name="NUM">100</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

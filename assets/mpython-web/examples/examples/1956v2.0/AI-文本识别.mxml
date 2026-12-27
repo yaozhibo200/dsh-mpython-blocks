@@ -1,0 +1,60 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="_1956v2_ai_orc_rec_init" id="$R2D0nwWtG/H_h=|f1pp" x="112" y="238">
+    <next>
+      <block type="controls_repeat_forever" id="A9Ud7[km,*+$0Y|zz|C:">
+        <statement name="DO">
+          <block type="controls_if" id="w?0|wFEFUR)!yb8LT/FR">
+            <mutation elseif="1"></mutation>
+            <value name="IF0">
+              <block type="_1956v2_ai_orc_rec_has" id="6*{GmeuF)mRRa3_ox=k6">
+                <value name="str">
+                  <shadow type="text" id="8!=F08-cuK:D,VE,xNtd">
+                    <field name="TEXT">开灯</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="text_print" id="uJT}TH_)z~:O?xjhYUZ$">
+                <value name="TEXT">
+                  <shadow type="text" id="=~k%`g%.3ZUXfpN}4:Z7">
+                    <field name="TEXT">识别到开灯</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF1">
+              <block type="_1956v2_ai_orc_rec_has" id="4D|eNO|jQJ|!04f*zJ/)">
+                <value name="str">
+                  <shadow type="text" id="QB[^~(OW_{1m=^T)j8Il">
+                    <field name="TEXT">关灯</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <statement name="DO1">
+              <block type="text_print" id="npA-ir9IzAbZ[Z65~i%,">
+                <value name="TEXT">
+                  <shadow type="text" id="dE{q15$-sY`u#}EgI5BP">
+                    <field name="TEXT">识别到关灯</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <next>
+              <block type="mpython_sleep_ms" id="H79Hoy+*1vpb/wS1U9.J">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="un8h/1l;.d}nfP+6M|Lx">
+                    <field name="NUM">0.2</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

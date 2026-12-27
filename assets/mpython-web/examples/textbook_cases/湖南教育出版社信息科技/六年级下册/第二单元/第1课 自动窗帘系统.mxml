@@ -1,0 +1,228 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="Lrs76|q!cCjS@SUpdV2w">my_gz1</variable>
+    <variable id="qF[5KF6/SQ.}u)iyR+@o">my_gz2</variable>
+    <variable id="^Qrb_m*)w14p/6c7*8E+">my_gz3</variable>
+  </variables>
+  <block type="mpython_main" id=".A#sXrdcli%`gsFZgv_)" x="13" y="-112">
+    <next>
+      <block type="variables_set" id="]uU6}LF|.er2rFhz^eTB">
+        <field name="VAR" id="Lrs76|q!cCjS@SUpdV2w">my_gz1</field>
+        <value name="VALUE">
+          <block type="math_number" id="Rk$MC;ygl7Bz}TsKSj;1">
+            <field name="NUM">400</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="#Ftx[zYBG)K87^2d0vi(">
+            <field name="VAR" id="qF[5KF6/SQ.}u)iyR+@o">my_gz2</field>
+            <value name="VALUE">
+              <block type="math_number" id="f2kd!Bf4G,-Gif/4?D;E">
+                <field name="NUM">600</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="OsYj3AT:#-WjM_VK{NMJ">
+                <field name="VAR" id="^Qrb_m*)w14p/6c7*8E+">my_gz3</field>
+                <value name="VALUE">
+                  <block type="math_number" id="P3Z||G^/3^Ap.{H(}}n1">
+                    <field name="NUM">100</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="$QWd_||VorK:BB!2(PKQ">
+                    <statement name="DO">
+                      <block type="mpython_display_fill" id="qx)Ffc]0ay4|X|=Fs(8q">
+                        <field name="display_fill">fill(0)</field>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="FHJf]SmY[..%o)V-2!ZG">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="zF$XHTNvM4^KFV:IEu{V">
+                                <field name="mpython_4_lines">1</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="byOTmdJrYrJ[gqPNR^P2">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="text_join" id="tFr=t}RjXPGaE?v*_wp8">
+                                <mutation items="2"></mutation>
+                                <value name="ADD0">
+                                  <block type="text" id="iEDYbkK%Mm~Un=HMkK#V">
+                                    <field name="TEXT">室内光照</field>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="mpython_read_light" id="aHW],8%FBr:7fAB-F;Y4"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="7[K1;9+`o{%;zKYDd`0{">
+                                <next>
+                                  <block type="controls_if" id="yBhv^J;i+K_gF/8YU8CR">
+                                    <mutation else="1"></mutation>
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="0!O?iZ%o4Y3#G]@03ar%">
+                                        <field name="OP">LT</field>
+                                        <value name="A">
+                                          <block type="mpython_bluebit_read_analog_ANALOG_LIGHT" id="TGox?1J|v0JjowaDJOzA">
+                                            <value name="read_analog_P">
+                                              <shadow type="read_analog_pin" id="VjWADW[4ZeFCn+RDM7PH">
+                                                <field name="read_analog_pin">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="variables_get" id="c-(4u#BP!(X1Ylq%3W2Y">
+                                            <field name="VAR" id="^Qrb_m*)w14p/6c7*8E+">my_gz3</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="ledon_m1m2_reverse" id="Yg[8QWwLsR:08t[11^Op">
+                                        <field name="m1m2">1</field>
+                                        <value name="on">
+                                          <shadow type="math_number" id="*_*IxRai-;k$ILQL-`Ef">
+                                            <field name="NUM">100</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="ledon_m1m2_Forward" id="vE|c7[,},RS^KvRf$/|g">
+                                            <field name="m1m2">2</field>
+                                            <value name="on">
+                                              <shadow type="math_number" id="8j9*@q5{,]UzWF;N6#m$">
+                                                <field name="NUM">100</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_sleep_ms" id="tF`x|Ok$X[6^iy]r;+,8">
+                                                <field name="ms_us">s</field>
+                                                <value name="duration">
+                                                  <shadow type="math_number" id="~QN9o]0VvmE8*Q2FG2F9">
+                                                    <field name="NUM">60</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="ledon_m1m2_off" id="8)l=F~G1{_0KbRHd*jn*">
+                                                    <field name="m1m2">1</field>
+                                                    <next>
+                                                      <block type="ledon_m1m2_off" id="kHg2RL@RS(`P6G0j,aQQ">
+                                                        <field name="m1m2">2</field>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <statement name="ELSE">
+                                      <block type="controls_if" id="Vm=eDc]/}[F-LyLRZ1VX">
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="SnEv*z,f8QxYAyI?X4Qk">
+                                            <field name="OP">GTE</field>
+                                            <value name="A">
+                                              <block type="mpython_read_light" id="%uw9[bgBD|S/n|YabxJC"></block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="variables_get" id="2TG?4H0+,C+ba:;G(4+*">
+                                                <field name="VAR" id="Lrs76|q!cCjS@SUpdV2w">my_gz1</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="ledon_m1m2_Forward" id="[o,Dp@4p2^1l9d2x^P30">
+                                            <field name="m1m2">1</field>
+                                            <value name="on">
+                                              <shadow type="math_number" id="5Y=^U|%*gyWYIysI5O@+">
+                                                <field name="NUM">100</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_sleep_ms" id="/h:`ME:+6^j0J$#J.:-l">
+                                                <field name="ms_us">s</field>
+                                                <value name="duration">
+                                                  <shadow type="math_number" id="z.2[2F%d4ELe1-=C=!eC">
+                                                    <field name="NUM">60</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="ledon_m1m2_off" id="u0DO!O$PEk?Rux|=-w[V">
+                                                    <field name="m1m2">1</field>
+                                                    <next>
+                                                      <block type="controls_if" id="Qk`|rVSs5;d;j;AW8M7W">
+                                                        <value name="IF0">
+                                                          <block type="logic_compare" id="7hAAkxwq,{i@LHxu`_aK">
+                                                            <field name="OP">GTE</field>
+                                                            <value name="A">
+                                                              <block type="mpython_read_light" id="bm,LAtl7,MTz_:Eo?:0l"></block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="variables_get" id="C!)l^hNNDA$KYM;`?Hjq">
+                                                                <field name="VAR" id="qF[5KF6/SQ.}u)iyR+@o">my_gz2</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <statement name="DO0">
+                                                          <block type="ledon_m1m2_Forward" id="A3s0*+.|Jc_H-Xz-REN5">
+                                                            <field name="m1m2">2</field>
+                                                            <value name="on">
+                                                              <shadow type="math_number" id="o8LrR}jOBwQPMOE_osz0">
+                                                                <field name="NUM">100</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_sleep_ms" id="-P76^g4PvGQCQ`,Y9b6Q">
+                                                                <field name="ms_us">s</field>
+                                                                <value name="duration">
+                                                                  <shadow type="math_number" id="L`8g*rpi3!jx3}vm+o)I">
+                                                                    <field name="NUM">60</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="ledon_m1m2_off" id="6|nam^0Eml:N2U-dL|o(">
+                                                                    <field name="m1m2">2</field>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </statement>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

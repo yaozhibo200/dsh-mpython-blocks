@@ -1,0 +1,25 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_display_fill" id="tytSeo*F.Kg2T5}k~s!j" x="-287" y="-262">
+    <field name="display_fill">fill(0)</field>
+    <next>
+      <block type="mpython_display_DispChar_5lines" id="$$qzxhK#NB:RRVP+x.Wj">
+        <field name="TEXTMODE">1</field>
+        <field name="AUTORETURN">False</field>
+        <value name="DispChar_5lines">
+          <shadow type="mpython_4_lines" id="PA[[/j|8_22{E[|ss6.E">
+            <field name="mpython_4_lines">1</field>
+          </shadow>
+        </value>
+        <value name="message">
+          <shadow type="text" id="g2+Mx@-mo!gYKrFtjiHx">
+            <field name="TEXT">你好，贵州</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_Show" id="AG$5Ye8R`,?p%m+:(kH7"></block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

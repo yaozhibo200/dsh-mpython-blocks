@@ -1,0 +1,293 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="3bNBNsq+2+-A+)]d/==z">renshu</variable>
+  </variables>
+  <block type="mpython_main" id="FgXMTi9-OgSb!d_8/G%#" x="-62" y="-812">
+    <next>
+      <block type="mpython3_init_wifi" id="HD4(r3;5lcO{a2DT_QU[">
+        <field name="ssid">盛思科教</field>
+        <field name="password">labplus2024</field>
+        <next>
+          <block type="mqtt_labplusiot_setup" id="nNaw$qKzh{yqH~?qU0kT">
+            <value name="client_id">
+              <shadow type="text" id="W*=n-ED6y%N9|KhlS})f">
+                <field name="TEXT">5b47ff194b</field>
+              </shadow>
+            </value>
+            <value name="user">
+              <shadow type="text" id="m4;sC8?4d(?QVL/6?}8p">
+                <field name="TEXT">5b47fMicOA</field>
+              </shadow>
+            </value>
+            <value name="password">
+              <shadow type="text" id="E[t#:M8N3w~:?WpRMPU9">
+                <field name="TEXT">5b47fBh9Qi</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mqtt_connect" id="}vTZDSkeQZ5V)d!p^m(#">
+                <next>
+                  <block type="variables_set" id="TR4w(;xA*9:f:tEG*v[[">
+                    <field name="VAR" id="3bNBNsq+2+-A+)]d/==z">renshu</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="$qNS)FxpUBEOi2r2L_5[">
+                        <field name="NUM">0</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="LeDong_servo" id="uKrK}_XkJ^(Q%$CC/DRd">
+                        <value name="pwm_pin">
+                          <shadow type="set_analog" id="umwKgpjC=o**9qdKG`Tk">
+                            <field name="set_analog">0</field>
+                          </shadow>
+                        </value>
+                        <value name="servo_angle">
+                          <shadow type="math_number" id="W-Jm_m:8y;mG9VlxP,Hl">
+                            <field name="NUM">90</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="controls_repeat_forever" id="!i(^m7woQAp~_Un5rIPW">
+                            <statement name="DO">
+                              <block type="mqtt_publish" id="/tHY6.k/V=Pu([)xS2Ko">
+                                <value name="msg">
+                                  <shadow type="text">
+                                    <field name="TEXT">hello</field>
+                                  </shadow>
+                                  <block type="variables_get" id="/q~9,^J{ykH,z~m}So=U">
+                                    <field name="VAR" id="3bNBNsq+2+-A+)]d/==z">renshu</field>
+                                  </block>
+                                </value>
+                                <value name="topic">
+                                  <shadow type="text" id="~b0{4oiM?keA0T?@$94k">
+                                    <field name="TEXT">5b47fRfRA8</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_fill" id="#ZffuKG:N_NlpBYn4FX0">
+                                    <field name="display_fill">fill(0)</field>
+                                    <next>
+                                      <block type="controls_if" id="W%cM+w_JMXKA[o`oWgD%">
+                                        <mutation else="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="P1+G5)d{|ca|$oqM|Cw!">
+                                            <field name="OP">LT</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="92pM/6yEl7/qe^X]nk^T">
+                                                <field name="VAR" id="3bNBNsq+2+-A+)]d/==z">renshu</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="#2j5jQ;.KJ66HpmWYb1y">
+                                                <field name="NUM">10</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_display_DispChar_5lines" id="wsEwsaujWS^]AM?$rm#H">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="bcTbEk.}W+xlIc0B(sDh">
+                                                <field name="mpython_4_lines">1</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text" id="RT`|lu-GuUK2|/0Fgy@m">
+                                                <field name="TEXT">Hello, world!</field>
+                                              </shadow>
+                                              <block type="text_join" id="+,6I1qp%MK~2e2oe`b%(">
+                                                <mutation items="3"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="text" id="@eee!(q7kC]h^[uI]07d">
+                                                    <field name="TEXT">现有</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="variables_get" id="POT1|WAe.D!IOWGRc/lB">
+                                                    <field name="VAR" id="3bNBNsq+2+-A+)]d/==z">renshu</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD2">
+                                                  <block type="text" id="2k@DYB~0$|P%9.J$:#G}">
+                                                    <field name="TEXT">人，欢迎光临！</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <statement name="ELSE">
+                                          <block type="mpython_display_DispChar_5lines" id="!n30L)SMva?uS,$~a:)S">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="~0SOvP@=~i1(,.c-$3J~">
+                                                <field name="mpython_4_lines">1</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text" id="vosHk,01QLvftPpX$//N">
+                                                <field name="TEXT">阅览室拥挤，请稍后再试</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="mpython_display_Show" id="T/)Tdctdouz`EP+c$A$c">
+                                            <next>
+                                              <block type="controls_if" id="0sKiX~Kw,S]Dysq=:^!s">
+                                                <value name="IF0">
+                                                  <block type="ledong_read_IR_receive_detect" id="h}-80F}Hfy)/-4S+r5$V">
+                                                    <value name="allPin">
+                                                      <shadow type="read_analog_pin" id="X4^`5J_h:3-1bb,-%SMb">
+                                                        <field name="read_analog_pin">1</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="math_change" id="gDjH0(w+yYWYWl@cu~1-">
+                                                    <field name="VAR" id="3bNBNsq+2+-A+)]d/==z">renshu</field>
+                                                    <value name="DELTA">
+                                                      <shadow type="math_number" id="@$ydj{0O|kWZ5(K9Y%+Y">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="LeDong_servo" id="3W|:u7HEu,Jn/:Cjde;Y">
+                                                        <value name="pwm_pin">
+                                                          <shadow type="set_analog" id="{@5OK%12y8X_36_gj*k#">
+                                                            <field name="set_analog">0</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="servo_angle">
+                                                          <shadow type="math_number" id="gFHJj^odVmo(z8~A5,kL">
+                                                            <field name="NUM">0</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_sleep_ms" id="x]gOVC{pio-W=9sNsI31">
+                                                            <field name="ms_us">s</field>
+                                                            <value name="duration">
+                                                              <shadow type="math_number" id="$CNTig%3si5VVaQdW^l/">
+                                                                <field name="NUM">2</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="LeDong_servo" id="EwL_{7}~0K:L-_C9o_(P">
+                                                                <value name="pwm_pin">
+                                                                  <shadow type="set_analog" id="^Li7!J3iM3{Yp=TX(F,3">
+                                                                    <field name="set_analog">0</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="servo_angle">
+                                                                  <shadow type="math_number" id="|hGfJ)?Sm+A=+W[a=EN3">
+                                                                    <field name="NUM">90</field>
+                                                                  </shadow>
+                                                                </value>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="controls_if" id="aa8@5:aY19!S5b/Ux[vN">
+                                                    <value name="IF0">
+                                                      <block type="ledong_read_IR_receive_detect" id="=KHX+Z;L3eS`^DP;tH1~">
+                                                        <value name="allPin">
+                                                          <shadow type="read_analog_pin" id="3~dN.d?w~4aU|~-ys@Yb">
+                                                            <field name="read_analog_pin">2</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="math_change" id="g7,!SvS/3=y:XyX/dyhi">
+                                                        <field name="VAR" id="3bNBNsq+2+-A+)]d/==z">renshu</field>
+                                                        <value name="DELTA">
+                                                          <shadow type="math_number" id="i(xGz@SF1o=$7-7+k0Y6">
+                                                            <field name="NUM">-1</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="LeDong_servo" id="(G5YEWg.G-W#B00[*$(i">
+                                                            <value name="pwm_pin">
+                                                              <shadow type="set_analog" id="$Tiq3F;-A%71]YCmT!,$">
+                                                                <field name="set_analog">0</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="servo_angle">
+                                                              <shadow type="math_number" id="J:o@+),N@zx?Nbe,XnZJ">
+                                                                <field name="NUM">0</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_sleep_ms" id="$RAbLT/#-v7%dkI(7nij">
+                                                                <field name="ms_us">s</field>
+                                                                <value name="duration">
+                                                                  <shadow type="math_number" id="F}]#;?[z3geptWmrOLXO">
+                                                                    <field name="NUM">2</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="LeDong_servo" id="BzO:NwwDuYZ-0luf85^0">
+                                                                    <value name="pwm_pin">
+                                                                      <shadow type="set_analog" id="G`g=v(4Hm3k#;Ntz]#%N">
+                                                                        <field name="set_analog">0</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <value name="servo_angle">
+                                                                      <shadow type="math_number" id="N2*95J_g{(@PVsn{P5//">
+                                                                        <field name="NUM">90</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </statement>
+                                                    <next>
+                                                      <block type="mpython_sleep_ms" id="HX+Qhvpv@mr^5}4@v-Rc">
+                                                        <field name="ms_us">s</field>
+                                                        <value name="duration">
+                                                          <shadow type="math_number" id="PkN8haE!?d1==$^qe,2U">
+                                                            <field name="NUM">1</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

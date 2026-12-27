@@ -1,0 +1,106 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="Q+l]I_YJG{XsLp.LeccP">slider1</variable>
+    <variable id=":]Bq/fHLJJKb?FL+ZPM)">label1</variable>
+  </variables>
+  <block type="_1956v2_gui_label_init" id="H;et[UWR*MILv%:*gqUk" x="162" y="-288">
+    <field name="font">36</field>
+    <field name="color">#ffffff</field>
+    <field name="mode">wrap</field>
+    <value name="name">
+      <block type="variables_get" id="T+na;;g6WG?l7ug;*fyq">
+        <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+      </block>
+    </value>
+    <value name="txt">
+      <shadow type="text" id="a5T1z7zSSn-8V6GF3V#a">
+        <field name="TEXT">0</field>
+      </shadow>
+    </value>
+    <value name="x">
+      <shadow type="math_number" id=";z_[]Pr471ho}D*LpW)4">
+        <field name="NUM">170</field>
+      </shadow>
+    </value>
+    <value name="y">
+      <shadow type="math_number" id="A62Gwu}Rs0%FUSQ-Z0-/">
+        <field name="NUM">40</field>
+      </shadow>
+    </value>
+    <value name="w">
+      <shadow type="math_number" id=":A5!`OSJ,-*Qf{h!K+_3">
+        <field name="NUM">480</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="_1956v2_gui_slider_init" id=".u~[V{rgy0B+ViIxgtZ8">
+        <value name="name">
+          <block type="variables_get" id="MACp|trk-$}rV}*[:0]!">
+            <field name="VAR" id="Q+l]I_YJG{XsLp.LeccP">slider1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="3rr7|~g$~PXIIOSl,[QO">
+            <field name="NUM">40</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id=".{2BcfXtUHzK`.!!{j*e">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="lFDYUGl~q9s8ng0+AEZ$">
+            <field name="NUM">300</field>
+          </shadow>
+        </value>
+        <value name="h">
+          <shadow type="math_number" id="h#IQ;Kp+*(1D=av!HHX$">
+            <field name="NUM">30</field>
+          </shadow>
+        </value>
+        <value name="num1">
+          <shadow type="math_number" id="^loHAkoFTR}UICWgmf4*">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <value name="num2">
+          <shadow type="math_number" id="oN_Ok@9-PWq*7qg-(Jfn">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="_1956v2_gui_slider_event" id="MXVw%Js[{w%yTU+ngZQ{" x="163" y="-138">
+    <field name="event_type">vlaue_change_cb</field>
+    <value name="name">
+      <block type="variables_get" id="g?*pyh+XfnpdP]ThePv0">
+        <field name="VAR" id="Q+l]I_YJG{XsLp.LeccP">slider1</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="_1956v2_gui_label_set_name" id="i.eRKvG|,P*.Hp{i@(`g">
+        <field name="font">36</field>
+        <value name="name">
+          <block type="variables_get" id="my`}|SaGAxn91rV`lAqQ">
+            <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+          </block>
+        </value>
+        <value name="txt">
+          <shadow type="text" id="-#)z6GlBC.kf|C0v/ihI">
+            <field name="TEXT">输入框内容为：</field>
+          </shadow>
+          <block type="_1956v2_gui_slider_get_value" id="ye5%+/P*_zOp4r?mkz3x">
+            <value name="name">
+              <block type="variables_get" id="C8S.;w.n)jng`t=ZUhGA">
+                <field name="VAR" id="Q+l]I_YJG{XsLp.LeccP">slider1</field>
+              </block>
+            </value>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+</xml>

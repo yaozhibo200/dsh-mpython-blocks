@@ -1,0 +1,73 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="Mp{.CN6R_I|~}VI7p{05">lpr_str</variable>
+  </variables>
+  <block type="mpython_main" id="(`M7WjlANaXIbOHHN^z." x="-63" y="-338">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="s)YR{d5LXKdR]D_-nofx">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="I8jQXh226LB!{hb$glwu">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="}?}562~-%3Oi=^2TYqQS">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_lpr_init" id="vysCvW?%K1/j$TC[BHoo">
+            <next>
+              <block type="controls_repeat_forever" id="|7~z@9sdWSAI{~aTPPil">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_v831_lpr_recognize" id="X;DQ{KDJm4Inz3kb.O`B">
+                    <next>
+                      <block type="variables_set" id="MWZq|VD#$-Vg,/ra3=a6">
+                        <field name="VAR" id="Mp{.CN6R_I|~}VI7p{05">lpr_str</field>
+                        <value name="VALUE">
+                          <block type="mpython_AIcamera_v831_lpr_result" id="YLB}/Jz3d_5zKH9~o6kg">
+                            <field name="result">1</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="CW9%/GqjO^At_xb[`Qa@">
+                            <value name="IF0">
+                              <block type="logic_compare" id="Ad+LLNdNhH09Gg_qad1t">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="y0UoAB?@U]c0%2h7p8|^">
+                                    <field name="VAR" id="Mp{.CN6R_I|~}VI7p{05">lpr_str</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_null" id="*ug_9}y=y:eF#?(gXbQM"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="ESp8#DmK[BOwr}qL+#Oo">
+                                <value name="TEXT">
+                                  <shadow type="text" id="[3-*qt{ga6t7NE~fcHR?">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="o(N]guHeqU8lJcM/)KFr">
+                                    <field name="VAR" id="Mp{.CN6R_I|~}VI7p{05">lpr_str</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

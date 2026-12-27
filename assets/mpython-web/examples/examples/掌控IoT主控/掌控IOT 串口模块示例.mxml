@@ -1,0 +1,31 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="_miot_bluebit_mp3_1_init" id="5$=oM:IzL%|xsfLD-qGn" x="87" y="138">
+    <field name="name">m_1</field>
+    <value name="uart_id">
+      <shadow type="mIoT_pin_pair" id="yPo{N9:7ZUo!u)z6F{UE">
+        <field name="mIoT_pin_pair">1</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="_miot_bluebit_mp3_1_volume" id="Z#ptdF@`{+-4B[?Ta@7G">
+        <field name="name">m_1</field>
+        <value name="volume_level">
+          <shadow type="math_number" id="jw8Zvx]49hkOiNDvK3g2">
+            <field name="NUM">50</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="_miot_bluebit_mp3_1_play_song" id="D3Trx=6p8!.%G^xx^8j3">
+            <field name="name">m_1</field>
+            <value name="song_order">
+              <shadow type="math_number" id="dv4`mKIDZ-MvZi[}COQO">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

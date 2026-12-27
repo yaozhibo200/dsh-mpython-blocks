@@ -1,0 +1,29 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="RoL$k-wnA~wfEnxI=1A%" x="-437" y="-962">
+    <next>
+      <block type="mpython_v3_gui_clear" id="7=C;;;K,$?Q7xd4$a$y5">
+        <field name="type">0</field>
+        <next>
+          <block type="mpython_v3_gui_txt_row" id="MeGHL}0UQM/uLw=~f_Gs">
+            <field name="color">#ffffff</field>
+            <field name="wrap">False</field>
+            <value name="row">
+              <shadow type="mpython_7_lines" id="78d$ojJn/07P0vx0s91D">
+                <field name="row">1</field>
+              </shadow>
+            </value>
+            <value name="title">
+              <shadow type="text" id="M$aMh.AZY(bg;VBc=qj,">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_v3_gui_show" id="C?(t=WV_[OFJViI%;{{u"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

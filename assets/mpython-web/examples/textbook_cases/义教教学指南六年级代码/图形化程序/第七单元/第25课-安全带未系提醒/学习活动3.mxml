@@ -1,0 +1,160 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="sq-Pttj{(tI=;?,~l{5R" x="-412" y="-212">
+    <next>
+      <block type="controls_repeat_forever" id="R%J;g0s3t~p6(QO6EaYe">
+        <statement name="DO">
+          <block type="controls_if" id="AhV:x5(R7:{^*LEBnkY~">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="mpython_bluebit_read_digital_MAGNETIC" id="dBglj/$!4^7|zCm_:klL">
+                <value name="allPin">
+                  <shadow type="all_pin" id="pn!EFZjY9kad9AD6w0gF">
+                    <field name="all_pin">13</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_display_fill" id="djPMFFs3F%gYsiVZGpHg">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="]jvZE0@~c+-qoLgulPCm">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="a;h%3C0P)S9-FPR{x?wr">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="wcB-*B,,P);Yb9SjM/9Y">
+                        <field name="TEXT">已系好安全带</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="[1bMK?S5D%@7(p$a.E%F">
+                        <next>
+                          <block type="mpython_set_rgb_list_color" id="(_)RDs;GDuW+fOuFTG6$">
+                            <field name="COLOUR">#33cc00</field>
+                            <value name="num">
+                              <shadow type="mpython_rgb_list" id="pbX!HFiGV:extCAUKzRe">
+                                <field name="rgb_list">-1</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="XS9)7%MZq{J$^A+9UaV)">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="KG`JZS1p+SQ*hHE)_w*4">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_off_rgb_list" id="|(xOM]hYxN:#HFETyPV(">
+                                    <value name="num">
+                                      <shadow type="mpython_rgb_list" id="B];n5YU|xOuqt=mOtjiC">
+                                        <field name="rgb_list">-1</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="controls_whileUntil" id="}A$^:ju|pvVOSmtxN6sR">
+                                        <field name="MODE">WHILE</field>
+                                        <value name="BOOL">
+                                          <block type="mpython_bluebit_read_digital_MAGNETIC" id="ayc%RB=](86k|Qq22)EH">
+                                            <value name="allPin">
+                                              <shadow type="all_pin" id="`cRwe:CR,yqSRn9KFlLV">
+                                                <field name="all_pin">13</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO">
+                                          <block type="controls_flow_statements" id="s?^,.KXq%/-CvD?UnSG}">
+                                            <field name="FLOW">CONTINUE</field>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="microbit_music_pitch" id="US;8Q(1C1OMgJi:~pp`4">
+                <value name="pitch">
+                  <shadow type="mpython_music_tone" id="0/s#lo/N9@/f*/:}rjhV">
+                    <field name="music_tone">131</field>
+                  </shadow>
+                </value>
+                <value name="duration">
+                  <shadow type="math_number" id="BQ%mO)Rw5fdLKb#LH-N*">
+                    <field name="NUM">1000</field>
+                  </shadow>
+                </value>
+                <value name="pin">
+                  <shadow type="mpython_music_pin_p6" id="iSmw^zrIXK},-im~bA-G">
+                    <field name="music_pin">6</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_fill" id="[n@t{7uk5rdtC#Q@N1$T">
+                    <field name="display_fill">fill(0)</field>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="Q|f@LmIE853HHgZp7/r%">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="25PMn=huC5mh$YlTQSLq">
+                            <field name="mpython_4_lines">1</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="rEcyVAA2Wv*6CnSXzGW!">
+                            <field name="TEXT">请系好安全带</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_display_Show" id="Ml_wT^*Mn/VlBQ6;I@lT">
+                            <next>
+                              <block type="mpython_set_rgb_list_color" id="VN`S0UE`_{t*j2LIPBi_">
+                                <field name="COLOUR">#ff0000</field>
+                                <value name="num">
+                                  <shadow type="mpython_rgb_list" id="B+h0qf.@77kB/p|RHiqJ">
+                                    <field name="rgb_list">-1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="mpython_sleep_ms" id="kNQ45ZP2|AY=hVn|QANl">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="?DaJn=y5d_vUU`mhHFW7">
+                    <field name="NUM">0.2</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

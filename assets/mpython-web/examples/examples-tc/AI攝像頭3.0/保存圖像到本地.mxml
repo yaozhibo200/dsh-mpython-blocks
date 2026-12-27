@@ -1,0 +1,38 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="+/cSH4F~ia,=Dz2(Gt[Y" x="112" y="288">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="U`Mrs7_q4y*bnw`uMO+q">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="s!t[$B`}m3n@[Bn9B-HB">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="K@yo|Klx8K`0h0/G[9@s">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_img_capture_init" id="P8N1Mt}uv]h~i(Ya2:Tn">
+            <value name="path">
+              <shadow type="text" id="q#`-H|RlTh7a+ty|Q*l(">
+                <field name="TEXT">/root/tmp</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <block type="math_number" id="IO|9[CgLVVRzXv:`Cwtb">
+                <field name="NUM">240</field>
+              </block>
+            </value>
+            <value name="height">
+              <block type="math_number" id="`PMtdV]%*#,rIcHJ+1fi">
+                <field name="NUM">240</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,126 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="procedures_defnoreturn" id="8ucaKNjx{XYSg#J7d8t_" x="-208" y="-179">
+    <field name="NAME">func1</field>
+    <field name="PARAMS"></field>
+    <statement name="STACK">
+      <block type="controls_repeat_forever" id=")G:o:?8Dwe)@5)ES*,.Z">
+        <statement name="DO">
+          <block type="mpython_set_rgb_list_color" id="(c*G}qkPb@}I36-nUC#!">
+            <field name="COLOUR">#ff0000</field>
+            <value name="num">
+              <shadow type="mpython_rgb_list" id="eVZud7c!Z)U_2@!OActU">
+                <field name="rgb_list">0</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="O=dq$d+nIT-|:;;i.CWJ">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="bm@:{KVv$AIH?@6s3-HF">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_off_rgb_list" id="10[7zv,v8-F:YKlMe@g7">
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="M%!?IOP9n/WlfeXa%.VN">
+                        <field name="rgb_list">0</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="S`G..153aSY,7FoZQiP%">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="pUM|4pdKSGZkF,8i[QzI">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython3_define_thread" id="(j=4_s:t]5PRV.1d$,oG" x="123" y="-161">
+    <field name="THREAD">1</field>
+    <next>
+      <block type="procedures_callnoreturn" id="QH?^lgk!(BYe}[Kk@y#i">
+        <mutation name="func1"></mutation>
+        <field name="NAME">func1</field>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_define_thread" id="AycDhZ@cNJc)gUoqNUB*" x="124" y="-61">
+    <field name="THREAD">2</field>
+    <next>
+      <block type="procedures_callnoreturn" id="QOh#%$c=3^_kstc)pf7$">
+        <mutation name="func2"></mutation>
+        <field name="NAME">func2</field>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_main" id="Tk4EX6C}E2~[W@L-NG~h" x="127" y="35">
+    <next>
+      <block type="mpython_run_thread" id="IWKH8Ox16l]|O6E7#+-=">
+        <field name="THREAD">1</field>
+        <next>
+          <block type="mpython_run_thread" id="qiK+W2b2zunR:YWg`j#~">
+            <field name="THREAD">2</field>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="procedures_defnoreturn" id="Qt2AN`ua7zp*/T27ex+=" x="-209" y="75">
+    <field name="NAME">func2</field>
+    <field name="PARAMS"></field>
+    <statement name="STACK">
+      <block type="controls_repeat_forever" id="YPKlT5hzpQR/}om(G[Ug">
+        <statement name="DO">
+          <block type="mpython_set_rgb_list_color" id="Oq7Yj?!?,@,IBg.QccVg">
+            <field name="COLOUR">#33cc00</field>
+            <value name="num">
+              <shadow type="mpython_rgb_list" id="$3!+`w}%ag,MJ1+tdiAu">
+                <field name="rgb_list">1</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="TgsCpN+y9,oQPBt|fkvg">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="S@VS|K827/KdA@q@w.wq">
+                    <field name="NUM">0.5</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_off_rgb_list" id="wEt0z-J?Vo;,1kaaigQc">
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="H_1uY/Hl1W!qs6n=pO)a">
+                        <field name="rgb_list">1</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="g4(ToRXAMu#xOl)2q.dn">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="WkM)]Jc/HM1vnzDj/)Jd">
+                            <field name="NUM">0.5</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

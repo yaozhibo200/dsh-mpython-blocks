@@ -1,0 +1,89 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id=";e1)jxQH@9wzS?nn]f((" x="-862" y="-587">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_fill" id="sp?yNE|zG-xs7U+EKZ,V">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_for" id="sorZy@89SaMa.UW%U,m.">
+            <value name="TIMES">
+              <shadow type="math_number" id="v5]NIvRMO{Z]~m#a3zl6">
+                <field name="NUM">3</field>
+              </shadow>
+            </value>
+            <statement name="DO">
+              <block type="hunan_mpython_display_DispChar" id="!/(([_j.Yfnb}{l{RF2w">
+                <value name="message">
+                  <shadow type="text" id="5zhjj}$}tC+RVxwXTw|2">
+                    <field name="TEXT">开始学习</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="#3J*95E56W.,7y(;K7@J">
+                    <field name="NUM">42</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="uaSXskjX-Z4R.nB,N8oT">
+                    <field name="NUM">22</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_microbit_music_play_built_in" id="z8I)?bW,`V5hs)^1:rl$">
+                    <field name="melody">DADADADUM</field>
+                    <field name="REPEAT_MODE">PLAY_ONCE</field>
+                    <next>
+                      <block type="hunan_wait_seconds" id="BEG:L`BTAe{)q=-ZjD-S">
+                        <value name="TIME">
+                          <shadow type="math_number" id="8^g2S$$l)khWiioH.(aP">
+                            <field name="NUM">4</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_display_DispChar" id="}IWy*4jrZ(w/8gEGuJt7">
+                            <value name="message">
+                              <shadow type="text" id="%{:iV;.9k]rv_nnKI@sH">
+                                <field name="TEXT">现在休息</field>
+                              </shadow>
+                            </value>
+                            <value name="x">
+                              <shadow type="math_number" id="Bc3Js.2/VG4qVQJBwPIV">
+                                <field name="NUM">42</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="d?5t!gTbbW,-rH]du0No">
+                                <field name="NUM">22</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="hunan_microbit_music_play_built_in" id="BuK$:]*aD4{r7wJo4f*R">
+                                <field name="melody">ENTERTAINER</field>
+                                <field name="REPEAT_MODE">PLAY_ONCE</field>
+                                <next>
+                                  <block type="hunan_wait_seconds" id="1uO4*/^~!VMLzvwfz,[b">
+                                    <value name="TIME">
+                                      <shadow type="math_number" id="Cla8qX`__22(Mk%;C{k{">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

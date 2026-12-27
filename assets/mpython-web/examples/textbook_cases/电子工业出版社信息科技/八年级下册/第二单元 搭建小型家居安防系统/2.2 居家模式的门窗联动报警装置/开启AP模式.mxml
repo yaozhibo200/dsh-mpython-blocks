@@ -1,0 +1,20 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_enable_APWiFi" id=")7{/y!7{d2Fd16MiEx7c" x="-1012" y="-212">
+    <value name="essid">
+      <shadow type="text" id="_/8fH+_PAPHGhuf$vLx%">
+        <field name="TEXT">zhangkong1</field>
+      </shadow>
+    </value>
+    <value name="password">
+      <shadow type="text" id=")gJYD$!#cXH!=Md((:!5">
+        <field name="TEXT">66666666</field>
+      </shadow>
+    </value>
+    <value name="channel">
+      <shadow type="mpython_wifi_channel" id="*vC7`|Ol$}s%wBElERaW">
+        <field name="channel">11</field>
+      </shadow>
+    </value>
+  </block>
+</xml>

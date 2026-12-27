@@ -1,0 +1,163 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="R1tH+sysMWR[`dzQFM-B" x="-221" y="-468">
+    <next>
+      <block type="mpython3_init_wifi" id=",28x)?J=hzn;NV[~gW:D">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mpython_onenet_setup" id="27)PZxg/$U.N^mKCD)nd">
+            <value name="server">
+              <shadow type="text" id="l^.W~({BN9?3l},SvnoE">
+                <field name="TEXT">183.230.40.39</field>
+              </shadow>
+            </value>
+            <value name="device_id">
+              <shadow type="text" id="E}csAgCeKiflT_%KdRnM">
+                <field name="TEXT">517192153</field>
+              </shadow>
+            </value>
+            <value name="product_id">
+              <shadow type="text" id="O[KP!AMpMq:ZhMCe)FF_">
+                <field name="TEXT">212417</field>
+              </shadow>
+            </value>
+            <value name="product_APIKey">
+              <shadow type="text" id="+-]i^MAt~OE}dT6nAtgk">
+                <field name="TEXT">RoRrQBy96nOKzUEGKjzs7RVyiGE=</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="nCf.FS#Q@b(PDf?Xg}C1">
+                <statement name="DO">
+                  <block type="mpython_onenet_pub_value" id="x=c]cYV}E,FY^V@g~~|$">
+                    <value name="NAME">
+                      <shadow type="text" id="st$a:w^l*8.XfY1Y+@ku">
+                        <field name="TEXT">light</field>
+                      </shadow>
+                    </value>
+                    <value name="VALUE">
+                      <block type="mpython_read_light" id="#7.zIwCDl[3Sp[Rae/)_"></block>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="3L@@yO]FYE73HtMdGY@N">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="FkBJ$vP[P$b?4hItT77e">
+                            <field name="NUM">3</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_onenet_recv" id="+dmYy@0lGTBnY@_?8[=E" x="-221" y="-141">
+    <next>
+      <block type="mpython_display_fill" id=".w]r=]3%/xU{_pHh`9bJ">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar" id="F{ivU3XZd~Hb@A2Ivn@#">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="x">
+              <shadow type="math_number" id="`*d#WZk1vrU]`LyK~{c=">
+                <field name="NUM">0</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="d;L5I/zO~!5){7;fNWa1">
+                <field name="NUM">0</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="mpython_onenet_msg" id="]1;/bMJ}*jA3XKYfGspN"></block>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="`:.A#nFZoEDB$gJR/tEv">
+                <next>
+                  <block type="controls_if" id="K2/sp_!5RwbX0TN?8Olr">
+                    <value name="IF0">
+                      <block type="text_is_number" id="c7X1rlR^v=]{CpvRn[gJ">
+                        <field name="TYPE">.isdigit()</field>
+                        <value name="TEXT">
+                          <shadow type="text">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="mpython_onenet_msg" id="Q8zooq_i{*`k=Q`@{e^5"></block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_set_rgb_list_number" id="z)zh_JzAnV-M(+ZIn!u-">
+                        <value name="num">
+                          <shadow type="mpython_rgb_list" id="zi^xuTIJ]vjZov|9@/k@">
+                            <field name="rgb_list">-1</field>
+                          </shadow>
+                        </value>
+                        <value name="r">
+                          <shadow type="math_number">
+                            <field name="NUM">255</field>
+                          </shadow>
+                          <block type="math_convert" id=";69|?`)1}cm~%G`tuG$d">
+                            <field name="TYPE0">int</field>
+                            <value name="INPUT0">
+                              <block type="mpython_onenet_msg" id="*)wW2@8YQ=pMhTBnGe44"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="g">
+                          <shadow type="math_number" id="8(WudV^Whm[g.|`XP[bc">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                        <value name="b">
+                          <shadow type="math_number" id="zENH]2ofjavadGzZHRb]">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_onenet_recv_msg" id="$zKF{kWEGJNGXB2C2-Nw" x="-222" y="93">
+    <field name="message">open</field>
+    <next>
+      <block type="mpython_set_rgb_list_color" id="~ex,]6q)~!}sUTHz:75K">
+        <field name="COLOUR">#000099</field>
+        <value name="num">
+          <shadow type="mpython_rgb_list" id="4:.b)1:1h46Rw7m_m*BM">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_onenet_recv_msg" id="*`B9c,!NC-j!s)K9ElL!" x="-221" y="189">
+    <field name="message">close</field>
+    <next>
+      <block type="mpython_off_rgb_list" id="RNPivYBDZ=IjJ`TfS(#z">
+        <value name="num">
+          <shadow type="mpython_rgb_list" id="?8TCS4CgqI4r]YX#lWmi">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

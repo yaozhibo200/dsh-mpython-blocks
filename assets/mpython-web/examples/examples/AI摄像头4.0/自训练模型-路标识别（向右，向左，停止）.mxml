@@ -1,0 +1,165 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="|6vT~J1hFysR^xz}}*b4">_id</variable>
+    <variable id="UT5qg5SHKw1FJHiKce=x">_score</variable>
+  </variables>
+  <block type="AIcamera_v4_init" id="nZI9%Zn=,Z$uF8M*xj;{" x="38" y="287">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="j6ShoXiP||RjO*-re^-]">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="=Zz.q:I;BL17^C9uHf6u">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_detect_model_init" id=",W$EG3kfV(0jGUvOuwe^">
+        <value name="path">
+          <shadow type="text" id="z5vV7*l$,@q70r%tvKR}">
+            <field name="TEXT">/sdcard/data/kmodel/TrafficSigns.kmodel</field>
+          </shadow>
+        </value>
+        <value name="labels">
+          <shadow type="text_list" id="ce8hY+RulIu?5FJFuZd8">
+            <field name="TEXT">"right "," left ","stop "</field>
+          </shadow>
+        </value>
+        <value name="conf_thresh">
+          <shadow type="math_number" id="*V6@cfTg,p`6}%i,Sat6">
+            <field name="NUM">0.6</field>
+          </shadow>
+        </value>
+        <value name="nms_thresh">
+          <shadow type="math_number" id="ns1uul5R2}E=WXSI(nN4">
+            <field name="NUM">0.45</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="QfYj/^rN#h;^g$_;m4-I">
+            <statement name="DO">
+              <block type="AIcamera_v4_detect_model_run" id="x?^*i6{|cJ|u!y~m:KCK">
+                <next>
+                  <block type="variables_set" id="jaO3by;:Xm]trv+B5%5x">
+                    <field name="VAR" id="|6vT~J1hFysR^xz}}*b4">_id</field>
+                    <value name="VALUE">
+                      <block type="AIcamera_v4_detect_model_get_res" id="]Z~Y}T;M:U}[fjG{k)g=">
+                        <field name="type">id</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="Af%#DGL{hb@Pn^}F_@+s">
+                        <value name="IF0">
+                          <block type="logic_compare" id="=)EiWy]%=;zS3.#2UvB(">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="pX(iK`k)+XgMv%!$X_UH">
+                                <field name="VAR" id="|6vT~J1hFysR^xz}}*b4">_id</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="24:n2]SeW7A=[e.CBNTf"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="variables_set" id="*agxs/a6wI`[DAoJ+wbM">
+                            <field name="VAR" id="UT5qg5SHKw1FJHiKce=x">_score</field>
+                            <value name="VALUE">
+                              <block type="AIcamera_v4_detect_model_get_res" id="L#MC~orTPg|lR}Q2UL|A">
+                                <field name="type">score</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="controls_if" id="mcF9/$D;N=DbYGj$qpfi">
+                                <mutation else="1"></mutation>
+                                <value name="IF0">
+                                  <block type="logic_compare" id=",mNts*W_4Lk{rGtGnNcf">
+                                    <field name="OP">GTE</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="wD{owu{^?%Q2q@~mh|_s">
+                                        <field name="VAR" id="UT5qg5SHKw1FJHiKce=x">_score</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="anY:]-3+7Z3*L9p5p.zF">
+                                        <field name="NUM">0.6</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="text_print" id=";=%4cAS{eT6$k)]kw;$B">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="tGX[%^(F{w?W*/Gr;w4;">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="text_append_text" id="yXn~/;W[Hu8B{vZC)e||">
+                                        <value name="text_abc">
+                                          <shadow type="text" id="KGNkAX%=+KuK(mU7/2K?">
+                                            <field name="TEXT">分类id：</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="append_text">
+                                          <shadow type="text" id="%f[Wb54D?!{vqQq4HIxm">
+                                            <field name="TEXT">def</field>
+                                          </shadow>
+                                          <block type="variables_get" id="BXHGJOPO_/3mU*k=]*[p">
+                                            <field name="VAR" id="|6vT~J1hFysR^xz}}*b4">_id</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="n2oo|^KrTe9*xZM[20!Q">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="@LFe,CJVn33RS@8OF6eW">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="text_append_text" id="AB{skC;t#l`N[DJ)g2n0">
+                                            <value name="text_abc">
+                                              <shadow type="text" id="{7|AI6dw@QMaf/_N/5z!">
+                                                <field name="TEXT">置信度：</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="append_text">
+                                              <shadow type="text" id="07z!i)#6$+?mJ3MZ5Z2G">
+                                                <field name="TEXT">def</field>
+                                              </shadow>
+                                              <block type="variables_get" id="J*HW1^DWunLQ.45s]#Y/">
+                                                <field name="VAR" id="UT5qg5SHKw1FJHiKce=x">_score</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <statement name="ELSE">
+                                  <block type="text_print" id="[m;.Q}@PO3U9TX5eOXoi">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="K[*P]jIk;cjKz:tRX9.k">
+                                        <field name="TEXT">未知分类</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,241 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="Se3h.NdU0uZ^}7}bYAbL" x="-762" y="113">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="hjv5Y}r7=5H]O#Ef*/CF">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="`1dF,Y.tkOWlY1kLMlNQ">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="T[MzB~q)h,@Tg123*8Zr"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id=")T/W?#W.gG6[.kqQ+5JG">
+                <value name="message">
+                  <shadow type="text" id="JQ)twpd.CIwqi?8gPe(H">
+                    <field name="TEXT">Wi-Fi连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="Zqua:D05{JKa7;u6G)vu">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="h?rOH4*Pe,Q4MEtzRW|0">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="3}u`w7k@Ym#I~YLjiVlp">
+                        <field name="TEXT">userA</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="VqxXgM0Kj9-+xoc4ywag">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="12GZ??9zz]YOm4Lu$R`-">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="J8nX}1j8QP|l^veu/rJ[">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="1P(x7-Ka4vci`j%#@Gve">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="*#pX7X5kkFp~E}R0MGrE">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="Tty1;lyVjgZE}v29%m.1"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="46XwZZ=|R:cUpT_IV4?T">
+                                <value name="message">
+                                  <shadow type="text" id="o9sfIz2F-(;eD+XW[et+">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="I,8,js$w9r*vj@mhM~ri">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_wait_seconds" id="qBp9!%W6/klTVr8yLXsV">
+                                    <value name="TIME">
+                                      <shadow type="math_number" id="Lp@+H_~n.=P]r/HSZnn`">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_mpython_display_fill" id=".1A$nngi[=]w?I{=G+sc">
+                                        <field name="color">0</field>
+                                        <next>
+                                          <block type="hunan_loop" id="rthyao1e~VK@mA3Cn[x$">
+                                            <statement name="DO">
+                                              <block type="hunan_mpython_display_DispChar_5lines" id="wp?Wm;Txu|NAm2(NyzB-">
+                                                <value name="message">
+                                                  <shadow type="text" id="TL9yGGSdorsm876(a`z5">
+                                                    <field name="TEXT">Hello, world!</field>
+                                                  </shadow>
+                                                  <block type="hunan_text_join" id="|+!vAwT,#Y[ygck,sY4^">
+                                                    <value name="TEXT1">
+                                                      <shadow type="text" id="AY@B%.zMB~np%~Ft%jtO">
+                                                        <field name="TEXT">X轴加速度值：</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="TEXT2">
+                                                      <shadow type="text" id=",2QYIn36BF/:?jV%#xbm">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="hunan_mpython_accelerometer_get" id="?t#*(Urdj(zk/bsf~@Q.">
+                                                        <field name="axis">X</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <value name="DispChar_5lines">
+                                                  <shadow type="hunan_mpython_4_lines" id="AlgEIKCaZYGa@84R)[@9">
+                                                    <field name="line">1</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="hunan_mpython_display_DispChar_5lines" id="ma(PXjb=%tB.y!|TIy3|">
+                                                    <value name="message">
+                                                      <shadow type="text">
+                                                        <field name="TEXT">Hello, world!</field>
+                                                      </shadow>
+                                                      <block type="hunan_text_join" id=".msi%2lj90$y8`X+GnmK">
+                                                        <value name="TEXT1">
+                                                          <shadow type="text" id="{0PYv(UBCRHCTI}5vRK+">
+                                                            <field name="TEXT">Y轴加速度值：</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="TEXT2">
+                                                          <shadow type="text">
+                                                            <field name="TEXT"></field>
+                                                          </shadow>
+                                                          <block type="hunan_mpython_accelerometer_get" id=".xUZYc,[z}8Pbu(K5yb%">
+                                                            <field name="axis">Y</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="DispChar_5lines">
+                                                      <shadow type="hunan_mpython_4_lines" id="c#M=34xdwU?GfQ+W6PJ]">
+                                                        <field name="line">2</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="hunan_mpython_display_DispChar_5lines" id="w#C%f)gcuHS1;(8}S|(U">
+                                                        <value name="message">
+                                                          <shadow type="text">
+                                                            <field name="TEXT">Hello, world!</field>
+                                                          </shadow>
+                                                          <block type="hunan_text_join" id="R-PjD1(k0}ue5JuX..r/">
+                                                            <value name="TEXT1">
+                                                              <shadow type="text" id="CuUFs9JF@TI{lB!e2M0R">
+                                                                <field name="TEXT">Z轴加速度值：</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="TEXT2">
+                                                              <shadow type="text">
+                                                                <field name="TEXT"></field>
+                                                              </shadow>
+                                                              <block type="hunan_mpython_accelerometer_get" id="64W;Q8DGVVqFP!8:lJ3!">
+                                                                <field name="axis">Z</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="DispChar_5lines">
+                                                          <shadow type="hunan_mpython_4_lines" id="lte|8.K-k28JJYrjz!@H">
+                                                            <field name="line">3</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="hunan_mpython_display_DispChar_5lines" id="z7Jb^zf;~b-}QGexpj_R">
+                                                            <value name="message">
+                                                              <shadow type="text">
+                                                                <field name="TEXT">Hello, world!</field>
+                                                              </shadow>
+                                                              <block type="hunan_text_join" id="r`0!DD)@:CwI@Q),%*[j">
+                                                                <value name="TEXT1">
+                                                                  <shadow type="text" id="K4OjV7o#3$L_XdS~Ifbf">
+                                                                    <field name="TEXT">综合加速度值：</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="TEXT2">
+                                                                  <shadow type="text">
+                                                                    <field name="TEXT"></field>
+                                                                  </shadow>
+                                                                  <block type="hunan_mpython_accelerometer_get" id="+(rIC-ww,EpYYR_:pHRv">
+                                                                    <field name="axis">STRENGTH</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <value name="DispChar_5lines">
+                                                              <shadow type="hunan_mpython_4_lines" id="EVLe9XAMSvO~BWO(-eBy">
+                                                                <field name="line">4</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="hunan_mpython_siot_publish_to" id="}4g59;K!c;sa$@A`1?`V">
+                                                                <value name="MESSAGE">
+                                                                  <shadow type="text" id="-4`+HLU%##ZS3-{_?}d_">
+                                                                    <field name="TEXT"></field>
+                                                                  </shadow>
+                                                                  <block type="hunan_mpython_accelerometer_get" id="$cuDVA}LC-nZNBJaHZ_H">
+                                                                    <field name="axis">STRENGTH</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="TOPIC">
+                                                                  <shadow type="text" id="|Uik-doDY]Fx.^h1T.yE">
+                                                                    <field name="TEXT">加速度值/状态</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="hunan_wait_seconds" id="u0/KgNNEAgofST(Y_vsD">
+                                                                    <value name="TIME">
+                                                                      <shadow type="math_number" id="7;^H.eo7qvAwp=a$~7.#">
+                                                                        <field name="NUM">0.2</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

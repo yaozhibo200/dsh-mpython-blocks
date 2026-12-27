@@ -1,0 +1,8 @@
+<category name="SHT31-DIS-F 温湿度传感器（SEN0332）" colour="#0087BD">
+    <block type="dfr_sen0332_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0332_temperature"></block>
+    <block type="dfr_sen0332_humidity"></block>
+</category>

@@ -1,0 +1,82 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="te~K#0r%J^)mGb;`)8zB">test</variable>
+  </variables>
+  <block type="variables_set" id="*J(jl[RE3*g:Eq2B?IRh" x="13" y="13">
+    <field name="VAR" id="te~K#0r%J^)mGb;`)8zB">test</field>
+    <value name="VALUE">
+      <block type="text" id="@4czqVGQ:SKC~N2jD{jp">
+        <field name="TEXT">e6173Dgh7v</field>
+      </block>
+    </value>
+    <next>
+      <block type="mpython3_init_wifi" id="El*nm#!Hx2S6reP0`sI3">
+        <field name="ssid"></field>
+        <field name="password"></field>
+        <next>
+          <block type="mqtt_labplusiot_setup" id="*!sU_4EB}STXKy@^SC$.">
+            <value name="client_id">
+              <shadow type="text" id="v5bZ+}u8w5NI3R8D9fWT">
+                <field name="TEXT"></field>
+              </shadow>
+            </value>
+            <value name="user">
+              <shadow type="text" id="i-FVj-]0:xL(:AnQ#+@+">
+                <field name="TEXT">e6173Mmwe0</field>
+              </shadow>
+            </value>
+            <value name="password">
+              <shadow type="text" id="ji3t=d~kFFO[!PjaG]~n">
+                <field name="TEXT">e6173Wi7qP</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mqtt_connect" id="tWz}D5usS/@RwN[:m31s">
+                <next>
+                  <block type="_miot_mqtt_received_from_topic" id="AA)dx]/}^(7V]Fa(,nIw">
+                    <field name="topic">e6173Dgh7v</field>
+                    <statement name="DO">
+                      <block type="text_print" id="M63h|=Dfa!GM1uM?D2.I">
+                        <value name="TEXT">
+                          <block type="mqtt_message" id="hGK6isMsjpb:7_J`y.zm"></block>
+                        </value>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="controls_repeat_forever" id="3;2#vkP4Udc(i7(kne^d" x="12" y="363">
+    <statement name="DO">
+      <block type="mqtt_publish" id="V.GhSv_oN?c^a9xUxlsx">
+        <value name="msg">
+          <shadow type="text" id="+yz]_S4:J;b#7+!HrV!H">
+            <field name="TEXT">hello</field>
+          </shadow>
+          <block type="math_random_float" id="#(1gWqMZ+AMX$jz_c(#?"></block>
+        </value>
+        <value name="topic">
+          <shadow type="text" id="vBPj^KQWQLivnU=46EF%">
+            <field name="TEXT">e6173Dgh7v</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_sleep_ms" id="pe%-q@DXfU*O/|2]Q11;">
+            <field name="ms_us">s</field>
+            <value name="duration">
+              <shadow type="math_number" id=";Ms31Q=U7ak-z,)PxUd.">
+                <field name="NUM">2</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

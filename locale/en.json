@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "mPython Studio",
+    "description": "Lets the DSH agent author real mPython graphical projects (.mxml) for you: inspect examples, edit Wi-Fi / NTP / OLED blocks, validate and save the project, and open it in mPython. The “mPython Studio” panel shows each writing step in real time with notes, change lists, and before/after snapshots you can inspect as blocks, MicroPython preview, or raw MXML. You do not build blocks yourself — just describe what you want in the conversation."
+  }
+}

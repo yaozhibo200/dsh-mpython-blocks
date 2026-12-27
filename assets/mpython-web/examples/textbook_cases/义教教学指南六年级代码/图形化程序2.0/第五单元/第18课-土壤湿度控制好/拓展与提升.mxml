@@ -1,0 +1,99 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="5`k6i{.Q~J#joPM(zi4:" x="-287" y="-262">
+    <next>
+      <block type="ledong_analog_SoilMoisture_set_threshold" id="ZgQ[!B]]N;1wjH=O2g85">
+        <value name="allPin">
+          <shadow type="ledong_v2_analog" id="K`gw;PXrYBk@nT^V!sOq">
+            <field name="ledong_v2_analog">0</field>
+          </shadow>
+        </value>
+        <value name="num">
+          <shadow type="math_number" id="k(@/ymNZj!w^U*LrV%Cx">
+            <field name="NUM">1600</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="4tGn^YJ:[kNPK2+`a+iu">
+            <statement name="DO">
+              <block type="mpython_v3_show_clear" id="#_ZkrQ|!aqE~9mJS#rpo">
+                <field name="type"></field>
+                <next>
+                  <block type="mpython_v3_show_txt_row" id="dp|qud(Jas{[MDj,nfYc">
+                    <field name="color">#ffffff</field>
+                    <field name="wrap">False</field>
+                    <value name="row">
+                      <shadow type="mpython_v3_show_7_lines" id="cS#A,2U.6Wp9vMBVIp%!">
+                        <field name="row">1</field>
+                      </shadow>
+                    </value>
+                    <value name="title">
+                      <shadow type="text" id="8?z]m//*IE@J}b|`h-C*">
+                        <field name="TEXT">Hello, world!</field>
+                      </shadow>
+                      <block type="text_join" id=",Ma8P%FuCuH1m/7#fKE4">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id="LE7g%;Jx{8o?qQPU_`La">
+                            <field name="TEXT">当前土壤湿度：</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="ledong_read_analog_SoilMoisture" id="/]{-Eb+K^p7JjdP*l@bK">
+                            <value name="allPin">
+                              <shadow type="ledong_v2_analog" id="?X%=]D,{eYupV*UCE0Uu">
+                                <field name="ledong_v2_analog">0</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_v3_show_show" id="CM2Qf`L|=W[R?7.Td`G:">
+                        <next>
+                          <block type="controls_if" id="=0_-+mp[nYj6Wo3{|xJ(">
+                            <mutation else="1"></mutation>
+                            <value name="IF0">
+                              <block type="ledong_analog_SoilMoisture_detect" id="6dDLvW3Ymjt20UW~5s|1">
+                                <value name="allPin">
+                                  <shadow type="ledong_v2_analog" id="sSA^FEECu-I9X(vi.yTP">
+                                    <field name="ledong_v2_analog">0</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="ledong_bluebit_set_water_pump2" id="5n+R8pJq?lKzG6;G_g-U">
+                                <field name="left_right_interface">1</field>
+                              </block>
+                            </statement>
+                            <statement name="ELSE">
+                              <block type="ledong_bluebit_set_water_pump_off2" id="Pjm1cr,t;Ltl9,Z,p[sO">
+                                <field name="left_right_interface">1</field>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_sleep_ms" id="jM[aXDz5ovrCW(@xyUw!">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="WoiLl[0#B0-D@Zt$Sg.-">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

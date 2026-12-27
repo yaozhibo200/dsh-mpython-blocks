@@ -1,0 +1,118 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="!q[AN6?JV5+v*[oF.tFc">My_shengyin</variable>
+    <variable id="7wMJ)M{^_L_ZQLW^WP+B">My_shijian</variable>
+  </variables>
+  <block type="mpython_main" id="Xwch6wecAtQmtU?1%ii@" x="-262" y="-237">
+    <next>
+      <block type="variables_set" id="@y36~qCy.RQ3B(3ivi}o">
+        <field name="VAR" id="!q[AN6?JV5+v*[oF.tFc">My_shengyin</field>
+        <value name="VALUE">
+          <block type="math_number" id="uZ_^47e|+e_8t0eqpcMo">
+            <field name="NUM">1000</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="/@roC~NF]6E5i}^B|xU#">
+            <field name="VAR" id="7wMJ)M{^_L_ZQLW^WP+B">My_shijian</field>
+            <value name="VALUE">
+              <block type="math_number" id=",kOipfAQmzB4Lxsl2=hT">
+                <field name="NUM">30</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="k@vxSVt},Wr^64nY_JLD">
+                <statement name="DO">
+                  <block type="mpython_display_fill" id="GA|Y4%HhX6;ONH0Z-9AX">
+                    <field name="display_fill">fill(0)</field>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="w6PAL/_szWk0Q5vXD2vq">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="(kZ}vG9)3433G*Xf}k7B">
+                            <field name="mpython_4_lines">1</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="#m1Gv)4KUJ+B;_2F`rkN">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="text_join" id="JmnXfI:,UooPx}eVLM:V">
+                            <mutation items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="/DX~~]]c%Pr+U1p0[;U*">
+                                <field name="TEXT">声音值</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="mpython_read_sound" id="fXo{94QBkeyICG!GQ8vH"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_Show" id="WQ`3fE`J%9m,t@O9g+P2">
+                            <next>
+                              <block type="controls_if" id="X9lz6m4#X~u2|(V}Tdtg">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="{zAZ,lBS|9w4jrG+Rnan">
+                                    <field name="OP">GTE</field>
+                                    <value name="A">
+                                      <block type="mpython_read_sound" id="a:F#]5*C8VfxLCTo9jX:"></block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="variables_get" id="ubA==[A`,esjq5{Msr32">
+                                        <field name="VAR" id="!q[AN6?JV5+v*[oF.tFc">My_shengyin</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="mpython_set_rgb_list_color" id="b}4CT-|6$xWi^MGc`H~8">
+                                    <field name="COLOUR">#ff0000</field>
+                                    <value name="num">
+                                      <shadow type="mpython_rgb_list" id=")#tMWed4%^Mv_%l[T~El">
+                                        <field name="rgb_list">0</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="u3FDdYAl]^wRnrDiaK-D">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="Ru!/Swn{u9~v,MC(`Y:a">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="M9e/YJ~.sAZ{iP=~ejAr">
+                                            <field name="VAR" id="7wMJ)M{^_L_ZQLW^WP+B">My_shijian</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_off_rgb_list" id="W2aC7aKVo.c!J`P]6{Vg">
+                                            <value name="num">
+                                              <shadow type="mpython_rgb_list" id="KSFUoecyiKw-gWB3iNpJ">
+                                                <field name="rgb_list">-1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

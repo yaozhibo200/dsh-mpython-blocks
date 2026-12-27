@@ -1,0 +1,43 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_init_wifi" id="yr6:t.RYinIVJOxJ4P}+" x="13" y="238">
+    <value name="ssid">
+      <shadow type="text" id="M5aSf3W[;2^~pM;%J|l^">
+        <field name="TEXT">LabPlus</field>
+      </shadow>
+    </value>
+    <value name="password">
+      <shadow type="text" id="sqBEym]a0FH5d[*8+HSR">
+        <field name="TEXT">labplus123456</field>
+      </shadow>
+    </value>
+  </block>
+  <block type="mpython_tablerobot_button_event" id="/Zas9S-DYz:jm)?@=]-j" x="13" y="312">
+    <statement name="DO">
+      <block type="mpython_audio_init" id="qe9rK(d@CS;MlY.@~^W*">
+        <next>
+          <block type="mpython_audio_set_volume" id="v(TsH3-^9?qln(vD8=0+">
+            <value name="volume">
+              <shadow type="math_number" id="eYMF^F/fsz%qmkW|iomH">
+                <field name="NUM">30</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_audio_play_choose" id="+2E%;wWy-E~dOc0kiU:m">
+                <field name="cmd">'http://cdn.makeymonkey.com/test/33_%E4%B8%A4%E5%8F%AA%E8%80%81%E8%99%8E.mp3'</field>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython_tablerobot_shake_detector" id="tv?i/?,9%S03:I:(JD}B" x="13" y="488">
+    <field name="action">shaked</field>
+    <statement name="DO">
+      <block type="mpython_audio_cmd" id="~037AM|2QHe!ELrB!S5p">
+        <field name="cmd">pause</field>
+      </block>
+    </statement>
+  </block>
+</xml>

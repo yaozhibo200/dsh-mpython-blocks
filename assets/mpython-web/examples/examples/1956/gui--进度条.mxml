@@ -1,0 +1,244 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="A97]bAR?2L12I-Y2_@~0">slider1</variable>
+    <variable id="i.FU#~V:ETI-c)q=N|4+">progress</variable>
+    <variable id="7by*R#3;oUUfypU:Q5p*">bar1</variable>
+    <variable id="Cd0o0qkq4,B/?CPD?JU[">label1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="7`1Wy#q9R:DC{(JAbG$)" x="13" y="13">
+    <next>
+      <block type="new1956_gui_bar" id="b8T(:Up%a^$8@XYqQ|TZ">
+        <value name="name">
+          <block type="variables_get" id="]j-%9kM^q@$~KmjIFxyN">
+            <field name="VAR" id="7by*R#3;oUUfypU:Q5p*">bar1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="q%rn//R3-Oit`hC7u2JX">
+            <field name="NUM">20</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="v9)N[s.6^rAhrYT=Rcc^">
+            <field name="NUM">60</field>
+          </shadow>
+        </value>
+        <value name="width">
+          <shadow type="math_number" id="#90,RlzG)AYaaOF!6usn">
+            <field name="NUM">200</field>
+          </shadow>
+        </value>
+        <value name="height">
+          <shadow type="math_number" id="}OqbZHL9pywO#*_#?Bq5">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="min">
+          <shadow type="math_number" id="KY}W2_OK)RG$!xm$EZV4">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <value name="max">
+          <shadow type="math_number" id="8g,y8N0w9h#)/G@4GbWB">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_label" id="I]U=+*M[D(NlpnQOsR9{">
+            <field name="size">14</field>
+            <field name="color">#000000</field>
+            <field name="font_mode">CROP</field>
+            <value name="name">
+              <block type="variables_get" id="{d~%FKWX|mffgAqDSxD1">
+                <field name="VAR" id="Cd0o0qkq4,B/?CPD?JU[">label1</field>
+              </block>
+            </value>
+            <value name="title">
+              <shadow type="text" id="dzB-(M}FqCp}7_8Es(Tz">
+                <field name="TEXT">进度条进度：0%</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="n,Q*,JSTo+VKE=CB]J+9">
+                <field name="NUM">20</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="!jl$*Gs*aTZKE#UrY3Dg">
+                <field name="NUM">80</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <shadow type="math_number" id="/pUaB5MuBP`=l.tz/n^5">
+                <field name="NUM">220</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="new1956_gui_slider" id="T]lA/,J{Rl-E^QVVz|9K">
+                <value name="name">
+                  <block type="variables_get" id="3pk=1I]Ux{VR/SZM?i}^">
+                    <field name="VAR" id="A97]bAR?2L12I-Y2_@~0">slider1</field>
+                  </block>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="YYB]tWedPikW^oz)nsZK">
+                    <field name="NUM">20</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="ft@EXo?U9ps5^.jeqxzn">
+                    <field name="NUM">160</field>
+                  </shadow>
+                </value>
+                <value name="width">
+                  <shadow type="math_number" id="N*nm]z|mC#SYi-$@ouWT">
+                    <field name="NUM">200</field>
+                  </shadow>
+                </value>
+                <value name="height">
+                  <shadow type="math_number" id="J=nFo#y*k9]Ly}]4X!kk">
+                    <field name="NUM">10</field>
+                  </shadow>
+                </value>
+                <value name="min">
+                  <shadow type="math_number" id="#xWH(e;}klyW3u3,LV8M">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="max">
+                  <shadow type="math_number" id=",XTM9fs6RLXcCLN^u]xa">
+                    <field name="NUM">10</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="new1956_gui_slider_event_happened" id="1j+b1rp=yJBU-|:;plxN" x="13" y="213">
+    <field name="action">value_changed</field>
+    <value name="name">
+      <block type="variables_get" id="m0VoZaU,k?)NCrT_uLX_">
+        <field name="VAR" id="A97]bAR?2L12I-Y2_@~0">slider1</field>
+      </block>
+    </value>
+    <next>
+      <block type="variables_set" id="-.jF8fXiZV9s|a2(7Gw[">
+        <field name="VAR" id="i.FU#~V:ETI-c)q=N|4+">progress</field>
+        <value name="VALUE">
+          <block type="math_arithmetic" id="`7HF;FbqSwzupc;9](aM">
+            <field name="OP">MULTIPLY</field>
+            <value name="A">
+              <shadow type="math_number" id="M.lRGBCE,N*Z,GW;08Yk">
+                <field name="NUM">1</field>
+              </shadow>
+              <block type="new1956_gui_slider_get_val" id="g04zncsq?{Ai:?,ye*Wi">
+                <value name="name">
+                  <block type="variables_get" id="r0!*$mzle!tZ2e`=882j">
+                    <field name="VAR" id="A97]bAR?2L12I-Y2_@~0">slider1</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <value name="B">
+              <shadow type="math_number" id="e^-*3B!tRR4L?+5ijbV-">
+                <field name="NUM">10</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="new1956_gui_label_set_text" id="=oNPJ=(]d8(vrBAan[Q}">
+            <field name="color">#000000</field>
+            <value name="name">
+              <block type="variables_get" id="fVX`KGr*[5G.#X5{7K|8">
+                <field name="VAR" id="Cd0o0qkq4,B/?CPD?JU[">label1</field>
+              </block>
+            </value>
+            <value name="text">
+              <shadow type="text" id="HfJ-.+@6skb0[qCVvD+$">
+                <field name="TEXT">新标签1</field>
+              </shadow>
+              <block type="text_append_text" id="*rIbj.bR^oXP$W7rr!%Z">
+                <value name="text_abc">
+                  <shadow type="text" id="()H$=MeaAD`n~:?;:{/^">
+                    <field name="TEXT">abc</field>
+                  </shadow>
+                  <block type="text" id="{B[z]^N*x/cfW|M*:a7x">
+                    <field name="TEXT">进度条进度：</field>
+                  </block>
+                </value>
+                <value name="append_text">
+                  <shadow type="text" id="5nl`){g~w5!}!.SYA0**">
+                    <field name="TEXT">def</field>
+                  </shadow>
+                  <block type="text_append_text" id="YF/#5iGn,[ZZuldZUDgj">
+                    <value name="text_abc">
+                      <shadow type="text" id="/)[gxIm/+s4DH/3L$}D{">
+                        <field name="TEXT">abc</field>
+                      </shadow>
+                      <block type="text_join" id="cn2ZyTcPrL[av.!+ufIh">
+                        <mutation items="1"></mutation>
+                        <value name="ADD0">
+                          <block type="variables_get" id="Trw!adY~r:O.DD44h(SB">
+                            <field name="VAR" id="i.FU#~V:ETI-c)q=N|4+">progress</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="append_text">
+                      <shadow type="text" id="Ad=7zzK}^Mq(K)4Uu?[D">
+                        <field name="TEXT">def</field>
+                      </shadow>
+                      <block type="text" id="esZt27RoU/qSFe)21X]V">
+                        <field name="TEXT">%</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="new1956_gui_bar_set_val" id=";z3zbV@B!@p3KrKP}*mz">
+                <field name="anim">ON</field>
+                <value name="name">
+                  <block type="variables_get" id="!ADkzT/^Bolp4)KA_XMx">
+                    <field name="VAR" id="7by*R#3;oUUfypU:Q5p*">bar1</field>
+                  </block>
+                </value>
+                <value name="value">
+                  <shadow type="math_number" id=",CaPDk|:QM|eW(_m9.ES">
+                    <field name="NUM">50</field>
+                  </shadow>
+                  <block type="math_arithmetic" id="#(ARuv,lli(QUpP0CJ2~">
+                    <field name="OP">MULTIPLY</field>
+                    <value name="A">
+                      <shadow type="math_number">
+                        <field name="NUM">1</field>
+                      </shadow>
+                      <block type="new1956_gui_slider_get_val" id="yMB2x5P7u}RI}W,)bz0G">
+                        <value name="name">
+                          <block type="variables_get" id="4Q1}@SjdE_=_:#R|x?C2">
+                            <field name="VAR" id="A97]bAR?2L12I-Y2_@~0">slider1</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <shadow type="math_number" id="p]O-|+_OAcDl_+T==R^C">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

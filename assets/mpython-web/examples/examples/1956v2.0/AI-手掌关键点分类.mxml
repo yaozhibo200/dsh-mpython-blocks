@@ -1,0 +1,31 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="_1956v2_ai_hand_keypoint_class_init" id="-,V(}1)$:{fztS8niE+D" x="188" y="288">
+    <next>
+      <block type="controls_repeat_forever" id="${D0@^GW_92_Hk`%w@`@">
+        <statement name="DO">
+          <block type="text_print" id=".A_n~}=pEZEymt@8^Wr^">
+            <value name="TEXT">
+              <shadow type="text" id="%2Q36k|LNyR)(iS!=$+}">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="_1956v2_ai_hand_keypoint_class_get_res_type" id="9.Q-0N-|xUXK)56:n2i$">
+                <field name="type">fist</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="}#]9avy:Du)FTZ^b`@mt">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="nbUFzZzKGc3v7QM,dfW|">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,20 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="ledong_v2_camera_init" id="Qrr,PY$P7z+ZiQTSxe}@" x="-187" y="-388">
+    <field name="mode">FACE_RECOGNITION</field>
+  </block>
+  <block type="mpython3_button_event" id="d4MW:3.s2XO=tX}|R902" x="-187" y="-337">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ledong_v2_camera_face_recognition_enroll" id="w6#DP1_gl3B$Q`q,Dp8p"></block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="g{rp9/sajU?13i9hcOu@" x="-187" y="-238">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ledong_v2_camera_face_recognition_del" id="Zby`*pE4yaQ/]?,j3t6M"></block>
+    </next>
+  </block>
+</xml>

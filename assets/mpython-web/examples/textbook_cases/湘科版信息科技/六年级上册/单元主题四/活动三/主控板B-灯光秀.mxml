@@ -1,0 +1,83 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="bEuDd/UAe|0|Z{bF4ni5" x="-187" y="-637">
+    <next>
+      <block type="hunan_mpython_radio_on_off" id="Onf#F,eWxw9J7p6jW4UO">
+        <field name="on_off">on</field>
+        <next>
+          <block type="hunan_mpython_radio_channel" id="2u$c`1cdN8_}-9f:;Tf/">
+            <value name="channel">
+              <shadow type="math_number" id=".#46$6Q-7K]KR5U?4ma2">
+                <field name="NUM">13</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_radio_recv_msg" id="vc7T:57H^IzS)N,2}3]8" x="-187" y="-462">
+    <field name="message">开</field>
+    <next>
+      <block type="hunan_mpython_display_pbm_data" id="yKvsz3[O=RTg~ve:L1]A" inline="true">
+        <value name="x">
+          <shadow type="math_number" id="`RciIV!*^9(!DJuDgFig">
+            <field name="NUM">32</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="7tI+Wf0P49{$I`7(i94c">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <value name="pbm_data">
+          <block type="hunan_mpython_get_pbm_data" id="3e@rPfErg38V+X5r~sej">
+            <field name="select">0</field>
+            <value name="file_path">
+              <shadow type="mpython_pbm_image" id="#OHF.]o_QCn|I(j_5W#B">
+                <field name="path">face/1.pbm</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="hunan_microbit_music_play_built_in" id="po%-U~B}HFE,]hQ8(YW)">
+            <field name="melody">DADADADUM</field>
+            <field name="REPEAT_MODE">LOOP_BACKGROUND</field>
+            <next>
+              <block type="hunan_mpython_set_rgb_list_color" id="=aO`V0eAen$br|omqa%+">
+                <field name="COLOUR">#ff0000</field>
+                <value name="num">
+                  <shadow type="hunan_mpython_rgb_list" id="j}v0@^upVOL4_*;W_lN8">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_radio_recv_msg" id="Y|{$`f:8kKI!%szZ_Iag" x="-187" y="-212">
+    <field name="message">关</field>
+    <next>
+      <block type="hunan_mpython_display_fill" id="U@.CAm{NP1%v%,2Zfi[r">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_microbit_music_stop" id="#;H=7qIA?K6/SF7g_.UP">
+            <next>
+              <block type="hunan_mpython_off_rgb_list" id="XZJjdfs+?JSaMz:}f,UL">
+                <value name="num">
+                  <shadow type="hunan_mpython_rgb_list" id="?XMY/4rIMyn;[vo6WZe7">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,121 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_weather_station_init" id="Kq+8Q,A4dtBFf7cUv!DY" x="-213" y="-62">
+    <field name="COMNUM">1</field>
+    <value name="weather_station_tx">
+      <shadow type="weather_station_tx_pin" id="euWbck|Q)^0I}/cW7wXG">
+        <field name="weather_station_tx_pin">1</field>
+      </shadow>
+    </value>
+    <value name="weather_station_rx">
+      <shadow type="weather_station_rx_pin" id="Yg#,{,T9e/3ms{(m,FDb">
+        <field name="weather_station_rx_pin">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="controls_repeat_forever" id="BT_T9B:/-V%^fp)qMlyE">
+        <statement name="DO">
+          <block type="text_print" id="q6U6H~b+tnlO-/EmZlV)">
+            <value name="TEXT">
+              <shadow type="text" id="%7}TUCuVXw|8K=4ww{@z">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="text_join" id="Nx^c[#Q]#yOxziGH3G?y">
+                <mutation items="2"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="b5O=:S{HE**^F^WeL5T3">
+                    <field name="TEXT">风向：</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="mpython_weather_station_wind_direction" id="xf)Iv];z,3HmpX0J^C7Y"></block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="OI^3j@cBS]Y1^tF]q0(e">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="yCV%R2_1}0[A*FB#SZ@E">
+                    <field name="NUM">0.5</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="text_print" id="]Td1-yPc:7@b_eX4~yEh">
+                    <value name="TEXT">
+                      <shadow type="text" id="A*+Wb}K.Fy%$8n.KKSu8">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="text_join" id="U)D[*@^rD)~I1(qh-m(?">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id=")G;9H%t}oHT(yFYyY7dm">
+                            <field name="TEXT">风速：</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="mpython_weather_station_wind_per" id="8NDY/cR}LE_:UJ]c+)yj">
+                            <field name="speed">0</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="K:PdKmH`*?;jc%_8c3cC">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="Zta~qt*}Dee{yvxR62,5">
+                            <field name="NUM">0.5</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="text_print" id="zOTl51=@s2u@0yFKMbss">
+                            <value name="TEXT">
+                              <shadow type="text" id="5h_G{i6k=@AI~eIsx8%F">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="text_join" id="Cj(8SAQ:X)vcLKT=t3c}">
+                                <mutation items="2"></mutation>
+                                <value name="ADD0">
+                                  <block type="text" id="va{ED2,4xZ$ei$LSUE[=">
+                                    <field name="TEXT">降雨量：</field>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="mpython_weather_station_rainfall" id="Ti=m=;az2RzJ-AKwiQaf"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="%/r0W52no+{Q,j!^_#v9">
+                                <value name="TEXT">
+                                  <shadow type="text" id="|5vo#b3),JaZ]-kose-?">
+                                    <field name="TEXT">===</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_sleep_ms" id="lD.N{]ogX`wX21elJ$d1">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="7q[HPKC3(12L=w[W[(DG">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

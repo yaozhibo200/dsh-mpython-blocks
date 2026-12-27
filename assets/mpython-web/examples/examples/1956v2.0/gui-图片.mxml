@@ -1,0 +1,29 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="uAn4QfdEQ)EKJ~;XcD^J">img1</variable>
+  </variables>
+  <block type="_1956v2_gui_img_init" id="$o$Z5K0;`0GQ,krYhCec" x="-163" y="-37">
+    <field name="apt_screen">False</field>
+    <value name="name">
+      <block type="variables_get" id="0kY]wHv%eobp%]^8m|b0">
+        <field name="VAR" id="uAn4QfdEQ)EKJ~;XcD^J">img1</field>
+      </block>
+    </value>
+    <value name="x">
+      <shadow type="math_number" id="wBxkknwd9$~xKZ#LN*c%">
+        <field name="NUM">0</field>
+      </shadow>
+    </value>
+    <value name="y">
+      <shadow type="math_number" id="`,=#}9}0IIkU13]15F^R">
+        <field name="NUM">0</field>
+      </shadow>
+    </value>
+    <value name="str">
+      <shadow type="text" id="gL87L`iwczKmwaz`S~:W">
+        <field name="TEXT">/data/pic.png</field>
+      </shadow>
+    </value>
+  </block>
+</xml>

@@ -1,0 +1,122 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="qw,[5{mvLAR`ww?3wKu[">my_list</variable>
+  </variables>
+  <block type="_1956v2_ai_face_landmark_init" id=";[/--9:4~P2P_aOd_Z$4" x="-238" y="-312">
+    <next>
+      <block type="controls_repeat_forever" id="8[Xg[;b79VvKy-pZj%Js">
+        <statement name="DO">
+          <block type="mpython_return_list" id="phmHs)W=(BkK2~4X*G,x">
+            <value name="list_name">
+              <block type="variables_get" id="Qn}`5E}:oHr7^yFzc%FI">
+                <field name="VAR" id="qw,[5{mvLAR`ww?3wKu[">my_list</field>
+              </block>
+            </value>
+            <value name="list_items">
+              <shadow type="text_list" id="wZNkflMQLRbkAsVnyW*c">
+                <field name="TEXT">0, 0, 0</field>
+              </shadow>
+              <block type="_1956v2_ai_face_landmark_get_res" id="0B!Ym)9HE)mNhABEzMal">
+                <field name="type">4</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_if" id=".bc|EQi5r:tuLBYku`!m">
+                <value name="IF0">
+                  <block type="variables_get" id="O0^tb6w@jZv4L7o{K9Id">
+                    <field name="VAR" id="qw,[5{mvLAR`ww?3wKu[">my_list</field>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="text_print" id="`n5+8Nj:QGp9%pq3`EHv">
+                    <value name="TEXT">
+                      <shadow type="text" id="|mW`~eAQK@VxgZ!jeoMm">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="text_append_text" id="0}^VSEy%fxfsubgomC-o">
+                        <value name="text_abc">
+                          <shadow type="text" id="AMW6BLW(NIgg$ElLi#I}">
+                            <field name="TEXT">左瞳孔：</field>
+                          </shadow>
+                        </value>
+                        <value name="append_text">
+                          <shadow type="text" id="hSiL?a#7y`@FKoX[I-}/">
+                            <field name="TEXT">def</field>
+                          </shadow>
+                          <block type="list_order_item" id="(S9|!om]dYv2z};vKOA4">
+                            <field name="list_order">[</field>
+                            <value name="list_name">
+                              <shadow type="text_list">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="variables_get" id="59Gk1iP{Z6kiDf4{.4u_">
+                                <field name="VAR" id="qw,[5{mvLAR`ww?3wKu[">my_list</field>
+                              </block>
+                            </value>
+                            <value name="list_order_item">
+                              <shadow type="math_number" id="%wm*V[gL;D0$o(Ztt.gE">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="text_print" id="S2vL^+)H`K1oQ^|JQ+P^">
+                        <value name="TEXT">
+                          <shadow type="text" id="MUuZ(JzVt$ayC~cSt6}S">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="text_append_text" id="[(!o;cVOe7Tdz|PGA(~H">
+                            <value name="text_abc">
+                              <shadow type="text" id="Cy69UrT$AC}SJ~Ec6=yM">
+                                <field name="TEXT">右瞳孔：</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text" id="EcY?SjZm#baqc@7+-#L]">
+                                <field name="TEXT">def</field>
+                              </shadow>
+                              <block type="list_order_item" id="0Q)fET$GuC@$Zbb,*EY)">
+                                <field name="list_order">[</field>
+                                <value name="list_name">
+                                  <shadow type="text_list">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="h,):W{`/H!u{^M*o`O@+">
+                                    <field name="VAR" id="qw,[5{mvLAR`ww?3wKu[">my_list</field>
+                                  </block>
+                                </value>
+                                <value name="list_order_item">
+                                  <shadow type="math_number" id="Pek,-do(ufnr-qZ}|U.E">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpython_sleep_ms" id="@Pq5H7MF{;5clH9kB5w3">
+                    <field name="ms_us">s</field>
+                    <value name="duration">
+                      <shadow type="math_number" id="!m$Q$O{kVbWQ0fn57r0M">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,133 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="Gj=EeL}5ROUM6:6rcw(]" x="-238" y="-487">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="3^L{|L*mmy(!vycZVpr(">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="9$B`wdgyT9_TSH5?KRP3">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="V)Q]Md[}#mXG?S4;w4`i"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="IjHI.:qjGg?x-O0[ilCW">
+                <value name="message">
+                  <shadow type="text" id="+$3L1{/)=LG!w|?uWOM_">
+                    <field name="TEXT">WiFi连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="v{~7St.^[Fxp]g~Tg*?.">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="73x;;!idB+!3:#N!HJ%z">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="9x_KKKZkC0roZRqSX^Vb">
+                        <field name="TEXT">userB</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="7[riHiEHB!$x_Z#Tte((">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id=")b$as!aZHCaHWO(9L?Tz">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="B^+7#b9[OTj7dFO;8We#">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="M4te)F|4A_T*0PxKi_AH">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="T3IhsuNWsz}}s7-HL6H~">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="Y]d_sBxO=P/L#aCE!.KH"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="x4c.R{JL}a).83B%O%B:">
+                                <value name="message">
+                                  <shadow type="text" id="K!uc3A91O|kH0JL8v1^z">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="Vm%Mm^}A7xpL*?;@qy*1">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_loop" id="eeY/Gka1-;^(A9*qZsmz">
+                                    <statement name="DO">
+                                      <block type="hunan_if" id="?wThY9ELf/=T.YVK-jKA">
+                                        <value name="IF0">
+                                          <block type="hunan_mpython_button_pressed" id="J@IXqF}1S_~*m|fqyse[">
+                                            <field name="button">a</field>
+                                            <field name="action">PRESSED</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="hunan_mpython_siot_publish_to" id="~Cz=/ruh;8j`3W]O8dH*">
+                                            <value name="MESSAGE">
+                                              <shadow type="text" id="BiFt~o$h7sNaeU@u%2MM">
+                                                <field name="TEXT">on</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="TOPIC">
+                                              <shadow type="text" id="61yFIHu%~(K~O!e|^Z,t">
+                                                <field name="TEXT">水阀/开关</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="hunan_if" id="U,rlt`lJQAH%BABBJU[a">
+                                            <value name="IF0">
+                                              <block type="hunan_mpython_button_pressed" id="fS`nq9_}PaqVVwF|Obh[">
+                                                <field name="button">b</field>
+                                                <field name="action">PRESSED</field>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="hunan_mpython_siot_publish_to" id="DjSagI?A-,aLdoEUG%8*">
+                                                <value name="MESSAGE">
+                                                  <shadow type="text" id="+Mm{6Tx1,`(]bR9=L)K5">
+                                                    <field name="TEXT">off</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="TOPIC">
+                                                  <shadow type="text" id="tP?~tZuC4jUQ|Wi_mV^N">
+                                                    <field name="TEXT">水阀/开关</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

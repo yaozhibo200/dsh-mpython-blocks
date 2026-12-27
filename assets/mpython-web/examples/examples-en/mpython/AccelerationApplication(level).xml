@@ -1,0 +1,353 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="t|gS`.e!x8g*5*;nqp-7" x="-311" y="-685">
+    <next>
+      <block type="controls_repeat_forever" id="A5Zzw^wN%-@Nlw{},Pv2">
+        <statement name="DO">
+          <block type="mpython_display_fill" id="m};mdfo#li-8zcUvV1:,">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_hvline" id="}qt)BZI*pfT;=2s*kBkF">
+                <field name="state">1</field>
+                <field name="dir_h_v">0</field>
+                <value name="x">
+                  <shadow type="math_number" id="$9Iq-fF7%r?DoCX7dj1g">
+                    <field name="NUM">64</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="S@*~w[D9)5kbG~wBYN#$">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="length">
+                  <shadow type="math_number" id="%`dtuwre(DpNoJis!k9I">
+                    <field name="NUM">64</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_hvline" id="%yG)5k4OX^Z~cpXNq{qi">
+                    <field name="state">1</field>
+                    <field name="dir_h_v">1</field>
+                    <value name="x">
+                      <shadow type="math_number" id="gwr%jtb~Wq7;#cmw8|lp">
+                        <field name="NUM">32</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id=".xj$okzBq{j(ujpM9|dq">
+                        <field name="NUM">32</field>
+                      </shadow>
+                    </value>
+                    <value name="length">
+                      <shadow type="math_number" id="vbe_,TP#cO,(aU?r44D?">
+                        <field name="NUM">64</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_shape_circle" id="k,;+JQ;nKTfFTQPq}+c^">
+                        <field name="state">1</field>
+                        <field name="shape">circle</field>
+                        <value name="x">
+                          <shadow type="math_number" id="lcBBepw/KRN!8WR+J{T3">
+                            <field name="NUM">64</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="]]DQo-3U|.kVNMtL(%Y9">
+                            <field name="NUM">32</field>
+                          </shadow>
+                        </value>
+                        <value name="radius">
+                          <shadow type="math_number" id="M$AuMUJ_}VasKPA3YT;W">
+                            <field name="NUM">31</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_display_shape_circle" id="q4PNd}{UMo}F!}{5c{%a">
+                            <field name="state">1</field>
+                            <field name="shape">circle</field>
+                            <value name="x">
+                              <shadow type="math_number" id="9-Qyua`c?J+]xy7QF6iE">
+                                <field name="NUM">64</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="781e,r!ADlIO56:K2BrY">
+                                <field name="NUM">32</field>
+                              </shadow>
+                            </value>
+                            <value name="radius">
+                              <shadow type="math_number" id="hapNB4l1^ij6]o5_nGNS">
+                                <field name="NUM">18</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_shape_circle" id="OpChbGWLKOn.s4/CIqb=">
+                                <field name="state">1</field>
+                                <field name="shape">circle</field>
+                                <value name="x">
+                                  <shadow type="math_number" id="hx83ZVx51a8MIZH9N];A">
+                                    <field name="NUM">64</field>
+                                  </shadow>
+                                </value>
+                                <value name="y">
+                                  <shadow type="math_number" id="xx:hfHK*#}7!71.}$AhY">
+                                    <field name="NUM">32</field>
+                                  </shadow>
+                                </value>
+                                <value name="radius">
+                                  <shadow type="math_number" id="`VtGw-k^7[7la3ldsDJC">
+                                    <field name="NUM">5</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_shape_circle" id="rr:.:@)@7_f;yM,@n34?">
+                                    <field name="state">0</field>
+                                    <field name="shape">fill_circle</field>
+                                    <value name="x">
+                                      <shadow type="math_number" id="4x~d_`y;]]cHEooJ7lJU">
+                                        <field name="NUM">64</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="ZU|^L~c89fn0tXzbOc}3">
+                                        <field name="NUM">32</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="radius">
+                                      <shadow type="math_number" id="er$vA9hoL;BlR.o`u@/!">
+                                        <field name="NUM">4</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="variables_set" id="G+ZIkFkL_i5q?Im=QE6_">
+                                        <field name="VAR">x</field>
+                                        <value name="VALUE">
+                                          <shadow type="math_number">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                          <block type="math_convert" id="Izv:zF-b?2K8nfYa],Oc">
+                                            <field name="TYPE0">int</field>
+                                            <value name="INPUT0">
+                                              <block type="labplus_mapping" id="4q8sy64gz)Di41BHsy}T">
+                                                <value name="inputNum">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">10</field>
+                                                  </shadow>
+                                                  <block type="mpython_accelerometer_get" id="w`)qMKOMsh{Q71=4PFl/">
+                                                    <field name="axis">Y</field>
+                                                  </block>
+                                                </value>
+                                                <value name="bMin">
+                                                  <shadow type="math_number" id="*^YwvYZH2:5KNB3/?2u_">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="bMax">
+                                                  <shadow type="math_number" id="~Voz%X]3ArmLaM-0],5;">
+                                                    <field name="NUM">-1</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="cMin">
+                                                  <shadow type="math_number" id="z^4GzxP=O:V`BB)UvRF(">
+                                                    <field name="NUM">92</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="cMax">
+                                                  <shadow type="math_number" id="z]!,grFS:k(xf#hIzxEi">
+                                                    <field name="NUM">32</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="variables_set" id="@R`/w_ED4/ktqw`lTD`7">
+                                            <field name="VAR">y</field>
+                                            <value name="VALUE">
+                                              <shadow type="math_number">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                              <block type="math_convert" id="kgg!?M]7_]`ir#)tGKQS">
+                                                <field name="TYPE0">int</field>
+                                                <value name="INPUT0">
+                                                  <block type="labplus_mapping" id="!5(49y9=Txpa#Y8J_a_A">
+                                                    <value name="inputNum">
+                                                      <shadow type="math_number">
+                                                        <field name="NUM">10</field>
+                                                      </shadow>
+                                                      <block type="mpython_accelerometer_get" id="x%~l[q$vz-_g1{O^@#fK">
+                                                        <field name="axis">X</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="bMin">
+                                                      <shadow type="math_number" id="OIb+xf]nr/?[FL%EwUKC">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="bMax">
+                                                      <shadow type="math_number" id="rY1_QN#|QAw/Pk7KC`n+">
+                                                        <field name="NUM">-1</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="cMin">
+                                                      <shadow type="math_number" id="?H9Lj{Yfh,`h{`4[5jq;">
+                                                        <field name="NUM">2</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="cMax">
+                                                      <shadow type="math_number" id=";rr);(D_YOU-~|FR1/tZ">
+                                                        <field name="NUM">62</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_shape_circle" id=":^)YElBE0:/FBCqHIOZG">
+                                                <field name="state">1</field>
+                                                <field name="shape">fill_circle</field>
+                                                <value name="x">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">64</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="+c~{Gi3`tXT4~V_CI5!%">
+                                                    <field name="VAR">x</field>
+                                                  </block>
+                                                </value>
+                                                <value name="y">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">32</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="^0{,ykN]Gx^KsK,m]Cbz">
+                                                    <field name="VAR">y</field>
+                                                  </block>
+                                                </value>
+                                                <value name="radius">
+                                                  <shadow type="math_number" id="/0a%s4@2}y*%-^j.T)pa">
+                                                    <field name="NUM">4</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_display_font" id="#9KHXKRq[@.=]w0+6-k=">
+                                                    <field name="font">font.dvsm_12</field>
+                                                    <field name="wrap">False</field>
+                                                    <value name="x">
+                                                      <shadow type="math_number" id="6w6P?x%qKs7|D=.S6I(]">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="y">
+                                                      <shadow type="math_number" id="r3~~Nl.*seDxq;3Icq{{">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="message">
+                                                      <shadow type="text">
+                                                        <field name="TEXT">12:34</field>
+                                                      </shadow>
+                                                      <block type="text_join" id="t1?K-qtk{imnR:@5M1Bw">
+                                                        <mutation items="2"></mutation>
+                                                        <value name="ADD0">
+                                                          <block type="text" id="t[$!0^hSATwJ_]|Rl!|4">
+                                                            <field name="TEXT">x:</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD1">
+                                                          <block type="math_arithmetic" id="5+6rp=9#w{86FHif#tsp">
+                                                            <field name="OP">MINUS</field>
+                                                            <value name="A">
+                                                              <shadow type="math_number">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="c+oL4CaBd#x_X7OGA?V$">
+                                                                <field name="VAR">x</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <shadow type="math_number" id="5FC4+*m}OV-yHW%dw.zq">
+                                                                <field name="NUM">64</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_display_font" id="jg*of^P$W-v7Gv-e6:^#">
+                                                        <field name="font">font.dvsm_12</field>
+                                                        <field name="wrap">False</field>
+                                                        <value name="x">
+                                                          <shadow type="math_number" id="?h#RVTSWps64SilG-Pnt">
+                                                            <field name="NUM">0</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="y">
+                                                          <shadow type="math_number" id="^_u)xwZ.N/3?nWK3/Bx;">
+                                                            <field name="NUM">16</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="message">
+                                                          <shadow type="text">
+                                                            <field name="TEXT">12:34</field>
+                                                          </shadow>
+                                                          <block type="text_join" id=":,nkZ3;O!1sd#)|wg/nW">
+                                                            <mutation items="2"></mutation>
+                                                            <value name="ADD0">
+                                                              <block type="text" id="i0=!a(wy0SbI0X?3^i_C">
+                                                                <field name="TEXT">y:</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ADD1">
+                                                              <block type="math_arithmetic" id="kKGVMCW=PdkW.2U_5N^*">
+                                                                <field name="OP">MINUS</field>
+                                                                <value name="A">
+                                                                  <shadow type="math_number" id="XRKmvwBdW^cTmBs7AUX*">
+                                                                    <field name="NUM">32</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="B">
+                                                                  <shadow type="math_number">
+                                                                    <field name="NUM">32</field>
+                                                                  </shadow>
+                                                                  <block type="variables_get" id="ez1PXyuP$7-*MpK}t8eW">
+                                                                    <field name="VAR">y</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_display_Show" id="#G982+jwc6MxQR?Ca4nH"></block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,68 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="kHVn6WC3g[H.s+nB/40r" x="-193" y="-503">
+    <next>
+      <block type="mpython3_init_wifi" id="gX$m5KP!Dr2o}`7R|Kw%">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mpython_udp_init" id=":!%*(aQ!o(A*!m/XIDqH"></block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="^lD1M_I-)-[?z{PhzARx" x="-191" y="-397">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_udp_send" id="Ohpvb@fs_30f`x$Zx?A]">
+        <value name="VALUE">
+          <shadow type="text">
+            <field name="TEXT"></field>
+          </shadow>
+          <block type="text_join" id="MZml.mW={upTS:zN;TR4">
+            <mutation items="1"></mutation>
+            <value name="ADD0">
+              <block type="mpython_accelerometer_get" id="n^3UqTuWb%NV-g[*@qBG">
+                <field name="axis">X</field>
+              </block>
+            </value>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_udp_recv_event" id="zJbEMc=i2NP^Mtk]|6V3" x="-190" y="-320">
+    <next>
+      <block type="text_print" id="s*0=1gA7RQ)Oz0CLt6AK">
+        <value name="TEXT">
+          <block type="mpython_udp_recv_msg" id="GK`;3M|n^F:,b[U7S8EY"></block>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="kHAPrK}RZPVzF#3:xF?P">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="]N6hIot.$CUmZ_GV:yGG">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="M%OVN5|;{!2]ebnaq.:i">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="mpython_udp_recv_msg" id="Jq$.52XHomXU1kTZFOUh"></block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="SvCabm#gTQhiK_M8i~-J"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

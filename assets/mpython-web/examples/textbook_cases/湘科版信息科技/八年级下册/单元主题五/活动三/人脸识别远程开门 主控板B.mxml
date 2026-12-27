@@ -1,0 +1,122 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="PM8:FLu+eWZGv!yY,[1)" x="-613" y="-688">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="r!fL.IN4_M8l%].n/P.q">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="l!^YL=J7ax`0InG8v%DQ">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="^N3berONko?OQ@HTsQph"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="QkFtz{gu~DD@}6PtW}7k">
+                <value name="message">
+                  <shadow type="text" id="g/~0(=:R-jYN^Ak^IYaA">
+                    <field name="TEXT">WIFI连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="{PHSAQ?^Kr2@vLl;QNln">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="D[xV#bI1uRf+n.gU6M!u">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="uw;eZNC4NsgMv=l$wkY!">
+                        <field name="TEXT">userB</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="p1Mt{+3mh6e9Y+k3s!!s">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="|3`d.pZ?xa0^$Jnmu_H7">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="4%)vQ%$GAMi!%uJ|3Ur#">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="DQ~OJ|t9ZVt!e@sa!*5O">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="(2MmptOS!1eZKt_q8*Sh">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="E0bbE!s8nXYc*4i#(S[o"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="Z:H$wd7[!AZ~v51V0xnA">
+                                <value name="message">
+                                  <shadow type="text" id="Z/Ajdz`V0gAR#^eRT|U/">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="RFyP)#u5*Gt8CDfCf*?,">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_siot_subscribe" id="L`__@2X6^LewmMOkMupw">
+                                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="]*:=`vpwLK2Qy~CP^m.9">
+                                        <field name="TEXT">人脸识别/开门</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_LeDong_servo" id="uat,:I}B$Q|J.4z#gohN">
+                                        <value name="pwm_pin">
+                                          <shadow type="set_analog" id="Btfr,i_/b9^-Z~O*$_:h">
+                                            <field name="set_analog">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="servo_angle">
+                                          <shadow type="math_number" id=",MuD`,vB+}HHK`msNQz?">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_siot_receive_from" id="))XFqHG$:-T^TFB}#MP3" x="-613" y="-187">
+    <field name="TOPIC">人脸识别/开门</field>
+    <next>
+      <block type="hunan_LeDong_servo" id="C|#5i8uI-0RHrHhg^=`Y">
+        <value name="pwm_pin">
+          <shadow type="set_analog" id="ceIcgNdlG^`(+8pgg_^#">
+            <field name="set_analog">0</field>
+          </shadow>
+        </value>
+        <value name="servo_angle">
+          <shadow type="math_number" id="1OV}nj0NE5.[^t-%*EF;">
+            <field name="NUM">150</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

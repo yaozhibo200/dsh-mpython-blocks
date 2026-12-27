@@ -1,0 +1,45 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="S^a0^X.RBxaawV!]qPRI" x="-387" y="-587">
+    <next>
+      <block type="ledon_m1m2_Forward" id="G5mSF7WBdOTl1WM~[i=v">
+        <field name="m1m2">1</field>
+        <value name="on">
+          <shadow type="math_number" id="F1un~ZV?|Uu9r])bosuS">
+            <field name="NUM">50</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="ledon_m1m2_Forward" id="25*c`KLZG_OXp0#uUr|g">
+            <field name="m1m2">2</field>
+            <value name="on">
+              <shadow type="math_number" id="^#eAh%^xfV5R^?8[Y-1)">
+                <field name="NUM">50</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="U|ZLz|[aC*)}E1YcTwo2">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="7!6zA*wz8XW-r=}j@wg5">
+                    <field name="NUM">2</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="ledon_m1m2_off" id="I*pt2S`tx{*11[H+N1UU">
+                    <field name="m1m2">1</field>
+                    <next>
+                      <block type="ledon_m1m2_off" id="Svt2311%FuRxM1JNL?U{">
+                        <field name="m1m2">2</field>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,42 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="educore_ble_hid" id="fg39(A8JF}x|u;J9F1i_" x="-287" y="-62">
+    <value name="name">
+      <shadow type="text" id=",iBKG*j6STvPO8[2v8@N">
+        <field name="TEXT">mpy_hid</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="controls_repeat_forever" id="]WNjlAqb`eZ0qD!@/E31">
+        <statement name="DO">
+          <block type="controls_if" id="hRPSrj.*!7yg(h^;-gU~">
+            <value name="IF0">
+              <block type="educore_ble_hid_connected" id="#RPCtr~NZoG6Rtc*P;nr"></block>
+            </value>
+            <statement name="DO0">
+              <block type="educore_oled_print" id="@^Xkl]p~SI#=R~T/({CO">
+                <value name="txt">
+                  <shadow type="text" id="N!e~2vlwN/YUw9hO)}F*">
+                    <field name="TEXT">蓝牙设备已连接</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <next>
+              <block type="controls_if" id="-}uJ:]#T3A-bFH^|7ihg">
+                <value name="IF0">
+                  <block type="educore_accelerometer_shake" id="Xt=f::F]I,WVRmrLS)H-"></block>
+                </value>
+                <statement name="DO0">
+                  <block type="educore_ble_hid_keyboard_send" id="DNrcOx8FI$X@9s:*HaQ7">
+                    <field name="keyboard">SPACE</field>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

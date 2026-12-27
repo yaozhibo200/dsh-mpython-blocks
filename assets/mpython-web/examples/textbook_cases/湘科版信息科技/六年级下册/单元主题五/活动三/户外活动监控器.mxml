@@ -1,0 +1,195 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="ZZY|uYle}d/sSKS?YKgd">leijishijian</variable>
+  </variables>
+  <block type="hunan_mpython3_button_event" id="QDE,flB@zy4+.B7^$VHo" x="-537" y="-463">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="variables_set" id="nM()h#$Ol$T=Ll,Z4_Dl">
+        <field name="VAR" id="ZZY|uYle}d/sSKS?YKgd">leijishijian</field>
+        <value name="VALUE">
+          <block type="math_number" id="!G8ychtjQvcjAE=%Uj-w">
+            <field name="NUM">0</field>
+          </block>
+        </value>
+        <next>
+          <block type="hunan_repeat_until" id=",.*._,R(D5qs9erS/=TP">
+            <value name="BOOL">
+              <block type="hunan_mpython_button_pressed" id="4ZHU~O%i+iF-r)TXL77j">
+                <field name="button">b</field>
+                <field name="action">PRESSED</field>
+              </block>
+            </value>
+            <statement name="DO">
+              <block type="hunan_mpython_display_DispChar_5lines" id="~*8!f*^;dTq~|[Mt4|f^">
+                <value name="message">
+                  <shadow type="text" id="?IBW;i:dPeNPtI-Qf*6#">
+                    <field name="TEXT">光线强度</field>
+                  </shadow>
+                  <block type="hunan_text_join" id="$v@N7?z3Umwg8GIB#!r5">
+                    <value name="TEXT1">
+                      <shadow type="text" id="D)jS_~J?^T.VTdr~Tm7m">
+                        <field name="TEXT">光线强度：</field>
+                      </shadow>
+                    </value>
+                    <value name="TEXT2">
+                      <shadow type="text" id="yUL[nTl|-gw?82JP@}/#">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="hunan_mpython_read_light" id="WZXpx.mH${Oj@,UZjufS"></block>
+                    </value>
+                  </block>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="rHF4FGWXZRg#mp4RY(]O">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_if" id="6rBUNr^IXx}*|a]I^a@7">
+                    <value name="IF0">
+                      <block type="hunan_logic_compare" id=",O3S|`l(w9z(Z*U`QX^U">
+                        <field name="OP">GT</field>
+                        <value name="A">
+                          <block type="hunan_mpython_read_light" id="![1r-PAQBc.iQG/z`RqF"></block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="tbs^$cUs8m:@B#+gle*W">
+                            <field name="NUM">600</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="math_change" id="`g?klh?-8$-ucEDP%Rt`">
+                        <field name="VAR" id="ZZY|uYle}d/sSKS?YKgd">leijishijian</field>
+                        <value name="DELTA">
+                          <shadow type="math_number" id="9,pq4j)(Q(hH$f81nl|t">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="hunan_wait_seconds" id="?HZw@,wvL7?P!znwKuj~">
+                        <value name="TIME">
+                          <shadow type="math_number" id="pKbDY$%d[2iVNKMJ,CRV">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_display_DispChar_5lines" id="UCMn1u@:cPIjD)mDFT/E">
+                            <value name="message">
+                              <shadow type="text">
+                                <field name="TEXT">光线强度</field>
+                              </shadow>
+                              <block type="hunan_text_join" id="hg8%xoMM]`@5%rA]wc(=">
+                                <value name="TEXT1">
+                                  <shadow type="text" id="ypseKK2nILmOTAS1]r0^">
+                                    <field name="TEXT">户外时间（小时）：</field>
+                                  </shadow>
+                                </value>
+                                <value name="TEXT2">
+                                  <shadow type="text" id="a4IkW7JV/G{+Y8?B6ht5">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="/B,qE%NNZIl*Gvku`x[V">
+                                    <field name="OP">DIVIDE</field>
+                                    <value name="A">
+                                      <shadow type="math_number" id="7UxX];]{Coq,KfaW|y:x">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="variables_get" id="eJ{SDGOeYjNp{q!yhD/B">
+                                        <field name="VAR" id="ZZY|uYle}d/sSKS?YKgd">leijishijian</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="sk0Tdj[}9MXV0%%.5}/Y">
+                                        <field name="NUM">36</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="DispChar_5lines">
+                              <shadow type="hunan_mpython_4_lines" id=")xk3KXn-;#|tT.*3J3$$">
+                                <field name="line">2</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="hunan_if" id=":kUmGc{/4$)R]P%y*sEp">
+                                <value name="IF0">
+                                  <block type="hunan_logic_compare" id="vb~EYL)b)yI$sggk}yoz">
+                                    <field name="OP">GTE</field>
+                                    <value name="A">
+                                      <block type="math_arithmetic" id="EePvsM0u3I,Fb~WE%SV*">
+                                        <field name="OP">DIVIDE</field>
+                                        <value name="A">
+                                          <shadow type="math_number">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="UF/]8WDd7l0(Z}VmEI[7">
+                                            <field name="VAR" id="ZZY|uYle}d/sSKS?YKgd">leijishijian</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="Kh$:($sQ;w}Kew/M4=19">
+                                            <field name="NUM">36</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="O*)TO_@@WF/ej[0b+bAz">
+                                        <field name="NUM">2</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="hunan_mpython_set_rgb_list_color" id="k-oeC+.~LDW}8V2EPU6=">
+                                    <field name="COLOUR">#33cc00</field>
+                                    <value name="num">
+                                      <shadow type="hunan_mpython_rgb_list" id="]R?ZkQACdws@w3w1{ZV[">
+                                        <field name="rgb_list">-1</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_mpython_set_rgb_brightness" id="uXrR|)h}^gRy85s_(2V0">
+                                        <value name="BRIGHTNESS">
+                                          <shadow type="hunan_brightness_value_shadow" id="Gx#Qhw2^;,F1Nhmi$OR-">
+                                            <field name="BRIGHTNESS_VAL">1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="hunan_mpython_off_rgb_list" id="~hY=[7,iuU0h4FlX,@bi">
+                <value name="num">
+                  <shadow type="hunan_mpython_rgb_list" id=";ChOAn;M:2`UApZ^%Rg`">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

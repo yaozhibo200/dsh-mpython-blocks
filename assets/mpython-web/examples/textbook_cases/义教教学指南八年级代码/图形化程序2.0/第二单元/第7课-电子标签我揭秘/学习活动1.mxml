@@ -1,0 +1,47 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="yP_77Hi/:FUY@nSgyD:b">sn</variable>
+  </variables>
+  <block type="educore_rfid_init" id="b(}gp[Y!LKd%u(DhtOxE" x="-613" y="-412">
+    <value name="sda">
+      <shadow type="ledong_v2_all" id="vYXpN3O_IP,w(MHq^{|5">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="scl">
+      <shadow type="ledong_v2_all" id="-LBedzgfMnd{AOm,rocv">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="controls_repeat_forever" id="GJCbF+B::b?d,Cuyj7Yy">
+        <statement name="DO">
+          <block type="educore_rfid_scanning" id="rZdgdC%l5@6OVKQEJtL?">
+            <field name="type"></field>
+            <next>
+              <block type="variables_set" id="SkT|Aa%Iw*|l}nB0]zEz">
+                <field name="VAR" id="yP_77Hi/:FUY@nSgyD:b">sn</field>
+                <value name="VALUE">
+                  <block type="educore_rfid_serial_number" id="7|tPv];%X4RG#|yMpiO."></block>
+                </value>
+                <next>
+                  <block type="educore_oled_print" id="Dw|32HxYOE;j*]ctOFeC">
+                    <value name="txt">
+                      <shadow type="text" id="X#t^c;|UJ-*T1ht(e@(6">
+                        <field name="TEXT">Hello,\n world!</field>
+                      </shadow>
+                      <block type="variables_get" id="C=ut+.AV0@u#:(n:U_OI">
+                        <field name="VAR" id="yP_77Hi/:FUY@nSgyD:b">sn</field>
+                      </block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

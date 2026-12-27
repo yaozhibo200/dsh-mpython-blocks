@@ -1,0 +1,94 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id=",9EO`lO|i`R`)M5j)AQz" x="387" y="413">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="e,DJI[rY|`2t8,:l=Wx_">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="uM+*AQYl6D8]EQTLSD2x">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="wQoHKM8qQsA9U,,+}Xi^">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_COLOR_EXTRACTO_init" id="^Oy:,(Z%nhc*LFdt!:vb">
+            <next>
+              <block type="controls_repeat_forever" id="Glf?}[kbLNp)n9yCa%lg">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_v831_COLOR_EXTRACTO_recognize" id="fBHCg)1sS;Hx56(7pls;">
+                    <next>
+                      <block type="controls_if" id="91_V/yR4s2i-T}!R8^au">
+                        <value name="IF0">
+                          <block type="logic_compare" id="5^mxfky|yR5y(-Hz!W}c">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="mpython_AIcamera_v831_COLOR_EXTRACTO_result" id="HmgYr%wwU;p$/E.$P~mW">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="OJ@Tia9xNqo?K0WqLFCE"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="p-)$Bh+G4nH#|SR?k61F">
+                            <value name="TEXT">
+                              <shadow type="text" id="9;V^[9f5aEId)o9bScSe">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_v831_COLOR_EXTRACTO_result" id="voMoLVIv-LXg3k6lUu:/">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="rD]jex3Y]sJ(Kp*$XrMO">
+                                <value name="TEXT">
+                                  <shadow type="text" id="g}D//TX6Lk/,Q7RM9yCH">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_v831_COLOR_EXTRACTO_result" id="k=,e`{+#DB!eusmbn6|C">
+                                    <field name="result">2</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="?0;y5S4pT~L{Q;^ZG2@H">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="GC*sfwo_fIN_4.mkd`nk">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_v831_COLOR_EXTRACTO_result" id="(lT+[qC|WIAfD2nY_:5(">
+                                        <field name="result">3</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms" id="k{e]kb=q0{eBW7}d+T[=">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="s:*57Z(0#V:GW)$MONc}">
+                                <field name="NUM">20</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,32 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="JC-8119amCkZ{qaW/BD2" x="-220" y="-327">
+    <next>
+      <block type="mpython3_init_wifi" id="1PbVIX7Xy.G87h`A;6f8">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mpython_audio_init" id="[pIhgyXI~7MqeuE[445R">
+            <next>
+              <block type="mpython_audio_set_volume" id="g3F|}0[(;|-KQibX)R$z">
+                <value name="volume">
+                  <shadow type="math_number" id="pPBmXe1t2x3I]HDU[yTC">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_audio_play" id="jz{=u^-qlX8;J1xb-Y#b">
+                    <value name="url">
+                      <shadow type="text" id="OLM_TR)CqJ$7t~dXW[4(">
+                        <field name="TEXT">http://static.steamaker.cn/files/Music_test.mp3</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

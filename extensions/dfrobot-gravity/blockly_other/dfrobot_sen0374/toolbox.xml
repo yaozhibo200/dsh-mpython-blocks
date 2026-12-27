@@ -1,0 +1,10 @@
+<category name="BNO055 智能 9 轴姿态传感器（SEN0374）" colour="#0087BD">
+    <block type="dfr_sen0374_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0374_heading"></block>
+    <block type="dfr_sen0374_roll"></block>
+    <block type="dfr_sen0374_pitch"></block>
+    <block type="dfr_sen0374_temperature"></block>
+</category>

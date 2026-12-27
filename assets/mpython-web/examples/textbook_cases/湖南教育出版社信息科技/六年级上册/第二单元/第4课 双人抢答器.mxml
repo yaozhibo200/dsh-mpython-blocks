@@ -1,0 +1,253 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="K}RwsraI=|0HLV{T(q!`">my_list</variable>
+  </variables>
+  <block type="mpython_main" id=".A#sXrdcli%`gsFZgv_)" x="13" y="13">
+    <next>
+      <block type="mpython_display_fill" id="qx)Ffc]0ay4|X|=Fs(8q">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="FHJf]SmY[..%o)V-2!ZG">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="zF$XHTNvM4^KFV:IEu{V">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="byOTmdJrYrJ[gqPNR^P2">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="text_join" id="VlqMR(fL5}dasq?nt~w3">
+                <mutation items="2"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="U.F7^$3/4N%yE40SS]pw">
+                    <field name="TEXT">未抢答：</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="math_number" id="*nctNa5yP@IMoWak/n^J">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="+mkxueM$f60;rog{@m9,">
+                <next>
+                  <block type="mpython_return_list" id="PTOFef`l`:lF`-#j,;)7">
+                    <value name="list_name">
+                      <block type="variables_get" id="$q6_Z#_%kq):eq?h!4HN">
+                        <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+                      </block>
+                    </value>
+                    <value name="list_items">
+                      <shadow type="text_list" id="z;+{5nY:F.[)[sl9-9V#">
+                        <field name="TEXT">0, 0, 0</field>
+                      </shadow>
+                      <block type="lists_create_with" id="[T;pYXQ-m5)y$o4$OCT`">
+                        <mutation items="0"></mutation>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_repeat_forever" id="$QWd_||VorK:BB!2(PKQ">
+                        <statement name="DO">
+                          <block type="controls_if" id="!]%|}-|4-qxPFt5Zmxjq">
+                            <value name="IF0">
+                              <block type="logic_compare" id=")Jc7G9uRgNHQGY@`pL9j">
+                                <field name="OP">GT</field>
+                                <value name="A">
+                                  <block type="lists_length" id="i73!7it74x%%nK+o%xWF">
+                                    <value name="VALUE">
+                                      <block type="variables_get" id="F1d8qA9C:cZKlmV;!0h#">
+                                        <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="gnmCuTP=ptkuv?Fm~#Ga">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="mpython_display_fill" id="-HSsOazTBjpsfJIbM/j}">
+                                <field name="display_fill">fill(0)</field>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id=",^tKrB}w@`toOVko|MF}">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="u|-k03$@*;7?K61I)uW*">
+                                        <field name="mpython_4_lines">1</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text" id=",|Qu75Qu+.8F2,zEuIsr">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="text_join" id="gO4F;4%evDLZe6`K*0-A">
+                                        <mutation items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="j#+rV.8vtM^f0lqnr$Kk">
+                                            <field name="TEXT">已抢答：</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="list_order_item" id="ZRdHg`J!CHQKUcwJv%s7">
+                                            <field name="list_order">[</field>
+                                            <value name="list_name">
+                                              <shadow type="text_list" id="6|?e#n9EEH9IFM0~0R5P">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="variables_get" id="wU{ta^M/QY]9w06{*B9Z">
+                                                <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+                                              </block>
+                                            </value>
+                                            <value name="list_order_item">
+                                              <shadow type="math_number" id="s9d|:2U0;:SldyEyxR@2">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_Show" id="#)g/WRCh~T@8MjJ~YM=O">
+                                        <next>
+                                          <block type="controls_whileUntil" id="_zHnB=_*Sh?|WE+t$Vd-">
+                                            <field name="MODE">WHILE</field>
+                                            <value name="BOOL">
+                                              <block type="logic_compare" id=")D[.NIk5W+4z#y!h4$x$">
+                                                <field name="OP">NEQ</field>
+                                                <value name="A">
+                                                  <block type="lists_length" id=",PnhaVK9z]+uE?fApa?m">
+                                                    <value name="VALUE">
+                                                      <block type="variables_get" id="BObr2wNO_fEE0@AkssM3">
+                                                        <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="=(R|=jJ}wVdWY9F8`SDk">
+                                                    <field name="NUM">0</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO">
+                                              <block type="lists_getIndex" id="q`qHtyFwNp(]V/5r8-7M">
+                                                <mutation statement="true" at="true"></mutation>
+                                                <field name="MODE">REMOVE</field>
+                                                <field name="WHERE">FROM_START</field>
+                                                <value name="VALUE">
+                                                  <shadow type="text_list" id="MO@ODu0Yq!N^FFPubE~I">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="(^Fhx#R?1]56~10u`Sy}">
+                                                    <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+                                                  </block>
+                                                </value>
+                                                <value name="AT">
+                                                  <block type="math_number" id="$+976uh7gOtE5]-2,.{j">
+                                                    <field name="NUM">0</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="XWrP5/ZKQL{H4c:%(FqE" x="13" y="613">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="insert_list_order_item" id="i,iSA|Rv8W_f|*7|MuVT">
+        <field name="list_order">(</field>
+        <value name="list_name">
+          <shadow type="text_list" id="1%QI1z%|eh~u4)2Yba+2">
+            <field name="TEXT"></field>
+          </shadow>
+          <block type="variables_get" id="5_@Vrutik$k`+bFV|F~k">
+            <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+          </block>
+        </value>
+        <value name="list_order_item">
+          <shadow type="math_number" id="F9-n1m:BHFsu;-jJ+6|`">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="lists_length" id="})?U#-g%_n34?Bh|;ZRD">
+            <value name="VALUE">
+              <block type="variables_get" id="0OjO_V{~VwLrvsG9a0fL">
+                <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <value name="set_value">
+          <shadow type="math_number" id="rWq|R08iy2kR`yUQjNbv">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="]8X7x~L?xSwd_+JU/L!*" x="13" y="738">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="insert_list_order_item" id="OGBV{(*=ND@}_lV!j4_S">
+        <field name="list_order">(</field>
+        <value name="list_name">
+          <shadow type="text_list">
+            <field name="TEXT"></field>
+          </shadow>
+          <block type="variables_get" id="Nx@xN|ab5@L;Z{KSK5)=">
+            <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+          </block>
+        </value>
+        <value name="list_order_item">
+          <shadow type="math_number">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="lists_length" id="z(2$9D[v~OX95:t|.G7T">
+            <value name="VALUE">
+              <block type="variables_get" id="{oSLo^!:.J^vpMRxDv42">
+                <field name="VAR" id="K}RwsraI=|0HLV{T(q!`">my_list</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <value name="set_value">
+          <shadow type="math_number" id="ctG3lTM*$Z(he2OQ7VJj">
+            <field name="NUM">2</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

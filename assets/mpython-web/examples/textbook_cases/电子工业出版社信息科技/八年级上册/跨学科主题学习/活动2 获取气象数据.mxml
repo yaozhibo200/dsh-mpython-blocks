@@ -1,0 +1,67 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="|xM:EY^{ov+*)QTzW{l!" x="-88" y="-213">
+    <next>
+      <block type="controls_repeat_forever" id="Xt]CEO:.%bfiZ.9@tiwf">
+        <statement name="DO">
+          <block type="text_print" id="H.zT?7i2j(rb{hI2nrZX">
+            <value name="TEXT">
+              <shadow type="text" id="xK*kxi}h](P+kcccTXkr">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="text_append_text" id="dzzS[EL;h/hlN7zMUs#I">
+                <value name="text_abc">
+                  <shadow type="text" id="@1yJnl/Vb(9XTn#`#5wD">
+                    <field name="TEXT">温度：</field>
+                  </shadow>
+                </value>
+                <value name="append_text">
+                  <shadow type="text" id="[YE7y;$:9/41R{MVp$)E">
+                    <field name="TEXT">def</field>
+                  </shadow>
+                  <block type="mpython_bluebit_hum_tem" id="jiSa=i^,n9RZd$wLJ[|J">
+                    <field name="hum_tem">temperature</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="text_print" id="4iYYDA2/bbQ.?iPrUpaj">
+                <value name="TEXT">
+                  <shadow type="text">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="text_append_text" id="PQGAgOSNk~yW~-@U5AY}">
+                    <value name="text_abc">
+                      <shadow type="text" id="QN)B@)Co0?I41Xv@)BWi">
+                        <field name="TEXT">湿度：</field>
+                      </shadow>
+                    </value>
+                    <value name="append_text">
+                      <shadow type="text">
+                        <field name="TEXT">def</field>
+                      </shadow>
+                      <block type="mpython_bluebit_hum_tem" id="lf34E(kpAX6YL)x6=L^]">
+                        <field name="hum_tem">humidity</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_sleep_ms" id="Qi=9%O?|b-UeUD);Abcu">
+                    <field name="ms_us">s</field>
+                    <value name="duration">
+                      <shadow type="math_number" id="WxPx9~*o+!x)m;SWS]2v">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,7 @@
+<category name="BH1750 数字环境光传感器（SEN0097）" colour="#0087BD">
+    <block type="dfr_sen0097_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0097_lux"></block>
+</category>

@@ -1,0 +1,211 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="C||FqO4HQY:zJZwt[XeX" x="-513" y="-462">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="GYX0+^2#A#1n%p_R,O9V">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="u;NoCqd`dJ1C%6TU]uf3">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="5xJ[7BIIcAKU7trk|Yu]"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="_i}1D6ayhi!wdO^v[g8D">
+                <value name="message">
+                  <shadow type="text" id="W43o[f][SXp%:IWsXsRn">
+                    <field name="TEXT">WIFI连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="9KyK0,a[SkP{!v0mOMU!">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython3_ntptime_settime" id="Q9,$P?_Yj#nqK~:U3SU=">
+                    <field name="timezone">8</field>
+                    <value name="server">
+                      <block type="hunan_mpython_ntp_server" id="o+.$s+-!l07gf!AAFAQv">
+                        <field name="SERVER">"ntp.ntsc.ac.cn"</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="hunan_dengdaizhidao" id="cY-hU(TW[t69.Dl,.r7P">
+                        <value name="BOOL">
+                          <block type="hunan_logic_compare" id="vYT@kZ]#rQ[X.qJjU/74">
+                            <field name="OP">LT</field>
+                            <value name="A">
+                              <block type="hunan_mpython_time_localtime" id="c2W4|7q7^;p83@B}42pw">
+                                <field name="time_localtime">[3]</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="%m25UNbOA[h2CY/*vcy@">
+                                <field name="NUM">100</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_display_DispChar_5lines" id="T]+I~;:Df|.H%JEM.f!_">
+                            <value name="message">
+                              <shadow type="text" id="G`UTk7c5G76X^+5(~:Ye">
+                                <field name="TEXT">北京时间：</field>
+                              </shadow>
+                            </value>
+                            <value name="DispChar_5lines">
+                              <shadow type="hunan_mpython_4_lines" id="O`}Sifv1gmm!nM]{cDPg">
+                                <field name="line">2</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="hunan_loop" id="f`ZXBq;KLsnA_Y4=S+vD">
+                                <statement name="DO">
+                                  <block type="hunan_mpython_display_DispChar_5lines" id="Dz;a$LjSwC7a4Tu~c8/o">
+                                    <value name="message">
+                                      <shadow type="text" id="F0VunUs-8V.=iT;Ht/!L">
+                                        <field name="TEXT">北京时间：</field>
+                                      </shadow>
+                                      <block type="hunan_text_join" id="UDTubZv_xl]sg{sF,kV:">
+                                        <value name="TEXT1">
+                                          <shadow type="text" id="PaDK4d=J}Y:Rno$U^qs:">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="hunan_text_join" id="@]XfNF6f]m?jY-C){F-R">
+                                            <value name="TEXT1">
+                                              <shadow type="text" id="ual2[[z:5m|lOrJbENcG">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="hunan_mpython_time_localtime" id="|3~ksDydiv4ABO_v0V]q">
+                                                <field name="time_localtime">[3]</field>
+                                              </block>
+                                            </value>
+                                            <value name="TEXT2">
+                                              <shadow type="text" id="v*FwVklY$,ji:s%f8LyL">
+                                                <field name="TEXT">时</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="TEXT2">
+                                          <shadow type="text" id="JODFjdCgv$):f)HyGp4S">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="hunan_text_join" id="E6)*iXJ~v:Yf6Np:k6(L">
+                                            <value name="TEXT1">
+                                              <shadow type="text">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="hunan_mpython_time_localtime" id="X+21y6C]+Zcg97j/77N.">
+                                                <field name="time_localtime">[4]</field>
+                                              </block>
+                                            </value>
+                                            <value name="TEXT2">
+                                              <shadow type="text" id="NuU@d0!=iwX/nCEw1xPj">
+                                                <field name="TEXT">分</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="hunan_mpython_4_lines" id="MKe7u3x@1t?UGfUK.cxs">
+                                        <field name="line">3</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_if" id="v5jypa9(D`[_s%A=PvEV">
+                                        <value name="IF0">
+                                          <block type="hunan_logic_operation" id="@a8Id]ha?}Nc-Mf5C.Rt">
+                                            <field name="OP">AND</field>
+                                            <value name="A">
+                                              <block type="hunan_logic_compare" id="@#-nwIab;jFgp%*3h/mt">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="hunan_mpython_time_localtime" id="#a6d%KRBqJpScSevOeIh">
+                                                    <field name="time_localtime">[3]</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="]X/Lad7y/+|[eia:{#.[">
+                                                    <field name="NUM">8</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="hunan_logic_compare" id="Y~-[1w%M%UuVf5hM!qOo">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="hunan_mpython_time_localtime" id="xgS|(BT7fjj=}Aff~gV6">
+                                                    <field name="time_localtime">[4]</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="*ar4/bA1q)xSm(/MNnie">
+                                                    <field name="NUM">30</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="hunan_LeDong_servo" id="JCYfC+8nL^Uu~IUQZ:7A">
+                                            <value name="pwm_pin">
+                                              <shadow type="set_analog" id="OtD|zozCQJntlgQUKR#l">
+                                                <field name="set_analog">0</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="servo_angle">
+                                              <shadow type="math_number" id="}euMqSq+`e}D,CWO3XWS">
+                                                <field name="NUM">180</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="hunan_wait_seconds" id="vcl/yr,+Kj?QJqkDl-2:">
+                                                <value name="TIME">
+                                                  <shadow type="math_number" id="OMG7m=Zg}-A!{pN}D;ok">
+                                                    <field name="NUM">15</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="hunan_LeDong_servo" id="q?PzZ$5TWrdkQhoq,M`n">
+                                                    <value name="pwm_pin">
+                                                      <shadow type="set_analog" id="2Z?[:f:j;B}c9TF9!?-7">
+                                                        <field name="set_analog">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="servo_angle">
+                                                      <shadow type="math_number" id="bsl7F)719JF:Q8GY:LSP">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

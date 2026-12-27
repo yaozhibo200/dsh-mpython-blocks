@@ -1,0 +1,83 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id=".A#sXrdcli%`gsFZgv_)" x="13" y="13">
+    <next>
+      <block type="mpython_display_fill" id="qx)Ffc]0ay4|X|=Fs(8q">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="FHJf]SmY[..%o)V-2!ZG">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="zF$XHTNvM4^KFV:IEu{V">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="byOTmdJrYrJ[gqPNR^P2">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="text_join" id="VlqMR(fL5}dasq?nt~w3">
+                <mutation items="2"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="U.F7^$3/4N%yE40SS]pw">
+                    <field name="TEXT">未抢答：</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="math_number" id="*nctNa5yP@IMoWak/n^J">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="+mkxueM$f60;rog{@m9,"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="2e`T@d3kG{W@j#2Q[bV5" x="12" y="212">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_display_fill" id="Q{Bolq0?.jLLF-lR{L@J">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="xb{WpT2p`RJp;02fGIzc">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="UlDdmtGL0#7v_ZOz0_2$">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="text_join" id="tGgc!+kPd+-}EL(ecB4,">
+                <mutation items="2"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="f;+vns.}ob7$iw4XJ#iT">
+                    <field name="TEXT">已抢答：</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="math_number" id="UHY$uCa/n]p-9{|..,(s">
+                    <field name="NUM">1</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="W,QEJI]Q.Pi4bMaTuMqD"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

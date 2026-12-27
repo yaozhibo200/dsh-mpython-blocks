@@ -1,0 +1,152 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="HLaugOLomTt7d4.$(FYD">limit_speed</variable>
+    <variable id="[X(0JIN2%K2Rl!xW~azp">speed</variable>
+  </variables>
+  <block type="mpython_main" id="RVe]0Dr}fr,m[|!zIq(c" x="-562" y="-237">
+    <next>
+      <block type="variables_set" id="Si3Z.34HD%1S5jX2Mba1">
+        <field name="VAR" id="HLaugOLomTt7d4.$(FYD">limit_speed</field>
+        <value name="VALUE">
+          <block type="math_number" id="qb*uSWKR:LQx*^)`vVgx">
+            <field name="NUM">60</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="OPr!0T@|N-?@%J)bXiu5">
+            <field name="VAR" id="[X(0JIN2%K2Rl!xW~azp">speed</field>
+            <value name="VALUE">
+              <block type="math_number" id="@QM*~jdsGbm$p.%`DJ}q">
+                <field name="NUM">40</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="fjcTWE6,_D]`bb):@/[y">
+                <statement name="DO">
+                  <block type="mpython_display_fill" id="EDdoZg{4Ywp46GCWVNK*">
+                    <field name="display_fill">fill(0)</field>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="O|3GQ!dv)PE3UXe7o7Q[">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="aaPT89)zj.3({aGlfb{m">
+                            <field name="mpython_4_lines">1</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="r2`RKW9Vu,y_nc|J6HJs">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="text_join" id="qRvh,fGVv8Od00$HMT!2">
+                            <mutation items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="BrtmsUX1uURl~svfL(%n">
+                                <field name="TEXT">当前车速：</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="variables_get" id="7,#i:n{%E;kNaU1j`E8X">
+                                <field name="VAR" id="[X(0JIN2%K2Rl!xW~azp">speed</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_Show" id="RNNTFeG~z%K|/RKP]:Hl">
+                            <next>
+                              <block type="controls_if" id="u4KpX=A^j-zA#/?,Yfv9">
+                                <mutation elseif="1"></mutation>
+                                <value name="IF0">
+                                  <block type="logic_compare" id="9evmiwI%]0C=Q`(~vOM9">
+                                    <field name="OP">LT</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="_u~;!_`iu3[S`(A,#Mug">
+                                        <field name="VAR" id="[X(0JIN2%K2Rl!xW~azp">speed</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="variables_get" id="x@ub;|;v]21V-yiPASdP">
+                                        <field name="VAR" id="HLaugOLomTt7d4.$(FYD">limit_speed</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="math_change" id="hO$*K:gnntoj/QD#m6_T">
+                                    <field name="VAR" id="[X(0JIN2%K2Rl!xW~azp">speed</field>
+                                    <value name="DELTA">
+                                      <shadow type="math_number" id="{}QCR9x$o2]-omnyn|K}">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <value name="IF1">
+                                  <block type="logic_compare" id="yAYNI=W%~OAjQdMZ1!v3">
+                                    <field name="OP">GT</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="f+|lmO@EH:g_j8crXdAP">
+                                        <field name="VAR" id="[X(0JIN2%K2Rl!xW~azp">speed</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="variables_get" id="q_z_|ns6PG3`-L2D+)1J">
+                                        <field name="VAR" id="HLaugOLomTt7d4.$(FYD">limit_speed</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO1">
+                                  <block type="math_change" id="d-MvHU352}fe92|vjp~u">
+                                    <field name="VAR" id="[X(0JIN2%K2Rl!xW~azp">speed</field>
+                                    <value name="DELTA">
+                                      <shadow type="math_number" id="w-Z8:)%RhP2Z:/?{3}Qr">
+                                        <field name="NUM">-1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="ledon_m1m2_Forward" id="D=+rb10mf)dU4Rf*Bw}^">
+                                    <field name="m1m2">1</field>
+                                    <value name="on">
+                                      <shadow type="math_number" id="6^wV}Ug,~wA#avs/R|4?">
+                                        <field name="NUM">60</field>
+                                      </shadow>
+                                      <block type="variables_get" id="n7=Q!LH;|6s}sF0Hi6y6">
+                                        <field name="VAR" id="[X(0JIN2%K2Rl!xW~azp">speed</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="ledon_m1m2_Forward" id="vRIvFB/Erp3Sn@Q1v02=">
+                                        <field name="m1m2">2</field>
+                                        <value name="on">
+                                          <shadow type="math_number" id="=r-mN5JG=76j1B!bZvwY">
+                                            <field name="NUM">60</field>
+                                          </shadow>
+                                          <block type="variables_get" id="O(@S[_!yBhA1|{.w8pQ7">
+                                            <field name="VAR" id="[X(0JIN2%K2Rl!xW~azp">speed</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

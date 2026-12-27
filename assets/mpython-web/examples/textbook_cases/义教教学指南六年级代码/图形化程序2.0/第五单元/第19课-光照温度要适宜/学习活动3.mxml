@@ -1,0 +1,129 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="5`k6i{.Q~J#joPM(zi4:" x="-287" y="-262">
+    <next>
+      <block type="controls_repeat_forever" id="4tGn^YJ:[kNPK2+`a+iu">
+        <statement name="DO">
+          <block type="mpython_v3_show_clear" id="FoC7Nc~zn`,9fl;KJpRG">
+            <field name="type"></field>
+            <next>
+              <block type="mpython_v3_show_txt_row" id="1DLARcqa!D!,|Y*.c$CT">
+                <field name="color">#ffffff</field>
+                <field name="wrap">False</field>
+                <value name="row">
+                  <shadow type="mpython_v3_show_7_lines" id="Sg$[Qz|HpNE+wr!O,0Y?">
+                    <field name="row">1</field>
+                  </shadow>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="#Z@~qa|Cl-pX_NCzae@n">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id=",Ma8P%FuCuH1m/7#fKE4">
+                    <mutation items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="LE7g%;Jx{8o?qQPU_`La">
+                        <field name="TEXT">当前温度：</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="mpython_dh11_hum_tem" id="[iz-:w*R~W@kOL#$vNN)">
+                        <field name="hum_tem">temperature</field>
+                        <value name="dh11_hum_tem_pin">
+                          <shadow type="ledong_v2_digital" id=")AOX(RrXjBa;?~5Dtc=_">
+                            <field name="ledong_v2_digital">4</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_if" id="=0_-+mp[nYj6Wo3{|xJ(">
+                    <mutation else="1"></mutation>
+                    <value name="IF0">
+                      <block type="logic_compare" id="Yf1Ycg|k{Y%4{5IoSH7q">
+                        <field name="OP">LT</field>
+                        <value name="A">
+                          <block type="mpython_dh11_hum_tem" id="ngxM3KpfuY/+P7;Rj93c">
+                            <field name="hum_tem">temperature</field>
+                            <value name="dh11_hum_tem_pin">
+                              <shadow type="ledong_v2_digital" id="tB9=|N5wli~-@5LQP=DG">
+                                <field name="ledong_v2_digital">4</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="OUce]T[0sa^BIe?mz|wL">
+                            <field name="NUM">25</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_v3_show_txt_row" id="XK^Ng,/`]HAWKL7t1kHc">
+                        <field name="color">#ffffff</field>
+                        <field name="wrap">False</field>
+                        <value name="row">
+                          <shadow type="mpython_v3_show_7_lines" id="$#d8%Ku.{Y{9.R3_%gB6">
+                            <field name="row">2</field>
+                          </shadow>
+                        </value>
+                        <value name="title">
+                          <shadow type="text" id="?e]B^7%jFh685lB`dY/H">
+                            <field name="TEXT">暖风机启动</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="ledong_bluebit_set_Fan" id="{hbz$3^b}QR0q^Y64lFt">
+                            <field name="left_right_interface">1</field>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <statement name="ELSE">
+                      <block type="mpython_v3_show_txt_row" id=",IV;S0?t%,gNGWJX{3PB">
+                        <field name="color">#ffffff</field>
+                        <field name="wrap">False</field>
+                        <value name="row">
+                          <shadow type="mpython_v3_show_7_lines" id="IjkV7NQvl#9PApSd,Tf^">
+                            <field name="row">2</field>
+                          </shadow>
+                        </value>
+                        <value name="title">
+                          <shadow type="text" id="NB^=!u-[3Oru?~%f(C%g">
+                            <field name="TEXT">暖风机停止</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="ledong_bluebit_set_Fan_off" id="$`*`=~NzuAAa0ox:^u0]">
+                            <field name="left_right_interface">1</field>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_v3_show_show" id="+Yon0C^WT%rwj1XdgmA8">
+                        <next>
+                          <block type="mpython_sleep_ms" id="jM[aXDz5ovrCW(@xyUw!">
+                            <field name="ms_us">s</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="WoiLl[0#B0-D@Zt$Sg.-">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

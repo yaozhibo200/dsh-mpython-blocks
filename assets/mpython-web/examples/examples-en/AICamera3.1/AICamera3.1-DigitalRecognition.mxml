@@ -1,0 +1,68 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_2_uart_init" id="G`/#s#FtqB`?tC;K)^fa" x="-337" y="-637">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="xVu0rXch`K]x]FX80Coe">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="s,#IpeI^+UNiw|-{K`f`">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="process_control_AIcamera_ai_init" id="UefN_o;}.eLqxlkYo3ef">
+        <field name="choice_ai">3</field>
+        <next>
+          <block type="controls_repeat_forever" id="g[LJ%Q;2nF*Ry!,TRF=?">
+            <statement name="DO">
+              <block type="mpython_AIcamera_ai_recognize" id="HB:}lVHoiGi|JkywOE5E">
+                <field name="choice_ai">3</field>
+                <next>
+                  <block type="controls_if" id="^C$Ck+xE%_E~/RumzD4.">
+                    <value name="IF0">
+                      <block type="logic_compare" id="WU6e+v3_W1{X@s6Twk^c">
+                        <field name="OP">NEQ</field>
+                        <value name="A">
+                          <block type="mpython_AIcamera_mnist_detect_result" id="kgVl95DMM%TIr];77s;1">
+                            <field name="result">1</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="logic_null" id="3vz]o^h4CCV7[p]c(c0G"></block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="text_print" id="5~+=Ao0veB1,~$`ehC*(">
+                        <value name="TEXT">
+                          <shadow type="text" id="ccwyxvjpqmp0d~|AUZ3o">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="mpython_AIcamera_mnist_detect_result" id=".oZ0DcQTeUdtT5/@l)v5">
+                            <field name="result">1</field>
+                          </block>
+                        </value>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_sleep_ms" id="zK^g9_3+^7~r0mqU+erK">
+                        <field name="ms_us">ms</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="ofyk$;KK(:#CnWz2:^rD">
+                            <field name="NUM">20</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

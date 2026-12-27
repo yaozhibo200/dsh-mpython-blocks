@@ -1,0 +1,63 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_codexpad_init" id="codexpad_init" x="20" y="20">
+    <next>
+      <block type="mpython_codexpad_connect" id="codexpad_connect">
+        <field name="MAC"></field>
+        <next>
+          <block type="controls_repeat_forever" id="codexpad_forever">
+            <statement name="DO">
+              <block type="mpython_codexpad_poll" id="codexpad_poll">
+                <next>
+                  <block type="controls_if" id="codexpad_ready_if">
+                    <value name="IF0">
+                      <block type="mpython_codexpad_connection" id="codexpad_connection">
+                        <field name="STATE">ready</field>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="controls_if" id="codexpad_button_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_button_state" id="codexpad_button_state">
+                            <field name="BUTTON">BUTTON_CROSS_A</field>
+                            <field name="STATE">holding</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="controls_if" id="codexpad_axis_changed_if">
+                            <value name="IF0">
+                              <block type="mpython_codexpad_axis_changed" id="codexpad_axis_changed">
+                                <field name="AXIS">AXIS_LEFT_STICK_X</field>
+                                <value name="THRESHOLD">
+                                  <shadow type="math_number" id="codexpad_threshold">
+                                    <field name="NUM">2</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="codexpad_print_axis">
+                                <value name="TEXT">
+                                  <shadow type="text" id="codexpad_print_text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_codexpad_axis_value" id="codexpad_axis_value">
+                                    <field name="AXIS">AXIS_LEFT_STICK_X</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

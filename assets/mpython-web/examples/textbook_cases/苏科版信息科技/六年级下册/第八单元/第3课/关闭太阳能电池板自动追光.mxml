@@ -1,0 +1,10 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="K1Ip(h{?lX_X:V^TY0gn" x="-112" y="-37">
+    <next>
+      <block type="process_control_solar_auto_track" id="gLTUWP*Rd+B9gYHl=h6I">
+        <field name="open">False</field>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,113 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="ymgGTfG:/jP^h~B;nQ}2">hum</variable>
+  </variables>
+  <block type="educore_wifi" id="E/BvQHRUr-3oMax3Yviw" x="-488" y="-437">
+    <value name="ssid">
+      <shadow type="text" id="u7L.qx?ew0?8`E%C`ubJ">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="D0mZ+C:w;3(%FM+X@L@)">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="kd-WUgds}ykgi{18AFu/">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_mqtt_connect" id="1XyeN7Sh3(zC$Z%;^Di@">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="5"></mutation>
+        <field name="KEY2">client_id</field>
+        <field name="KEY3">user</field>
+        <field name="KEY4">psd</field>
+        <value name="ADD0">
+          <block type="text" id="~xN%0U{vSqF22a9%9NX.">
+            <field name="TEXT">iot.mpython.cn</field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="math_number" id="xEE{2,q^@h,J=]~}6g+v">
+            <field name="NUM">1883</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text" id="whl-q}(SY}VElXJz,`}}">
+            <field name="TEXT">5b47f48499</field>
+          </block>
+        </value>
+        <value name="ADD3">
+          <block type="text" id="M!-]52{HUayq*JQPA5JE">
+            <field name="TEXT">5b47fzdqOL</field>
+          </block>
+        </value>
+        <value name="ADD4">
+          <block type="text" id="am4m$YdIN~)g:0HEV^V9">
+            <field name="TEXT">5b47fQlM9w</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="K7/BorjIO=Ohj,x*L-:E">
+            <statement name="DO">
+              <block type="variables_set" id="aeNyR4_TfJ]{b8{*Wo8!">
+                <field name="VAR" id="ymgGTfG:/jP^h~B;nQ}2">hum</field>
+                <value name="VALUE">
+                  <block type="educore_soil_moisture_init" id="V4~K*bX,l_v,i)P8Of3-">
+                    <value name="pin">
+                      <shadow type="ledong_v2_analog" id="_f1hY=]T}P|-n{8K}N_}">
+                        <field name="ledong_v2_analog">0</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="educore_oled_print" id="x4aV_NcW:)81+Cj!Ujhx">
+                    <value name="txt">
+                      <shadow type="text" id="5uE{}-{OQ2%?6zE{xXYn">
+                        <field name="TEXT">Hello,\n world!</field>
+                      </shadow>
+                      <block type="variables_get" id="t}n]Nv{+FQ2-r#,7#{Oy">
+                        <field name="VAR" id="ymgGTfG:/jP^h~B;nQ}2">hum</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="educore_mqtt_publish" id="4X^N|Ocz:40-h99q*Xj~">
+                        <value name="content">
+                          <shadow type="text" id="th?h5;fC:pg4/l[z7gnQ">
+                            <field name="TEXT">hello</field>
+                          </shadow>
+                          <block type="variables_get" id="];7/Ul`gkSm{FLRBJ{.I">
+                            <field name="VAR" id="ymgGTfG:/jP^h~B;nQ}2">hum</field>
+                          </block>
+                        </value>
+                        <value name="topic">
+                          <shadow type="text" id="ONb}YRTgguQzxvv9-}8^">
+                            <field name="TEXT">5b47faWnhM</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_sleep_ms" id="noGJx?S@x]FvbG=NPBi[">
+                            <field name="ms_us">s</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="I@]45%asG$n9%6tu`5(/">
+                                <field name="NUM">3</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

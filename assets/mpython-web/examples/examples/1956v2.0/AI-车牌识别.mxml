@@ -1,0 +1,78 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="_1956v2_ai_licence_det_rec_init" id="EAcVuJUggt!gD~p00u@V" x="459" y="339">
+    <next>
+      <block type="controls_repeat_forever" id="fMb$/GN%Q7y::b;3qU5~">
+        <statement name="DO">
+          <block type="controls_if" id="Bj1_x4bpFROdW-@girW2">
+            <mutation elseif="2"></mutation>
+            <value name="IF0">
+              <block type="_1956v2_ai_licence_det_rec_has" id="d|S%jmRYNF,OO{##Ssfk">
+                <value name="str">
+                  <shadow type="text" id="@{)/lXmqOBtU~6R?)TwC">
+                    <field name="TEXT">京A88888</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="text_print" id="X*lC$1HZB#K(Bx$|(oMG">
+                <value name="TEXT">
+                  <shadow type="text" id="gl2IxqH4|ddr@7MmEyPH">
+                    <field name="TEXT">识别到京A88888</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF1">
+              <block type="_1956v2_ai_licence_det_rec_has" id="KxZdsH1s_1lqMYJk0Qea">
+                <value name="str">
+                  <shadow type="text" id="TJ.Xm;!l0/5UDeFV5tMd">
+                    <field name="TEXT">粤A88888</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <statement name="DO1">
+              <block type="text_print" id="Ze=O)UJxd;ZIh8+YZyDs">
+                <value name="TEXT">
+                  <shadow type="text" id="{6a;C8Bt/j{()-Q`SFmQ">
+                    <field name="TEXT">识别到京A88888</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF2">
+              <block type="_1956v2_ai_licence_det_rec_has" id="tTT|;T;h$ozQtK$98Kug">
+                <value name="str">
+                  <shadow type="text" id="A$*yja(%9#l7;g5+Upv%">
+                    <field name="TEXT">粤R888G8</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <statement name="DO2">
+              <block type="text_print" id="M4iW1,Hl@!xBQnVCcHO%">
+                <value name="TEXT">
+                  <shadow type="text" id="9cp|fDSNU+qd(?@n1$m0">
+                    <field name="TEXT">粤R888G8</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <next>
+              <block type="mpython_sleep_ms" id="E(H8~R!4NUb]h:;VGLhz">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="]V]V/KO4~Kc+=hfm.elS">
+                    <field name="NUM">0.2</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

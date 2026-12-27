@@ -1,0 +1,33 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="eCu!NEiGcFEC~4#t,j:g">img1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="7`1Wy#q9R:DC{(JAbG$)" x="37" y="62">
+    <next>
+      <block type="new1956_gui_img" id="ug4/g+N@-cMq=(JWZ5?E">
+        <field name="img_size">False</field>
+        <value name="name">
+          <block type="variables_get" id="q2Va(WY}?,r]Zr[fO;)[">
+            <field name="VAR" id="eCu!NEiGcFEC~4#t,j:g">img1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="a1(jyW9D[.~=ic$y;NRF">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="6**|izu16Ug248;lOTF`">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="file">
+          <shadow type="text" id="AKs=IiQD~svXY_*;rzb$">
+            <field name="TEXT">img.jpg</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

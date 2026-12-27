@@ -1,0 +1,347 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="xb@]gOq%=f}M$4WKIKr^">_siot</variable>
+    <variable id=":*Y$|EXSfy:l(g(IT$#{">current_a</variable>
+    <variable id="vx8g045{]U,gm$$zmjB6">change_a</variable>
+    <variable id="N0Aifq/Q0:::Uq=8pBFB">motionless_T</variable>
+  </variables>
+  <block type="procedures_defnoreturn" id="~JVXkISv=BlYpDM+xAcW" x="-962" y="88">
+    <field name="NAME">连接WiFi和MQTT</field>
+    <statement name="STACK">
+      <block type="hunan_mpython3_init_wifi" id="1r6wOPK!|YT^uT!{[}8S">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="`1dF,Y.tkOWlY1kLMlNQ">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="T[MzB~q)h,@Tg123*8Zr"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id=")T/W?#W.gG6[.kqQ+5JG">
+                <value name="message">
+                  <shadow type="text" id="JQ)twpd.CIwqi?8gPe(H">
+                    <field name="TEXT">Wi-Fi连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="Zqua:D05{JKa7;u6G)vu">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="h?rOH4*Pe,Q4MEtzRW|0">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="3}u`w7k@Ym#I~YLjiVlp">
+                        <field name="TEXT">userA1</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="VqxXgM0Kj9-+xoc4ywag">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="12GZ??9zz]YOm4Lu$R`-">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="J8nX}1j8QP|l^veu/rJ[">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="1P(x7-Ka4vci`j%#@Gve">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="*#pX7X5kkFp~E}R0MGrE">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="Tty1;lyVjgZE}v29%m.1"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="46XwZZ=|R:cUpT_IV4?T">
+                                <value name="message">
+                                  <shadow type="text" id="o9sfIz2F-(;eD+XW[et+">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="I,8,js$w9r*vj@mhM~ri">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="variables_set" id="9(6=(kPx^lxH?Y!RbFH$">
+                                    <field name="VAR" id="N0Aifq/Q0:::Uq=8pBFB">motionless_T</field>
+                                    <value name="VALUE">
+                                      <block type="math_number" id="~`*q*vRT4LqGj0k~rK60">
+                                        <field name="NUM">0</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="hunan_mpython_main" id="Se3h.NdU0uZ^}7}bYAbL" x="-437" y="63">
+    <next>
+      <block type="variables_set" id=")H#y.SSW23)|OIECmoWJ">
+        <field name="VAR" id="xb@]gOq%=f}M$4WKIKr^">_siot</field>
+        <value name="VALUE">
+          <block type="logic_null" id="7x[fL8!36DJ5C]bWlHki"></block>
+        </value>
+        <next>
+          <block type="procedures_callnoreturn" id="QUwGkRrEo},]e5eWA(s1">
+            <mutation name="连接WiFi和MQTT"></mutation>
+            <next>
+              <block type="hunan_loop" id="rthyao1e~VK@mA3Cn[x$">
+                <statement name="DO">
+                  <block type="variables_set" id="[C`_B/RxgFE!p;cGr8JK">
+                    <field name="VAR" id=":*Y$|EXSfy:l(g(IT$#{">current_a</field>
+                    <value name="VALUE">
+                      <block type="hunan_mpython_accelerometer_get" id="iMn]{!XigP^Cg~T9oMeE">
+                        <field name="axis">STRENGTH</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="hunan_wait_seconds" id="u0/KgNNEAgofST(Y_vsD">
+                        <value name="TIME">
+                          <shadow type="math_number" id="7;^H.eo7qvAwp=a$~7.#">
+                            <field name="NUM">0.1</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="ddfyc%6MPR,P%U*-[pUh">
+                            <field name="VAR" id="vx8g045{]U,gm$$zmjB6">change_a</field>
+                            <value name="VALUE">
+                              <block type="hunan_math_abs" id="?7tXMJHCM@:V[Y|Hli7f">
+                                <value name="NUM">
+                                  <shadow type="math_number" id="G-.Z!8%CNF3kKWugc(yv">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="hunan_math_reduce" id="J-i_%J)xshT/gFw[LJe}">
+                                    <value name="A">
+                                      <shadow type="math_number" id="G2W1U3uZXpYbv^nBBqA-">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="hunan_mpython_accelerometer_get" id=".0$y_v%-%e/L%w/*uP@G">
+                                        <field name="axis">STRENGTH</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="1VC52mfS8`#ZW((QTJ)B">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="variables_get" id="3(fPO;lX-*|Rjv1NFVuj">
+                                        <field name="VAR" id=":*Y$|EXSfy:l(g(IT$#{">current_a</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="hunan_if" id="PWW0kKhG$WNwE_]yEgN[">
+                                <value name="IF0">
+                                  <block type="hunan_logic_compare" id="@|.JbM+wPwGOwRyzov1m">
+                                    <field name="OP">GT</field>
+                                    <value name="A">
+                                      <shadow type="math_number" id="[lH=rC#h$Alk08f[kXtV">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="variables_get" id="-FPg%*P~vb[6S=}d+6;-">
+                                        <field name="VAR" id="vx8g045{]U,gm$$zmjB6">change_a</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="g(KS}w.u[kJM2K~)aBfs">
+                                        <field name="NUM">2000</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="hunan_mpython_set_rgb_list_color" id="S$2j5JKCoL?E6y]hfgl8">
+                                    <field name="COLOUR">#ff0000</field>
+                                    <value name="num">
+                                      <shadow type="hunan_mpython_rgb_list" id="t:X{4i/Z=.f4QI$nXW[z">
+                                        <field name="rgb_list">-1</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_for" id="w~8OZ$%)r%(=2y]N:v1|">
+                                        <value name="TIMES">
+                                          <shadow type="math_number" id="vvBZ8Q:g?[NxniX48@^d">
+                                            <field name="NUM">30</field>
+                                          </shadow>
+                                        </value>
+                                        <statement name="DO">
+                                          <block type="variables_set" id="M?uZdnF_Jd$`(z+qFE?H">
+                                            <field name="VAR" id=":*Y$|EXSfy:l(g(IT$#{">current_a</field>
+                                            <value name="VALUE">
+                                              <block type="hunan_mpython_accelerometer_get" id="`.s}QsT^Z(/`AHPbHNB3">
+                                                <field name="axis">STRENGTH</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="hunan_wait_seconds" id="q.fkozhIt5kv-DaJ?vD0">
+                                                <value name="TIME">
+                                                  <shadow type="math_number" id="gSu4.d~bvKT)KmN#nEAJ">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="variables_set" id="(I.?-T+i#`HmSNj(K-4N">
+                                                    <field name="VAR" id="vx8g045{]U,gm$$zmjB6">change_a</field>
+                                                    <value name="VALUE">
+                                                      <block type="hunan_math_abs" id="evZ;52pr[Al/.295%W}s">
+                                                        <value name="NUM">
+                                                          <shadow type="math_number" id="X_4xOmF9nj`-OV)wUwgb">
+                                                            <field name="NUM">1</field>
+                                                          </shadow>
+                                                          <block type="hunan_math_reduce" id="@,BGu)Q}lz92o5^x(Suf">
+                                                            <value name="A">
+                                                              <shadow type="math_number" id="K!`mjP0qx0EUQC$B+0dd">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                              <block type="hunan_mpython_accelerometer_get" id="Qtmp@yxVrIq}O]T4jjPr">
+                                                                <field name="axis">STRENGTH</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <shadow type="math_number">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="B@lR0_l1f)U};%EV5S,m">
+                                                                <field name="VAR" id=":*Y$|EXSfy:l(g(IT$#{">current_a</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="hunan_if" id="vSt2[*tAJs`}abc=Rk$I">
+                                                        <value name="IF0">
+                                                          <block type="hunan_logic_compare" id="nee/eC+a%|]F3kHm:-J`">
+                                                            <field name="OP">LTE</field>
+                                                            <value name="A">
+                                                              <shadow type="math_number">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="LprJTkL[xPh#mY8=5pn#">
+                                                                <field name="VAR" id="vx8g045{]U,gm$$zmjB6">change_a</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <shadow type="math_number" id="dluPdse{TCqwn5n|w[Pr">
+                                                                <field name="NUM">100</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <statement name="DO0">
+                                                          <block type="math_change" id="teTdx5_+1jv|_+`aZ*i%">
+                                                            <field name="VAR" id="N0Aifq/Q0:::Uq=8pBFB">motionless_T</field>
+                                                            <value name="DELTA">
+                                                              <shadow type="math_number" id=".^l@b2@5~a_,:]H8pS(:">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </statement>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="hunan_if" id="6)4-d0*-J:B?aWChUcK*">
+                                    <mutation else="1"></mutation>
+                                    <value name="IF0">
+                                      <block type="hunan_logic_compare" id="Fz:V;4]hBkK^1[Ueuj6E">
+                                        <field name="OP">GT</field>
+                                        <value name="A">
+                                          <shadow type="math_number" id=")A~/07$0(F{%Y0qGH(5`">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="`cbgg*oqzf+aarx}9ImD">
+                                            <field name="VAR" id="N0Aifq/Q0:::Uq=8pBFB">motionless_T</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="HdlC1@%1`XkH^wdv2:eL">
+                                            <field name="NUM">25</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="hunan_mpython_siot_publish_to" id="1rD@zQ2itydPL2|KqS3b">
+                                        <value name="MESSAGE">
+                                          <shadow type="text" id="Di;q?|]64D7[k7PdV.kp">
+                                            <field name="TEXT">sos</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="TOPIC">
+                                          <shadow type="text" id="[@6c0-Qn[EVvvrF0E-#v">
+                                            <field name="TEXT">求助/摔倒</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="hunan_wait_seconds" id="AtLkbJ)$:ExspG4/`NmO">
+                                            <value name="TIME">
+                                              <shadow type="math_number" id="lu/`M6K]tl;!}+Z1!kED">
+                                                <field name="NUM">2</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <statement name="ELSE">
+                                      <block type="hunan_mpython_off_rgb_list" id="S$8=(C4x}C2Yjvlyp%DZ">
+                                        <value name="num">
+                                          <shadow type="hunan_mpython_rgb_list" id="oLQ/`1y5h7C0fgmk^/kG">
+                                            <field name="rgb_list">-1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

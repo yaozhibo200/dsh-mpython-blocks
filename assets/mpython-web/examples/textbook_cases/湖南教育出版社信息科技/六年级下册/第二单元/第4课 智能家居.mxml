@@ -1,0 +1,270 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="-[-N,8FUolJ)~y)fAkbj">deng</variable>
+  </variables>
+  <block type="mpython_main" id="5wef?BMrWqM--b`0ht/q" x="-248" y="-316">
+    <next>
+      <block type="mpython3_init_wifi" id="Q:b5lXk%o3v#j/8ZjrIC">
+        <field name="ssid">盛思科教</field>
+        <field name="password">labplus2024</field>
+        <next>
+          <block type="mqtt_labplusiot_setup" id="`W5.%lpcDbkG%K%XAzEd">
+            <value name="client_id">
+              <shadow type="text" id="6/wa+45;7@L*%kq%fuz=">
+                <field name="TEXT">a73ac735a0</field>
+              </shadow>
+            </value>
+            <value name="user">
+              <shadow type="text" id="$q8)!m4).5Nh3@S2V-#+">
+                <field name="TEXT">a73acrx5hF</field>
+              </shadow>
+            </value>
+            <value name="password">
+              <shadow type="text" id="0nvBB}sW5,fjKdl2}htK">
+                <field name="TEXT">a73acNm7N6</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mqtt_connect" id="(]m4+EGLsB]L=-$-A8GA">
+                <next>
+                  <block type="mpython_neopixel_init" id="la8W#Eza5V5p]Ei{Yhe#">
+                    <field name="neopixel_name">my_rgb</field>
+                    <value name="analogP_IO">
+                      <shadow type="pwm_pin" id="$Bu+3iS+ULbIh)+@=`xO">
+                        <field name="pwm_pin">15</field>
+                      </shadow>
+                    </value>
+                    <value name="n">
+                      <shadow type="math_number" id="VuIR8LpaFSJ-ZNCV_rf@">
+                        <field name="NUM">7</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="LeDong_servo" id="V9uU3U*IhG]hpXKYCT=[">
+                        <value name="pwm_pin">
+                          <shadow type="set_analog" id="5{d6[t;ZZTu]:ozc-H6A">
+                            <field name="set_analog">16</field>
+                          </shadow>
+                        </value>
+                        <value name="servo_angle">
+                          <shadow type="math_number" id="T@va6#EtbVsJLn}U/_,z">
+                            <field name="NUM">90</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_bluebit_mp3_1_init" id="yra|V?*N);];h.|f@7jV">
+                            <field name="COMNUM">2</field>
+                            <value name="mp3_tx">
+                              <shadow type="uart_tx_pin" id="-,Y`C6-m#v*:[Zxd{=?u">
+                                <field name="uart_tx_pin">14</field>
+                              </shadow>
+                            </value>
+                            <value name="mp3_rx">
+                              <shadow type="mp3_uart_rx_pin" id="$eAAS;k~wOZ%I[|X:9Fl">
+                                <field name="uart_rx_pin">-</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_bluebit_mp3_1_volume" id="zPJjihj2,4iU@`Jgn|9v">
+                                <field name="COMNUM">2</field>
+                                <value name="volume_level">
+                                  <shadow type="math_number" id="5rj.!C@YU:1g6(Nf253~">
+                                    <field name="NUM">30</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mqtt_received_from_topic" id="eKybbc%Zv;J,^v~i*x|h">
+                                    <field name="topic">a73acuhWVG</field>
+                                    <statement name="DO">
+                                      <block type="text_print" id="nvc$nQg~CT0B-O`e`{vh">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="Oc6T9qt:@Ua.I`}Jys7W">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="mqtt_message" id="=IQfZw5q5,tS#%n@36dc"></block>
+                                        </value>
+                                        <next>
+                                          <block type="variables_set" id="n0Yl!Li(WZ-|zHy6=;m[">
+                                            <field name="VAR" id="-[-N,8FUolJ)~y)fAkbj">deng</field>
+                                            <value name="VALUE">
+                                              <block type="math_convert" id="Zfv}RA(L`o62w,;07jdn">
+                                                <field name="TYPE0">int</field>
+                                                <value name="INPUT0">
+                                                  <block type="mqtt_message" id="Ku:|DF_-YP?U`=#?2Piw"></block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_neopixel_all" id="Y6pQ=I$k/O|G+]=jS,*X">
+                                                <field name="neopixel_name">my_rgb</field>
+                                                <value name="r">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">255</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="TC*UH0i]]DRW_,ZoI~I%">
+                                                    <field name="VAR" id="-[-N,8FUolJ)~y)fAkbj">deng</field>
+                                                  </block>
+                                                </value>
+                                                <value name="g">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">50</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="#~uE+@qRR_yh7x5pz7k*">
+                                                    <field name="VAR" id="-[-N,8FUolJ)~y)fAkbj">deng</field>
+                                                  </block>
+                                                </value>
+                                                <value name="b">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">0</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="61OK;c/HK46OGPb9j]|L">
+                                                    <field name="VAR" id="-[-N,8FUolJ)~y)fAkbj">deng</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_neopixel_show" id="t#R7_+09;UKvn(QOc+wz">
+                                                    <field name="neopixel_name">my_rgb</field>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="mqtt_received_from_topic" id="Ld~.V)/bI`7g+T*)l9Kc">
+                                        <field name="topic">a73acJVNTw</field>
+                                        <statement name="DO">
+                                          <block type="controls_if" id="CpyNETZx!#I2g/..h#Rd">
+                                            <value name="IF0">
+                                              <block type="logic_compare" id="CG7=;@E*^}SB(41V,f0@">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="mqtt_message" id="P].u*vrBL-`^8K.P::91"></block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="text" id="Vh~$ruJceDP%l%5hqo?9">
+                                                    <field name="TEXT">播放</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="mpython_bluebit_mp3_1_play_song" id="K3Cze.E#@h+;2S^-3^kz">
+                                                <field name="COMNUM">2</field>
+                                                <value name="song_order">
+                                                  <shadow type="math_number" id="K%5(c,X`j3XKIbW2BA+k">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                            <next>
+                                              <block type="controls_if" id="eqwjEHASxr[Iqpt!)]9P">
+                                                <value name="IF0">
+                                                  <block type="logic_compare" id=",`uN}51(M7=ueorD+t+A">
+                                                    <field name="OP">EQ</field>
+                                                    <value name="A">
+                                                      <block type="mqtt_message" id="ok{~{RkjZ:88yOkt}Z3N"></block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="text" id="my$32lE#Jgj+[o8Sh,^%">
+                                                        <field name="TEXT">停止</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="mpython_bluebit_mp3_1_cmd" id="`C)g))gPZZwqsA*^iP`R">
+                                                    <field name="cmd">stop</field>
+                                                    <field name="COMNUM">2</field>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="controls_if" id="kFK7|yx!_DQM!xP?t.Y,">
+                                                    <value name="IF0">
+                                                      <block type="logic_compare" id="v?qgr%T]IBM{.FIJHb[@">
+                                                        <field name="OP">EQ</field>
+                                                        <value name="A">
+                                                          <block type="mqtt_message" id="=+}.vGiGb=I4B:q?c}Bg"></block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="text" id="VzSJWN,E35ID7wjwAW0u">
+                                                            <field name="TEXT">开门</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="LeDong_servo" id="kw#T-5|3k^0MMdcnA]*L">
+                                                        <value name="pwm_pin">
+                                                          <shadow type="set_analog" id="su`K*m?N81B3vJXsbmPg">
+                                                            <field name="set_analog">16</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="servo_angle">
+                                                          <shadow type="math_number" id="DH|zv96)4_c6MD|s6+!x">
+                                                            <field name="NUM">30</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </statement>
+                                                    <next>
+                                                      <block type="controls_if" id="r{%PLf,w`dL_e4ZI_z0-">
+                                                        <value name="IF0">
+                                                          <block type="logic_compare" id="@5m}U}7-.BE=bvGkg/`H">
+                                                            <field name="OP">EQ</field>
+                                                            <value name="A">
+                                                              <block type="mqtt_message" id="hDxRzSTHa+mhcqm{Jhe8"></block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="text" id="-EgY4ZzYu$KrWGl3%gy(">
+                                                                <field name="TEXT">关门</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <statement name="DO0">
+                                                          <block type="LeDong_servo" id="uD8EZaj0-q|6aC3Pxh3j">
+                                                            <value name="pwm_pin">
+                                                              <shadow type="set_analog" id="1qAWVF5HgvV@KWZGc+bY">
+                                                                <field name="set_analog">16</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="servo_angle">
+                                                              <shadow type="math_number" id="y7;}y7/.V,/C#:8v)YJW">
+                                                                <field name="NUM">90</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </statement>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

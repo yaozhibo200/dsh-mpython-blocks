@@ -1,0 +1,281 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="K`@lXP$pR9MM`50)g@!Z">i</variable>
+  </variables>
+  <block type="procedures_defnoreturn" id="5;/YMKUf|StAjln2^GyK" disabled="true" x="-237" y="-813">
+    <field name="NAME">INSCRIBED_CIRCLE</field>
+    <statement name="STACK">
+      <block type="mpython_display_shape_circle" id="[iqTl^@{BR,=X5Y:TSM2">
+        <field name="state">1</field>
+        <field name="shape">fill_circle</field>
+        <value name="x">
+          <shadow type="math_number" id="af|_tYPLdOPlrhl)pa$R">
+            <field name="NUM">64</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="#~yz_IM=^-W)i/S1+2cX">
+            <field name="NUM">32</field>
+          </shadow>
+        </value>
+        <value name="radius">
+          <shadow type="math_number" id=":)_*[DtN8OQSY,hHBRcn">
+            <field name="NUM">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_shape_circle" id="6ZoV^Ep,f:@mYFxk3a2B">
+            <field name="state">0</field>
+            <field name="shape">fill_circle</field>
+            <value name="x">
+              <shadow type="math_number" id=".+U:C{IiS$uX~XJo+a8,">
+                <field name="NUM">64</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="g@[P?+UO6%4d49grI7C.">
+                <field name="NUM">32</field>
+              </shadow>
+            </value>
+            <value name="radius">
+              <shadow type="math_number" id="QrH!{S8zAAyt?-:)4;Vu">
+                <field name="NUM">14</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_shape_circle" id="U+}^W.je,;=qvH_+bKAU">
+                <field name="state">1</field>
+                <field name="shape">circle</field>
+                <value name="x">
+                  <shadow type="math_number" id="^0A,bzy,iUmqLc,wRBey">
+                    <field name="NUM">64</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="nJW;cwwj[d{q3^`gVGUn">
+                    <field name="NUM">32</field>
+                  </shadow>
+                </value>
+                <value name="radius">
+                  <shadow type="math_number" id="exhuV_mfP6!*pK`fj6^]">
+                    <field name="NUM">5</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="!/o8!nqf4S_e!`}@oDaf"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="procedures_defnoreturn" id="VQDS%^tg91ZN.1CvCGvz" x="-237" y="-587">
+    <field name="NAME">CIRCLE</field>
+    <statement name="STACK">
+      <block type="mpython_display_fill" id="K9wS7$W_I][R:4RgZRgY">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="controls_for" id="01]oHcdu|SS$5V}Gx?@I">
+            <field name="VAR" id="K`@lXP$pR9MM`50)g@!Z">i</field>
+            <value name="FROM">
+              <shadow type="math_number" id="v-(]6Q%mM$bi#WfLPr2Z">
+                <field name="NUM">0</field>
+              </shadow>
+            </value>
+            <value name="TO">
+              <shadow type="math_number" id="Ru??Fz!@m(+4]gilES4*">
+                <field name="NUM">360</field>
+              </shadow>
+            </value>
+            <value name="BY">
+              <shadow type="math_number" id="XU+#SPJ$75ONurOG?!~`">
+                <field name="NUM">30</field>
+              </shadow>
+            </value>
+            <statement name="DO">
+              <block type="mpython_display_shape_circle" id="8.8O}~F,V8HE=},=(@s}" inline="false">
+                <field name="state">1</field>
+                <field name="shape">circle</field>
+                <value name="x">
+                  <shadow type="math_number" id="HM:ZcX)$r~MEgCE|2r4,">
+                    <field name="NUM">64</field>
+                  </shadow>
+                  <block type="math_arithmetic" id="Up{ti|?N02=ieyKtWfFM">
+                    <field name="OP">ADD</field>
+                    <value name="A">
+                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number" id="RRq%RihkY!r).*A(~0V9">
+                        <field name="NUM">1</field>
+                      </shadow>
+                      <block type="math_convert" id="ja^9:`ORHioK$#YS4[:@">
+                        <field name="TYPE0">int</field>
+                        <value name="INPUT0">
+                          <block type="math_arithmetic" id="Kk|)g;Ogd]}J|@W$d?[)">
+                            <field name="OP">MULTIPLY</field>
+                            <value name="A">
+                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number" id="`7lsaRZN#.}s`N9S)azm">
+                                <field name="NUM">1</field>
+                              </shadow>
+                              <block type="math_trig" id="7.3Q|J@!4QQMygF5EGR8">
+                                <field name="OP">SIN</field>
+                                <value name="NUM">
+                                  <shadow type="math_angle" id="y35T^exonMwWT}c;Spkq">
+                                    <field name="angle">45</field>
+                                  </shadow>
+                                  <block type="variables_get" id="~)b8#`ijmtN7z%Be7Bn$">
+                                    <field name="VAR" id="K`@lXP$pR9MM`50)g@!Z">i</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <shadow type="math_number" id="qo:Pc78Xf?:Zgd!6Op`9">
+                                <field name="NUM">10</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <shadow type="math_number" id="A9*RIwe{MgÂ$H$;NP(">
+                        <field name="NUM">64</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="rkCX]#mm_Pp+Kn-qKD~~">
+                    <field name="NUM">32</field>
+                  </shadow>
+                  <block type="math_arithmetic" id="C2aUF+Z2Nr`v#kElH4Sm">
+                    <field name="OP">ADD</field>
+                    <value name="A">
+                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number" id="aGc~{H|7db:jbG|C`r:K">
+                        <field name="NUM">1</field>
+                      </shadow>
+                      <block type="math_convert" id="(jeaYH,Y20@xXC-QxdCI">
+                        <field name="TYPE0">int</field>
+                        <value name="INPUT0">
+                          <block type="math_arithmetic" id=":778sOJ~q1qkIR+B;X1Q">
+                            <field name="OP">MULTIPLY</field>
+                            <value name="A">
+                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number" id="o*{Tk%aQBn-5$k~az~-+">
+                                <field name="NUM">1</field>
+                              </shadow>
+                              <block type="math_trig" id="o(~x^:vT9LL.Swf!smY:">
+                                <field name="OP">COS</field>
+                                <value name="NUM">
+                                  <shadow type="math_angle" id="y35T^exonMwWT}c;Spkq">
+                                    <field name="angle">45</field>
+                                  </shadow>
+                                  <block type="variables_get" id="npkGG@T9T@*A[B8}GL]0">
+                                    <field name="VAR" id="K`@lXP$pR9MM`50)g@!Z">i</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <shadow type="math_number" id="RMZ!O_Ia9LdsMPGCuBqX">
+                                <field name="NUM">10</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <shadow type="math_number" id="3D{A!n)IPQN-H][d?ulL">
+                        <field name="NUM">32</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+                <value name="radius">
+                  <shadow type="math_number" id="M-*O,v$LR2941ATFT_Zi">
+                    <field name="NUM">20</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="]9$vbo%R7E.bTBWfaGRT">
+                    <next>
+                      <block type="mpython_sleep_ms" id="jP$K}_oSB!:aXN@4/{]=">
+                        <field name="ms_us">ms</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="Ni*kC?RnfT/eX2x-xEN7">
+                            <field name="NUM">500</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="[YxhQw2RU9]aNa@=Kk}K">
+                            <value name="IF0">
+                              <block type="mpython_button_is_pressed" id="CWB@.Ic6z=AcV,l]G8)h">
+                                <field name="button">b</field>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="mpython_machine_reset" id="o[$ehu~JB{sha^TlQcJw"></block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="procedures_callnoreturn" id="usuhz9AbNP(3ntyqHVBA" disabled="true">
+                <mutation name="INSCRIBED_CIRCLE"></mutation>
+                <next>
+                  <block type="controls_if" id="yhy_%QK$Qrxe-T^TTa|M">
+                    <value name="IF0">
+                      <block type="logic_compare" id="ZtXR/E77U~ER,OP;a?RP">
+                        <field name="OP">EQ</field>
+                        <value name="A">
+                          <block type="variables_get" id="L*^!e$8UAB~+CRQXUQ4O">
+                            <field name="VAR" id="K`@lXP$pR9MM`50)g@!Z">i</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="LY6+zz2+jkr@r22w/[Ec">
+                            <field name="NUM">360</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_sleep_ms" id="%q7WZh{EEGsl+BYeDo5d">
+                        <field name="ms_us">ms</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="b~-Lr[_Caj0L[vzA?1g.">
+                            <field name="NUM">3000</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="procedures_callnoreturn" id="+he?oRhPO2dxIOKt(rjA">
+                            <mutation name="CIRCLE"></mutation>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython_Interrupt_AB" id="p,64^{V8Ph4(mlOob]_}" x="-237" y="38">
+    <field name="button">button_a</field>
+    <field name="action">down</field>
+    <statement name="DO">
+      <block type="procedures_callnoreturn" id="+1u_.Bb^KGS1;Q^l.U%k">
+        <mutation name="CIRCLE"></mutation>
+      </block>
+    </statement>
+  </block>
+</xml>

@@ -1,0 +1,67 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="f:zZq%Y?iKyeU#E}l!q2" x="-237" y="-412">
+    <next>
+      <block type="mpython3_init_wifi" id="58E)+u)Re%C$cp^Lh`O$">
+        <field name="ssid"></field>
+        <field name="password"></field>
+        <next>
+          <block type="mpython3_ntptime_settime" id="SQ[t112@r#$A)0QMEpZv">
+            <field name="timezone">8</field>
+            <value name="server">
+              <block type="mpython_ntp_server" id="q,h?SeK:#vkeQ{2-*`5Z">
+                <field name="SERVER">"time.windows.com"</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="p?$wS;Q*cT0!j4E4hg:*">
+                <statement name="DO">
+                  <block type="mpython_display_fill" id="?lGU`t,t7$OGRm]uh(8e">
+                    <field name="display_fill">fill(0)</field>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="sOm#x.x0bB0#Esoi%.z`">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="f%NVxTN4Gl?O0!qG(wqy">
+                            <field name="mpython_4_lines">1</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id=")2d.8vA7BdS]DS)J$cBm">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="mpython_wifi_get_date" id="SI.hN#WtzT7_+mqsWk7~"></block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="(2K@1(~?JFR2zPULBjcl">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="y.dyuRz^vK?1Lq{7f?($">
+                                <field name="mpython_4_lines">2</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="s]1T),J%||mC0)Xqg++A">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="mpython_wifi_get_time" id="xNSk[J*yt*6j??AqCS|t"></block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="1]@W`GKhh.p6mxd/enCp"></block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

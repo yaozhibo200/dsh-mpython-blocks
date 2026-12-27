@@ -1,0 +1,141 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="S^a0^X.RBxaawV!]qPRI" x="-362" y="-512">
+    <next>
+      <block type="controls_repeat_forever" id="Y_T`))}hK~wGBJ$KCU^-">
+        <statement name="DO">
+          <block type="mpython_display_fill" id="~]FnZRv2{fWfkhW6Ui:W">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="!@6]G(]p@%iMcenk^ae[">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="2zN(H4pc$C!-``O#,*#k">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id="%FR[~mbEpTcJR.Rt|klW">
+                    <mutation items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="QTbH{Ij+VJ(Jt!~c+60?">
+                        <field name="TEXT">当前响度：</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="mpython_read_sound" id="GE9Z!-6NLpnt?`q~g}-N"></block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="4MW|~t9{RGW)O}Ci5.@0">
+                    <next>
+                      <block type="controls_if" id="c.x#^07mJV2,?Vc=ku#)">
+                        <value name="IF0">
+                          <block type="logic_compare" id="Rp$b%j#D]dSLMA@w]el~">
+                            <field name="OP">GT</field>
+                            <value name="A">
+                              <block type="mpython_read_sound" id="[Pm^ZW?6UHWQSxyE?iz/"></block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="QPBWRBA$/tA4aZM1as{6">
+                                <field name="NUM">1000</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="mpython_display_fill" id="KUf,*+nco!Wzs|^%XyI*">
+                            <field name="display_fill">fill(0)</field>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id="t]B!RC|Klg_|QPqvZp{?">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="ptX}ldruunJWkaK6:x6I">
+                                    <field name="mpython_4_lines">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="$|fqCsDa/!Fi{t?#+pPj">
+                                    <field name="TEXT">Hello, world!</field>
+                                  </shadow>
+                                  <block type="text_join" id="JGlOQ}5Qb|wNi$-$Ard!">
+                                    <mutation items="2"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="smdjx8jb+,1rynxvGVN8">
+                                        <field name="TEXT">当前响度：</field>
+                                      </block>
+                                    </value>
+                                    <value name="ADD1">
+                                      <block type="mpython_read_sound" id="KgDa+$.jK4!J,fTlRC_;"></block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="9Tg:|`_*=2us46taPm9s">
+                                    <next>
+                                      <block type="mpython_set_rgb_list_number" id="54,s!/7Jw6k@DDcZU0g(">
+                                        <value name="num">
+                                          <shadow type="mpython_rgb_list" id="[=P+_1d::?$U=~-*/mXf">
+                                            <field name="rgb_list">-1</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="r">
+                                          <shadow type="math_number" id="u!OM;y!eKLhUcDU9(NkQ">
+                                            <field name="NUM">255</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="g">
+                                          <shadow type="math_number" id="-!1fyZ*@#FDy{gCr(2^X">
+                                            <field name="NUM">255</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="b">
+                                          <shadow type="math_number" id="qDWRXeJdy^omsG/oW]f}">
+                                            <field name="NUM">255</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_sleep_ms" id="Mm8063hM_4Ud.(YK*,/`">
+                                            <field name="ms_us">s</field>
+                                            <value name="duration">
+                                              <shadow type="math_number" id="u^;ap._2qG%8CHy+#FlS">
+                                                <field name="NUM">2</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_off_rgb_list" id="e.kt`dNCF=oaVh~.ep%D">
+                                                <value name="num">
+                                                  <shadow type="mpython_rgb_list" id="qrT7k_{GTw6jg1`j{fy;">
+                                                    <field name="rgb_list">-1</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

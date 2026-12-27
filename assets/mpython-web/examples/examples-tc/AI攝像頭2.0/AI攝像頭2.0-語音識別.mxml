@@ -1,0 +1,147 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_2_uart_init" id="Rco=u/uB2-{5v$3p4BOc" x="-163" y="-362">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="?BwU:i5EW]Vy}s~v{flF">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="+D^SFO_j8A77#roO?Hjb">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_AIcamera_asr_init" id="/c#|vwl{cnabj;}c8.0P">
+        <next>
+          <block type="mpython_AIcamera_asr_add_config" id="KxbLoja+eT#myC[k4t#`">
+            <value name="key">
+              <shadow type="text" id="Ymu[b2E]ro*$Gh6m(JOK">
+                <field name="TEXT">kai-deng</field>
+              </shadow>
+            </value>
+            <value name="id">
+              <block type="math_number" id="4XK:}!Wc5+}gj{9ovHcf">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_AIcamera_asr_add_config" id="4:DStHn3#ZSqH=+f41[Z">
+                <value name="key">
+                  <shadow type="text" id="kAgLHi.^W+[%*?CI0%%|">
+                    <field name="TEXT">guan-deng</field>
+                  </shadow>
+                </value>
+                <value name="id">
+                  <block type="math_number" id="TUiqE%9wWfZZ:VgVAvE(">
+                    <field name="NUM">1</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_AIcamera_asr_start" id="d+9iY]*eiT.I|nu,njZ(">
+                    <next>
+                      <block type="controls_repeat_forever" id="|Sw6ohmcJ~rblbJz~3Z7">
+                        <statement name="DO">
+                          <block type="mpython_AIcamera_asr_recognize" id="Wcz!=50h90{aEN.Zi8U@">
+                            <next>
+                              <block type="controls_if" id="]c@yV*LQLEsP*p#d/[[i">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="$.6bt$GWZh`p6%]rh}Y0">
+                                    <field name="OP">NEQ</field>
+                                    <value name="A">
+                                      <block type="mpython_AIcamera_asr_result" id="0Tq7X^Cb.g=a5i*nN=:("></block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="logic_null" id="`@eE]C,B,h,~,yPTuIQb"></block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="text_print" id="(iO@8j[]Co2gYl:N!^%8">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="KN2{WOS4)r)STPgw4C0N">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_asr_result" id="!KF.4FB,vyrLow4HvD~:"></block>
+                                    </value>
+                                    <next>
+                                      <block type="controls_if" id="4.oX`!_Y9RSFEMX~rW=1">
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="VNY-vbtn+lkymXtRq4^J">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="mpython_AIcamera_asr_result" id="k!h|~oz=FE6hX1Xvo9tS"></block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="rK_TvJfN;FI[vFdfroQ?">
+                                                <field name="NUM">0</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_set_rgb_list_color" id="$Y`v@@QS4ur^Z{KFf?-v">
+                                            <field name="COLOUR">#33cc00</field>
+                                            <value name="num">
+                                              <shadow type="mpython_rgb_list" id=")GYvjdPh%M|_7!p}6dVL">
+                                                <field name="rgb_list">-1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="controls_if" id="{3r[7lRg@T;#=)cu}Q0U">
+                                            <value name="IF0">
+                                              <block type="logic_compare" id="PP/.s8B,|M.|+$qYpLHc">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="mpython_AIcamera_asr_result" id="E(yb/#X4f,zCUx27]qRn"></block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="?hVC.#__@;Cd!iwpW=0k">
+                                                    <field name="NUM">1</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="mpython_off_rgb_list" id="XFQUo[U}rd78C?BS@n3t">
+                                                <value name="num">
+                                                  <shadow type="mpython_rgb_list" id="YC(rXXuGX_N]x[HeSpJe">
+                                                    <field name="rgb_list">-1</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mpython_sleep_ms" id=",=+PQAHN|$zCsnN`[NE`">
+                                    <field name="ms_us">ms</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="+EfyXR5wEnKUWUkl/]/+">
+                                        <field name="NUM">20</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

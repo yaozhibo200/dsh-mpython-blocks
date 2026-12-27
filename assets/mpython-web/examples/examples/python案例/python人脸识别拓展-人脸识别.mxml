@@ -1,0 +1,70 @@
+<!--mPythonType:1-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpythons_FaceAI_recognition_database_clear" id="~4FHucPbcf/vxLrA-/dt" x="137" y="192">
+    <next>
+      <block type="mpythons_FaceAI_face_shoot_result" id="-iCFX35;vzL]I`YuTvr]">
+        <value name="ssid">
+          <shadow type="text" id="l3wDopFQqJ1C+@?BU_hR">
+            <field name="TEXT">NAME</field>
+          </shadow>
+        </value>
+        <value name="index">
+          <shadow type="math_number" id="=%J4Pdx?7Z4.Q=2(q:IC">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpythons_FaceAI_recognition_cap_release" id="]T;}GnEPm86eKfE:BS=G">
+            <next>
+              <block type="mpythons_FaceAI_recognition_vedio_return" id="VYa%Zc`C;HY-/D23$skl">
+                <value name="index">
+                  <shadow type="math_number" id="M37t#`?O?e)?qVxgsL)Z">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="gFLl0W6P9tIuD?A*IuA*">
+                    <statement name="DO">
+                      <block type="mpythons_FaceAI_recognition_vedio_run" id="/-v(KB2UOM}ED#kc:]s`">
+                        <next>
+                          <block type="mpythons_FaceAI_recognition_vedio_break" id="a#Qh~xW3eVPg0Pruao]}">
+                            <next>
+                              <block type="controls_if" id="Mx~O3TwBpMxsN].b2OV7">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="oudPY(YpkQz#BiBSUdAl">
+                                    <field name="OP">EQ</field>
+                                    <value name="A">
+                                      <block type="mpythons_FaceAI_face_name_return" id="G5y1QX2TJ;:3$}SHopAL"></block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="text" id="7jk6r]oZ6Cz`~s|-f1;E">
+                                        <field name="TEXT">NAME</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="text_print" id="=zu!=YgWf:J6l=I9|v8|">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="E~rY,v!dX,j@[wKN*07r">
+                                        <field name="TEXT">NAME</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

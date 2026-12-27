@@ -1,0 +1,9 @@
+<category name="8421 Encoder - Vertical（垂直版 16 档编码开关）（DFR0721）" colour="#0087BD">
+    <block type="dfr_dfr0721_update">
+      <field name="P8">8</field>
+      <field name="P4">9</field>
+      <field name="P2">10</field>
+      <field name="P1">11</field>
+    </block>
+    <block type="dfr_dfr0721_code"></block>
+</category>

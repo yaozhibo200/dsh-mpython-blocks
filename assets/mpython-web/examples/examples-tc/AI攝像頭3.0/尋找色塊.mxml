@@ -1,0 +1,127 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="n+sGBg=v]$0m3s@jD|R]" x="488" y="238">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="*%w%BtqAz!W;?5228QMh">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="%Wthk))zCHCDk=q2N=(g">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="jlOqkp|}_@V$F/BFLca^">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_trace_color_init" id=".oFrin!{}=v]u5@36ADp">
+            <next>
+              <block type="mpython_AIcamera_v831_trace_color_set_up" id="JE7h2`Q82L*L;(cjTSkm">
+                <value name="lab">
+                  <block type="lists_create_with" id="ZO.M~+@,|=5I6nLW_y=,">
+                    <mutation items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="mpython_AIcamera_2_trace_lab" id="wO-QqTTg)YUr)M,D:*lE">
+                        <field name="choose">[0, 80, 15, 127, 15, 127]</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="mpython_AIcamera_2_trace_lab" id="wTu?LD6LdY;G(hTEP]$K">
+                        <field name="choose">[0, 80, -70, -10, 0, 30]</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="area">
+                  <shadow type="math_number" id="+#::R7p10T)Q|;;w$dFw">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="jMdfX574=H:h{EQ,/.|O">
+                    <statement name="DO">
+                      <block type="mpython_AIcamera_v831_trace_color_recognize" id="$?|nqQe{$4Z!AGBq=X2L">
+                        <next>
+                          <block type="controls_if" id="^ZtQAFrP6q7mDD0fus6}">
+                            <value name="IF0">
+                              <block type="logic_compare" id="3~SBbB2o};Z;6QE4QJ)g">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_v831_trace_color_result" id="LY[NDO#7BP_TdQ:Nf_;F">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_null" id="SPbvW|:nwEUAeBT`D/9{"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="2x6=EaLOCm^a,eBm40YP">
+                                <value name="TEXT">
+                                  <shadow type="text" id="|Dwu.o^5pwi/.ET4%_#N">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_v831_trace_color_result" id=";_LC%Fax;B=jk7Si{G;D">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="lkdWMFLd/GCx*_?iefG!">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="iO*Si,pIh25=T$IxV)wF">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_v831_trace_color_result" id="y=AuP}6K!CC1/:h4@TC7">
+                                        <field name="result">3</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id=",h`vh*c1Q-[y7B62ti3t">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="GdvOp9/KH?drkS!fqFA(">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="mpython_AIcamera_v831_trace_color_result" id="x6){aqx`YEe!59-MIY/3">
+                                            <field name="result">7</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="text_print" id="}dxTm=1k@uMWZ{ci#(M`">
+                                <value name="TEXT">
+                                  <shadow type="text" id="{9Htxz/_s`UPXu;aljG*">
+                                    <field name="TEXT">===</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_sleep_ms" id="uwJbX1}|$%X)CT1xeDZ^">
+                                    <field name="ms_us">ms</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="G5`euHifp8rv9NT;}Vt4">
+                                        <field name="NUM">20</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

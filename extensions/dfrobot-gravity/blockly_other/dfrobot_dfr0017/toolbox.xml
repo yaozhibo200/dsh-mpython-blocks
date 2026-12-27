@@ -1,0 +1,6 @@
+<category name="数字继电器模块（DFR0017）" colour="#E67E22">
+    <block type="dfr_dfr0017_set">
+      <field name="PIN">8</field>
+      <field name="STATE">1</field>
+    </block>
+</category>

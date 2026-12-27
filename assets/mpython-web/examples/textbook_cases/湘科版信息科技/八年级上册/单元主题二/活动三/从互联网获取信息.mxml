@@ -1,0 +1,108 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="|+Vbo,/PpkhcRY@p*nP8">tianqi</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="@12%)YKbe37i#+Kjjg,-" x="-238" y="-237">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="(u5V%v3yPNrFMuZ2+xtT">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="{u5^obo!/B;wg`Yt%R6Y">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="Jz2%hP^4AnA]E5H-+Trk"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="(`W=7h`hH$t4CR+h@-^.">
+                <value name="message">
+                  <shadow type="text" id="6SW,H$Q[jgfb7~ulr@^2">
+                    <field name="TEXT">WiFi连接成功！</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="h/x$qlwi:brxNT.i0da8">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_seniverse_weather_custom_init" id="zzH^;+O9_!civ:H}@l]K">
+                    <value name="key">
+                      <shadow type="text" id="{=^$R{#rlDgk/0;DiCV(">
+                        <field name="TEXT"></field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_loop" id="TL#_-Oio=Ty|_#/[B.9X">
+                        <statement name="DO">
+                          <block type="hunan_mpython_display_fill" id="x+viJQClj(]zRBnt8}OU">
+                            <field name="color">0</field>
+                            <next>
+                              <block type="variables_set" id="PyE=0QPn]A]=I=j%UYld">
+                                <field name="VAR" id="|+Vbo,/PpkhcRY@p*nP8">tianqi</field>
+                                <value name="VALUE">
+                                  <block type="hunan_mpython_get_seniverse_weather_info2" id="_9Xb8}1$TtVNV,e]CFz6">
+                                    <field name="date">0</field>
+                                    <field name="type">high</field>
+                                    <value name="location">
+                                      <block type="china_city" id="wh$_3*bgg-$finZLha-X">
+                                        <field name="province">本地</field>
+                                        <field name="city">-</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_display_DispChar_5lines" id="X3iWiQbuKI[7yTNgR8UG">
+                                    <value name="message">
+                                      <shadow type="text" id="tf0X-S09Tsqz~Eh{.qh(">
+                                        <field name="TEXT">WiFi连接成功！</field>
+                                      </shadow>
+                                      <block type="hunan_text_join" id="e#6X=:Y}oZU82G895eWR">
+                                        <value name="TEXT1">
+                                          <shadow type="text" id="DqnxY91EK|QG{-GVru-h">
+                                            <field name="TEXT">最高气温：</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="TEXT2">
+                                          <shadow type="text" id="D},$I`Sgq`A?~dFVD64g">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="variables_get" id="0k4vYqg1(smCzSe07xXc">
+                                            <field name="VAR" id="|+Vbo,/PpkhcRY@p*nP8">tianqi</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="hunan_mpython_4_lines" id="}-IrO0kf4^B9Nl^$#!bT">
+                                        <field name="line">1</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_wait_seconds" id="!vLW[9=td{k[Rfhl[Tmd">
+                                        <value name="TIME">
+                                          <shadow type="math_number" id="`R)mgLtQeVV#9_vj,4+Y">
+                                            <field name="NUM">60</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

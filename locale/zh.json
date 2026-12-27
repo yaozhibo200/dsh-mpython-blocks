@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "mPython 创作台",
+    "description": "让 DSH 智能体替你编写真正的 mPython 图形化工程（.mxml）：本鱼可读取官方示例、修改 Wi-Fi / NTP / OLED 等积木、校验并保存，再把成品交给 mPython 打开。左侧「mPython 创作台」会实时展示每一步的中文说明、改动和修改前后快照，点任意一步都能看它之后的积木、MicroPython 参考预览和 MXML 源码。你不需要自己拖积木，在对话里说需求即可。"
+  }
+}

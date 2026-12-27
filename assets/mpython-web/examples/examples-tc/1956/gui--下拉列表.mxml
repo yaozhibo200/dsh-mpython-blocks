@@ -1,0 +1,201 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="p/gM/i3{S?]Oz@P}wg]4">dropdown1</variable>
+    <variable id="I3XkfiCxh$ZuIP!Su[/j">my_list</variable>
+    <variable id="2FSNjST~3p-hpc[z/DX5">label2</variable>
+    <variable id="Cd0o0qkq4,B/?CPD?JU[">label1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="7`1Wy#q9R:DC{(JAbG$)" x="63" y="-37">
+    <next>
+      <block type="mpython_return_list" id="Z|OR=Z6hI#1#Qv7t#!]k">
+        <value name="list_name">
+          <block type="variables_get" id="z%sERO2QOj(/TBP|t!oC">
+            <field name="VAR" id="I3XkfiCxh$ZuIP!Su[/j">my_list</field>
+          </block>
+        </value>
+        <value name="list_items">
+          <shadow type="text_list" id="!PYx?]UO=hB)C75$6Qm-">
+            <field name="TEXT">'张三', '李四', '王二', '麻子'</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_label" id="ISQvU0O+AP}+%xi)f!Q}">
+            <field name="size">14</field>
+            <field name="color">#000000</field>
+            <field name="font_mode">CROP</field>
+            <value name="name">
+              <block type="variables_get" id="K_oN^o!wS*^yN`*eQ2Am">
+                <field name="VAR" id="Cd0o0qkq4,B/?CPD?JU[">label1</field>
+              </block>
+            </value>
+            <value name="title">
+              <shadow type="text" id="371q#OOONnbM6~nI[jy_">
+                <field name="TEXT">请选择学生：</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="+6qo.S!rx9QSO@*EJX8-">
+                <field name="NUM">20</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="G-E?4.^Hqng;aNT~^xWu">
+                <field name="NUM">40</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <shadow type="math_number" id="BCON%~!udJu,F}DEGjk3">
+                <field name="NUM">220</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="new1956_gui_dropdown" id="JxTcylbx.V`!q{3#ovpe">
+                <value name="name">
+                  <block type="variables_get" id="]WbOefqN?y?gOJqx=AIT">
+                    <field name="VAR" id="p/gM/i3{S?]Oz@P}wg]4">dropdown1</field>
+                  </block>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id=";pfYSnibb#|8v-]{Rdv]">
+                    <field name="NUM">20</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="8q0IE|0O;qqV:/V#uo8}">
+                    <field name="NUM">70</field>
+                  </shadow>
+                </value>
+                <value name="width">
+                  <shadow type="math_number" id="aNK;SDjoedb^$/o]bN=V">
+                    <field name="NUM">120</field>
+                  </shadow>
+                </value>
+                <value name="height">
+                  <shadow type="math_number" id="V%!W}=ChUH=8Tx`AAl^[">
+                    <field name="NUM">45</field>
+                  </shadow>
+                </value>
+                <value name="options">
+                  <block type="option_items_insert" id=",S_d_,P?fp5G_}F,3aT@">
+                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="4"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="=s@.Y*S)grlUD?Pg9N#v">
+                        <field name="TEXT">张三</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="text" id="w|6o6NkY/QtN,7BjwL%$">
+                        <field name="TEXT">李四</field>
+                      </block>
+                    </value>
+                    <value name="ADD2">
+                      <block type="text" id="_Xm-](@ERldS,p-ssY`;">
+                        <field name="TEXT">王二</field>
+                      </block>
+                    </value>
+                    <value name="ADD3">
+                      <block type="text" id="VSR?P9}Cco^e#}{@2(J9">
+                        <field name="TEXT">麻子</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="new1956_gui_label" id=":.Fb%6:q/D?FHF_yb|+Y">
+                    <field name="size">14</field>
+                    <field name="color">#000000</field>
+                    <field name="font_mode">CROP</field>
+                    <value name="name">
+                      <block type="variables_get" id="l+20H{DCh_,~gM]=*Gg=">
+                        <field name="VAR" id="2FSNjST~3p-hpc[z/DX5">label2</field>
+                      </block>
+                    </value>
+                    <value name="title">
+                      <shadow type="text" id="ml2;R/|i4e}(@vU{%EPJ">
+                        <field name="TEXT"></field>
+                      </shadow>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id=":ore5m=9Pf*W^z^0x4Pl">
+                        <field name="NUM">20</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="-5vHE@]iyq8-4m-o)yxi">
+                        <field name="NUM">130</field>
+                      </shadow>
+                    </value>
+                    <value name="width">
+                      <shadow type="math_number" id="CVZ,#4t/dO`;ubL.R^yL">
+                        <field name="NUM">220</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="new1956_gui_dropdown_event_happened" id="M6/EtHg5iNxX+gwHh[0}" x="62" y="363">
+    <field name="action">value_changed</field>
+    <value name="name">
+      <block type="variables_get" id="C9}uD!GHE:o.p;4)G[nK">
+        <field name="VAR" id="p/gM/i3{S?]Oz@P}wg]4">dropdown1</field>
+      </block>
+    </value>
+    <next>
+      <block type="new1956_gui_label_set_text" id="=rk/+5*Fa,3@DQ)`{iI)">
+        <field name="color">#000000</field>
+        <value name="name">
+          <block type="variables_get" id="=uZ2eT+}hE~Rp%zy4L2C">
+            <field name="VAR" id="2FSNjST~3p-hpc[z/DX5">label2</field>
+          </block>
+        </value>
+        <value name="text">
+          <shadow type="text" id="1c@p1xr%#a1LH`sFH+2X">
+            <field name="TEXT">新标签1</field>
+          </shadow>
+          <block type="text_append_text" id="s5N%Le/KoxouefCS0-EB">
+            <value name="text_abc">
+              <shadow type="text" id="dxfni-qWH$5O))/F({8z">
+                <field name="TEXT">当前选择的学生为：</field>
+              </shadow>
+            </value>
+            <value name="append_text">
+              <shadow type="text" id="WHH*E)Rv)c{Sn.|^^:mq">
+                <field name="TEXT">def</field>
+              </shadow>
+              <block type="list_order_item" id="/?RPz6U|A2gjiF)fqv.E">
+                <field name="list_order">[</field>
+                <value name="list_name">
+                  <shadow type="text_list" id=":u$C/b0}_MhWB~K6g5#$">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="variables_get" id="EFg54SsTDbS-nz!}QpHs">
+                    <field name="VAR" id="I3XkfiCxh$ZuIP!Su[/j">my_list</field>
+                  </block>
+                </value>
+                <value name="list_order_item">
+                  <shadow type="math_number" id="x/7E}/,#6N9G_f-1fByP">
+                    <field name="NUM">0</field>
+                  </shadow>
+                  <block type="new1956_gui_dropdown_get_selected" id="nql}=t(zBmHv;8dJ#Q*2">
+                    <value name="name">
+                      <block type="variables_get" id="lFUv*V3?4}U|uWQF;zT#">
+                        <field name="VAR" id="p/gM/i3{S?]Oz@P}wg]4">dropdown1</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

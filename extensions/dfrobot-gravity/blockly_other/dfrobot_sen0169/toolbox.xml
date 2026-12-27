@@ -1,0 +1,7 @@
+<category name="Analog pH Meter Pro 模拟 pH 计专业版（SEN0169）" colour="#0087BD">
+    <block type="dfr_sen0169_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_sen0169_value"></block>
+    <block type="dfr_sen0169_raw"></block>
+</category>

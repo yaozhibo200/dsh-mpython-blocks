@@ -1,0 +1,32 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="_1956v2_ai_face_rec_init" id="@r?7r}l{p4H%|qn5l09_" x="-38" y="-88">
+    <value name="threshold">
+      <shadow type="math_number" id="QD8Sed;p(k(?Yr!(BU{u">
+        <field name="NUM">60</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="_1956v2_ai_face_reg_init" id="I[Z!X-!9M2Tq;{U#=_Dc">
+        <value name="label">
+          <block type="dict_ai_labels" id="NgxPpDl1;j_GM*VBV#UW">
+            <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+            <value name="ADD0">
+              <block type="text" id="VmlkW4aux:7A8XpW]D;~">
+                <field name="TEXT">张三</field>
+              </block>
+            </value>
+            <value name="ADD1">
+              <block type="text" id="m+5vE3|BS04MBn[~kpyx">
+                <field name="TEXT">李四</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="_1956v2_ai_face_reg_train" id="([j;[#Ovr^2NS=qaS-$l"></block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

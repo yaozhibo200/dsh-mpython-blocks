@@ -1,0 +1,129 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="p`oeLu2wV#ODBt~Y;KSY">open</variable>
+  </variables>
+  <block type="mpython3_init_wifi" id="#dzB3TfcaAbPfwN*LZ%!" x="112" y="-337">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="variables_set" id="`+{Ja2%+m9@C%iv!#WPF">
+        <field name="VAR" id="p`oeLu2wV#ODBt~Y;KSY">open</field>
+        <value name="VALUE">
+          <block type="math_number" id="Mg]}H^),I)i=]Qm:aLv8">
+            <field name="NUM">0</field>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_mqtt_setup" id="m8Z.kl+h}Com[)wJN$Z0">
+            <value name="client_id">
+              <shadow type="text" id="DymoI=rXe;+-GB[:4xo4">
+                <field name="TEXT">CON</field>
+              </shadow>
+            </value>
+            <value name="server">
+              <shadow type="text" id="|6Q;,Vo1MiYO5_Wk9OyD">
+                <field name="TEXT">192.168.1.140</field>
+              </shadow>
+            </value>
+            <value name="port">
+              <shadow type="math_number" id="Hl9N@oooXB~h1{)ZCIjI">
+                <field name="NUM">1883</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mqtt_connect" id="hY.!05$B1P-sFupWrvcX">
+                <next>
+                  <block type="mqtt_received_from_topic" id="R,1a}VNq27w)-mVkOr0u">
+                    <field name="topic">control</field>
+                    <statement name="DO">
+                      <block type="controls_if" id="BIWnO1E3H_afk[i=0g,!">
+                        <value name="IF0">
+                          <block type="logic_compare" id="wqd:,3O$5Wp:}.l*RGRb">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="mqtt_message" id="{YXCX:y_QRz+X2Pb]e6*"></block>
+                            </value>
+                            <value name="B">
+                              <block type="text" id="Xq4?|m?xSr?9Q;+uZ(p8">
+                                <field name="TEXT">water</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="math_change" id="*}|ZKSYI+UL]_Feyct|d">
+                            <field name="VAR" id="p`oeLu2wV#ODBt~Y;KSY">open</field>
+                            <value name="DELTA">
+                              <shadow type="math_number" id="~:xn6i;cvNt=ObQ.`Fbu">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="controls_if" id="j1[I-MT-c(7?n,)P|5^x">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="ytfmK2n2@ZPsJyhRxAM]">
+                                    <field name="OP">GT</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="h~$O/(dCYT.+FY^SU/w/">
+                                        <field name="VAR" id="p`oeLu2wV#ODBt~Y;KSY">open</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="5s^J^z*mH}JhljdGQ9R(">
+                                        <field name="NUM">2</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="ledon_m1m2_Forward" id="u!-JTd^eY.Tv^pt6n]3L">
+                                    <field name="m1m2">2</field>
+                                    <value name="on">
+                                      <shadow type="math_number" id="m*Ghma`1kcH8o1EWn|J9">
+                                        <field name="NUM">100</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="y[=1$4-*i14Y$+S3p,~m">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="HJ[Zr~@%=Ed10]{,ScS6">
+                                            <field name="NUM">30</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="ledon_m1m2_off" id="9@b@rg*;x6{xsjae93gj">
+                                            <field name="m1m2">2</field>
+                                            <next>
+                                              <block type="variables_set" id="nx23jci_LSX[vds-D)q[">
+                                                <field name="VAR" id="p`oeLu2wV#ODBt~Y;KSY">open</field>
+                                                <value name="VALUE">
+                                                  <block type="math_number" id="^GG@*yisTw7Jkg:u8K;f">
+                                                    <field name="NUM">0</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

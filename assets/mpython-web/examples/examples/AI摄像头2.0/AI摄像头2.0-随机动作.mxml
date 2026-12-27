@@ -1,0 +1,147 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="S{Xv{EtZ2]i%D/qb!G7u">tmp</variable>
+  </variables>
+  <block type="mpython_amigo_initialize" id="O4_!,MX{2WL+LST/6f*(" x="137" y="-1162">
+    <next>
+      <block type="mpython_AI_Camera_dog_init" id="ujewS=:)`*S50a~g-AuO">
+        <next>
+          <block type="mpython_dog_AI_Camera_show_expression" id="jfDeM=:q0mv`s.Aj[{!*">
+            <field name="mode">2</field>
+            <next>
+              <block type="mpython_dog_uart_set_step" id="i%Tv51VW`)97gH#6~vH@">
+                <field name="mode">normal</field>
+                <next>
+                  <block type="mpython_dog_uart_action" id="CkZv[N#s?7@/84{YFs?F">
+                    <field name="action">reset()</field>
+                    <next>
+                      <block type="variables_set" id="Fi|_.vu6d,5#25UgqiQ%">
+                        <field name="VAR" id="S{Xv{EtZ2]i%D/qb!G7u">tmp</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="X]mlk8dbAuI3S_/4.(c/">
+                            <field name="NUM">1</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_repeat_forever" id="Tg!sx43*uQrjzrjhtg,%">
+                            <statement name="DO">
+                              <block type="variables_set" id=":1MCNmr;JbLS+U*]Zk,y">
+                                <field name="VAR" id="S{Xv{EtZ2]i%D/qb!G7u">tmp</field>
+                                <value name="VALUE">
+                                  <block type="math_random_int_time" id="CgaSPcs9F%-5dKR?AM@{">
+                                    <value name="FROM">
+                                      <shadow type="math_number" id="$l1qdnLGXFZMosgpr,XB">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="TO">
+                                      <shadow type="math_number" id="n5:{8D$PBZ(=mLQ0%Z?~">
+                                        <field name="NUM">3</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="/%[:9}Sc_]?|vbim#xKD">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="9|AYcM7?zIbsxTKEqBxO">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="variables_get" id="b9X3ypBVh{@K5+Kn^e3L">
+                                        <field name="VAR" id="S{Xv{EtZ2]i%D/qb!G7u">tmp</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="controls_if" id="yCrw30dNy1MIMfF}4{8B">
+                                        <mutation elseif="2"></mutation>
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="3V8FPN;0C9]MbwVu#Ty/">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="}JmpQo$TY6r.bT2{7Tb/">
+                                                <field name="VAR" id="S{Xv{EtZ2]i%D/qb!G7u">tmp</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="g;%^ePV,/QAm(+K;8fhn">
+                                                <field name="NUM">1</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_dog_uart_action" id="F$_GG$OgE4kf:j#{G-be">
+                                            <field name="action">action(6)</field>
+                                          </block>
+                                        </statement>
+                                        <value name="IF1">
+                                          <block type="logic_compare" id="%VKtP(RW0NneDZU,H$GT">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="MG[p-#}K$VC:_IGb!/y;">
+                                                <field name="VAR" id="S{Xv{EtZ2]i%D/qb!G7u">tmp</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="03od%!MvnHAJx1Mt@Q:]">
+                                                <field name="NUM">2</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO1">
+                                          <block type="mpython_dog_uart_action" id="iY+~4GS./!`t^i`GTjGv">
+                                            <field name="action">action(15)</field>
+                                          </block>
+                                        </statement>
+                                        <value name="IF2">
+                                          <block type="logic_compare" id="tpsVD=BV;=_dBiK*:24S">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="h-IZmE^uR6(yf}59+Wmi">
+                                                <field name="VAR" id="S{Xv{EtZ2]i%D/qb!G7u">tmp</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="`,tojZ6g;$97IVjW`qm(">
+                                                <field name="NUM">3</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO2">
+                                          <block type="mpython_dog_uart_action" id="L3IA46Xr!pF+L4kzf(i}">
+                                            <field name="action">action(20)</field>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="mpython_sleep_ms" id="Dol#=7;U|tN],AwwE)R5">
+                                            <field name="ms_us">s</field>
+                                            <value name="duration">
+                                              <shadow type="math_number" id="XcA|a3PPH3{(7jD]BrGc">
+                                                <field name="NUM">8</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

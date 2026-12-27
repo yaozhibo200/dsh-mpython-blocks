@@ -1,0 +1,8 @@
+<category name="Gravity CCS811 数字空气质量传感器（SEN0318）" colour="#0087BD">
+    <block type="dfr_sen0318_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0318_eco2"></block>
+    <block type="dfr_sen0318_tvoc"></block>
+</category>

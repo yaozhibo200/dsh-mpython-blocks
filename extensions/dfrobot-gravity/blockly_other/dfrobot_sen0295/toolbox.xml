@@ -1,0 +1,7 @@
+<category name="薄膜压力传感器 SEN0295（20g 触发）（SEN0295）" colour="#0087BD">
+    <block type="dfr_sen0295_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_sen0295_value"></block>
+    <block type="dfr_sen0295_raw"></block>
+</category>

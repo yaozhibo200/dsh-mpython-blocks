@@ -1,0 +1,216 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="s{fOx[=zEv2;=Y)Jq?FF">guangqiangdu</variable>
+    <variable id="5oqSy#a#IyYCW`AhH*3y">shengyinqiangdu</variable>
+  </variables>
+  <block type="hunan_mpython3_button_event" id="904R`(ELd#Ec)~U~^J6]" x="-737" y="-487">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_off_rgb_list" id=",qg!:)O`Zik}XOr/,X7o">
+        <value name="num">
+          <shadow type="hunan_mpython_rgb_list" id="wnQfYW^G~iox78MJHVC6">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="hunan_mpython_display_fill" id="rv:U[SZJNZGae(R-#+N5">
+            <field name="color">0</field>
+            <next>
+              <block type="hunan_mpython_display_DispChar" id="Gr5JkC%oNFkwxsx*OXdb">
+                <value name="message">
+                  <shadow type="text" id="2bU%H{UJ9XP`=R]/q;11">
+                    <field name="TEXT">光强度</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="eYr(g;6wd?XlH.X_%hHP">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="2zOg#V;jw|r#d[$A9;T/">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_display_DispChar" id=".c7EQ5%i9dX8Q5c]mR2d">
+                    <value name="message">
+                      <shadow type="text" id="5+,uFlU9(@:5N~;|+l0s">
+                        <field name="TEXT">声音强度</field>
+                      </shadow>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id="egF!EGbxI#,^N/L`Jx_g">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="))?REv_xZ}vML9z7b(0S">
+                        <field name="NUM">16</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="p_S2:M~GboD+GyNNKv76">
+                        <field name="VAR" id="s{fOx[=zEv2;=Y)Jq?FF">guangqiangdu</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="|:mjAt0Kjx)#]Fy(.^;J">
+                            <field name="NUM">0</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="IXqnRCO-:T$,~-_W9B`d">
+                            <field name="VAR" id="5oqSy#a#IyYCW`AhH*3y">shengyinqiangdu</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="vd0Wb:aQhAz1xo)qX$gn">
+                                <field name="NUM">0</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="hunan_repeat_until" id="uDvt5Fcz_R3-LGzw^#9:">
+                                <value name="BOOL">
+                                  <block type="hunan_logic_operation" id=".+o2?:`w|XYY7=2YF/EB">
+                                    <field name="OP">AND</field>
+                                    <value name="A">
+                                      <block type="hunan_logic_compare" id="Vg!0M5i=QZTSZCB32`C$">
+                                        <field name="OP">LT</field>
+                                        <value name="A">
+                                          <shadow type="math_number" id="7ee4X=7]04rzzv`]e!G!">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="OtF*|32=/i?u3B_YsXlo">
+                                            <field name="VAR" id="s{fOx[=zEv2;=Y)Jq?FF">guangqiangdu</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="BZ`Qi^.!T%nWH!sh!:cl">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="hunan_logic_compare" id="=-L24fD[KX^:1IPtlXY.">
+                                        <field name="OP">GT</field>
+                                        <value name="A">
+                                          <shadow type="math_number">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="Tge$}m{-a@,-~#!(aSIF">
+                                            <field name="VAR" id="5oqSy#a#IyYCW`AhH*3y">shengyinqiangdu</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="0ybpYZwE%d`VH{l;k#Q}">
+                                            <field name="NUM">60</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO">
+                                  <block type="variables_set" id="kGBq_](eE;e@WEV`x3Fj">
+                                    <field name="VAR" id="s{fOx[=zEv2;=Y)Jq?FF">guangqiangdu</field>
+                                    <value name="VALUE">
+                                      <block type="hunan_mpython_read_light" id="ax:],5/o*,-YrjsF8!4*"></block>
+                                    </value>
+                                    <next>
+                                      <block type="variables_set" id="*ux1~(IU8=p~?aXOE8Y}">
+                                        <field name="VAR" id="5oqSy#a#IyYCW`AhH*3y">shengyinqiangdu</field>
+                                        <value name="VALUE">
+                                          <block type="hunan_mpython_read_sound" id="seRlS,}KM_a:RYJs9NsJ"></block>
+                                        </value>
+                                        <next>
+                                          <block type="hunan_mpython_display_DispChar" id="6$@GCP)eM9CX||pIi9X/">
+                                            <value name="message">
+                                              <shadow type="text" id="wBtkf}/pX?O.V9W#n;*B">
+                                                <field name="TEXT">光强度</field>
+                                              </shadow>
+                                              <block type="variables_get" id="5CzI~ck;c9H8RPNnjNcp">
+                                                <field name="VAR" id="s{fOx[=zEv2;=Y)Jq?FF">guangqiangdu</field>
+                                              </block>
+                                            </value>
+                                            <value name="x">
+                                              <shadow type="math_number" id="Hh0*ZCD|BFcH3qd2+g_v">
+                                                <field name="NUM">50</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="y">
+                                              <shadow type="math_number" id="mw[o;]t2*p.Re!2di;RO">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="hunan_mpython_display_DispChar" id="uOR)QxUD{802ABsMz9t_">
+                                                <value name="message">
+                                                  <shadow type="text">
+                                                    <field name="TEXT">光强度</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="jNQCJxX*zU-$eKD4}(7O">
+                                                    <field name="VAR" id="5oqSy#a#IyYCW`AhH*3y">shengyinqiangdu</field>
+                                                  </block>
+                                                </value>
+                                                <value name="x">
+                                                  <shadow type="math_number" id="OUccBXZ$}f$/fZUpe41$">
+                                                    <field name="NUM">50</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="y">
+                                                  <shadow type="math_number" id="j*l[Vo}H[7=-*PBn2]G@">
+                                                    <field name="NUM">16</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="hunan_mpython_set_rgb_list_color" id="Sq4[)#k@R8VYb-~+{a8H">
+                                    <field name="COLOUR">#ffff66</field>
+                                    <value name="num">
+                                      <shadow type="hunan_mpython_rgb_list" id="!b9$b(3UvoW%exqE2_4!">
+                                        <field name="rgb_list">0</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_wait_seconds" id="4(EdTKkLCoglj.QIo(]^">
+                                        <value name="TIME">
+                                          <shadow type="math_number" id="8/7!LlqCp?UJJ:nQ[:w[">
+                                            <field name="NUM">5</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="hunan_mpython_off_rgb_list" id="y+N.N1Z*d.WmP}TBj@S}">
+                                            <value name="num">
+                                              <shadow type="hunan_mpython_rgb_list" id="hS2])xBJ:ho+DJ;u6*c,">
+                                                <field name="rgb_list">-1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

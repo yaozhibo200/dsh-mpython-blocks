@@ -1,0 +1,235 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="haLP6MsGp-[gT^9Qb1nR">btn1</variable>
+    <variable id="ry[/UPpSDcxv+WkLI#@{">btn2</variable>
+    <variable id="5Pd;d;5W,qJxhgq[P(1H">slider1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="I0[rOj}OC+c[`1nA@4x[" x="-312" y="-462">
+    <next>
+      <block type="new1956_gui_slider" id="V.wFrS=F6fk|$w.HhsGa">
+        <value name="name">
+          <block type="variables_get" id="aRDaXiTE$#(QlpNo(%-g">
+            <field name="VAR" id="5Pd;d;5W,qJxhgq[P(1H">slider1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="sNq4V}olZ|y10w9:%/#K">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id=":adOLD~g+sQuC}dKw9b:">
+            <field name="NUM">70</field>
+          </shadow>
+        </value>
+        <value name="width">
+          <shadow type="math_number" id="TvHT08%OCKf.63M]L:%v">
+            <field name="NUM">220</field>
+          </shadow>
+        </value>
+        <value name="height">
+          <shadow type="math_number" id="6l:c9FFCo=2Q}+E]|T92">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="min">
+          <shadow type="math_number" id="v)~`c|E/Az72KP.}?Z[p">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <value name="max">
+          <shadow type="math_number" id="S8,Nzp*,o$}}-X/H:%a0">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_slider_set_status" id="D~|21Xg)($RhVrogU@oG">
+            <field name="ground">remove</field>
+            <value name="name">
+              <block type="variables_get" id="C..mlDxxe6,::Z:0m|Av">
+                <field name="VAR" id="5Pd;d;5W,qJxhgq[P(1H">slider1</field>
+              </block>
+            </value>
+            <next>
+              <block type="new1956_gui_btn" id="_MCA5RWMzWXu%xeVE(p-">
+                <field name="color">#ffffff</field>
+                <value name="name">
+                  <block type="variables_get" id="V,i5TQvur8ICS1A*8s8i">
+                    <field name="VAR" id="ry[/UPpSDcxv+WkLI#@{">btn2</field>
+                  </block>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="W6*S5[6QJe![#3oVuU/0">
+                    <field name="TEXT">减少</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="b[u!dlK2^V|-3~x!v78;">
+                    <field name="NUM">125</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="2)yM225)]oPy|FL25OVg">
+                    <field name="NUM">180</field>
+                  </shadow>
+                </value>
+                <value name="width">
+                  <shadow type="math_number" id="jVU7H~RV`Agqq3a;i}HA">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="height">
+                  <shadow type="math_number" id="cI]}#rXLRm8v]8t9}[!s">
+                    <field name="NUM">30</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="new1956_gui_btn_set_bg_color" id="7oR[,;U~h]tH-m9c`2@]">
+                    <field name="color">#ff0000</field>
+                    <value name="name">
+                      <block type="variables_get" id="uhgM0EHsi2!K];mRvc#M">
+                        <field name="VAR" id="ry[/UPpSDcxv+WkLI#@{">btn2</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="new1956_gui_btn" id="Vxa3`u8K]L[}_$zv`pT|">
+                        <field name="color">#ffffff</field>
+                        <value name="name">
+                          <block type="variables_get" id="#8qOgqboi_xMrkF;Fi$P">
+                            <field name="VAR" id="haLP6MsGp-[gT^9Qb1nR">btn1</field>
+                          </block>
+                        </value>
+                        <value name="title">
+                          <shadow type="text" id="EBmh1sy~Rj.!Z_duQVm8">
+                            <field name="TEXT">增加</field>
+                          </shadow>
+                        </value>
+                        <value name="x">
+                          <shadow type="math_number" id="*D$#y;z4ep[b@-Zy~Qr8">
+                            <field name="NUM">15</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="xOx,vER0t[Mxzdx=SR5H">
+                            <field name="NUM">180</field>
+                          </shadow>
+                        </value>
+                        <value name="width">
+                          <shadow type="math_number" id="gh4H5W!ibQQ*gYR^z^uM">
+                            <field name="NUM">100</field>
+                          </shadow>
+                        </value>
+                        <value name="height">
+                          <shadow type="math_number" id="psiN/[rImCBU:F8[Yos,">
+                            <field name="NUM">30</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="new1956_gui_btn_set_bg_color" id="AB3(ECI.VD~u8BP.^~tZ">
+                            <field name="color">#0000ff</field>
+                            <value name="name">
+                              <block type="variables_get" id="I4?Kka1eTSax$a%|/`q3">
+                                <field name="VAR" id="haLP6MsGp-[gT^9Qb1nR">btn1</field>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="new1956_gui_btn_event_happened" id="A|(R*OVvUQe4S]SnG5.w" x="-313" y="-137">
+    <field name="action">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="5xT7mFLB5}=4q~};K_wU">
+        <field name="VAR" id="haLP6MsGp-[gT^9Qb1nR">btn1</field>
+      </block>
+    </value>
+    <next>
+      <block type="new1956_gui_slider_set_val" id=")`!gMn6uyBS%wdxQ!([;">
+        <field name="anim">ON</field>
+        <value name="name">
+          <block type="variables_get" id="~1(Cur;msv}A}RwM5m{V">
+            <field name="VAR" id="5Pd;d;5W,qJxhgq[P(1H">slider1</field>
+          </block>
+        </value>
+        <value name="value">
+          <shadow type="math_number" id="D)daTL0fd9sL$%gDd-5p">
+            <field name="NUM">50</field>
+          </shadow>
+          <block type="math_arithmetic" id="cO$lRVrE9)Q,G:N*Ld=T">
+            <field name="OP">ADD</field>
+            <value name="A">
+              <shadow type="math_number" id="Ce01rEtne#L56q;#kUhD">
+                <field name="NUM">1</field>
+              </shadow>
+              <block type="new1956_gui_slider_get_val" id="4n]fN6~r5T0w^s(a+=c^">
+                <value name="name">
+                  <block type="variables_get" id="SH:mf`],e!^dAKIc,b05">
+                    <field name="VAR" id="5Pd;d;5W,qJxhgq[P(1H">slider1</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <value name="B">
+              <shadow type="math_number" id="x%L$xu;iJe13@q]afo:|">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="new1956_gui_btn_event_happened" id="],y.nuq7+=Y4{@QVYeY=" x="-313" y="38">
+    <field name="action">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="(~GZ2ju_MB^ygs2zZ}{g">
+        <field name="VAR" id="ry[/UPpSDcxv+WkLI#@{">btn2</field>
+      </block>
+    </value>
+    <next>
+      <block type="new1956_gui_slider_set_val" id="v9j(Ozdh02dw=9Pk10OV">
+        <field name="anim">ON</field>
+        <value name="name">
+          <block type="variables_get" id="7-[NU{S#ee]e8p4B@S?Q">
+            <field name="VAR" id="5Pd;d;5W,qJxhgq[P(1H">slider1</field>
+          </block>
+        </value>
+        <value name="value">
+          <shadow type="math_number">
+            <field name="NUM">50</field>
+          </shadow>
+          <block type="math_arithmetic" id="*x}9^g*sbEfrF.#a1d0g">
+            <field name="OP">MINUS</field>
+            <value name="A">
+              <shadow type="math_number">
+                <field name="NUM">1</field>
+              </shadow>
+              <block type="new1956_gui_slider_get_val" id="fd|-Ww=_6Q2|i0NoNd.t">
+                <value name="name">
+                  <block type="variables_get" id="=;vk(4z6PCh_J9-~0Ko6">
+                    <field name="VAR" id="5Pd;d;5W,qJxhgq[P(1H">slider1</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <value name="B">
+              <shadow type="math_number" id="{?o.r=6hYEpe08N?CK2x">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

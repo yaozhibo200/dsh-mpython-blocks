@@ -1,0 +1,115 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="!7c4fEeSk=C?6ZL_d3OY" x="-221" y="-319">
+    <next>
+      <block type="mpython3_init_wifi" id="!u+FKM)GMdYEo?,nCMY#">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="mpython_display_fill" id="U4%4^jGh)@Qbh(CQtOKe">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="8.K~(xz](r9=dDME02X*">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="y|)4U^0UdUsi.2Gch`7?">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="}}Ii0R*=$VWyPBzP1EqJ">
+                    <field name="TEXT">按下A键开始识别</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="i|Zz@a^fD:C5aghgA`Xi"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="@qVehYWG22y;pyY3;549" x="-221" y="-146">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_set_rgb_list_color" id="oGY4wlz|^Ee+tb*c:!qI">
+        <field name="COLOUR">#ff0000</field>
+        <value name="num">
+          <shadow type="mpython_rgb_list" id="L|n;wUyj.,9!#GojO@cK">
+            <field name="rgb_list">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="fNX^h^S`kWEHc@pR}T!j">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="sTF}{gNB0S+H@B+N}lhK">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="6:?59n5./JtU.rzaVmj=">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="7/Q.=hM_i)5Gfx~jM]vi">
+                    <field name="TEXT">按下A键开始识别</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_audio_start_recording" id="8jv@K$x!)MyU3p~Ng?w;">
+                    <value name="volume">
+                      <shadow type="math_number" id="!c$R_t{EFJdQ2_Sw8?w9">
+                        <field name="NUM">2</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_audio_discern_recording" id="ime:RXhJ6^x/gL/)OH01">
+                        <value name="variables">
+                          <block type="mpython_audio_recording_result" id="_m-4C6s@c7Dkee_)erSl"></block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="MrD`v.oUq.1yF}T):Jc3">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="Izwzk?G?:!yYo*bbwHV%">
+                                <field name="mpython_4_lines">2</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_audio_discern_recording_result" id="~p83L|dw:.$oR|8CD$kK"></block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="vW]3:[.Rb0ofPWtNCq,E">
+                                <next>
+                                  <block type="mpython_off_rgb_list" id="H7iN3z:)tfI^4!,J[_gU">
+                                    <value name="num">
+                                      <shadow type="mpython_rgb_list" id="Jz$%`c}fWe.;PveM~DFr">
+                                        <field name="rgb_list">0</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,84 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="0LlYA;#_=`BK{1NhmHk`" x="212" y="-37">
+    <next>
+      <block type="mpython_bluebit_ledong_speech_recognition_init" id="L@P)3J_c#u~^JS~2N9P9">
+        <field name="COMNUM">1</field>
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="wpyEQWl2m.4a$2e;2CU?">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="uNX:tz:tkUNTihH^+[td">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="P963H@|e#!ygCD|X@XM]">
+            <statement name="DO">
+              <block type="controls_if" id="Wr-W:vz4lH7Qb3/%p1o9">
+                <value name="IF0">
+                  <block type="mpython_bluebit_ledong_speech_recognition_any" id="CV1p|y#8h=5:?.[nmjvb"></block>
+                </value>
+                <statement name="DO0">
+                  <block type="controls_if" id="m#Mo/c^dR}FEGUv?%xnM">
+                    <value name="IF0">
+                      <block type="logic_compare" id="Yh44I|?X:51b?WxKJlnU">
+                        <field name="OP">EQ</field>
+                        <value name="A">
+                          <block type="mpython_bluebit_ledong_speech_recognition_result" id="8r%VQdV^F#:O*DuBdK71"></block>
+                        </value>
+                        <value name="B">
+                          <block type="mpython_bluebit_ledong_speech_recognition_default_word" id="0~;?%)8c67!E6h!EtzOH">
+                            <field name="select">1</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_set_rgb_list_color" id="vCdR*)$^XynRsHcp|!4C">
+                        <field name="COLOUR">#00cccc</field>
+                        <value name="num">
+                          <shadow type="mpython_rgb_list" id="6Nwn+$n~m1VDA#AUI5+y">
+                            <field name="rgb_list">-1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="controls_if" id="{m)@cAR2TmnwMv+/iEsT">
+                        <value name="IF0">
+                          <block type="logic_compare" id="}XW=1Bjsn#vF06j7_=c_">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="mpython_bluebit_ledong_speech_recognition_result" id="a?+i^RTfLY95_F-0]XnK"></block>
+                            </value>
+                            <value name="B">
+                              <block type="mpython_bluebit_ledong_speech_recognition_default_word" id="])m`d9.8C7^ZhQx5e}Gu">
+                                <field name="select">3</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="mpython_off_rgb_list" id="(-UWs/e79Q$@+N4a5#3a">
+                            <value name="num">
+                              <shadow type="mpython_rgb_list" id="p5Z70j!tpjDc]ugnfe_-">
+                                <field name="rgb_list">-1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

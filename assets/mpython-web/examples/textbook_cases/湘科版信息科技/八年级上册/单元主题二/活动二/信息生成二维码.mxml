@@ -1,0 +1,24 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="L_traw_ElsL3x9`]M:vB" x="-188" y="-362">
+    <next>
+      <block type="hunan_mpython_qr_code" id="SU|uXCw?o;3m`h:h{)Md">
+        <value name="str">
+          <shadow type="text" id="QB,MkCa#1GUK8a8qEwAF">
+            <field name="TEXT">24992</field>
+          </shadow>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="!xkY@14#V@q5z]QCR7s!">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="P]Q-[e10o5m4MfY^hlo^">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

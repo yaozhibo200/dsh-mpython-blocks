@@ -1,0 +1,7 @@
+<category name="LM35 线性模拟温度传感器（DFR0023）" colour="#0087BD">
+    <block type="dfr_lm35_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_lm35_value"></block>
+    <block type="dfr_lm35_raw"></block>
+</category>

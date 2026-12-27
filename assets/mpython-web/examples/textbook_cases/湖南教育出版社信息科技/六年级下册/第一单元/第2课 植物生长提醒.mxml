@@ -1,0 +1,383 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="@J8Jy.7dV`X6rU1D4UC]">my_guangzhao</variable>
+    <variable id="xx3Yn6YZqfakr@.g80I/">my_shidu1</variable>
+    <variable id="JnkT^WoO,W)qDp1j~pHn">my_shidu2</variable>
+    <variable id="YaT~8:a4Q.W~Fl3iu^T?">my_tushidu1</variable>
+    <variable id="_o)2R^b4t(cr$C{EBn:H">my_tushidu2</variable>
+    <variable id="f+]lIfV1O-Cq/lA=e8Yu">my_wendu1</variable>
+    <variable id="a]Y@zdMF+4W-SZ1,L_e8">my_wendu2</variable>
+  </variables>
+  <block type="mpython_main" id="Uc0[;XZYT^zK^CQx`q}A" x="-538" y="-288">
+    <next>
+      <block type="variables_set" id="@[)+Tf6;SAd:qNg{DtNk">
+        <field name="VAR" id="@J8Jy.7dV`X6rU1D4UC]">my_guangzhao</field>
+        <value name="VALUE">
+          <block type="math_number" id="Px4l8QI}k#%%4@)6GH%L">
+            <field name="NUM">1000</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="$Jt+_2vV#FD9!yC;~J3f">
+            <field name="VAR" id="xx3Yn6YZqfakr@.g80I/">my_shidu1</field>
+            <value name="VALUE">
+              <block type="math_number" id="T$yc8Pd@#o@YQg]jBe`C">
+                <field name="NUM">50</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="^`dZOPtl.o~.H#0b1_AO">
+                <field name="VAR" id="JnkT^WoO,W)qDp1j~pHn">my_shidu2</field>
+                <value name="VALUE">
+                  <block type="math_number" id="`4ye(mpa{X(J8zwe|T5?">
+                    <field name="NUM">90</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set" id="VMiD_4M8W?8i1sC$kP)*">
+                    <field name="VAR" id="YaT~8:a4Q.W~Fl3iu^T?">my_tushidu1</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="?.m/8bej7K?d@;Qi8)Tn">
+                        <field name="NUM">500</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="S})_s7/[|~Y4dde?f7Kt">
+                        <field name="VAR" id="_o)2R^b4t(cr$C{EBn:H">my_tushidu2</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="Xh@:9ZJ}W#v4L96{%n[i">
+                            <field name="NUM">2500</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="sxLP]3Yj}|3~?Wd#.J#G">
+                            <field name="VAR" id="f+]lIfV1O-Cq/lA=e8Yu">my_wendu1</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="Ora]OB7Vw;njE3Pstlgj">
+                                <field name="NUM">16</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set" id="z.s=Ra#f#G|HJ8TtjCnh">
+                                <field name="VAR" id="a]Y@zdMF+4W-SZ1,L_e8">my_wendu2</field>
+                                <value name="VALUE">
+                                  <block type="math_number" id="cBdh%F8psL*jG:TIpjVE">
+                                    <field name="NUM">30</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_bluebit_mp3_1_init" id="%FCko^MONixQi!dZ?[DV">
+                                    <field name="COMNUM">2</field>
+                                    <value name="mp3_tx">
+                                      <shadow type="uart_tx_pin" id="}#Xn!#yql9sG!}4B/v;p">
+                                        <field name="uart_tx_pin">16</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="mp3_rx">
+                                      <shadow type="mp3_uart_rx_pin" id="bf.b/*Nr|E-q2Z(oXIqj">
+                                        <field name="uart_rx_pin">-</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="controls_repeat_forever" id="8P6]w2m+oP7`m03IzLn8">
+                                        <statement name="DO">
+                                          <block type="mpython_display_fill" id="wh9xW|=L~YIyaJkO?F,s">
+                                            <field name="display_fill">fill(0)</field>
+                                            <next>
+                                              <block type="mpython_display_DispChar_5lines" id="g*{|~FBCW*IlQ%S/xzW?">
+                                                <field name="TEXTMODE">1</field>
+                                                <field name="AUTORETURN">False</field>
+                                                <value name="DispChar_5lines">
+                                                  <shadow type="mpython_4_lines" id="5c5NC2Pu6L:$K*_/KO!P">
+                                                    <field name="mpython_4_lines">1</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="message">
+                                                  <shadow type="text" id="Z6BP$*xr@*u!FO.Xm_Ip">
+                                                    <field name="TEXT">Hello, world!</field>
+                                                  </shadow>
+                                                  <block type="text_join" id="5?)*fd@1w7z@HpFt=Ktg">
+                                                    <mutation items="6"></mutation>
+                                                    <value name="ADD0">
+                                                      <block type="text" id="rjUe,KToTA5Dm(y9/NQE">
+                                                        <field name="TEXT">温度:</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD1">
+                                                      <block type="variables_get" id="e|qi6n1=6Do,Lcjk+GRn">
+                                                        <field name="VAR" id="f+]lIfV1O-Cq/lA=e8Yu">my_wendu1</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD2">
+                                                      <block type="text" id="_zWBkP$I=STQ|@^Rpn:]">
+                                                        <field name="TEXT">~</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD3">
+                                                      <block type="variables_get" id="9tU8^8hGD)KY@ILDVs?[">
+                                                        <field name="VAR" id="a]Y@zdMF+4W-SZ1,L_e8">my_wendu2</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD4">
+                                                      <block type="text" id="4(S~kL)fA?|#h(zr|#)A">
+                                                        <field name="TEXT">当前:</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD5">
+                                                      <block type="mpython_bluebit_hum_tem" id="c6*(,gD]x[Ixf}!#@dS]">
+                                                        <field name="hum_tem">temperature</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_display_DispChar_5lines" id="X@)gT3uMOCnl[Qp0vu;[">
+                                                    <field name="TEXTMODE">1</field>
+                                                    <field name="AUTORETURN">False</field>
+                                                    <value name="DispChar_5lines">
+                                                      <shadow type="mpython_4_lines" id="a%/,V.M)vgb@.8O_x-Iz">
+                                                        <field name="mpython_4_lines">2</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="message">
+                                                      <shadow type="text">
+                                                        <field name="TEXT">Hello, world!</field>
+                                                      </shadow>
+                                                      <block type="text_join" id="]aM%r8mm8c%^}+J@iqPf">
+                                                        <mutation items="6"></mutation>
+                                                        <value name="ADD0">
+                                                          <block type="text" id="W-:*d`d!0kdBoF}AMu}D">
+                                                            <field name="TEXT">湿度:</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD1">
+                                                          <block type="variables_get" id="0!L.06vk3CxsT?cE{.b#">
+                                                            <field name="VAR" id="xx3Yn6YZqfakr@.g80I/">my_shidu1</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD2">
+                                                          <block type="text" id="j0bzG?.(+VtiJx:_(N;{">
+                                                            <field name="TEXT">~</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD3">
+                                                          <block type="variables_get" id="zDc.F+u9bT_fhDU}w2sb">
+                                                            <field name="VAR" id="JnkT^WoO,W)qDp1j~pHn">my_shidu2</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD4">
+                                                          <block type="text" id="s.$GBhe,2gBAYDz(E1GL">
+                                                            <field name="TEXT">当前:</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD5">
+                                                          <block type="mpython_bluebit_hum_tem" id="XZlQ[/7,7.32u@tw[g[%">
+                                                            <field name="hum_tem">humidity</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_display_DispChar_5lines" id="d+)dAAWXfr78[]DQ5Vgs">
+                                                        <field name="TEXTMODE">1</field>
+                                                        <field name="AUTORETURN">False</field>
+                                                        <value name="DispChar_5lines">
+                                                          <shadow type="mpython_4_lines" id="x1fcXTbz*wU,LW;0CvaJ">
+                                                            <field name="mpython_4_lines">3</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="message">
+                                                          <shadow type="text">
+                                                            <field name="TEXT">Hello, world!</field>
+                                                          </shadow>
+                                                          <block type="text_join" id="(W;@*M)O3gu%:z[1/S#@">
+                                                            <mutation items="6"></mutation>
+                                                            <value name="ADD0">
+                                                              <block type="text" id="bkl77+^qd:}MoITKLK`o">
+                                                                <field name="TEXT">土壤:</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ADD1">
+                                                              <block type="variables_get" id="3LmmdW8CUQjQW9o9!?T!">
+                                                                <field name="VAR" id="YaT~8:a4Q.W~Fl3iu^T?">my_tushidu1</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ADD2">
+                                                              <block type="text" id="W3c,@kSgP#Fk)RA@2P?g">
+                                                                <field name="TEXT">~</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ADD3">
+                                                              <block type="variables_get" id="toxHilIJ[deuv(g)%*jq">
+                                                                <field name="VAR" id="_o)2R^b4t(cr$C{EBn:H">my_tushidu2</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ADD4">
+                                                              <block type="text" id="V8p@k0/J+tFllw]:]1sO">
+                                                                <field name="TEXT">当前:</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ADD5">
+                                                              <block type="ledong_read_analog_SoilMoisture" id="wmgIKjOg6H?tZ.NM^T[e">
+                                                                <value name="allPin">
+                                                                  <shadow type="read_analog_pin" id="_A|^HDr0*wt`R*D7`$vq">
+                                                                    <field name="read_analog_pin">0</field>
+                                                                  </shadow>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_display_DispChar_5lines" id="J+/N|s);KypgLVtB:Klr">
+                                                            <field name="TEXTMODE">1</field>
+                                                            <field name="AUTORETURN">False</field>
+                                                            <value name="DispChar_5lines">
+                                                              <shadow type="mpython_4_lines" id="U.-$cms.,P{O%`JLLw!1">
+                                                                <field name="mpython_4_lines">4</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="message">
+                                                              <shadow type="text">
+                                                                <field name="TEXT">Hello, world!</field>
+                                                              </shadow>
+                                                              <block type="text_join" id="UqU(Uq%4uA(fXGbFSi_W">
+                                                                <mutation items="4"></mutation>
+                                                                <value name="ADD0">
+                                                                  <block type="text" id="/h:=I]gf#kaqx2*6~`%W">
+                                                                    <field name="TEXT">光照:</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD1">
+                                                                  <block type="variables_get" id="b;X;1E?:s,Up9,dGS)F1">
+                                                                    <field name="VAR" id="@J8Jy.7dV`X6rU1D4UC]">my_guangzhao</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD2">
+                                                                  <block type="text" id="jLOx1$9et)4M[*5w0UAq">
+                                                                    <field name="TEXT">当前:</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD3">
+                                                                  <block type="mpython_bluebit_read_analog_ANALOG_LIGHT" id="1w1*$C6aISb}i6n[dj4:">
+                                                                    <value name="read_analog_P">
+                                                                      <shadow type="read_analog_pin" id="*B1x+h9!B1M%OE`m!(Z^">
+                                                                        <field name="read_analog_pin">1</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_display_Show" id="T%*`a7*!.OOD-h-dw)rD">
+                                                                <next>
+                                                                  <block type="controls_if" id=";wFoN5M1W^R=7rprkP_U">
+                                                                    <value name="IF0">
+                                                                      <block type="logic_operation_2" id="tR9t6m6Gtn5I8ctU?x^0">
+                                                                        <field name="OP">OR</field>
+                                                                        <value name="A">
+                                                                          <block type="logic_compare" id="X*j[)*wYwi/SOxkpjl7I">
+                                                                            <field name="OP">LT</field>
+                                                                            <value name="A">
+                                                                              <block type="ledong_read_analog_SoilMoisture" id="r}{LN{BUJb[FkRbU2!/)">
+                                                                                <value name="allPin">
+                                                                                  <shadow type="read_analog_pin" id="%srxrF:5V=|DKOi0xcHI">
+                                                                                    <field name="read_analog_pin">0</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="variables_get" id="cSnlU*Wg#Vige(*;y+zR">
+                                                                                <field name="VAR" id="YaT~8:a4Q.W~Fl3iu^T?">my_tushidu1</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="B">
+                                                                          <block type="logic_compare" id="|zqpsQ/ESV`!]@Y=Rx:j">
+                                                                            <field name="OP">GT</field>
+                                                                            <value name="A">
+                                                                              <block type="ledong_read_analog_SoilMoisture" id="LDqTb}R1p@C*fkk1RZfW">
+                                                                                <value name="allPin">
+                                                                                  <shadow type="read_analog_pin" id="O=[;L7|9~]|VAJv1g2pu">
+                                                                                    <field name="read_analog_pin">0</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="variables_get" id="a@f-#shgD_^:L2J{.pv,">
+                                                                                <field name="VAR" id="_o)2R^b4t(cr$C{EBn:H">my_tushidu2</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                    <statement name="DO0">
+                                                                      <block type="mpython_bluebit_mp3_1_volume" id="/AyEi]Er^C~Dn]r-~4Cs">
+                                                                        <field name="COMNUM">2</field>
+                                                                        <value name="volume_level">
+                                                                          <shadow type="math_number" id="=DLzjE?t6~9x8wvS|^b?">
+                                                                            <field name="NUM">30</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="mpython_bluebit_mp3_1_play_song" id="v.VXkd0@+T0M1n9vn,DX">
+                                                                            <field name="COMNUM">2</field>
+                                                                            <value name="song_order">
+                                                                              <shadow type="math_number" id="Yjij^^,A8Vh.0:]4UHn$">
+                                                                                <field name="NUM">1</field>
+                                                                              </shadow>
+                                                                            </value>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </statement>
+                                                                    <next>
+                                                                      <block type="mpython_sleep_ms" id="b/s5}3ztyQ#`b_(KaBw0">
+                                                                        <field name="ms_us">s</field>
+                                                                        <value name="duration">
+                                                                          <shadow type="math_number" id="VW0^EkZ7|Q5IGJ}QgxuP">
+                                                                            <field name="NUM">5</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

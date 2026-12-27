@@ -1,0 +1,205 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id=";e1)jxQH@9wzS?nn]f((" x="-862" y="-587">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_fill" id="sp?yNE|zG-xs7U+EKZ,V">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_mpython_display_DispChar" id="!/(([_j.Yfnb}{l{RF2w">
+            <value name="message">
+              <shadow type="text" id="5zhjj}$}tC+RVxwXTw|2">
+                <field name="TEXT">进水</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="#3J*95E56W.,7y(;K7@J">
+                <field name="NUM">42</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="uaSXskjX-Z4R.nB,N8oT">
+                <field name="NUM">22</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_music_tone_tempo" id="xyLVH9L(}4Xs+Drrtk_c">
+                <value name="musical_note">
+                  <shadow type="hunan_mpython_music_musical_note" id=",}JQADhTW7]#s[cnGT2}">
+                    <field name="note">C4</field>
+                    <field name="tempo">4</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_wait_seconds" id="S^kZ(,8lKriITVxoUF+c">
+                    <value name="TIME">
+                      <shadow type="math_number" id="+=BUGyUm{=Ql5;c02Ykx">
+                        <field name="NUM">2</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_display_DispChar" id="7M8gVC3KPL^,@nMgi@5O">
+                        <value name="message">
+                          <shadow type="text" id="9{3Gxt?u~Fki}ZsX}O`+">
+                            <field name="TEXT">洗衣</field>
+                          </shadow>
+                        </value>
+                        <value name="x">
+                          <shadow type="math_number" id="qQM%rbz=`=kF@`x;q$$f">
+                            <field name="NUM">42</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="hV,[2a%P|qgy/kd5mh6J">
+                            <field name="NUM">22</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_music_tone_tempo" id="]IRlnY-KTBk~Y*sLEQSL">
+                            <value name="musical_note">
+                              <shadow type="hunan_mpython_music_musical_note" id="4R.0=;I`qX#9eq`UK2GA">
+                                <field name="note">E4</field>
+                                <field name="tempo">4</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="hunan_wait_seconds" id="9fI%{RWw|~aBGyHYA{cb">
+                                <value name="TIME">
+                                  <shadow type="math_number" id="aK%^a.eq9EFvhVz]O0fK">
+                                    <field name="NUM">15</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_display_DispChar" id="P+R4ccu0n(Ds!!Z?bY:D">
+                                    <value name="message">
+                                      <shadow type="text" id="I;l)zYRhc4~)h7@=Qfgz">
+                                        <field name="TEXT">排水</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="x">
+                                      <shadow type="math_number" id="`b*Qbx$RVw~+I(PwG;}o">
+                                        <field name="NUM">42</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="[vux6)cyF{+In^j2ceB@">
+                                        <field name="NUM">22</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_mpython_music_tone_tempo" id="=eNA?^u4e?:lDk[Lh^}%">
+                                        <value name="musical_note">
+                                          <shadow type="hunan_mpython_music_musical_note" id="4?V`a7xDRc$;Kuz-a@^*">
+                                            <field name="note">G4</field>
+                                            <field name="tempo">4</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="hunan_wait_seconds" id="#T~Ra/W7c}YfH~:KO9Vv">
+                                            <value name="TIME">
+                                              <shadow type="math_number" id="qICarD}J|I|xdIq7r=J:">
+                                                <field name="NUM">2</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="hunan_mpython_display_DispChar" id="?99A@Kr-F2/h3|#BsUwM">
+                                                <value name="message">
+                                                  <shadow type="text" id="IbnyowQ2,l^/#?{Z{2F3">
+                                                    <field name="TEXT">脱水</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="x">
+                                                  <shadow type="math_number" id="Cx-UE[iZ^)Kwbtr!@SZE">
+                                                    <field name="NUM">42</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="y">
+                                                  <shadow type="math_number" id="y8vIIu7u16K%!6L@+4nG">
+                                                    <field name="NUM">22</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="hunan_mpython_music_tone_tempo" id="lgtb:}e1jDEUh?C.qSKt">
+                                                    <value name="musical_note">
+                                                      <shadow type="hunan_mpython_music_musical_note" id="@!:p~wd4(*%LA%yN8WYh">
+                                                        <field name="note">B4</field>
+                                                        <field name="tempo">4</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="hunan_wait_seconds" id="?GEio:4Qw7nUG^dCpxEk">
+                                                        <value name="TIME">
+                                                          <shadow type="math_number" id="?CuhfXKVrWrZ[hR6Jf^m">
+                                                            <field name="NUM">2</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="hunan_mpython_display_DispChar" id="LhG,on?5xrv7/HgULd#1">
+                                                            <value name="message">
+                                                              <shadow type="text" id="pGH^A},BN?Utk,r/;Y68">
+                                                                <field name="TEXT">结束</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="x">
+                                                              <shadow type="math_number" id=":n-}g[kqN`,!h7i;ss~]">
+                                                                <field name="NUM">42</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="y">
+                                                              <shadow type="math_number" id=";NKKPNI|?Vu.j-O4rsRG">
+                                                                <field name="NUM">22</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="hunan_mpython_music_tone_tempo" id=")G6lO^8Y}8M]{azR11@8">
+                                                                <value name="musical_note">
+                                                                  <shadow type="hunan_mpython_music_musical_note" id="}EfHG,en}ADV*QBYlwo1">
+                                                                    <field name="note">E5</field>
+                                                                    <field name="tempo">4</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="hunan_wait_seconds" id="h.d1CR]4z%f!d4:IX6{}">
+                                                                    <value name="TIME">
+                                                                      <shadow type="math_number" id="i/e(}OYS.FRfM#4@xw{0">
+                                                                        <field name="NUM">1</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="hunan_microbit_music_stop" id="9:8d695`,^.;$^3z:@,X"></block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

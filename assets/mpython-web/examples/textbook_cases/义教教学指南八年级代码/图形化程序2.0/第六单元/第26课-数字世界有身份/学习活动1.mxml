@@ -1,0 +1,24 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="{A}Mdm=Fa85GBG3Lg|TF">myid</variable>
+  </variables>
+  <block type="variables_set" id="cBrA#6P-L#k|b6!~)U=j" x="-313" y="-138">
+    <field name="VAR" id="{A}Mdm=Fa85GBG3Lg|TF">myid</field>
+    <value name="VALUE">
+      <block type="educore_hardware_id" id="69852jQo}dMa:6F4G0Lb"></block>
+    </value>
+    <next>
+      <block type="educore_oled_print" id="x-XZ!zr;c|i2!s.XD`6R">
+        <value name="txt">
+          <shadow type="text" id="Rz(?r7xM]eE:=IneYTaJ">
+            <field name="TEXT">Hello,\n world!</field>
+          </shadow>
+          <block type="variables_get" id="Fq=dp$WzJ^G3%#k[{LIL">
+            <field name="VAR" id="{A}Mdm=Fa85GBG3Lg|TF">myid</field>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

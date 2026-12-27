@@ -1,0 +1,178 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id=";1f3*h9PFQY%,H,f%x3l">labels</variable>
+    <variable id="cZo(f9bHou0$)nekL8J{">img</variable>
+    <variable id="IxRh,a}w#yDUq^#fHU.F">classifier_max_pro</variable>
+    <variable id="m@j/-;K0!kYJnxFPiFap">max_index</variable>
+  </variables>
+  <block type="mpython_AIcamera_uart_init" id=",I*5}8Ea5W[#u7Bw#T@1" x="-812" y="-662">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="?-_nG!82wemeA#w92XAi">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="jcn1f^wRrUQl@};g]i*f">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_AIcamera_sensor_set_windowing" id=",1Rv1bynZw^*e`FmFW0R">
+        <value name="num1">
+          <shadow type="math_number" id="Rh0N3CiFUJ!8C4%WHaS$">
+            <field name="NUM">224</field>
+          </shadow>
+        </value>
+        <value name="num2">
+          <shadow type="math_number" id="#B6VG0W(s4fNu2=+2CgJ">
+            <field name="NUM">224</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_return_list" id="B,p7_oNd)9jOt@Cwa|UV">
+            <value name="list_name">
+              <block type="variables_get" id=")x@)VM-k(-4%IbIqGs:q">
+                <field name="VAR" id=";1f3*h9PFQY%,H,f%x3l">labels</field>
+              </block>
+            </value>
+            <value name="list_items">
+              <shadow type="text_list" id="fm5^HSLE;+yhp!8u4,R(">
+                <field name="TEXT">"daisy","dandelion","roses","sunflowers","tulipss"</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_AIcamera_kpu_load_custom" id="1oQ~jMp,Acp42RqR!;5I">
+                <value name="message">
+                  <shadow type="text" id="$$RWa6cH?7|:E?@D*(E=">
+                    <field name="TEXT">/sd/Classifier_flower.kmodel</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="AEK:WU5bT^2/~^(,Jmq.">
+                    <statement name="DO">
+                      <block type="variables_set" id=")/os9.yR;y7/gy:}vB9h">
+                        <field name="VAR" id="cZo(f9bHou0$)nekL8J{">img</field>
+                        <value name="VALUE">
+                          <block type="mpython_AIcamera_sensor_camera_snapshot" id="(Ag4]bqDsmhVJngVHC|="></block>
+                        </value>
+                        <next>
+                          <block type="mpython_AIcamera_kpu_forward" id="79YD!A4ne7y+9kw0[sfe">
+                            <value name="variables1">
+                              <block type="variables_get" id="r9B0Z:`Xfa,q.r@~Q:?J">
+                                <field name="VAR" id="cZo(f9bHou0$)nekL8J{">img</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set" id="bsDSUs6A*F1ti*0G0isd">
+                                <field name="VAR" id="IxRh,a}w#yDUq^#fHU.F">classifier_max_pro</field>
+                                <value name="VALUE">
+                                  <block type="math_on_list" id="R,1]HzI4@_6+7#xH-Sps">
+                                    <mutation op="MAX"></mutation>
+                                    <field name="OP">MAX</field>
+                                    <value name="LIST">
+                                      <block type="mpython_AIcamera_kpu_forward_probability" id="nU`MWksc(lI$a*HOAN6I"></block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="variables_set" id="gmTIa:rXfV/~z5r2SKzz">
+                                    <field name="VAR" id="m@j/-;K0!kYJnxFPiFap">max_index</field>
+                                    <value name="VALUE">
+                                      <block type="mpython_list_index" id="#BF_o!};r.#v97B+Q1iR">
+                                        <value name="variables1">
+                                          <block type="mpython_AIcamera_kpu_forward_probability" id="{(!p#*E||zLwd7w,bziT"></block>
+                                        </value>
+                                        <value name="variables2">
+                                          <block type="variables_get" id=":ae#J+=X]rV0J~J2Y!)S">
+                                            <field name="VAR" id="IxRh,a}w#yDUq^#fHU.F">classifier_max_pro</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_AIcamera_lcd_display" id="w0XyNfD%F8Xq,;,7KJZ@">
+                                        <value name="num1">
+                                          <block type="variables_get" id="fz;y2#}KEwxg)?}[@b~#">
+                                            <field name="VAR" id="cZo(f9bHou0$)nekL8J{">img</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="text_print" id="CzFv%$9jV]{I?~H~6,qT">
+                                            <value name="TEXT">
+                                              <shadow type="text" id="%vYt3|rd2f!8iOq@M,o@">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="text_join" id="8zg6+66U!NRu@1/#Zu,?">
+                                                <mutation items="2"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="text" id="-4q2]jhQF;BaUA{/ajrN">
+                                                    <field name="TEXT">类别</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="list_order_item" id="e-|O?j#Y!U{/(uyt5I`_">
+                                                    <field name="list_order">[</field>
+                                                    <value name="list_name">
+                                                      <shadow type="text_list">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="x7f#b5QON![RA513|BY:">
+                                                        <field name="VAR" id=";1f3*h9PFQY%,H,f%x3l">labels</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="list_order_item">
+                                                      <shadow type="math_number">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="bul*0KM#Uj/W3:_tPI5H">
+                                                        <field name="VAR" id="m@j/-;K0!kYJnxFPiFap">max_index</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="text_print" id="`oPJKX]#SLXa1cV.Q)a)">
+                                                <value name="TEXT">
+                                                  <shadow type="text" id="=Ao4Q#;{34%I3Tr76_}w">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="text_join" id="x)0DQ|mrs-j}!uh*FUfF">
+                                                    <mutation items="2"></mutation>
+                                                    <value name="ADD0">
+                                                      <block type="text" id="m,ytHO:::7xSh/U=l`h=">
+                                                        <field name="TEXT">概率</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD1">
+                                                      <block type="variables_get" id="uT3Qh0Ctz!:4n%8p5h3k">
+                                                        <field name="VAR" id="IxRh,a}w#yDUq^#fHU.F">classifier_max_pro</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

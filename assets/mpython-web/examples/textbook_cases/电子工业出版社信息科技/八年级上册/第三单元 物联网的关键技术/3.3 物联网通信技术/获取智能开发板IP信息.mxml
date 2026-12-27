@@ -1,0 +1,19 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="j1Q0mD}2*.)]9v/J;{6e" x="-712" y="-582">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="text_print" id="|G[JUo.viY%omq%)tP%6">
+        <value name="TEXT">
+          <shadow type="text" id="0{|IGLg/+^wf;yS=uT`_">
+            <field name="TEXT"></field>
+          </shadow>
+          <block type="mpython_WiFi_config" id="}(vWS-eyZavC9QWt+p}i">
+            <field name="WiFi_config">0</field>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

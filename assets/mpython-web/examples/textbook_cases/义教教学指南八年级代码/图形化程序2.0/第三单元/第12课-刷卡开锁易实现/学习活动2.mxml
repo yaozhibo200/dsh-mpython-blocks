@@ -1,0 +1,56 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="AZN]+gSw,!}ge`D8@H}b">sv</variable>
+  </variables>
+  <block type="educore_servo_init" id="h)~y$],va;c4+dWeExZz" x="-437" y="-237">
+    <value name="name">
+      <block type="variables_get" id="qo;E2C])NELt)GTI:!@-">
+        <field name="VAR" id="AZN]+gSw,!}ge`D8@H}b">sv</field>
+      </block>
+    </value>
+    <value name="pin">
+      <shadow type="ledong_v2_all" id="*Skl|OJZ@!fFDeYEn?tv">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_servo_angle" id="F5[?q1HaH3kBK,})y/eY">
+        <value name="name">
+          <block type="variables_get" id="e*(:fMCNila4kG_Wjk@f">
+            <field name="VAR" id="AZN]+gSw,!}ge`D8@H}b">sv</field>
+          </block>
+        </value>
+        <value name="angle">
+          <shadow type="math_number" id="4w0w):#ht+CL~p(ykZ3w">
+            <field name="NUM">180</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_sleep_ms" id="f|R8](%(x|iNXt_1]Rhk">
+            <field name="ms_us">s</field>
+            <value name="duration">
+              <shadow type="math_number" id="{0/.u.k|r|P9XD?=,Z^j">
+                <field name="NUM">2</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="educore_servo_angle" id="a3XOPR]8?FV}U~dH^;9J">
+                <value name="name">
+                  <block type="variables_get" id="eO$:elzTX0Nfk%R,W[a/">
+                    <field name="VAR" id="AZN]+gSw,!}ge`D8@H}b">sv</field>
+                  </block>
+                </value>
+                <value name="angle">
+                  <shadow type="math_number" id="_4Jt`f|+DVqZ9Th*r;e#">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

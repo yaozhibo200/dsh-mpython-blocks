@@ -1,0 +1,298 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="AB|/$8:E-xxwruEY==Ar">min</variable>
+    <variable id="?.5v~5NhSj`;:{oZUu}%">max</variable>
+    <variable id=".I2oN9N{Ed]IPi-|qvIu">time1</variable>
+  </variables>
+  <block type="procedures_defnoreturn" id=":dB,Nek4[_]dCsq9:*Ax" x="113" y="-337">
+    <field name="NAME">LIGHT</field>
+    <statement name="STACK">
+      <block type="mpython_display_fill" id="lPyM#U:!j6G?KK8x|mLX">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar" id=";jG**pCJ++wbYrKJ-9y%">
+            <field name="TEXTMODE">1</field>
+            <value name="x">
+              <shadow type="math_number" id="3h+6]A@`8{p:TsIUv~w0">
+                <field name="NUM">40</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="%ndgIa9Jby6/69ha]c{r">
+                <field name="NUM">25</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="r+)e@rFo**-6K}8FSip9">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="text_append_text" id=":R%}#N^{YuYQIoHJ)bJm">
+                <value name="text_abc">
+                  <shadow type="text" id="o#xm(9RP4j3aDy?W`80{">
+                    <field name="TEXT">lux:</field>
+                  </shadow>
+                </value>
+                <value name="append_text">
+                  <shadow type="text" id="HvVyF;du~uo(gWF6hn$;">
+                    <field name="TEXT">def</field>
+                  </shadow>
+                  <block type="mpython_bluebit_ambientlight" id="3Fi/?[mVx[iUM3dHLUK|"></block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="i]8i7WdtM!k,eT*_R8E#"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="variables_set" id="WG^I)9X7Ayh_PVl[JeT[" x="113" y="-162">
+    <field name="VAR" id="AB|/$8:E-xxwruEY==Ar">min</field>
+    <value name="VALUE">
+      <block type="math_number" id="a{H-c;-azfrQx@O2HJGL">
+        <field name="NUM">100</field>
+      </block>
+    </value>
+    <next>
+      <block type="variables_set" id="Vv..i=qBqf@_NA,Yt+iG">
+        <field name="VAR" id="?.5v~5NhSj`;:{oZUu}%">max</field>
+        <value name="VALUE">
+          <block type="math_number" id="qJJ8KEP[%$Opdk.D]Z48">
+            <field name="NUM">50000</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="l=h%[$u5Htb44Jf+M37s">
+            <field name="VAR" id=".I2oN9N{Ed]IPi-|qvIu">time1</field>
+            <value name="VALUE">
+              <block type="math_number" id="Yey]?1[gs]gO%##ceL8V">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="In*hNpHYj?8p-w8ch;4c">
+                <statement name="DO">
+                  <block type="procedures_callnoreturn" id="TAwsa;RIY[kQvdLGy)=Z">
+                    <mutation name="LIGHT"></mutation>
+                    <next>
+                      <block type="controls_if" id="G]Lhs;O01H{xFVM)Z(Xy">
+                        <value name="IF0">
+                          <block type="logic_operation" id="tKRo6s.(._-4!%Dh@BT_">
+                            <field name="OP">OR</field>
+                            <value name="A">
+                              <block type="logic_compare" id="2d:{eFzWyjqwu2Cp:nR{">
+                                <field name="OP">LT</field>
+                                <value name="A">
+                                  <block type="mpython_bluebit_ambientlight" id="35RE5V%Be+weOd!R;*z1"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="variables_get" id="rcbygGqNYJ/_Re?8ckR;">
+                                    <field name="VAR" id="AB|/$8:E-xxwruEY==Ar">min</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_compare" id="{iM)R81lF[z]BFZdf!by">
+                                <field name="OP">GT</field>
+                                <value name="A">
+                                  <block type="mpython_bluebit_ambientlight" id="(ucfyOz{1:Rh6ite|FIz"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="variables_get" id="l7q7y0d{gtl%qf9hccz%">
+                                    <field name="VAR" id="?.5v~5NhSj`;:{oZUu}%">max</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="variables_set" id="%tu!mI.moow}LLjI%E0D">
+                            <field name="VAR" id=".I2oN9N{Ed]IPi-|qvIu">time1</field>
+                            <value name="VALUE">
+                              <block type="mpython_time_ticks" id="q)n65{rGnpS?%`~2)V$$">
+                                <field name="time_ticks">ticks_ms</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="controls_whileUntil" id="oFhr2q),|M(TtB$T[.f7">
+                                <field name="MODE">WHILE</field>
+                                <value name="BOOL">
+                                  <block type="logic_operation" id="]DguG#6IxWNM+-/e$xz$">
+                                    <field name="OP">OR</field>
+                                    <value name="A">
+                                      <block type="logic_compare" id=",;Sn^6p8[rbDrM2s]$|-">
+                                        <field name="OP">LT</field>
+                                        <value name="A">
+                                          <block type="mpython_bluebit_ambientlight" id="=m9dzGz6/@=K]u6d,5J1"></block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="variables_get" id=".QyV0{/0.i|PLMY8!o}H">
+                                            <field name="VAR" id="AB|/$8:E-xxwruEY==Ar">min</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="logic_compare" id="lj0)Uy,Y4_;n1`:p`U4|">
+                                        <field name="OP">GT</field>
+                                        <value name="A">
+                                          <block type="mpython_bluebit_ambientlight" id="=6FtpWWFL9W6[p6Hz=Pw"></block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="variables_get" id="z8dOnfCSD`y}$e/y|OG9">
+                                            <field name="VAR" id="?.5v~5NhSj`;:{oZUu}%">max</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO">
+                                  <block type="text_print" id="jvqCMy}O5dAZyYZU??Y@" disabled="true">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="p7FDiH{k$g?T^6MXY+1^">
+                                        <field name="TEXT">1</field>
+                                      </shadow>
+                                      <block type="math_arithmetic" id="[T%:9zesaBa9tdEap7*}">
+                                        <field name="OP">MINUS</field>
+                                        <value name="A">
+                                          <shadow type="math_number">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="mpython_time_ticks" id="XUoJGdC5mPl^UZ}q[**/">
+                                            <field name="time_ticks">ticks_ms</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="W4xHuunkiTs[8iHTTyHe">
+                                            <field name="VAR" id=".I2oN9N{Ed]IPi-|qvIu">time1</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="controls_if" id="R/F[`|:Z*,D8y03GwnZV">
+                                        <mutation elseif="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="logic_compare" id="pE!50DidgMG,8IOCU$*L">
+                                            <field name="OP">GT</field>
+                                            <value name="A">
+                                              <block type="math_arithmetic" id="[nuG7I*OALEBVb,l4xq@">
+                                                <field name="OP">MINUS</field>
+                                                <value name="A">
+                                                  <shadow type="math_number" id="#yA8ccx}m14*9K[O^BHH">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                  <block type="mpython_time_ticks" id="uLF9a{~@e^#w~,_f~Pr~">
+                                                    <field name="time_ticks">ticks_ms</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <shadow type="math_number" id="`3JM:2*;$JdC64a(k`R;">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="m)EI7h0=jAKjGi_`/C#9">
+                                                    <field name="VAR" id=".I2oN9N{Ed]IPi-|qvIu">time1</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="_:9qrD]Z/3UATze)slH.">
+                                                <field name="NUM">5000</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_set_rgb_list_color" id="[wTuqKm46#4::@}AQQ]n">
+                                            <field name="COLOUR">#ff0000</field>
+                                            <value name="num">
+                                              <shadow type="mpython_rgb_list" id="PR4mY15;}i~Is7wI+AA}">
+                                                <field name="rgb_list">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <value name="IF1">
+                                          <block type="logic_negate" id="#TZ%V.I0O=!l~{6B(j7G">
+                                            <value name="BOOL">
+                                              <block type="logic_operation" id="A8gK0N7*z9?!/d#K$v^d">
+                                                <field name="OP">OR</field>
+                                                <value name="A">
+                                                  <block type="logic_compare" id="gJTbN1kyQbiN1[MO!#VJ">
+                                                    <field name="OP">LT</field>
+                                                    <value name="A">
+                                                      <block type="mpython_bluebit_ambientlight" id="TrOcdLPaaV,EWhLLk`2Z"></block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="variables_get" id="-aBhZ9F[4!,E0y[n#q^Q">
+                                                        <field name="VAR" id="AB|/$8:E-xxwruEY==Ar">min</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="logic_compare" id="gD}^J)1FUza,9Mky{Kh9">
+                                                    <field name="OP">GT</field>
+                                                    <value name="A">
+                                                      <block type="mpython_bluebit_ambientlight" id="@y*2{gN,c21t-=5D|zyE"></block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="variables_get" id="+d*W$v7kLjz=hL)cmfC3">
+                                                        <field name="VAR" id="?.5v~5NhSj`;:{oZUu}%">max</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO1">
+                                          <block type="controls_flow_statements" id="FZ%7pXRu@kB/qEgSrsQZ">
+                                            <field name="FLOW">BREAK</field>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="procedures_callnoreturn" id="e?bm$Xm1_vJ@6s^eKy[l">
+                                            <mutation name="LIGHT"></mutation>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mpython_set_rgb_list_color" id="C!A,8WJ8nH;M@f5kzJ(%">
+                                    <field name="COLOUR">#000000</field>
+                                    <value name="num">
+                                      <shadow type="mpython_rgb_list" id="sqJrCGE,7H!fp/TN/[;I">
+                                        <field name="rgb_list">0</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

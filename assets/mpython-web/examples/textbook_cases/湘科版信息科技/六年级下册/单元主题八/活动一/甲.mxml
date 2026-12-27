@@ -1,0 +1,105 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="Se3h.NdU0uZ^}7}bYAbL" x="-562" y="163">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="g^P38os:n)NX;=b_#UJq">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="`1dF,Y.tkOWlY1kLMlNQ">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="T[MzB~q)h,@Tg123*8Zr"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_siot_init" id="Q$y1ZbYZ|7n(Vx29^lVB">
+                <value name="CLIENT_ID">
+                  <shadow type="text" id="%R!U6?hG)ad~4ugrT;e9">
+                    <field name="TEXT">jia</field>
+                  </shadow>
+                </value>
+                <value name="SERVER">
+                  <shadow type="text" id="9PkCmHLvEcDk:5+Jl#y#">
+                    <field name="TEXT">192.168.1.150</field>
+                  </shadow>
+                </value>
+                <value name="IOT_USER">
+                  <shadow type="text" id="KFOgx!oUpw6P4E+pr8(o">
+                    <field name="TEXT">siot</field>
+                  </shadow>
+                </value>
+                <value name="IOT_PWD">
+                  <shadow type="text" id="^J),UQ}s|]9$iRIkTX9|">
+                    <field name="TEXT">zhangkong</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_connect" id="v0d?ahPUyK%KP/a*Aa0P">
+                    <next>
+                      <block type="hunan_dengdaizhidao" id="Wn)u*;hPXQDZ90:)2[D-">
+                        <value name="BOOL">
+                          <block type="hunan_mpython_siot_isconnected" id="XE$}075^H=@uf*,@!Pj~"></block>
+                        </value>
+                        <next>
+                          <block type="hunan_loop" id="fY+CaevQ[SAkcXR]fpc]">
+                            <statement name="DO">
+                              <block type="hunan_if" id="$k2^|kG`[54-z#E/j,_~">
+                                <value name="IF0">
+                                  <block type="hunan_mpython_button_pressed" id="!!2ZzdnQ.#zGfm%OYv)N">
+                                    <field name="button">a</field>
+                                    <field name="action">PRESSED</field>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="hunan_mpython_siot_publish_to" id="kV#w??D4(P+]3],hOGfA">
+                                    <value name="MESSAGE">
+                                      <shadow type="text" id="d+9tux+=vScF@Bx#JL^m">
+                                        <field name="TEXT">on</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="TOPIC">
+                                      <shadow type="text" id=",S-|Qj6i4j{Hs-+$_vVB">
+                                        <field name="TEXT">远程/开关</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="hunan_if" id="bJ^de.Crkn/BQ=3=1RM;">
+                                    <value name="IF0">
+                                      <block type="hunan_mpython_button_pressed" id="`yzhLIvtK.iVk5|)yZMC">
+                                        <field name="button">b</field>
+                                        <field name="action">PRESSED</field>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="hunan_mpython_siot_publish_to" id="YZUQvG))dI;|Ec,^$r.}">
+                                        <value name="MESSAGE">
+                                          <shadow type="text" id="ZX-!oxMXoG=?$,E|8D2_">
+                                            <field name="TEXT">off</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="TOPIC">
+                                          <shadow type="text" id="3brMi#f$kmE)r;3!]fg9">
+                                            <field name="TEXT">远程/开关</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

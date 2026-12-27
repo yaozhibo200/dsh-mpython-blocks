@@ -1,0 +1,90 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython3_button_event" id=":cEIyVjDCFSzeMn0n/N#" x="-108" y="-54">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="variables_set" id="yg;P2JWI5#H1!iGQTEcI">
+        <field name="VAR">pause</field>
+        <value name="VALUE">
+          <shadow type="math_number">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="logic_boolean" id="YGw5..vw,o+FT/_!/gfM">
+            <field name="BOOL">TRUE</field>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="RJ[g.(/h9:D,jIYnR.kP" x="-109" y="34">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">released</field>
+    <next>
+      <block type="variables_set" id="#1{AZU?hbB?@G.)6e4-$">
+        <field name="VAR">pause</field>
+        <value name="VALUE">
+          <shadow type="math_number">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="logic_boolean" id="?bYJtCjIch3~r;mJ2h*}">
+            <field name="BOOL">FALSE</field>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_main" id="^4|qB63uZ8/knGl[S,yX" x="-108" y="124">
+    <next>
+      <block type="variables_set" id="Isy,m/#m)$/(YuP%~9sy">
+        <field name="VAR">pause</field>
+        <value name="VALUE">
+          <shadow type="math_number">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="logic_boolean" id="RO[idC?972T2H`;A1d1y">
+            <field name="BOOL">FALSE</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="U)XwI;K:F8+IJD0v2uU(">
+            <statement name="DO">
+              <block type="controls_if" id="w6TmU`G8ud_zFjg#gkEh">
+                <value name="IF0">
+                  <block type="logic_negate" id="e5D{`c)F{S_,8k1Q7#l@">
+                    <value name="BOOL">
+                      <block type="variables_get" id="rxJDfdMD@?PP{QtKee2_">
+                        <field name="VAR">pause</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="text_print" id="!Nld2SlyKl+V%5zuD/qc">
+                    <value name="TEXT">
+                      <shadow type="text">
+                        <field name="TEXT">abc</field>
+                      </shadow>
+                      <block type="text_append_text" id="YZH8n2s`L{tXPxE23SEZ">
+                        <value name="text_abc">
+                          <shadow type="text" id="zH703`LoJo#svd8;Y6iX">
+                            <field name="TEXT">Light value : </field>
+                          </shadow>
+                        </value>
+                        <value name="append_text">
+                          <shadow type="text">
+                            <field name="TEXT">def</field>
+                          </shadow>
+                          <block type="mpython_read_light" id="_36QscaW)|4?F|a}DfeM"></block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </statement>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,219 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="bs7z$Rzs]F7C0!tm|iu," x="-188" y="-279">
+    <next>
+      <block type="mpython3_init_wifi" id="BVmkBRZ@}yP]?Z}hk-my">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="variables_set" id="nQ_hu:ns$;ftIrmq$*Iz">
+            <field name="VAR">audio_file</field>
+            <value name="VALUE">
+              <shadow type="math_number">
+                <field name="NUM">0</field>
+              </shadow>
+              <block type="text" id="!bM^q!{YANTeHy#V/yEX">
+                <field name="TEXT">my.wav</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_display_fill" id="uY{GVTC-fT3G6hR:Vxei">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="7OBG;~z%qzJU/-xiaZ,{">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="Ffj%08wb(P%v)$)Feb@V">
+                        <field name="mpython_4_lines">0</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="1NL2zT6}tj()0mJWhQMI">
+                        <field name="TEXT">按下 A键 开始录音</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="La!w40=?;-|p[A!c*33["></block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="X=Knb4kTZz32mxu6hF.t" x="-189" y="-76">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_display_fill" id="g{UzS6hok8g*?VqG^00{">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="0M[FTeb*dk-ht~|t^sCA">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="t/Nn8F6~~sJRZ-=~N`(x">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="k~PK)uFP3,yM97EThiXX">
+                <field name="TEXT">正在录音，时长 2 秒 ...</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="R=?)Cy2#W)HabF=2z$6$">
+                <next>
+                  <block type="mpython_set_rgb_list_color" id="o.Yaxy;9#Uol}EHg;C^`">
+                    <field name="COLOUR">#ff0000</field>
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="5mbORiipcXJakcSA?rVb">
+                        <field name="rgb_list">0</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_record_init" id="td/6h]#nJ[Z=z)D6gD-9">
+                        <next>
+                          <block type="mpython_record_wav" id="*PQ7a+R7V1y4zvxH-7O.">
+                            <value name="file_name">
+                              <shadow type="text">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="variables_get" id="0MKYaIj;++.PvS2,)~JN">
+                                <field name="VAR">audio_file</field>
+                              </block>
+                            </value>
+                            <value name="record_time">
+                              <shadow type="math_number" id="c*ByMGmN@}W6K2T#9e)4">
+                                <field name="NUM">2</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_record_deinit" id="2OvMuaK$lp.Z+=bC:,M[">
+                                <next>
+                                  <block type="mpython_display_fill" id="O:nkB-kJbqxMALRTiW~S">
+                                    <field name="display_fill">fill(0)</field>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="O}!MU*?V4`A4^-Y[t4V%">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="Ym%f`k^!@l)V[j^sWp6,">
+                                            <field name="mpython_4_lines">1</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text" id="oOLOxO:uYL15d_MS}ePJ">
+                                            <field name="TEXT">正在识别语音文字 ...</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_Show" id="K$Ch$VzZvy=(PxuTkkfJ">
+                                            <next>
+                                              <block type="mpython_set_rgb_list_color" id="2px/Hr;Ta-ujlOPErR^#">
+                                                <field name="COLOUR">#33ff33</field>
+                                                <value name="num">
+                                                  <shadow type="mpython_rgb_list" id="F5D/(R@LilvQ~z$5Wf#j">
+                                                    <field name="rgb_list">0</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="baidu_speech_iat" id="QjGt2D)TENB5~lbcl^W:">
+                                                    <value name="API_Key">
+                                                      <shadow type="text" id="Gl#9SA]7|jxcB@`et.n|">
+                                                        <field name="TEXT">U3jpKFYHYnnVXhCMYqwXmt8r</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="Secret_Key">
+                                                      <shadow type="text" id="2_U++zu$*hM/}|GKyoNT">
+                                                        <field name="TEXT">ZtF6t9xGIQxU6ekA1YLZVYEMjYtUr7hq</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="AudioFile">
+                                                      <shadow type="text">
+                                                        <field name="TEXT">my.wav</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="(]c8!SC_9CHyR}m67S!W">
+                                                        <field name="VAR">audio_file</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_display_fill" id="9v^3As?PXdHx|;TDX@qg">
+                                                        <field name="display_fill">fill(0)</field>
+                                                        <next>
+                                                          <block type="mpython_display_DispChar_5lines" id="))Cfeeveeic2[-;euP{/">
+                                                            <field name="TEXTMODE">1</field>
+                                                            <field name="AUTORETURN">False</field>
+                                                            <value name="DispChar_5lines">
+                                                              <shadow type="mpython_4_lines" id="q9:[JTS7RCcS/X)Y?%9j">
+                                                                <field name="mpython_4_lines">1</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="message">
+                                                              <shadow type="text">
+                                                                <field name="TEXT"></field>
+                                                              </shadow>
+                                                              <block type="baidu_speech_iat_result" id="Ev9Tyw-Oiz-)6BA#reqo"></block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_display_DispChar_5lines" id="R7LAa^P{igw@;FW6~vk,">
+                                                                <field name="TEXTMODE">1</field>
+                                                                <field name="AUTORETURN">False</field>
+                                                                <value name="DispChar_5lines">
+                                                                  <shadow type="mpython_4_lines" id="XB(:75zfajCxRaRL5h)V">
+                                                                    <field name="mpython_4_lines">2</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="message">
+                                                                  <shadow type="text" id="|N%fbN-V--k^#l=H$$`T">
+                                                                    <field name="TEXT">按下 A键 开始录音</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="mpython_display_Show" id="dhUbA9!op]KeZ~sV7T,%">
+                                                                    <next>
+                                                                      <block type="mpython_off_rgb_list" id="z6Mt5cY]22^nlIYz_XUT">
+                                                                        <value name="num">
+                                                                          <shadow type="mpython_rgb_list" id="h8Q?tWMGp1tLeb.8,h]!">
+                                                                            <field name="rgb_list">0</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

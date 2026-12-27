@@ -1,0 +1,7 @@
+<category name="薄膜压力传感器 SEN0294（20g 触发，20g–6kg）（SEN0294）" colour="#0087BD">
+    <block type="dfr_sen0294_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_sen0294_value"></block>
+    <block type="dfr_sen0294_raw"></block>
+</category>

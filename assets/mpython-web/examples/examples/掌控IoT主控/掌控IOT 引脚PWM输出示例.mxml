@@ -1,0 +1,68 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="QLHq~uF{oW!$1914c:#V">i</variable>
+  </variables>
+  <block type="controls_repeat_forever" id="!$1|,9K~X40k{.NQ5aH!" x="13" y="163">
+    <statement name="DO">
+      <block type="controls_for" id="TG/K._YarxFHk^uj09+g">
+        <field name="VAR" id="QLHq~uF{oW!$1914c:#V">i</field>
+        <value name="FROM">
+          <shadow type="math_number" id="AF0MiCAO,uJQHc#H#;j}">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+        <value name="TO">
+          <shadow type="math_number" id="BnRlt+L4AqHpsB696$_=">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="BY">
+          <shadow type="math_number" id="1ByyrlDO,]NAkZdh=[S^">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+        <statement name="DO">
+          <block type="mpython_set_analog" id="me;INtYo.^C7y*LAmG_0">
+            <value name="allPin">
+              <shadow type="mIoT_digital" id="oo6@V@n_6ePQ(ZE|58_3">
+                <field name="mIoT_digital">0</field>
+              </shadow>
+            </value>
+            <value name="num">
+              <shadow type="math_number" id="u)#?(Fe{N5N*?UrOUO(I">
+                <field name="NUM">1023</field>
+              </shadow>
+              <block type="math_arithmetic" id="{?m8dW[ppdilJC_.H:VN">
+                <field name="OP">MULTIPLY</field>
+                <value name="A">
+                  <shadow type="math_number" id="S!5nyG6d2D7.$vdkfDQ,">
+                    <field name="NUM">1</field>
+                  </shadow>
+                  <block type="variables_get" id="=Clrlm@)^;4oY:w*H5X_">
+                    <field name="VAR" id="QLHq~uF{oW!$1914c:#V">i</field>
+                  </block>
+                </value>
+                <value name="B">
+                  <shadow type="math_number" id="bL-J$,_=l:i[a/w~-l^u">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="}}$M$TRuT3qZKfq9zB+s">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="0v~;/xPJWP#6iaTsqvw0">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

@@ -1,0 +1,121 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="JyW8C0g,Xl3ZP,bzVQsV">zhi_nan_zhen</variable>
+  </variables>
+  <block type="hunan_mpython3_button_event" id="|?WCiHnOXN)/yy4s%guA" x="-188" y="-462">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_radio_on_off" id="AsWX[7?pC;VqQTcW{{?j">
+        <field name="on_off">on</field>
+        <next>
+          <block type="hunan_mpython_radio_channel" id="PqP=EWoQnL+o!wV01BvY">
+            <value name="channel">
+              <shadow type="math_number" id="!u.zR(D,)ioIpTwmss#,">
+                <field name="NUM">13</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_magnetic_init" id="[`?^0@-$MTQjxL_~csk%">
+                <next>
+                  <block type="hunan_mpython_magnetic_calibrate" id="i(L@jvVSSkLudXF,Lz$3">
+                    <next>
+                      <block type="hunan_mpython_magnetic_peeling" id="Vid|-%JGgQ|vTgnQs/IN">
+                        <next>
+                          <block type="hunan_mpython_display_DispChar_5lines" id="=y9:Xi{nzp2)oe($0Oc%">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="message">
+                              <shadow type="text" id="_qJG33%~D5p{^ea}*fX=">
+                                <field name="TEXT">与北方向的夹角：</field>
+                              </shadow>
+                            </value>
+                            <value name="DispChar_5lines">
+                              <shadow type="hunan_mpython_4_lines" id="]X1R3`El?1~MGm;uJbSA">
+                                <field name="line">2</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="hunan_repeat_until" id=".:r`v9`A(a?_$a+HAMmC">
+                                <value name="BOOL">
+                                  <block type="hunan_mpython_button_pressed" id="}%P5$Q)0x8BZY8!G5^%V">
+                                    <field name="button">b</field>
+                                    <field name="action">PRESSED</field>
+                                  </block>
+                                </value>
+                                <statement name="DO">
+                                  <block type="variables_set" id="76Nc.[`U@)(R-Or!m$MH">
+                                    <field name="VAR" id="JyW8C0g,Xl3ZP,bzVQsV">zhi_nan_zhen</field>
+                                    <value name="VALUE">
+                                      <block type="hunan_string_to_number" id="Hy);fX!%1}}RCH5fKxM[">
+                                        <field name="TYPE">int</field>
+                                        <value name="TEXT">
+                                          <shadow type="text" id="g8:9-7R+apLFw*w?joQ;">
+                                            <field name="TEXT">1</field>
+                                          </shadow>
+                                          <block type="hunan_mpython_magnetic_get_heading" id="(v3.8UjrEyX6=E!:{|FC"></block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_mpython_display_DispChar_5lines" id="03xSJ_,RB$?Kog.e6$)*">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="message">
+                                          <shadow type="text" id="WO10^]L=Qt])wN8%TPJ7">
+                                            <field name="TEXT">与北方向的夹角：</field>
+                                          </shadow>
+                                          <block type="hunan_text_join" id="1x,fWKgw9|hJ.$yBFcI^">
+                                            <value name="TEXT1">
+                                              <shadow type="text" id="R@hVYHx1`$oh~MJM`UZV">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="variables_get" id="Vq5HXzhwHYglF{}nMfG_">
+                                                <field name="VAR" id="JyW8C0g,Xl3ZP,bzVQsV">zhi_nan_zhen</field>
+                                              </block>
+                                            </value>
+                                            <value name="TEXT2">
+                                              <shadow type="text" id="~m0JIy(,`d(h;^8vLK3R">
+                                                <field name="TEXT">度</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="hunan_mpython_4_lines" id="Ag;nN7r@ZMKI]^z?.O?!">
+                                            <field name="line">3</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="hunan_mpython_radio_send" id="C(YnyCKh#U=4A4XP@:jD">
+                                            <value name="send">
+                                              <shadow type="text" id=".H1Qr0Ctdm;#cWb,CAhf">
+                                                <field name="TEXT">msg</field>
+                                              </shadow>
+                                              <block type="variables_get" id="xbkfw{ytZX*r]%LK=)N3">
+                                                <field name="VAR" id="JyW8C0g,Xl3ZP,bzVQsV">zhi_nan_zhen</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

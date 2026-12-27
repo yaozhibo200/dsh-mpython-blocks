@@ -1,0 +1,87 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_v831_uart_init" id=",lAY$2d.6T-(8i1D}qkd" x="-388" y="-13">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="]`snhvW1nkV*VXMq[EOh">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="mvqw_3j!XP/{(w|;?L/x">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_AIcamera_v831_qrcode_init" id="atdYYo~sY1CY(-CW}%3F">
+        <next>
+          <block type="mpython_AIcamera_v831_add_qrcode" id="|%=xV5IiO?^=mH%^mR-8">
+            <value name="num">
+              <block type="math_number" id="f3{_GI[_9+i7QhvGyAIX">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="TbNh5_LY~zj[sBh%Mx3t">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_v831_qrcode_recognize" id="s%6qp/Om%[z-WhB0NV0a">
+                    <next>
+                      <block type="controls_if" id="ta$%zIXWP*K#8=J1F/[V">
+                        <value name="IF0">
+                          <block type="logic_compare" id="IV=EFOYM@lAlI.a$zzy3">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="mpython_AIcamera_v831_qrcode_result" id=":rr|8t#}F|;bOPx}3%e/">
+                                <field name="result">0</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="uXwAwNe33|AmZDrQk}9W"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="HQXr`mK[/-Qjc[pRv5(f">
+                            <value name="TEXT">
+                              <shadow type="text" id="2^je2F*%xF6ioFV(=eqM">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_v831_qrcode_result" id="_nEPX88V4$(cIem]#LVd">
+                                <field name="result">0</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id=",jP8+i,Gl~p[crS(Ab)+">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_v831_qrcode_result" id="+`]UMC=/v#l-wK}fNI(T">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms" id="w1a_i^E5iPfJk4@d,91@">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="{/~+J3n`W!^tUZp%9vlt">
+                                <field name="NUM">20</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

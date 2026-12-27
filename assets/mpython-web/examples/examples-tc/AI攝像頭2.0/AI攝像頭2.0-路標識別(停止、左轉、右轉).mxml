@@ -1,0 +1,105 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="L(unj@5sUn;bf:{dFXr^" x="-338" y="-688">
+    <next>
+      <block type="mpython_AIcamera_2_uart_init" id="G`/#s#FtqB`?tC;K)^fa">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="xVu0rXch`K]x]FX80Coe">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="s,#IpeI^+UNiw|-{K`f`">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_ai_init" id="b4=S;s#hR/|Rno~ee[d:">
+            <field name="choice_ai">4</field>
+            <field name="choice">1</field>
+            <next>
+              <block type="controls_repeat_forever" id="g[LJ%Q;2nF*Ry!,TRF=?">
+                <statement name="DO">
+                  <block type="mpython_AIcamera_ai_recognize" id="HB:}lVHoiGi|JkywOE5E">
+                    <field name="choice_ai">4</field>
+                    <next>
+                      <block type="controls_if" id="^C$Ck+xE%_E~/RumzD4.">
+                        <value name="IF0">
+                          <block type="logic_operation" id="iW*{%tSk3w#:pt]=brr#">
+                            <field name="OP">AND</field>
+                            <value name="A">
+                              <block type="logic_compare" id="WU6e+v3_W1{X@s6Twk^c">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_guidepost_result" id="ij_!esOVcy067:Y+_%*T">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_null" id="3vz]o^h4CCV7[p]c(c0G"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_compare" id="/oYUZ?m^1oE??%k|~~iL">
+                                <field name="OP">GTE</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_guidepost_result" id="(C}m,0},YjdT}EvRg!1Q">
+                                    <field name="result">2</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="uCiy]j4F.!kUp^.`PTr6">
+                                    <field name="NUM">0.8</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="(O=}RO9X@BQwU0?;YK(.">
+                            <value name="TEXT">
+                              <shadow type="text" id="gejWSr+g6.ips2}A7qN`">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_guidepost_result" id="w;F{cf6___6K~ECP*?xs">
+                                <field name="result">1</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="seql@_n`Rxnf{4B/kdRW">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_guidepost_result" id="wg9m|W4Z?_X:X/YgnQn9">
+                                    <field name="result">2</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms" id="YGiK0d:tk@d5=OwQ}pS1">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="ls4HI3jNu+}R@m@~Kuq~">
+                                <field name="NUM">20</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

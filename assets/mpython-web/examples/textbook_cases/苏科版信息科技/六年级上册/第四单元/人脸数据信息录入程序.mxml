@@ -1,0 +1,134 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="[xN5X7CEejvk%^`R_0qm">text_content</variable>
+    <variable id="%4_W;{=Ra(yifm/yG~.k">audio_file</variable>
+  </variables>
+  <block type="mpython_main" id="4OkTGXQD=NC2$bZH;#l!" x="163" y="-113">
+    <next>
+      <block type="mpython_init_wifi" id="764$n$:PIz,J+-T,hU};">
+        <value name="ssid">
+          <shadow type="text" id="2+qb9U=~X,1{5ce5g-+(">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id="[B@iVETgKxi0uXY$B8/K">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <next>
+          <block type="variables_set" id="VlRqH{%ngQ`=n2d6XYJy">
+            <field name="VAR" id="[xN5X7CEejvk%^`R_0qm">text_content</field>
+            <value name="VALUE">
+              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                <field name="NUM">0</field>
+              </shadow>
+              <block type="text" id="o7o;L/I*89sUf*aK(IhF">
+                <field name="TEXT">开始录入人脸</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="375paP$hDc||HXw5c;%M">
+                <field name="VAR" id="%4_W;{=Ra(yifm/yG~.k">audio_file</field>
+                <value name="VALUE">
+                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                    <field name="NUM">0</field>
+                  </shadow>
+                  <block type="text" id="+dKlV;t0RNI~1}~:lGnt">
+                    <field name="TEXT">tts.pcm</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="xunfei_speech_tts" id="J8ZoJK//fNv#EYRx,s(,">
+                    <value name="APPID">
+                      <shadow type="text" id="#||%_J7%nKAJbvX4e3:m">
+                        <field name="TEXT"></field>
+                      </shadow>
+                    </value>
+                    <value name="APISecret">
+                      <shadow type="text" id="c4Wg#(Gd5ROLB9BQQR^!">
+                        <field name="TEXT"></field>
+                      </shadow>
+                    </value>
+                    <value name="APIKey">
+                      <shadow type="text" id="-Ycj-83Uu~iC!^^QG0H.">
+                        <field name="TEXT"></field>
+                      </shadow>
+                    </value>
+                    <value name="Text">
+                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="variables_get" id="GqJV=W+%A9%*d~jD$iY|">
+                        <field name="VAR" id="[xN5X7CEejvk%^`R_0qm">text_content</field>
+                      </block>
+                    </value>
+                    <value name="AudioFile">
+                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="variables_get" id="L@RHiV[G]!hQH^REVL=^">
+                        <field name="VAR" id="%4_W;{=Ra(yifm/yG~.k">audio_file</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_audio_init" id="Xzy_eczcdatAQ`Vn{i^X">
+                        <next>
+                          <block type="mpython_audio_set_volume" id="Xu)8^kVD|KEB7/E=,v7=">
+                            <value name="volume">
+                              <shadow type="math_number" id="W~9Sy9QInLTLJdfl6[ru">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_audio_play" id="m^A|ng.7vk[Xv^^62`a9">
+                                <value name="url">
+                                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="variables_get" id="W$U4KDZGHnd$bbBD%F.f">
+                                    <field name="VAR" id="%4_W;{=Ra(yifm/yG~.k">audio_file</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_audio_deinit" id="Rhw,Bf6NH?$;7Ea%](~p">
+                                    <next>
+                                      <block type="process_control_AIcamera_uart_init" id="Lf.I`ony0cF-0P~oCI#E">
+                                        <next>
+                                          <block type="process_control_AIcamera_face_recognization_init" id="-[y_?_#xD{uD7:xsp.oC">
+                                            <value name="face_num">
+                                              <block type="math_number" id="OTM5($,2u_0%{@Y/M@#B">
+                                                <field name="NUM">1</field>
+                                              </block>
+                                            </value>
+                                            <value name="accuracy">
+                                              <block type="math_number" id="oA=OqtKP`Z}jM]Is$yPJ">
+                                                <field name="NUM">80</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="process_control_AIcamera_face_recognization_add_face" id="rmUbP=7L_DIkiI@`!Wz`"></block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

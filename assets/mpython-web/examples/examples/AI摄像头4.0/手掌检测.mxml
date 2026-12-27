@@ -1,0 +1,67 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="AIcamera_v4_init" id="7.anVX|i]:(r;f`zaRMP" x="-237" y="-188">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="!j0=:|ZKWSH69jO$k@V=">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="(0q8BAD/4[?wHJ8ctzKL">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_ai_init" id="0fYz]`K*@f1Oqe$ahR[]">
+        <field name="choice_ai">3</field>
+        <next>
+          <block type="controls_repeat_forever" id="JK29E+^V=a~dzjFBpL9}">
+            <statement name="DO">
+              <block type="AIcamera_v4_ai_recognize" id="*E}x@$QL;CLW~@E1logj">
+                <field name="choice_ai">3</field>
+                <next>
+                  <block type="controls_if" id="C8*qrd~k%^$BXcfDN$K?">
+                    <value name="IF0">
+                      <block type="AIcamera_v4_hand_detect_get_res" id="-A.%!@g)6.v6LDsL(8k$"></block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="text_print" id="]aM19xLg~bZ%Y@DudtQw">
+                        <value name="TEXT">
+                          <shadow type="text" id="xxK8Ii7tce1dvfxMmTSZ">
+                            <field name="TEXT">已识别到</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="text_print" id="jwQthJ^*(xdSx5llYnRY">
+                            <value name="TEXT">
+                              <shadow type="text" id="pHTzqN9cKr;30d2sQwqa">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="text_append_text" id="@Ai]M~UK:Zvr^T}4iYjZ">
+                                <value name="text_abc">
+                                  <shadow type="text" id="^*:Cn_[-ooqvb3$HAJL,">
+                                    <field name="TEXT">手掌数量：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text" id="`w3k{d}$AtS5t+En)#/f">
+                                    <field name="TEXT">def</field>
+                                  </shadow>
+                                  <block type="AIcamera_v4_hand_detect_get_res_num" id="xxJf#h+O/Us2-oIEUp?`"></block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

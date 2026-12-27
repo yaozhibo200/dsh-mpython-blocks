@@ -1,0 +1,96 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="?F6}d(Vicx8r3e4{~i6u" x="-263" y="-212">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="Xn|cA1BEp@J0)sxz80$4">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="e:}b|gmTSV]RMYb]OM0,">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="_`=g}nnBLpBJh?N.e3LT">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_face_recognization_init" id=";eOrL7W/5~@HZQ@mTaA9">
+            <value name="face_num">
+              <block type="math_number" id=")%ZM`MJogXXl*VS.[(Rw">
+                <field name="NUM">2</field>
+              </block>
+            </value>
+            <value name="accuracy">
+              <block type="math_number" id="L4y4y!Jy3v!)MlaR9unz">
+                <field name="NUM">80</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_AIcamera_v831_face_recognization_add_face" id="^/h^_hO$H),T632jF|[i">
+                <next>
+                  <block type="controls_repeat_forever" id="`q_:PJ~~_?F.W}^`;sta">
+                    <statement name="DO">
+                      <block type="mpython_AIcamera_v831_face_recognization_recognize" id="5UX!.5q+1nF|C7m_|lqA">
+                        <next>
+                          <block type="controls_if" id="]~eObDpiTNZ$#s@%Wi[B">
+                            <value name="IF0">
+                              <block type="logic_compare" id="$+:~A^anHi1h?xT10RRS">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_v831_face_recognization_recognize_result" id="(eaR4%Tn`Wuv/x(,.!!W">
+                                    <field name="result">0</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_null" id="bFr1jBxk-x~2g`MBhJq0"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="gBPSqk5PcVHzOj~F,Vk~">
+                                <value name="TEXT">
+                                  <shadow type="text" id="QGZag,=zaf[x_N8=tp-O">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_v831_face_recognization_recognize_result" id="^~tb`H.`TR8dgWKJ-ie,">
+                                    <field name="result">0</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="Es1F767`=fKz^Q;=HtRh">
+                                    <value name="TEXT">
+                                      <shadow type="text" id=")5|C!I2XoX1KwjqgI*q3">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_v831_face_recognization_recognize_result" id="hIL0NrqIjLHWD1I7@q`6">
+                                        <field name="result">1</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_sleep_ms" id="E6(S-qeo!C=6TW*rt~g3">
+                                <field name="ms_us">ms</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="~q{t]8uTatQ,c]D7MD=,">
+                                    <field name="NUM">20</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

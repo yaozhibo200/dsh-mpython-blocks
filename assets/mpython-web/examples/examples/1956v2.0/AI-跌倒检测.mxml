@@ -1,0 +1,29 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="_1956v2_ai_fall_det_init" id="Kq=0]P@i?Vdbv/FuxFmq" x="-288" y="-313">
+    <next>
+      <block type="controls_repeat_forever" id="C46?qh2vi?1Wh}-:{]3y">
+        <statement name="DO">
+          <block type="text_print" id="!TMOfW#I1o+O]`~dv0-4">
+            <value name="TEXT">
+              <shadow type="text" id="RG2u@9asXaY*Jt,p@+R6">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="_1956v2_ai_fall_det_get_res" id="/lJEn+ir]Y@CB[]n([m+"></block>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="S+i/+(d7,p|VO6}vYiN[">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="4*((3T4HJ42)o@%wR8!4">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

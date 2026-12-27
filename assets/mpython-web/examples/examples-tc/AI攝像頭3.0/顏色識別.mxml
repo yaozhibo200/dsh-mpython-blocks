@@ -1,0 +1,75 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="c6#hRdj7WXfplQL*V.r)" x="-262" y="-137">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="K!#uANHDuDUgenSx)F9.">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="XY$r$vA^M3e05NKlecK{">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="tqfqGcDAfC}05z|7(dqv">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_color_init" id="8d+JQ)k3^htR[qh0S/O/">
+            <next>
+              <block type="mpython_AIcamera_v831_add_color" id="7WNEDvD4}iz3CMswI7,n">
+                <value name="num">
+                  <block type="math_number" id="{{CHDZ}n`VBt.7fp$X7(">
+                    <field name="NUM">3</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="TbNh5_LY~zj[sBh%Mx3t">
+                    <statement name="DO">
+                      <block type="mpython_AIcamera_v831_color_recognize" id="H?PL%8_`:k%1/~iOM7:o">
+                        <next>
+                          <block type="controls_if" id="ta$%zIXWP*K#8=J1F/[V">
+                            <value name="IF0">
+                              <block type="logic_compare" id="IV=EFOYM@lAlI.a$zzy3">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_v831_color_result" id="IB0en/.{B3}Y[U3A:uDf"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_null" id="uXwAwNe33|AmZDrQk}9W"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="B}0VpM?RMf{VamB*F78A">
+                                <value name="TEXT">
+                                  <shadow type="text" id="gQI^A7UI@L+$L/vc-Lg0">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_v831_color_result" id="QBxX~vtqqxDAo,Z`{;Q~"></block>
+                                </value>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_sleep_ms" id="9?9!yfpNBHgx)m=eF^%D">
+                                <field name="ms_us">ms</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="JFYL9FMN3BJ5ySJ-4so}">
+                                    <field name="NUM">20</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,6 @@
+<category name="Mini 寻线传感器（SEN0017）" colour="#0087BD">
+    <block type="dfr_sen0017_update">
+      <field name="PIN">8</field>
+    </block>
+    <block type="dfr_sen0017_state"></block>
+</category>

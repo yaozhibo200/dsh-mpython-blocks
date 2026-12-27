@@ -1,0 +1,51 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_codexpad_init" id="codexpad_mac_init" x="20" y="20">
+    <next>
+      <block type="mpython_codexpad_connect" id="codexpad_mac_connect">
+        <field name="MAC">12:34:56:78:90:AB</field>
+        <next>
+          <block type="text_print" id="codexpad_mac_hint">
+            <value name="TEXT">
+              <block type="text" id="codexpad_mac_hint_text"><field name="TEXT">请将 MAC 替换为目标手柄地址</field></block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="codexpad_mac_forever">
+                <statement name="DO">
+                  <block type="mpython_codexpad_poll" id="codexpad_mac_poll">
+                    <next>
+                      <block type="controls_if" id="codexpad_mac_ready_if">
+                        <value name="IF0">
+                          <block type="mpython_codexpad_connection" id="codexpad_mac_ready">
+                            <field name="STATE">ready</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="controls_if" id="codexpad_mac_button_if">
+                            <value name="IF0">
+                              <block type="mpython_codexpad_button_state" id="codexpad_mac_button">
+                                <field name="BUTTON">BUTTON_CROSS_A</field>
+                                <field name="STATE">pressed</field>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="codexpad_mac_button_print">
+                                <value name="TEXT">
+                                  <block type="text" id="codexpad_mac_button_text"><field name="TEXT">按下：A</field></block>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

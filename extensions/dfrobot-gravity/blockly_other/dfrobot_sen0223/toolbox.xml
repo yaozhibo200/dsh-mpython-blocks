@@ -1,0 +1,6 @@
+<category name="电导开关传感器（SEN0223）" colour="#0087BD">
+    <block type="dfr_sen0223_update">
+      <field name="PIN">8</field>
+    </block>
+    <block type="dfr_sen0223_state"></block>
+</category>

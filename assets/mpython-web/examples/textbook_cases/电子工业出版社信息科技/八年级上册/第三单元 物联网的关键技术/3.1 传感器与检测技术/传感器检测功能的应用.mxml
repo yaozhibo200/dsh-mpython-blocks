@@ -1,0 +1,46 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="5heb{~;MWB9=I=H31_8H" x="-212" y="-312">
+    <next>
+      <block type="controls_repeat_forever" id="Zovufy.?}Hyv#X=o%@~[">
+        <statement name="DO">
+          <block type="controls_if" id=":;.~,wPk+f%a~4*F|g#.">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="logic_compare" id="bC]t!as3|^a}rhCYvu]J">
+                <field name="OP">LT</field>
+                <value name="A">
+                  <block type="mpython_read_light" id="LUnL1UZ0H|HQqH*d;|K*"></block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="I,l|3Vi@z0{mi7{C0IR4">
+                    <field name="NUM">1000</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_set_rgb_list_color" id="]NO7L;^@a,d0Oc7P/[K-">
+                <field name="COLOUR">#ffffcc</field>
+                <value name="num">
+                  <shadow type="mpython_rgb_list" id="c|dIK5ipxTOX~Q0gbJu]">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="mpython_off_rgb_list" id="$=}6{0bc/%|^PadX8?,y">
+                <value name="num">
+                  <shadow type="mpython_rgb_list" id="86P[$Mm1UOQ@#g?9hSX,">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

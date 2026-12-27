@@ -1,0 +1,484 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="X.2UarU)+W6LitWN;Q[X">direction</variable>
+    <variable id="hcg`e%L=F5!k@K@!cbsp">flag</variable>
+  </variables>
+  <block type="mpython_main" id="70RItBZvrN1i22#]2jmc" x="-287" y="-312">
+    <next>
+      <block type="variables_set" id="6jcz.)(|vR,je`=u0Kcm">
+        <field name="VAR" id="hcg`e%L=F5!k@K@!cbsp">flag</field>
+        <value name="VALUE">
+          <block type="math_number" id="MsJkH7zLd6cZ|)v!0d/J">
+            <field name="NUM">0</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="73nvLnM!uAalR=SR{_r3">
+            <statement name="DO">
+              <block type="mpython_display_fill" id="!2NjEVJlNz#uxT#gbLLl">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="U6Jw:+GHG#:USdzHRTWp">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="+06y1#Z%T=~JN1!jt9hX">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="e82.GiBwMIEtKd_aViHX">
+                        <field name="TEXT">左转向灯：</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="wtgw7E?$gI}IrK6{7!E~">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="eE5H{%GxIs8p.@L6tH_v">
+                            <field name="mpython_4_lines">2</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="P=ghYXBKdR=,Ew{CBr!i">
+                            <field name="TEXT">A键开启，P键关闭</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="J,IN0I?!F|B%o6rZ8+?l">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="1c2X|^PnxRX=eEWZYj.b">
+                                <field name="mpython_4_lines">3</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id=":zrg[-X)5;4rK0ZyzITh">
+                                <field name="TEXT">右转向灯：</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id="wftMtds-OLfXu*/it~wW">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="pNrW?DKcxPE:G+~++5oe">
+                                    <field name="mpython_4_lines">4</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="4}!|E]DVIcWN`H/83|}i">
+                                    <field name="TEXT">B键开启，N键关闭</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="KF31=i#290x_P](7X*KF">
+                                    <next>
+                                      <block type="controls_if" id="OLDX({t5sakkizQ/|^%*">
+                                        <mutation elseif="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="mpython_button_pressed" id="wkL*aY!Q+MS,i:U7if:x">
+                                            <field name="BUTTON">a</field>
+                                            <field name="category">was_pressed</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="procedures_callnoreturn" id="[%%Q+RJ)^S.oo%~78w).">
+                                            <mutation name="flash_light">
+                                              <arg name="direction"></arg>
+                                            </mutation>
+                                            <value name="ARG0">
+                                              <block type="text" id="F/,}0p)iw8p_H3#MdijB">
+                                                <field name="TEXT">left</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <value name="IF1">
+                                          <block type="mpython_button_pressed" id="C:wpMk(P0y}rIh54zO2;">
+                                            <field name="BUTTON">b</field>
+                                            <field name="category">was_pressed</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO1">
+                                          <block type="procedures_callnoreturn" id="n_@h2(T4RH`mf5`3/W:0">
+                                            <mutation name="flash_light">
+                                              <arg name="direction"></arg>
+                                            </mutation>
+                                            <value name="ARG0">
+                                              <block type="text" id=".OmBCk0C9@DK[JO*=YYy">
+                                                <field name="TEXT">right</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="procedures_defnoreturn" id="pPms/^!NNaCirS+y0MyN" x="-288" y="238">
+    <mutation>
+      <arg name="direction" varid="X.2UarU)+W6LitWN;Q[X"></arg>
+    </mutation>
+    <field name="NAME">flash_light</field>
+    <statement name="STACK">
+      <block type="controls_if" id="nWHpgveylM!I7Di{oH_7">
+        <mutation elseif="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="Z3q!UubmIaubO5eItAE%">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="variables_get" id="uvo/cT?NTY,n:IS`qIYt">
+                <field name="VAR" id="X.2UarU)+W6LitWN;Q[X">direction</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="7c-FDrN6:KLy-Xwd^JVG">
+                <field name="TEXT">left</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="controls_whileUntil" id="-4T:4%R;l0nJv=$:x8i*">
+            <field name="MODE">UNTIL</field>
+            <value name="BOOL">
+              <block type="logic_operation" id="XT6lA-SGs{+vK){K0Ezl">
+                <field name="OP">OR</field>
+                <value name="A">
+                  <block type="logic_operation" id="r[vUFQf[;)*.3s!i$~Ot">
+                    <field name="OP">AND</field>
+                    <value name="A">
+                      <block type="logic_compare" id="m_(Ncwy*9%_,$)sQ4aKu">
+                        <field name="OP">GTE</field>
+                        <value name="A">
+                          <block type="mpython2_accelerometer_angle" id="5dK6FdvL)uAh/!2t/fe}">
+                            <field name="TYPE">roll</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="=2vJE~P.F0OztY8GGFuL">
+                            <field name="NUM">-17</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="logic_compare" id="a;Y}-rgjm(@WNTI%_p(}">
+                        <field name="OP">EQ</field>
+                        <value name="A">
+                          <block type="variables_get" id="))/UC.0F:]J6{)KA|!#[">
+                            <field name="VAR" id="hcg`e%L=F5!k@K@!cbsp">flag</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="(hf#hEanN}Sdbu.e~53o">
+                            <field name="NUM">1</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="mpython_touchpad_pressed" id="C2uxdL#U+Ik*sBoHxnk6">
+                    <field name="touchpad">p</field>
+                    <field name="category">is_pressed</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO">
+              <block type="controls_if" id="$+EcJO3#*zMZNFxl=Fs`">
+                <value name="IF0">
+                  <block type="logic_compare" id="2VGYN)KbyA6Oscu`wb0r">
+                    <field name="OP">LTE</field>
+                    <value name="A">
+                      <block type="mpython2_accelerometer_angle" id="?xq9!.}g;Ne+87=9g37L">
+                        <field name="TYPE">roll</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="H[rH8d}3eDpYT?CWIRv*">
+                        <field name="NUM">-30</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="variables_set" id="3T*@UJR]5N1.s8MHL*Li">
+                    <field name="VAR" id="hcg`e%L=F5!k@K@!cbsp">flag</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="S;x~z~t`_giEa:aO{f8Q">
+                        <field name="NUM">1</field>
+                      </block>
+                    </value>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpython_set_rgb_list_color" id="}/Ej*Q?B=Ye;*l)=3an8">
+                    <field name="COLOUR">#ffff00</field>
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="D}%~_n#}R;9w*}1r|GJ+">
+                        <field name="rgb_list">0</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="b}fBeV(}7tBD#LcCJ*BG">
+                        <field name="ms_us">ms</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="EesXcIk0k7]FAKf5#J24">
+                            <field name="NUM">500</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_off_rgb_list" id=":Qq,_szn)_htzX|S.c@{">
+                            <value name="num">
+                              <shadow type="mpython_rgb_list" id="sf#dlZ2Uyz,~64@A;flX">
+                                <field name="rgb_list">0</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="fP6G3Y3R8)cFT}L/5Ic.">
+                                <field name="ms_us">ms</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="oaX[lX55,r5yjoe-zFjv">
+                                    <field name="NUM">500</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_fill" id="b$]f/X|_yq$^(1u1y%pX">
+                                    <field name="display_fill">fill(0)</field>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="1ow_{vtv|dc2mXN?-gZ*">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="O{--s^?vJ:0}6pIXCu/[">
+                                            <field name="mpython_4_lines">1</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text" id="`j{aJ!sJTdxM.d$M4Oi[">
+                                            <field name="TEXT">左转中。。。</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_Show" id="*[lru3Er3)cAO+D},7F?"></block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="variables_set" id="a+,krc?s6*AD$4Yr[jM@">
+                <field name="VAR" id="hcg`e%L=F5!k@K@!cbsp">flag</field>
+                <value name="VALUE">
+                  <block type="math_number" id="g9U:oV:nvG}x:r~VlI#d">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <value name="IF1">
+          <block type="logic_compare" id="^X;A%/G7i3SHD7yc%u+s">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="variables_get" id="_:;faFKB*$!6l:fr%=Pn">
+                <field name="VAR" id="X.2UarU)+W6LitWN;Q[X">direction</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="#dS_V)tjPf}H1XF8$wM)">
+                <field name="TEXT">right</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO1">
+          <block type="controls_whileUntil" id="N9]F[dWm2;aaraGZj.-;">
+            <field name="MODE">UNTIL</field>
+            <value name="BOOL">
+              <block type="logic_operation" id="Dy3b@z.5+{jA+|{`akL{">
+                <field name="OP">OR</field>
+                <value name="A">
+                  <block type="logic_operation" id="o6^K(scWSI-WasAXR*;7">
+                    <field name="OP">AND</field>
+                    <value name="A">
+                      <block type="logic_compare" id="SRfzcp^)}W/Bc_bZ*]F!">
+                        <field name="OP">LTE</field>
+                        <value name="A">
+                          <block type="mpython2_accelerometer_angle" id="eycOqUj:.kwg%^.@]~jc">
+                            <field name="TYPE">roll</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id=";^q1LIz#3+8?Ktsz-i7n">
+                            <field name="NUM">-16</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="logic_compare" id="nStR,oI|`?=-b!RgViTD">
+                        <field name="OP">EQ</field>
+                        <value name="A">
+                          <block type="variables_get" id="i!5YIq[y~1k*P_Z!9tzY">
+                            <field name="VAR" id="hcg`e%L=F5!k@K@!cbsp">flag</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="@Za6s_6K2Rw;WGIfm!|M">
+                            <field name="NUM">1</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="mpython_touchpad_pressed" id="C-|%dN?Elg9eh|p6/bgI">
+                    <field name="touchpad">n</field>
+                    <field name="category">is_pressed</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO">
+              <block type="controls_if" id="f9$#,3/w*4H2@A#_Uf(F">
+                <value name="IF0">
+                  <block type="logic_compare" id="~}7wD`^:4:NM($RPyw/n">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="mpython2_accelerometer_angle" id="mDK0g@wUK0,f.0815ZCJ">
+                        <field name="TYPE">roll</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="gtH^ae}/ZhO@9m4m$79[">
+                        <field name="NUM">30</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="variables_set" id="z=n7JJjx*1lM/N3;JRDw">
+                    <field name="VAR" id="hcg`e%L=F5!k@K@!cbsp">flag</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="BeY_QX+a[CvqO$m=$~3f">
+                        <field name="NUM">1</field>
+                      </block>
+                    </value>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpython_set_rgb_list_color" id="@YoNQ8Eo_wNBdk7FoScs">
+                    <field name="COLOUR">#ffff00</field>
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="%-fAif}Gp#2pp[e]6x.@">
+                        <field name="rgb_list">2</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="#`xHOV67VKGJ-4)x4VjN">
+                        <field name="ms_us">ms</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="Lb/I0vva*O`JOceqmVI!">
+                            <field name="NUM">500</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_off_rgb_list" id="`]5dYJR}PArOlzQKv[}c">
+                            <value name="num">
+                              <shadow type="mpython_rgb_list" id="mOV_R*V]k%bea{b!Se`R">
+                                <field name="rgb_list">2</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="-sL=)T/C?=c_?W7Kl;CZ">
+                                <field name="ms_us">ms</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="DRG*g@yPP|p:/?*Vnz[f">
+                                    <field name="NUM">500</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_fill" id=":[f#.V/-L8}F2%(u{x8t">
+                                    <field name="display_fill">fill(0)</field>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="0{_i^ugsNOA_VS;|@[5/">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="$sNd=:=k_4upeDk_`%v~">
+                                            <field name="mpython_4_lines">1</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text" id="CMIT2c[Zoq~Y]-F=hNGV">
+                                            <field name="TEXT">右转中。。。</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_Show" id="PTx.-jFC8P[P+cXUL}H["></block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="variables_set" id="P1u`azdOBft^wR[XUJT6">
+                <field name="VAR" id="hcg`e%L=F5!k@K@!cbsp">flag</field>
+                <value name="VALUE">
+                  <block type="math_number" id="ll0=8m_E+9g%1,%(nV6Y">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

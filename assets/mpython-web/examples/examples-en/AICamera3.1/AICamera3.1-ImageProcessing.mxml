@@ -1,0 +1,108 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_2_uart_init" id="Ip$SRjCn992:=?9R+c(a" x="338" y="288">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="(H)Swu,iG*.|Jc2`=?7,">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="Zmz5.cXp7/D80L5PlRbc">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="process_control_AIcamera_2_COLOR_STATISTICS_init" id="P$,#f@(xK^o(u`|Q%_!j">
+        <next>
+          <block type="mpython_AIcamera_2_COLOR_STATISTICS_set_up" id="e:PfiyTRAoOv.W/#X+W}">
+            <value name="gay">
+              <block type="tuple_create_with_items_insert" id="_2k;MFX=qY(B+ap!Nev$">
+                <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                <value name="ADD0">
+                  <block type="math_number" id="cnNW7pDOvRq~i=|btpt^">
+                    <field name="NUM">200</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="math_number" id="j%GaNl%y5H}aY-k*l]Hd">
+                    <field name="NUM">255</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_AIcamera_2_COLOR_STATISTICS_set_line" id="$gCS(_bXR_plL#/${Q%S">
+                <value name="gay">
+                  <block type="tuple_create_with_items_insert" id="nQM)KM1Z4y+rZ{M,O]~#">
+                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="math_number" id="xI}=!~Up.egg3=m*Zx2M">
+                        <field name="NUM">230</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="math_number" id="oW/7BEkN5awSwHar%$fs">
+                        <field name="NUM">255</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="6Q_MV2gfP%C7u$y$2CjN">
+                    <statement name="DO">
+                      <block type="mpython_AIcamera_2_COLOR_STATISTICS_recognize" id="KTn[Gk1E^XQY!m4H8gRO">
+                        <next>
+                          <block type="text_print" id="Kmobk2i7@[RUOyj8ekVb">
+                            <value name="TEXT">
+                              <shadow type="text" id=";cKMgLC76+nSBR#y!+/=">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_2_COLOR_STATISTICS_result" id="0bG4aK{:^-c/^u=-#h%T">
+                                <field name="result">9</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="|QAlyDI0`qo2N5uNA|ot">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_2_COLOR_STATISTICS_result" id="5=x2a;IJ_lCY2QQeb_kz">
+                                    <field name="result">7</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="wz!4zdo1)fHo7juYHhWB">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="P?4b.:ZRO/^[A,ew%}}a">
+                                        <field name="TEXT">===</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="oP3kZ2*|PfM#q.|hk2%x">
+                                        <field name="ms_us">ms</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="=Gov~/{Obv??B}YrXi74">
+                                            <field name="NUM">5</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

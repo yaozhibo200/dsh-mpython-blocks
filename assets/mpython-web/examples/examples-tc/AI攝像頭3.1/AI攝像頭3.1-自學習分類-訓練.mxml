@@ -1,0 +1,74 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="kcuc]aIGm$=d(Q.}RlQ?">ID</variable>
+  </variables>
+  <block type="mpython_main" id="ydFH.0jy%T{7NoMu:_hq" x="338" y="-13">
+    <next>
+      <block type="mpython_return_list" id="dc!99iuKhL?NKXhbm;Ew">
+        <value name="list_name">
+          <block type="variables_get" id=")S#M#o}U*xJN~Y4U^pGj">
+            <field name="VAR" id="kcuc]aIGm$=d(Q.}RlQ?">ID</field>
+          </block>
+        </value>
+        <value name="list_items">
+          <shadow type="text_list" id="in{F5Tny?r^$8fN|/5X#">
+            <field name="TEXT">0, 0, 0</field>
+          </shadow>
+          <block type="text_list" id="fTg^hm@xW|+Vs`CT@oC]">
+            <field name="TEXT">'class1', 'class2'</field>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_2_uart_init" id="HGRf#Y`P*J;++.PA*OJ^">
+            <value name="tx">
+              <shadow type="uart_tx_pin" id="^ghB/A9p3LIflEu.J,8E">
+                <field name="uart_tx_pin">16</field>
+              </shadow>
+            </value>
+            <value name="rx">
+              <shadow type="uart_rx_pin" id="R4AV*Grdf)7p:^?KB!!?">
+                <field name="uart_rx_pin">15</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="process_control_AIcamera_self_learning_classifier_init" id="v~8s}#QmNf~9]r+rV%m(">
+                <value name="class_num">
+                  <block type="math_number" id="![_MWQOvKcdC[WT74/p!">
+                    <field name="NUM">3</field>
+                  </block>
+                </value>
+                <value name="sample_num">
+                  <block type="math_number" id="*q-*_E./]2iOed{7:~GW">
+                    <field name="NUM">15</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_AIcamera_self_learning_classifier_add_class_img" id="Y!]:3o{dCYS(e)1IItn-">
+                    <next>
+                      <block type="mpython_AIcamera_self_learning_classifier_add_sample_img" id=";-pwmEqOn@}1S8LuRF{v">
+                        <next>
+                          <block type="mpython_AIcamera_self_learning_classifier_train" id="A_23*;,+.lW.bZJAf+o`">
+                            <next>
+                              <block type="mpython_AIcamera_self_learning_classifier_save_model" id="tHW*^lqoEV_]%9!BC8Qf">
+                                <value name="model_name">
+                                  <shadow type="text" id="sf4.=wZ~,)2AF@6N4MKz">
+                                    <field name="TEXT">/flash/classify.classifier</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

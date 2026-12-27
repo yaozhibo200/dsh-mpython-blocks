@@ -1,0 +1,7 @@
+<category name="20A 电流传感器（ACS712）（SEN0214）" colour="#0087BD">
+    <block type="dfr_sen0214_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_sen0214_value"></block>
+    <block type="dfr_sen0214_raw"></block>
+</category>

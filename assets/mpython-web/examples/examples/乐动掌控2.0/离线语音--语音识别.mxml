@@ -1,0 +1,216 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="|WAf,Avii/r]:nwTA*D^">res</variable>
+  </variables>
+  <block type="mpython_main" id="c0GbYyI9}nyv.hIEWT-)" x="-488" y="-887">
+    <next>
+      <block type="mpython_v3_show_clear" id="c%NRTQ^+j,Ij%xI4J]]v">
+        <field name="type"></field>
+        <next>
+          <block type="mpython_v3_show_txt_row" id="(A5{)y4d^T??HcH!4P#M">
+            <field name="color">#ffffff</field>
+            <field name="wrap">False</field>
+            <value name="row">
+              <shadow type="mpython_v3_show_7_lines" id="RvPBClpX};w%[yWQQx+^">
+                <field name="row">1</field>
+              </shadow>
+            </value>
+            <value name="title">
+              <shadow type="text" id="x^A/cMEh;oRu=5ul0.}o">
+                <field name="TEXT">请对我说  "你好小智"</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_v3_show_txt_row" id="HLz{V2i+N@di-vwTnu#z">
+                <field name="color">#ffffff</field>
+                <field name="wrap">False</field>
+                <value name="row">
+                  <shadow type="mpython_v3_show_7_lines" id="_RRjR`Z,jy`62X09hlID">
+                    <field name="row">2</field>
+                  </shadow>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="F@.4@9zy3@twpOOL-1CN">
+                    <field name="TEXT">识别结果：---</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_v3_show_show" id="*m4HFUuQW!_sI;Kfq?#%">
+                    <next>
+                      <block type="esp32s3ASRInit" id="Org=7a51XtByFj.I~|OM">
+                        <value name="wakeup_word">
+                          <shadow type="text" id="VP+)i@cc7pwf):fItb/K">
+                            <field name="TEXT">我在</field>
+                          </shadow>
+                        </value>
+                        <value name="timeout">
+                          <shadow type="math_number" id="vI2$KqMKY^d8snN9Y2_(">
+                            <field name="NUM">6000</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="esp32s3ASRadd" id="N0coftvr:8~a4^Wal(m[">
+                            <value name="pinyin">
+                              <shadow type="text" id=",ec%;ZJn*Q)_oY]A]Jf*">
+                                <field name="TEXT">kai deng</field>
+                              </shadow>
+                            </value>
+                            <value name="id">
+                              <shadow type="math_number" id="2Rg/CWNI(R2EkVYKjC2a">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="esp32s3ASRadd" id="XQRRyG-5z+ih606`u=CX">
+                                <value name="pinyin">
+                                  <shadow type="text" id="#txetd`35X3qeGZT.oJY">
+                                    <field name="TEXT">guan deng</field>
+                                  </shadow>
+                                </value>
+                                <value name="id">
+                                  <shadow type="math_number" id="Vh(JRPFU)`kTe6`g7#7k">
+                                    <field name="NUM">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="esp32s3ASRaddupdate" id="fCg*`qa@bs,AxwT#dLnT">
+                                    <next>
+                                      <block type="controls_repeat_forever" id="43B;6Iw04d{qS@+s|ePC">
+                                        <statement name="DO">
+                                          <block type="variables_set" id="J68Z6R`bm;wU#T|8meQ{">
+                                            <field name="VAR" id="|WAf,Avii/r]:nwTA*D^">res</field>
+                                            <value name="VALUE">
+                                              <block type="esp32s3ASRgetid" id="DY.?1uLHH;/,A;o^e,-f"></block>
+                                            </value>
+                                            <next>
+                                              <block type="controls_if" id="+j69(Bv#N~.MhU:rA1.-">
+                                                <mutation elseif="1"></mutation>
+                                                <value name="IF0">
+                                                  <block type="logic_compare" id="p;-c5NczE=*Nr1l;g8z4">
+                                                    <field name="OP">EQ</field>
+                                                    <value name="A">
+                                                      <block type="variables_get" id="0bLW.42(-cn{ZIRN%#KH">
+                                                        <field name="VAR" id="|WAf,Avii/r]:nwTA*D^">res</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="math_number" id=";m/;4USGPG.Zl.SsIyiR">
+                                                        <field name="NUM">1</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="text_print" id="i?%O8E0!]4j%jSWKJFkF">
+                                                    <value name="TEXT">
+                                                      <shadow type="text" id="#LcGdEtU@2B;OJ]KxEIx">
+                                                        <field name="TEXT">开灯</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_v3_show_clear_row" id="253N3jI!41RHS$mkd3R4">
+                                                        <value name="row">
+                                                          <shadow type="mpython_v3_show_7_lines" id="|m9Ep9P9/#$peeZ;kU]@">
+                                                            <field name="row">2</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_v3_show_txt_row" id="st7Al`g{Y*lx!)Crs7Pm">
+                                                            <field name="color">#ffffff</field>
+                                                            <field name="wrap">False</field>
+                                                            <value name="row">
+                                                              <shadow type="mpython_v3_show_7_lines" id="Cnmv2y3PO`?0DKe+bZtu">
+                                                                <field name="row">2</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="title">
+                                                              <shadow type="text" id="{Yx]?;C?9cr1wZJjx-i$">
+                                                                <field name="TEXT">识别结果：开灯</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_v3_show_show" id="sj[Ig[.M{?oGj%TbhYCv"></block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                                <value name="IF1">
+                                                  <block type="logic_compare" id="|XQUHJp$znO%-9^_yE6~">
+                                                    <field name="OP">EQ</field>
+                                                    <value name="A">
+                                                      <block type="variables_get" id="g?X5iFA*5t@m[b`{Lqce">
+                                                        <field name="VAR" id="|WAf,Avii/r]:nwTA*D^">res</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="math_number" id="#8#jUL_4?vBp=oU(D?z{">
+                                                        <field name="NUM">2</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO1">
+                                                  <block type="text_print" id="jym)aAN8!j*%EREi8K+/">
+                                                    <value name="TEXT">
+                                                      <shadow type="text" id="|zXG2Dkc(K4_qW]vd3s{">
+                                                        <field name="TEXT">关灯</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_v3_show_clear_row" id="9%[kZOp-!~XY|PAwoJ^E">
+                                                        <value name="row">
+                                                          <shadow type="mpython_v3_show_7_lines" id="n4X9o|Ct4/(it91*Qz~#">
+                                                            <field name="row">2</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_v3_show_txt_row" id="yuRl*@~P1hd|,C[K^f}X">
+                                                            <field name="color">#ffffff</field>
+                                                            <field name="wrap">False</field>
+                                                            <value name="row">
+                                                              <shadow type="mpython_v3_show_7_lines" id="re_6)w`KR~#n6WEu2N?F">
+                                                                <field name="row">2</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="title">
+                                                              <shadow type="text" id="MxC_xfL?5YSLNw,|aq$h">
+                                                                <field name="TEXT">识别结果：关灯</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_v3_show_show" id="K.F9j*J]d{.i,vGH!wWI"></block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

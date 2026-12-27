@@ -1,0 +1,196 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id=":XX0mO(6PhGGy]?y/@{2" x="-294" y="-361">
+    <next>
+      <block type="mpython_display_fill" id="IVg*!Yt3H0bvwsmjTfAg">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="4_)9XBYFO:E9O403Sq_J">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="]yU79)Wc4T?H#i8E:uHC">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="ykcCVkM%C)/p!ifbd+8o">
+                <field name="TEXT">我是UART从机</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="Vb6pvAhPkY6[6-8^^kVr">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="vk+a9QsJY2,SX8#Q[QF(">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="1?!py{~v~N+)Z*:*]EbK">
+                    <field name="TEXT">未连接</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="!6-uOSuNLc-N-JNwDUaC">
+                    <next>
+                      <block type="ble_setup_uart" id="[-69.,qUmU?GzqY3ChMM">
+                        <value name="NAME">
+                          <shadow type="text" id="$wy=*fQJ@^tF9(Mmu=bo">
+                            <field name="TEXT">mpy_uart</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="controls_repeat_forever" id="b*+x^w~N!|J7F=d],fi#">
+                            <statement name="DO">
+                              <block type="mpython_clear_dispchar_5lines" id="hq|C=Q;.v:2CJREpdzU*">
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="rNl^J+V(3}vRCIfe~j*l">
+                                    <field name="mpython_4_lines">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id=".gkPcOmYk?M-!8A;X?rs">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="uT5fM)[_xIm`4d]j4NG6">
+                                        <field name="mpython_4_lines">2</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="logic_ternary" id="ATPn-#0UEtk)PD=yma;d">
+                                        <value name="IF">
+                                          <block type="ble_uart_is_connected" id="$UlJ(sDS[@fV@x32$jdd"></block>
+                                        </value>
+                                        <value name="THEN">
+                                          <block type="text" id="Z7~1~8hpUE_czhKyB(@e">
+                                            <field name="TEXT">已连接 按A键发送消息</field>
+                                          </block>
+                                        </value>
+                                        <value name="ELSE">
+                                          <block type="text" id="[^|sG9-,=KT$^0yok0n7">
+                                            <field name="TEXT">未连接</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_Show" id=".[s}e?P1.+{geu}=P}1B">
+                                        <next>
+                                          <block type="mpython_sleep_ms" id="BW81Ee`nfudUV|@P;GyW">
+                                            <field name="ms_us">s</field>
+                                            <value name="duration">
+                                              <shadow type="math_number" id="3A=rndBa?Vk+#EeKgh,(">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="ble_uart_received" id="AI]:;^o0cSB=h#U}a?y$" x="-293" y="77">
+    <next>
+      <block type="text_print" id="T[bx@os,pN$y*Yg,tOeH">
+        <value name="TEXT">
+          <block type="ble_uart_read" id="]f$F[!g2KQTYrs;=jrq@"></block>
+        </value>
+        <next>
+          <block type="mpython_clear_dispchar_5lines" id="**jV89${R;R1Kjn6-2gV">
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="t8v|g^ppHsO|6n`goSjy">
+                <field name="mpython_4_lines">3</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="Ydo8Ig).7k[+`P1*CIUt">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="zkyQ!bs{ue)H_R8k3tD$">
+                    <field name="mpython_4_lines">3</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id="oDY4%L6R!$A8?|RKVqSh">
+                    <mutation items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="G80/Wi._I5$f96m~)B7r">
+                        <field name="TEXT">收到：</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="mpython_bytes_decode" id="_#pxN,2T6#pioU:0-a+$">
+                        <value name="bytes_decode">
+                          <block type="ble_uart_read" id="XndcVeDw7E^L92X8=`y!"></block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="87F?,%YIp--Z77n}+{9W"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="oHwoVY@5N=Sd49{1gKHJ" x="-290" y="296">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="controls_if" id="CT~Jz-Ysq4Q/mm)#J`G(">
+        <value name="IF0">
+          <block type="ble_uart_is_connected" id="6E;ont5QAw)$CTjbw($O"></block>
+        </value>
+        <statement name="DO0">
+          <block type="ble_uart_write" id="^W0h=`o+:Its7r~NKl/c">
+            <value name="DATA">
+              <block type="text_to_byte" id="%J%}2:Y=y}P$^kg.)k{m">
+                <value name="TEXT">
+                  <shadow type="text">
+                    <field name="TEXT">abc</field>
+                  </shadow>
+                  <block type="text_join" id=":F)s%|xPpKFPt0(dx^.b">
+                    <mutation items="1"></mutation>
+                    <value name="ADD0">
+                      <block type="mpython_accelerometer_get" id="S[C?XThQm6::$/.UQ%mN">
+                        <field name="axis">X</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

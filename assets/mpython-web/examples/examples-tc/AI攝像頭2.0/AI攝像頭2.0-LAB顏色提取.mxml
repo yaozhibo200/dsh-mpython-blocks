@@ -1,0 +1,91 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_2_uart_init" id=")K6Na]a0N0YD9(pFnrk7" x="388" y="387">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="^Kl1dLga0kB8?b+!@PL`">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="DPDTtdT(1yPXr[#VS,,(">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_AIcamera_2_COLOR_EXTRACTO_init" id="*cr}8K!HSj;v5u)-d50/">
+        <field name="choice">1</field>
+        <next>
+          <block type="controls_repeat_forever" id="Glf?}[kbLNp)n9yCa%lg">
+            <statement name="DO">
+              <block type="mpython_AIcamera_2_COLOR_EXTRACTO_recognize" id="d@?I/+rFiNBhqb$8aq`5">
+                <next>
+                  <block type="controls_if" id="91_V/yR4s2i-T}!R8^au">
+                    <value name="IF0">
+                      <block type="logic_compare" id="5^mxfky|yR5y(-Hz!W}c">
+                        <field name="OP">NEQ</field>
+                        <value name="A">
+                          <block type="mpython_AIcamera_2_COLOR_EXTRACTO_result" id="8g.U?2mhkQ?AVi?qE78d">
+                            <field name="result">1</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="logic_null" id="OJ@Tia9xNqo?K0WqLFCE"></block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="text_print" id="p-)$Bh+G4nH#|SR?k61F">
+                        <value name="TEXT">
+                          <shadow type="text" id="9;V^[9f5aEId)o9bScSe">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="mpython_AIcamera_2_COLOR_EXTRACTO_result" id="@s1o|pcMPb#X=K.hHJy0">
+                            <field name="result">1</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="text_print" id="rD]jex3Y]sJ(Kp*$XrMO">
+                            <value name="TEXT">
+                              <shadow type="text">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="mpython_AIcamera_2_COLOR_EXTRACTO_result" id="S+4y#AEHNdy#CSjfdXbZ">
+                                <field name="result">2</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="?0;y5S4pT~L{Q;^ZG2@H">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_2_COLOR_EXTRACTO_result" id="Oy}/-+Ua6i6?*^(_~R0F">
+                                    <field name="result">3</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_sleep_ms" id="k{e]kb=q0{eBW7}d+T[=">
+                        <field name="ms_us">ms</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="s:*57Z(0#V:GW)$MONc}">
+                            <field name="NUM">20</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

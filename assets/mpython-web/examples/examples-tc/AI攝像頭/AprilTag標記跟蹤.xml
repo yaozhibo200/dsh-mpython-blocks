@@ -1,0 +1,212 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="CK2DUjr}w~DCa-rE~eod">img</variable>
+  </variables>
+  <block type="mpython_AIcamera_uart_init" id="c/{/-b#^8Gy-|cBd*r~d" x="238" y="38">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="q!rxjZsyfokwQ1S}Zb?z">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="|r7!Q]#C,^5K|G~x~J0v">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_AIcamera_sensor_set_pixformat" id="FyrRhD$,h5m}9R(b3[ZZ">
+        <field name="enable">QQVGA</field>
+        <next>
+          <block type="mpython_AIcamera_sensor_camera_hmirror" id="57[[K:n2(!SoE1nS./-i">
+            <field name="camera_choose">hmirror</field>
+            <field name="choose">1</field>
+            <next>
+              <block type="mpython_AIcamera_sensor_auto_whitebal" id="ZQKijIEAg/Kt!h:m=!Lo">
+                <field name="enable">False</field>
+                <next>
+                  <block type="controls_repeat_forever" id="IJE/J.SX(K)6xmL_(x}X">
+                    <statement name="DO">
+                      <block type="variables_set" id="C*,b3N{KW?ZTXj1kIQ5a">
+                        <field name="VAR" id="CK2DUjr}w~DCa-rE~eod">img</field>
+                        <value name="VALUE">
+                          <block type="mpython_AIcamera_sensor_camera_snapshot" id="2$wIDGcs_q$;z0%Q01l6"></block>
+                        </value>
+                        <next>
+                          <block type="mpython_AIcamera_img_find_apriltags" id="$e*L-)UDwe48]s%a+,I/">
+                            <value name="variables1">
+                              <block type="variables_get" id="4-GePid+PMckO8rp61{N">
+                                <field name="VAR" id="CK2DUjr}w~DCa-rE~eod">img</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id=":Z-K#ek:b1fY@nL{~Q^z" disabled="true">
+                                <value name="TEXT">
+                                  <shadow type="text" id="eX--GokOYjasu;efrE,9">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_img_trace_apriltags" id="(.|ey}t^`}_0](}%PL3N"></block>
+                                </value>
+                                <next>
+                                  <block type="controls_if" id="%!Y0;/a(ZM}G%7mR(p^,">
+                                    <value name="IF0">
+                                      <block type="mpython_AIcamera_img_trace_apriltags" id="}S)V?h4{kZjkd?:g:0cl"></block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="mpython_box_and_1956_img_draw_rect" id="+!S]#!;6sQ!t(eMnHx*!">
+                                        <field name="choose">False</field>
+                                        <value name="variables1">
+                                          <block type="variables_get" id="(P_-d#b_.)J7^m}+^-@n">
+                                            <field name="VAR" id="CK2DUjr}w~DCa-rE~eod">img</field>
+                                          </block>
+                                        </value>
+                                        <value name="num5">
+                                          <block type="mpython_box_and_1956_img_rgb" id="!BjU[_6u!Fke42e;v!|[">
+                                            <value name="r">
+                                              <shadow type="math_number" id=".$sKR,jjHuaze+G`!lls">
+                                                <field name="NUM">255</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="g">
+                                              <shadow type="math_number" id="9Ua!W=r#8|Sww)KdM3BV">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="b">
+                                              <shadow type="math_number" id="9pAg9u_w;{C%37@lRdMT">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="num1">
+                                          <shadow type="math_number" id="RVWBO;!w$3KQL$[Gp-xb">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                          <block type="mpython_AIcamera_img_trace_apriltags_only" id="YQ(qG1tHle-3I6v4(0pI">
+                                            <field name="select">x</field>
+                                            <value name="num1">
+                                              <shadow type="math_number" id=",L/xiPStg(P@1P1TXFr=">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="num2">
+                                          <shadow type="math_number" id="/o$}M|JJAty=xUn_PZN3">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                          <block type="mpython_AIcamera_img_trace_apriltags_only" id="6b]A!@fa(.P@/b(FRtQT">
+                                            <field name="select">y</field>
+                                            <value name="num1">
+                                              <shadow type="math_number" id="{4@DQuf}qe{wF:c|S)?(">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="num3">
+                                          <shadow type="math_number" id="2r|1~tWEIhYlQ9)q6)2o">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                          <block type="mpython_AIcamera_img_trace_apriltags_only" id="Uvs`DA{eXSPNB!|;~JL{">
+                                            <field name="select">w</field>
+                                            <value name="num1">
+                                              <shadow type="math_number" id="Qq(e|o)QNH?y^aS`cQt.">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="num4">
+                                          <shadow type="math_number" id="iS0oCwOx#,(am0N5D3+/">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                          <block type="mpython_AIcamera_img_trace_apriltags_only" id="fMdz7;#E=d+I]Z0;7xsX">
+                                            <field name="select">h</field>
+                                            <value name="num1">
+                                              <shadow type="math_number" id="62/G=I{e;V6Xo*.@$.0L">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_fill" id="3[ZT16IARz;|YCfE9fa^">
+                                            <field name="display_fill">fill(0)</field>
+                                            <next>
+                                              <block type="mpython_display_DispChar_5lines" id="3xMH,12BLt*Waw7?7Zz!">
+                                                <field name="TEXTMODE">1</field>
+                                                <value name="DispChar_5lines">
+                                                  <shadow type="mpython_4_lines" id="cuGuM|P+9N[BOz=RhHEh">
+                                                    <field name="mpython_4_lines">2</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="message">
+                                                  <shadow type="text" id="Au|-yBbxSox{6G{pt=?O">
+                                                    <field name="TEXT">AprilTag标记跟踪的数字ID：</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_display_DispChar_5lines" id="HwiEBImeR_@,heA--}Rt">
+                                                    <field name="TEXTMODE">1</field>
+                                                    <value name="DispChar_5lines">
+                                                      <shadow type="mpython_4_lines" id="+#?yjUY6R;`RICNZpwG:">
+                                                        <field name="mpython_4_lines">3</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="message">
+                                                      <shadow type="text" id=",x@$,rh)t[T/`dHn)_8`">
+                                                        <field name="TEXT">Hello, world!</field>
+                                                      </shadow>
+                                                      <block type="text_join" id="yb3|`s/V;{F$Wu^38r}!">
+                                                        <mutation items="1"></mutation>
+                                                        <value name="ADD0">
+                                                          <block type="mpython_AIcamera_img_trace_apriltags_only" id="9)zWn9Xk(z#*kRL8TX*/">
+                                                            <field name="select">id</field>
+                                                            <value name="num1">
+                                                              <shadow type="math_number" id="bWJZZ@$=PNLkP|fNDlo=">
+                                                                <field name="NUM">0</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_display_Show" id=",%9LRy2LturHF(K1Bkyz"></block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="mpython_AIcamera_lcd_display" id="1KcXhQ~rhz/3cM?;pPSH">
+                                        <value name="num1">
+                                          <block type="variables_get" id="kkMw#j^1MBos;gzwdWey">
+                                            <field name="VAR" id="CK2DUjr}w~DCa-rE~eod">img</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

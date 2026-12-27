@@ -1,0 +1,333 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="4[=RF9HH#5hxXvu%o8UK">btn1</variable>
+    <variable id="cBgrcg$zJX(1*4j[rq5%">btn2</variable>
+    <variable id="ki]52WdU.fa`C*Vw?h`6">btn3</variable>
+    <variable id="t%SmYl?4)mWTkOwCNx%t">btn4</variable>
+    <variable id="sLw6T.oe_1*cTBS,P@zP">btn5</variable>
+    <variable id="dnt%^P%_4OXS3nw/g6Ci">btn6</variable>
+  </variables>
+  <block type="_1956v2_gui_btn_init" id="6bo{Mp!zCz[(v[!2|d5{" x="63" y="88">
+    <field name="font">30</field>
+    <field name="color">#000000</field>
+    <field name="bg_color">#ffffff</field>
+    <value name="name">
+      <block type="variables_get" id="c~m4w2@czDQ$))3C=!]r">
+        <field name="VAR" id="4[=RF9HH#5hxXvu%o8UK">btn1</field>
+      </block>
+    </value>
+    <value name="txt">
+      <shadow type="text" id="Ce0YuPY=6Hw~9mM)#`-z">
+        <field name="TEXT">白色按钮</field>
+      </shadow>
+    </value>
+    <value name="x">
+      <shadow type="math_number" id="zt@v[CF*0rmZM?{z9~+p">
+        <field name="NUM">30</field>
+      </shadow>
+    </value>
+    <value name="y">
+      <shadow type="math_number" id="8-VyLI35%!fA6Xlh}m(S">
+        <field name="NUM">20</field>
+      </shadow>
+    </value>
+    <value name="w">
+      <shadow type="math_number" id="*;]0qS%);dA{IL)D;gsn">
+        <field name="NUM">200</field>
+      </shadow>
+    </value>
+    <value name="h">
+      <shadow type="math_number" id="bJiN9Xqi6$Ebjv#zh;ym">
+        <field name="NUM">60</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="_1956v2_gui_btn_init" id=")DX[NJFI)!XGH4(X(k*]">
+        <field name="font">30</field>
+        <field name="color">#000000</field>
+        <field name="bg_color">#ff0000</field>
+        <value name="name">
+          <block type="variables_get" id="b{SBXF9cBCSV2NVMyWhT">
+            <field name="VAR" id="cBgrcg$zJX(1*4j[rq5%">btn2</field>
+          </block>
+        </value>
+        <value name="txt">
+          <shadow type="text" id="/48A!q(e_zGP@{%hHDIB">
+            <field name="TEXT">红色按钮</field>
+          </shadow>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id=",%kmEMq0hhGI?!R~?)8a">
+            <field name="NUM">250</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="|K+nMP0lrT!4cf7o4Mw0">
+            <field name="NUM">20</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="p7.+Q_OGKz|+``)G*QvQ">
+            <field name="NUM">200</field>
+          </shadow>
+        </value>
+        <value name="h">
+          <shadow type="math_number" id="JQY_]JXRk^`5m9$#kMTN">
+            <field name="NUM">60</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="_1956v2_gui_btn_init" id="O${r@fNlAUO,/tDO*c/z">
+            <field name="font">30</field>
+            <field name="color">#000000</field>
+            <field name="bg_color">#33cc00</field>
+            <value name="name">
+              <block type="variables_get" id="#M~:Ljg,BS,]WxS`!i20">
+                <field name="VAR" id="ki]52WdU.fa`C*Vw?h`6">btn3</field>
+              </block>
+            </value>
+            <value name="txt">
+              <shadow type="text" id="P@D)QU4ZR_=yo)FoPvD^">
+                <field name="TEXT">绿色按钮</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="I%r@?/TD;oc-f9vrvu2l">
+                <field name="NUM">30</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="[y#s^@dlrBs$KofSd[J^">
+                <field name="NUM">100</field>
+              </shadow>
+            </value>
+            <value name="w">
+              <shadow type="math_number" id=".$@B*.b:[M0H=lw;?{%7">
+                <field name="NUM">200</field>
+              </shadow>
+            </value>
+            <value name="h">
+              <shadow type="math_number" id="dPRIg`A3~MN(n:Om+bL!">
+                <field name="NUM">60</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="_1956v2_gui_btn_init" id=";Df.q]l*()he-ny7Km^C">
+                <field name="font">30</field>
+                <field name="color">#000000</field>
+                <field name="bg_color">#3333ff</field>
+                <value name="name">
+                  <block type="variables_get" id=";D9(V+XD]GUoI;9b*U,{">
+                    <field name="VAR" id="t%SmYl?4)mWTkOwCNx%t">btn4</field>
+                  </block>
+                </value>
+                <value name="txt">
+                  <shadow type="text" id="t5j@d%^{ikvE_iui4we9">
+                    <field name="TEXT">蓝色按钮</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="Y__8MMk)Re`H79.3^gY8">
+                    <field name="NUM">250</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="%`;(2$m?j{q;pp/QEqHZ">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="w">
+                  <shadow type="math_number" id="{lx~VSGs4EZrOMF$s;z$">
+                    <field name="NUM">200</field>
+                  </shadow>
+                </value>
+                <value name="h">
+                  <shadow type="math_number" id="fq$AnC1C_wWBGrsJ16P]">
+                    <field name="NUM">60</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="_1956v2_gui_btn_init" id="xH|!8r|aR0:$|*Yu|+I9">
+                    <field name="font">30</field>
+                    <field name="color">#000000</field>
+                    <field name="bg_color">#ffcc33</field>
+                    <value name="name">
+                      <block type="variables_get" id="$4k#?yWHEPmx~^;bMn;d">
+                        <field name="VAR" id="sLw6T.oe_1*cTBS,P@zP">btn5</field>
+                      </block>
+                    </value>
+                    <value name="txt">
+                      <shadow type="text" id="06W?yZ=kz/76mvALl4k;">
+                        <field name="TEXT">黄色按钮</field>
+                      </shadow>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id="#.0hIT_vfEagx*5h5Fdx">
+                        <field name="NUM">30</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="P48A{iRx7WIeZ1tCtnoe">
+                        <field name="NUM">180</field>
+                      </shadow>
+                    </value>
+                    <value name="w">
+                      <shadow type="math_number" id="y,8*pkfcM%^nA#$=)kzO">
+                        <field name="NUM">200</field>
+                      </shadow>
+                    </value>
+                    <value name="h">
+                      <shadow type="math_number" id="8}B~#!1VdO3,[d`}xW+,">
+                        <field name="NUM">60</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="_1956v2_gui_btn_init" id="2,aNJC~R.-FW3B*M[vf)">
+                        <field name="font">30</field>
+                        <field name="color">#000000</field>
+                        <field name="bg_color">#ff99ff</field>
+                        <value name="name">
+                          <block type="variables_get" id="T^C_@C!h5SX4Po%E@M2s">
+                            <field name="VAR" id="dnt%^P%_4OXS3nw/g6Ci">btn6</field>
+                          </block>
+                        </value>
+                        <value name="txt">
+                          <shadow type="text" id="1W*$}WKp83JcSTA|.w%]">
+                            <field name="TEXT">粉色按钮</field>
+                          </shadow>
+                        </value>
+                        <value name="x">
+                          <shadow type="math_number" id="IlxiJO3u`Nr24W?Laem#">
+                            <field name="NUM">250</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="|687.CzYUzJZ:}I?WUZn">
+                            <field name="NUM">180</field>
+                          </shadow>
+                        </value>
+                        <value name="w">
+                          <shadow type="math_number" id="~ao}3_2%mThu402d0?Xr">
+                            <field name="NUM">200</field>
+                          </shadow>
+                        </value>
+                        <value name="h">
+                          <shadow type="math_number" id="y_G=byLCkcKQM!0AV)l2">
+                            <field name="NUM">60</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="_1956v2_gui_btn_event" id="~=QS^Wj_`~#eNvHz;OeV" x="62" y="388">
+    <field name="event_type">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="K36R(8gMuSHb2tl;Lxjv">
+        <field name="VAR" id="4[=RF9HH#5hxXvu%o8UK">btn1</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="text_print" id="tXR!}M26=eyc~ooQ@6c^">
+        <value name="TEXT">
+          <shadow type="text" id="1/OIL%Bc?wSM{LF[#SV-">
+            <field name="TEXT">白色</field>
+          </shadow>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="_1956v2_gui_btn_event" id="fw?I.AtxDyyBcgqKoWOt" x="313" y="387">
+    <field name="event_type">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="B|2o_EPg%*,{i$ks8@di">
+        <field name="VAR" id="cBgrcg$zJX(1*4j[rq5%">btn2</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="text_print" id="LJF%R)ODeJ0|l/NXPV$.">
+        <value name="TEXT">
+          <shadow type="text" id="E4Y$2V4djvTpk,kEeg_P">
+            <field name="TEXT">红色</field>
+          </shadow>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="_1956v2_gui_btn_event" id="}]Ay?-wWv-1H?KZ,56@a" x="562" y="388">
+    <field name="event_type">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="HxXLc8.F_];:Vmw9ju4w">
+        <field name="VAR" id="ki]52WdU.fa`C*Vw?h`6">btn3</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="text_print" id="1MC_7JNCuV,P1h3fro$1">
+        <value name="TEXT">
+          <shadow type="text" id="w2H8.9~9M[rxOeH4(eU3">
+            <field name="TEXT">绿色</field>
+          </shadow>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="_1956v2_gui_btn_event" id="nul6V$HX/OFamB}jWe|J" x="63" y="537">
+    <field name="event_type">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="feFclo,^;(XkZ(uL)n?(">
+        <field name="VAR" id="t%SmYl?4)mWTkOwCNx%t">btn4</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="text_print" id="GRrfK/(f^$1J^kjOh$j}">
+        <value name="TEXT">
+          <shadow type="text" id="Jle4FTHlrgXGw^~~~TBq">
+            <field name="TEXT">蓝色</field>
+          </shadow>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="_1956v2_gui_btn_event" id="YJ]ZTb[b^j$,~GwABKbj" x="312" y="537">
+    <field name="event_type">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="-?zrD(5f,gWU6=MyrG=!">
+        <field name="VAR" id="sLw6T.oe_1*cTBS,P@zP">btn5</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="text_print" id="#]l6wV_aOv/jPeOXVG0B">
+        <value name="TEXT">
+          <shadow type="text" id="8eBA-yKWMO}yTN`LM*)a">
+            <field name="TEXT">黄色</field>
+          </shadow>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="_1956v2_gui_btn_event" id="+y=P;bkb(W3bOXLABBfe" x="563" y="538">
+    <field name="event_type">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="6h-{?l!~hpO^T7C138(u">
+        <field name="VAR" id="dnt%^P%_4OXS3nw/g6Ci">btn6</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="text_print" id="}K%K)-;C_IoKVxT)Bm75">
+        <value name="TEXT">
+          <shadow type="text" id="_e*t~`c%:9ir-Z-GZxrC">
+            <field name="TEXT">粉色</field>
+          </shadow>
+        </value>
+      </block>
+    </statement>
+  </block>
+</xml>

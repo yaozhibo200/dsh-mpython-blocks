@@ -1,0 +1,8 @@
+<category name="BMP180 大气压强传感器（TOY0058）" colour="#0087BD">
+    <block type="dfr_toy0058_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_toy0058_temperature"></block>
+    <block type="dfr_toy0058_pressure"></block>
+</category>

@@ -1,0 +1,76 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="RVe]0Dr}fr,m[|!zIq(c" x="-562" y="-237">
+    <next>
+      <block type="controls_repeat_forever" id="fjcTWE6,_D]`bb):@/[y">
+        <statement name="DO">
+          <block type="mpython_display_fill" id="EDdoZg{4Ywp46GCWVNK*">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="O|3GQ!dv)PE3UXe7o7Q[">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="aaPT89)zj.3({aGlfb{m">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="r2`RKW9Vu,y_nc|J6HJs">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id="qRvh,fGVv8Od00$HMT!2">
+                    <mutation items="1"></mutation>
+                    <value name="ADD0">
+                      <block type="mpython_bluebit_ultrasonic" id="v#Fhu_(E~Glx-,_A7`Uk"></block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="RNNTFeG~z%K|/RKP]:Hl">
+                    <next>
+                      <block type="controls_if" id="u4KpX=A^j-zA#/?,Yfv9">
+                        <value name="IF0">
+                          <block type="logic_compare" id="%fs9I/{#!ckr,|.%zy`m">
+                            <field name="OP">LT</field>
+                            <value name="A">
+                              <block type="mpython_bluebit_ultrasonic" id="uaN@MV?#$E2r7cxBqUGV"></block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="X^NUr9~ZJ8tHvM$GaNb5">
+                                <field name="NUM">10</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="microbit_music_pitch" id="jX%u8x?1fDOOIs=_zYPG">
+                            <value name="pitch">
+                              <shadow type="mpython_music_tone" id="s2-GX{aZ8=:2Z`RFDP7v">
+                                <field name="music_tone">294</field>
+                              </shadow>
+                            </value>
+                            <value name="duration">
+                              <shadow type="math_number" id="qU:`x!%)+x*p9sSWmTN*">
+                                <field name="NUM">1000</field>
+                              </shadow>
+                            </value>
+                            <value name="pin">
+                              <shadow type="mpython_music_pin_p6" id="S^N?/yDsH2`*aDqsVFPj">
+                                <field name="music_pin">6</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

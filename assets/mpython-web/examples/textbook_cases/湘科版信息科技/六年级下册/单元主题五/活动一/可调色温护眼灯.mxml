@@ -1,0 +1,156 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_touchpad_event" id="u$xiJ*{tbu4mG~BT0xiB" x="-587" y="-337">
+    <field name="BUTTON">p</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_DispChar_5lines" id=";T^e*My[-Dogn~jjXCPv">
+        <value name="message">
+          <shadow type="text" id="*S(eq7.yq89l.]OF,uuv">
+            <field name="TEXT">色温1000K</field>
+          </shadow>
+        </value>
+        <value name="DispChar_5lines">
+          <shadow type="hunan_mpython_4_lines" id="}2lNXC/3BbB;|UUV0;D-">
+            <field name="line">4</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="hunan_mpython_set_rgb_brightness" id="Gr@Avqu)To_USfF~=b;J">
+            <value name="BRIGHTNESS">
+              <shadow type="hunan_brightness_value_shadow" id=",uwC-D*DZ~3*+#_B.esq">
+                <field name="BRIGHTNESS_VAL">5</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_set_rgb_list_number" id="6IcwNBWT];UFtK}Q]DP$">
+                <value name="num">
+                  <shadow type="hunan_mpython_rgb_list" id="OzD:XC?G^q%qZ*3/@5Ig">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+                <value name="r">
+                  <shadow type="math_number" id="-WCxAgU~r]=3oSX^0d{9">
+                    <field name="NUM">255</field>
+                  </shadow>
+                </value>
+                <value name="g">
+                  <shadow type="math_number" id="-guKPwZ.4~Mv6~.XV$N,">
+                    <field name="NUM">51</field>
+                  </shadow>
+                </value>
+                <value name="b">
+                  <shadow type="math_number" id="1Tv5b]QM-8}.MwcqR5#Q">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_touchpad_event" id="c8W47w2w}woHi#3obkhF" x="-587" y="-162">
+    <field name="BUTTON">y</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_DispChar_5lines" id="5qUBX,M.QF=`E`,Mz0+!">
+        <value name="message">
+          <shadow type="text" id=":t_g5CrflcA-Q^x8q`2z">
+            <field name="TEXT">色温4000K</field>
+          </shadow>
+        </value>
+        <value name="DispChar_5lines">
+          <shadow type="hunan_mpython_4_lines" id="Kht4W?s_~rwV`X`=u:=c">
+            <field name="line">4</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="hunan_mpython_set_rgb_brightness" id="Ag[J7L}SSULy8,c_u3R]">
+            <value name="BRIGHTNESS">
+              <shadow type="hunan_brightness_value_shadow" id="D4i7.`Nc0T|n(8@rEm$Q">
+                <field name="BRIGHTNESS_VAL">5</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_set_rgb_list_number" id="bhy^iKJ7ctNd|%CmcX!X">
+                <value name="num">
+                  <shadow type="hunan_mpython_rgb_list" id="-wItRx%it[Y`/h^aGB`P">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+                <value name="r">
+                  <shadow type="math_number" id="sIG0,{W]pRAuB=3,ygcO">
+                    <field name="NUM">255</field>
+                  </shadow>
+                </value>
+                <value name="g">
+                  <shadow type="math_number" id=";|uCY_t$H`R@1r?f^$Zh">
+                    <field name="NUM">209</field>
+                  </shadow>
+                </value>
+                <value name="b">
+                  <shadow type="math_number" id="nJy{y/VJ?g9+.mNl,s+_">
+                    <field name="NUM">163</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_touchpad_event" id="=e9,B[bFg;K}SRk3xeYa" x="-588" y="38">
+    <field name="BUTTON">t</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_DispChar_5lines" id="_F0=uwHj5pC@lv5]zige">
+        <value name="message">
+          <shadow type="text" id="[4]%(6:uZS/#8W0qpy7,">
+            <field name="TEXT">色温8000K</field>
+          </shadow>
+        </value>
+        <value name="DispChar_5lines">
+          <shadow type="hunan_mpython_4_lines" id="Xx#urRd{1x=PnRVfRODQ">
+            <field name="line">4</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="hunan_mpython_set_rgb_brightness" id="9HW,3*B?cR%Y2lu#GV1h">
+            <value name="BRIGHTNESS">
+              <shadow type="hunan_brightness_value_shadow" id="`(hb`53BF$o-hQFkMbwo">
+                <field name="BRIGHTNESS_VAL">5</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_set_rgb_list_number" id="kGJ!H$}^1{4M[g+_ym*N">
+                <value name="num">
+                  <shadow type="hunan_mpython_rgb_list" id="iA`T$:TJ%Cxwgldvv44r">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+                <value name="r">
+                  <shadow type="math_number" id="^9],Ch=9*Xufg-oZGp-f">
+                    <field name="NUM">229</field>
+                  </shadow>
+                </value>
+                <value name="g">
+                  <shadow type="math_number" id="P}aR|;wVQq!+O,%s=Z*U">
+                    <field name="NUM">239</field>
+                  </shadow>
+                </value>
+                <value name="b">
+                  <shadow type="math_number" id="M$](@O-]:7Oq0@Rbnas%">
+                    <field name="NUM">255</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

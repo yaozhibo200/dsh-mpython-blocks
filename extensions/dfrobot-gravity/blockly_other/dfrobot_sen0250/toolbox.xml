@@ -1,0 +1,12 @@
+<category name="Gravity BMI160 6 轴惯性运动传感器（SEN0250）" colour="#0087BD">
+    <block type="dfr_sen0250_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0250_ax"></block>
+    <block type="dfr_sen0250_ay"></block>
+    <block type="dfr_sen0250_az"></block>
+    <block type="dfr_sen0250_gx"></block>
+    <block type="dfr_sen0250_gy"></block>
+    <block type="dfr_sen0250_gz"></block>
+</category>

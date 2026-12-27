@@ -1,0 +1,9 @@
+<category name="ADXL345 三轴加速度传感器（SEN0032）" colour="#0087BD">
+    <block type="dfr_sen0032_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0032_x"></block>
+    <block type="dfr_sen0032_y"></block>
+    <block type="dfr_sen0032_z"></block>
+</category>

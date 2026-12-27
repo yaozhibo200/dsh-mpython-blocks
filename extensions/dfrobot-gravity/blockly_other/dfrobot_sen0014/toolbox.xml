@@ -1,0 +1,7 @@
+<category name="Sharp GP2Y0A21 红外测距传感器（10–80cm）（SEN0014）" colour="#0087BD">
+    <block type="dfr_sen0014_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_sen0014_value"></block>
+    <block type="dfr_sen0014_raw"></block>
+</category>

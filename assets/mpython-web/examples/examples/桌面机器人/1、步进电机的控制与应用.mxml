@@ -1,0 +1,64 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_tablerobot_button_event" id="{|FACy[FO7EQ.Z|9~6Yf" x="163" y="-713">
+    <statement name="DO">
+      <block type="controls_repeat_ext" id="CjZPm2y^r.ja/rdpowqT">
+        <value name="TIMES">
+          <shadow type="math_number" id="/vR5GimI||_eIe@Uy7e0">
+            <field name="NUM">3</field>
+          </shadow>
+        </value>
+        <statement name="DO">
+          <block type="mpython_tablerobot_robot_motion_move" id="{k!`1PJS^nsktBe9A9!8">
+            <field name="choose1"></field>
+            <value name="distance">
+              <shadow type="math_number" id="kiWP6ed$.R5r@2-,+6P:">
+                <field name="NUM">20</field>
+              </shadow>
+            </value>
+            <value name="speed">
+              <shadow type="math_number" id="2#(7H=C+XS8tOm}%T:;(">
+                <field name="NUM">60</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="37@y^344`x@Whq!YB)GI">
+                <field name="ms_us">s</field>
+                <value name="duration">
+                  <shadow type="math_number" id="!u!UYPDPuvlR`Y/FTo_M">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_tablerobot_robot_motion_rotate" id="E4V#k#?{t%j|$|NCDr!$">
+                    <field name="choose1">-</field>
+                    <value name="num2">
+                      <shadow type="math_number" id="@c99R-kf0|I:vCU=x-^r">
+                        <field name="NUM">120</field>
+                      </shadow>
+                    </value>
+                    <value name="num1">
+                      <shadow type="math_number" id="6(C-_8txC;yhSU+k**C#">
+                        <field name="NUM">60</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="__=ptC7QM|.@*A[h;)8Q">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="x1)sF?wK#q|%?NTH+veq">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

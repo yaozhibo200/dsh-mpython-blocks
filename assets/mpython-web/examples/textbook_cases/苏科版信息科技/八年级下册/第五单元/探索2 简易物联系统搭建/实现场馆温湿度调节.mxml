@@ -1,0 +1,218 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="OT,J[2acF@(6Ge*XZzZ{">wendu</variable>
+    <variable id="tT$lrgD}qkph:lE*q_kj">shidu</variable>
+  </variables>
+  <block type="mpython_main" id="FgXMTi9-OgSb!d_8/G%#" x="-62" y="-812">
+    <next>
+      <block type="mpython3_init_wifi" id="HD4(r3;5lcO{a2DT_QU[">
+        <field name="ssid">盛思科教</field>
+        <field name="password">labplus2024</field>
+        <next>
+          <block type="mqtt_labplusiot_setup" id="nNaw$qKzh{yqH~?qU0kT">
+            <value name="client_id">
+              <shadow type="text" id="W*=n-ED6y%N9|KhlS})f">
+                <field name="TEXT">5b47ff194b</field>
+              </shadow>
+            </value>
+            <value name="user">
+              <shadow type="text" id="m4;sC8?4d(?QVL/6?}8p">
+                <field name="TEXT">5b47fMicOA</field>
+              </shadow>
+            </value>
+            <value name="password">
+              <shadow type="text" id="E[t#:M8N3w~:?WpRMPU9">
+                <field name="TEXT">5b47fBh9Qi</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mqtt_connect" id="}vTZDSkeQZ5V)d!p^m(#">
+                <next>
+                  <block type="controls_repeat_forever" id="!i(^m7woQAp~_Un5rIPW">
+                    <statement name="DO">
+                      <block type="variables_set" id="C)xpXfKllawE`g9[n(W]">
+                        <field name="VAR" id="OT,J[2acF@(6Ge*XZzZ{">wendu</field>
+                        <value name="VALUE">
+                          <block type="math_convert" id="N;@4v3q(Yp+QA_$lbpod">
+                            <field name="TYPE0">int</field>
+                            <value name="INPUT0">
+                              <block type="mpython_bluebit_hum_tem" id=".KcA|J]_!.D!Ou`[.PB~">
+                                <field name="hum_tem">temperature</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="{I9UJx}t*2Fb,3eHG2EX">
+                            <field name="VAR" id="tT$lrgD}qkph:lE*q_kj">shidu</field>
+                            <value name="VALUE">
+                              <block type="math_convert" id="sHH=+gMBiW@X8^V0VS@K">
+                                <field name="TYPE0">int</field>
+                                <value name="INPUT0">
+                                  <block type="mpython_bluebit_hum_tem" id="n~10(-VA={mD7V2hA#n=">
+                                    <field name="hum_tem">humidity</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_fill" id="#ZffuKG:N_NlpBYn4FX0">
+                                <field name="display_fill">fill(0)</field>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id="wsEwsaujWS^]AM?$rm#H">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="bcTbEk.}W+xlIc0B(sDh">
+                                        <field name="mpython_4_lines">4</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text" id="RT`|lu-GuUK2|/0Fgy@m">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="text_join" id="+,6I1qp%MK~2e2oe`b%(">
+                                        <mutation items="4"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="@eee!(q7kC]h^[uI]07d">
+                                            <field name="TEXT">温度：</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="variables_get" id="POT1|WAe.D!IOWGRc/lB">
+                                            <field name="VAR" id="OT,J[2acF@(6Ge*XZzZ{">wendu</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD2">
+                                          <block type="text" id="2k@DYB~0$|P%9.J$:#G}">
+                                            <field name="TEXT">湿度：</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD3">
+                                          <block type="variables_get" id="OVk;;rkD0mC.96mSU;oW">
+                                            <field name="VAR" id="tT$lrgD}qkph:lE*q_kj">shidu</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mqtt_publish" id="/tHY6.k/V=Pu([)xS2Ko">
+                                        <value name="msg">
+                                          <shadow type="text">
+                                            <field name="TEXT">hello</field>
+                                          </shadow>
+                                          <block type="variables_get" id="/q~9,^J{ykH,z~m}So=U">
+                                            <field name="VAR" id="OT,J[2acF@(6Ge*XZzZ{">wendu</field>
+                                          </block>
+                                        </value>
+                                        <value name="topic">
+                                          <shadow type="text" id="~b0{4oiM?keA0T?@$94k">
+                                            <field name="TEXT">5b47fLtDa0</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mqtt_publish" id="/_??B!kJDKSzcQb+3964">
+                                            <value name="msg">
+                                              <shadow type="text">
+                                                <field name="TEXT">hello</field>
+                                              </shadow>
+                                              <block type="variables_get" id="j:eyXG}M_6GQoKP,2=Rr">
+                                                <field name="VAR" id="tT$lrgD}qkph:lE*q_kj">shidu</field>
+                                              </block>
+                                            </value>
+                                            <value name="topic">
+                                              <shadow type="text" id="Sz*x;mOF;)5^j6clIG-E">
+                                                <field name="TEXT">5b47fIG9Er</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="controls_if" id="W%cM+w_JMXKA[o`oWgD%">
+                                                <mutation else="1"></mutation>
+                                                <value name="IF0">
+                                                  <block type="logic_operation_2" id="x]h.PSL$wJ*JZ|DnZQrl">
+                                                    <field name="OP">OR</field>
+                                                    <value name="A">
+                                                      <block type="logic_compare" id="P1+G5)d{|ca|$oqM|Cw!">
+                                                        <field name="OP">GT</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id="92pM/6yEl7/qe^X]nk^T">
+                                                            <field name="VAR" id="OT,J[2acF@(6Ge*XZzZ{">wendu</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="#2j5jQ;.KJ66HpmWYb1y">
+                                                            <field name="NUM">23</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="logic_compare" id="=OG5wBE(LJ0g-@)N(is^">
+                                                        <field name="OP">GT</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id="{^PP|[H@%KAJm~ZN~tc2">
+                                                            <field name="VAR" id="tT$lrgD}qkph:lE*q_kj">shidu</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="1_*^?iz?)jBOa6@c#(tt">
+                                                            <field name="NUM">22</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="mpython_bluebit_motor_on_i2c" id="/~EwJkdgey(+nL,0L:{8">
+                                                    <field name="left_right_interface">M1</field>
+                                                    <field name="status">CLOCKWISE</field>
+                                                    <value name="speed">
+                                                      <shadow type="math_number" id="{JeZ+s`w56FRlWE~r3U,">
+                                                        <field name="NUM">100</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <statement name="ELSE">
+                                                  <block type="mpython_bluebit_motor_off_i2c" id="b!WtJ)c:kU)Pt/=$l5*i"></block>
+                                                </statement>
+                                                <next>
+                                                  <block type="mpython_display_Show" id="T/)Tdctdouz`EP+c$A$c">
+                                                    <next>
+                                                      <block type="mpython_sleep_ms" id="HX+Qhvpv@mr^5}4@v-Rc">
+                                                        <field name="ms_us">s</field>
+                                                        <value name="duration">
+                                                          <shadow type="math_number" id="PkN8haE!?d1==$^qe,2U">
+                                                            <field name="NUM">1</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

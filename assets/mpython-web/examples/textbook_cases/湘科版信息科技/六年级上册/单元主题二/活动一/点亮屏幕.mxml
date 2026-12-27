@@ -1,0 +1,59 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id=";e1)jxQH@9wzS?nn]f((" x="-862" y="-587">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_fill" id="sp?yNE|zG-xs7U+EKZ,V">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_mpython_display_DispChar" id="!/(([_j.Yfnb}{l{RF2w">
+            <value name="message">
+              <shadow type="text" id="5zhjj}$}tC+RVxwXTw|2">
+                <field name="TEXT">创意无限</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="#3J*95E56W.,7y(;K7@J">
+                <field name="NUM">42</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="uaSXskjX-Z4R.nB,N8oT">
+                <field name="NUM">22</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_button_event" id=")y9e#JA.SHFDo]_$})0$" x="-863" y="-412">
+    <field name="button">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_fill" id="T?7+|KNG{X3N?)pfc._v">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_mpython_display_DispChar" id="gPETdxFWa3BCT0pmLD_5">
+            <value name="message">
+              <shadow type="text" id="ku%zZOdn=cqD;WUwN=uC">
+                <field name="TEXT">美好未来</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="tSDBLr{q{LvEePsJ_;,a">
+                <field name="NUM">42</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="k9u)=IWOFKR1A_TWVwCh">
+                <field name="NUM">22</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

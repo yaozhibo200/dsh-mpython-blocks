@@ -1,0 +1,8 @@
+<category name="URM07-UART 单探头超声波传感器（SEN0153）" colour="#0087BD">
+    <block type="dfr_sen0153_update">
+      <field name="TX">16</field>
+      <field name="RX">15</field>
+    </block>
+    <block type="dfr_sen0153_distance"></block>
+    <block type="dfr_sen0153_valid"></block>
+</category>

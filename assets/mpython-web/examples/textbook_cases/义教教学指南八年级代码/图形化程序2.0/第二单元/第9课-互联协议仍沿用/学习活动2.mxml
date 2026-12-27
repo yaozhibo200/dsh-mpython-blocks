@@ -1,0 +1,110 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="dHAwUy6%Q:UkfyVp=aU3">url</variable>
+    <variable id="r)jDAF?pJfU!V4tCJ@?P">res</variable>
+    <variable id="wg/PUC|S]ZhhAuL1VTyZ">data</variable>
+    <variable id="9_[7dls4eeA9NG8~$M2k">nowtime</variable>
+  </variables>
+  <block type="educore_wifi" id="`N)mXO541CT$GGYA`a%M" x="-263" y="-362">
+    <value name="ssid">
+      <shadow type="text" id="Xm#W%F)-EyXEcP5rXQaT">
+        <field name="TEXT">office</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="A:rZ!V2(6dacbUesZ(mu">
+        <field name="TEXT">wearemaker</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="S|#D~R~_EiJfQaBFSrdG">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="variables_set" id="sIRft/3y,|#xUQr|]9E7">
+        <field name="VAR" id="dHAwUy6%Q:UkfyVp=aU3">url</field>
+        <value name="VALUE">
+          <block type="text" id="t2+Tn$OzZ,Z/P:8CC,pY">
+            <field name="TEXT">https://api.uuni.cn/api/time</field>
+          </block>
+        </value>
+        <next>
+          <block type="educore_urequests_get_post" id="WfFr4:X/~Y,u`[$e9Ilt">
+            <field name="method">get</field>
+            <value name="url">
+              <shadow type="text" id="EY+];IqyB}RcyqE|y0Lz">
+                <field name="TEXT">http://</field>
+              </shadow>
+              <block type="variables_get" id="+]~Lm}T-@tU3|gprdTeC">
+                <field name="VAR" id="dHAwUy6%Q:UkfyVp=aU3">url</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="QnM0xi_edts[^ysd5N3G">
+                <field name="VAR" id="r)jDAF?pJfU!V4tCJ@?P">res</field>
+                <value name="VALUE">
+                  <block type="educore_response" id="Wbf[Sb}e*18lj^v3t)qC">
+                    <field name="response">text</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set" id="[/qNIf`?lvG36])mFw*)">
+                    <field name="VAR" id="wg/PUC|S]ZhhAuL1VTyZ">data</field>
+                    <value name="VALUE">
+                      <block type="mpython_ujson_loads" id="mH@%BZj6}S)A!gY0#1lw">
+                        <value name="data">
+                          <shadow type="text" id="P;!T%@~Z;@%Lc@JId4/U">
+                            <field name="TEXT">{"Age":8}</field>
+                          </shadow>
+                          <block type="variables_get" id="a!~8N#`S!W~;I5*LIw_%">
+                            <field name="VAR" id="r)jDAF?pJfU!V4tCJ@?P">res</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="WOS,[n{!L[5Y`@#7zzMm">
+                        <field name="VAR" id="9_[7dls4eeA9NG8~$M2k">nowtime</field>
+                        <value name="VALUE">
+                          <block type="dict_key_value" id="yVSDa,CjX40;?cq!?Dn3">
+                            <value name="dict_name">
+                              <shadow type="text_dict" id="[.HiOay.eRtVydMw,=U:">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="variables_get" id="4#YU43`D61IO{II(F2J=">
+                                <field name="VAR" id="wg/PUC|S]ZhhAuL1VTyZ">data</field>
+                              </block>
+                            </value>
+                            <value name="dict_items">
+                              <shadow type="text" id="q:EknT[ds`iUhEJ@7;8Y">
+                                <field name="TEXT">date</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="educore_oled_print" id="K=G,88.wP+CluR##FfN#">
+                            <value name="txt">
+                              <shadow type="text" id="ZNDnNMNU[{#-PSE~]rum">
+                                <field name="TEXT">Hello,\n world!</field>
+                              </shadow>
+                              <block type="variables_get" id="rb^R:S}}nY+^abMap%AT">
+                                <field name="VAR" id="9_[7dls4eeA9NG8~$M2k">nowtime</field>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

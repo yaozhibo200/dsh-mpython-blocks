@@ -1,0 +1,160 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="2iSnM}@DYDEwl=cbn}PW">yuyin</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="M6MO(/SoXlTHaN{n%5h)" x="-937" y="-1462">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="oE24TdkAg{KYRW8(JPff">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="hu//~d+4@3_KM,KPuQ(Q">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="}jL0FdiisK4]Rza($%oo"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="4ZC#BM=)qdtl~+k$r`vJ">
+                <value name="message">
+                  <shadow type="text" id=")Ipwy(%I~{JotE?sf232">
+                    <field name="TEXT">WIFI连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="P{?NRVpJ%JiE@x#JK$wF">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="`lN!3Gv^HO4Dh7(JZ1^N">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="Ppdr|R%/K`.k8E`iX[xu">
+                        <field name="TEXT">userA</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="A],OfB%dti9|Ll[CIFj9">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="j`bud..dd]^w.pFSWCww">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="TvwHg=HlYNV@Ets8~{b@">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="pBy_+PUD;s/4S?pL*f95">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="IoUQ9qIiFAbMsoXT1SS9">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="E8`M~2O2h7!p#54b0$#f"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="x=BpWe{X7;^}!c,JtFk5">
+                                <value name="message">
+                                  <shadow type="text" id="WmMY`Rkpo*-XLk,-l!{{">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="Kybdo3:|i:v7q.%J[3J%">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_bluebit_ledong_speech_recognition_init" id="0QSR2$3U9CtwUeRk(@wG">
+                                    <field name="COMNUM">1</field>
+                                    <value name="tx">
+                                      <shadow type="uart_tx_pin" id=",_6s7(Cw/R}r9#PhzfK@">
+                                        <field name="uart_tx_pin">16</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="rx">
+                                      <shadow type="uart_rx_pin" id="f]1X9Q#5wLl$?eOHX_JM">
+                                        <field name="uart_rx_pin">15</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="hunan_loop" id="+N$vcnNy$RFNK/;R-rV8">
+                                        <statement name="DO">
+                                          <block type="hunan_if" id="gUmB{]IBa^pkPz#*}5Z-">
+                                            <value name="IF0">
+                                              <block type="hunan_mpython_bluebit_ledong_speech_recognition_any" id=";HFGqhFl#$~.qyK2c)PG"></block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="variables_set" id="8]T?n^{zVpZm{~~%KUn[">
+                                                <field name="VAR" id="2iSnM}@DYDEwl=cbn}PW">yuyin</field>
+                                                <value name="VALUE">
+                                                  <block type="hunan_mpython_bluebit_ledong_speech_recognition_result" id="jX{~OWjm`Kw+IaGQ/0FW"></block>
+                                                </value>
+                                                <next>
+                                                  <block type="hunan_if" id="#|_EV`=QdIyVbu:ue|kv">
+                                                    <value name="IF0">
+                                                      <block type="hunan_logic_compare" id="E!qLXN{OcD=#o)!$)3p8">
+                                                        <field name="OP">GT</field>
+                                                        <value name="A">
+                                                          <shadow type="math_number" id="XId=;]2jL:s+641boJm[">
+                                                            <field name="NUM">1</field>
+                                                          </shadow>
+                                                          <block type="variables_get" id="EKrFq:%(]fa7poJ!k?_*">
+                                                            <field name="VAR" id="2iSnM}@DYDEwl=cbn}PW">yuyin</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <shadow type="math_number" id="FfZh:`TEiogGI%[O2_gw">
+                                                            <field name="NUM">1</field>
+                                                          </shadow>
+                                                          <block type="math_number" id="){r@GV/5|X,=c$Seb~@4">
+                                                            <field name="NUM">0</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="hunan_mpython_siot_publish_to" id=".[+96=/Ws#sa`=jbN9Q8">
+                                                        <value name="MESSAGE">
+                                                          <shadow type="text" id="1[N^aLvHCO:5Iz}Esne!">
+                                                            <field name="TEXT"></field>
+                                                          </shadow>
+                                                          <block type="variables_get" id="qKi!tzXpTa^6mv7DG6hH">
+                                                            <field name="VAR" id="2iSnM}@DYDEwl=cbn}PW">yuyin</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="TOPIC">
+                                                          <shadow type="text" id="Xak4@GrUSRzd.@wpBAx2">
+                                                            <field name="TEXT">语音/灯</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </statement>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

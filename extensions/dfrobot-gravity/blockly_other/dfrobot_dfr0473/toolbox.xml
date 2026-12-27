@@ -1,0 +1,6 @@
+<category name="3V 继电器模块（DFR0473）" colour="#E67E22">
+    <block type="dfr_dfr0473_set">
+      <field name="PIN">8</field>
+      <field name="STATE">1</field>
+    </block>
+</category>

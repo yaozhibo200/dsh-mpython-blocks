@@ -1,0 +1,176 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="%`aI2.J3sIVM7/Z@r3`s">chart1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="7`1Wy#q9R:DC{(JAbG$)" x="113" y="38">
+    <next>
+      <block type="new1956_gui_chart_init_simplify" id="a)FXvG=Wpg])E}{XT1Co">
+        <field name="type">LINE</field>
+        <field name="line_count">4</field>
+        <value name="name">
+          <block type="variables_get" id="fxN,#VtJsty+22R{eJwV">
+            <field name="VAR" id="%`aI2.J3sIVM7/Z@r3`s">chart1</field>
+          </block>
+        </value>
+        <value name="xy">
+          <shadow type="text" id="8veDbUz=krPE$NXEJOAq">
+            <field name="TEXT">(10, 10)</field>
+          </shadow>
+        </value>
+        <value name="wh">
+          <shadow type="text" id="hP^)glD+1,e6w!c~8-1}">
+            <field name="TEXT">(220, 220)</field>
+          </shadow>
+        </value>
+        <value name="min_max">
+          <shadow type="text" id="$BGBq/0yjw@|d/XD|7Rf">
+            <field name="TEXT">(0, 100)</field>
+          </shadow>
+        </value>
+        <value name="num">
+          <shadow type="new1956_gui_chart_scale" id="CYW!y{zvVg}G.`8WI1@5">
+            <field name="chart_scale">5</field>
+          </shadow>
+        </value>
+        <value name="dec">
+          <shadow type="math_number" id="_N`PA~~x!I},U/]_^Y9l">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+        <value name="pad">
+          <shadow type="math_number" id="`4s`,,B{t=a-.`R3%Y}~">
+            <field name="NUM">40</field>
+          </shadow>
+        </value>
+        <value name="point_count">
+          <shadow type="math_number" id="A{MZXu)TYs+%K9UEpax`">
+            <field name="NUM">7</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="3FGTKS_NJ{J$cR2+.;8r">
+            <statement name="DO">
+              <block type="new1956_gui_chart_set_next" id="=s#kJUOkS|b}A:}qA#r[">
+                <field name="index">1</field>
+                <value name="name">
+                  <block type="variables_get" id="q{d1K|]PhoKe@P.vr[A5">
+                    <field name="VAR" id="%`aI2.J3sIVM7/Z@r3`s">chart1</field>
+                  </block>
+                </value>
+                <value name="value">
+                  <shadow type="math_number" id="Tf`#=nE{)rpFINt^3[x^">
+                    <field name="NUM">1</field>
+                  </shadow>
+                  <block type="math_random_int" id="tn=1,s0EwJ^a35=2E$1N">
+                    <value name="FROM">
+                      <shadow type="math_number" id="Qv|{qWemA~0[nCte3hAh">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                    <value name="TO">
+                      <shadow type="math_number" id="`8dWMp8NB|KS]{6p}-Nq">
+                        <field name="NUM">100</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="new1956_gui_chart_set_next" id="DQXIAJmdA;5$W}AvaU|b">
+                    <field name="index">2</field>
+                    <value name="name">
+                      <block type="variables_get" id="1n_abM]tJF5yP=BO_$.M">
+                        <field name="VAR" id="%`aI2.J3sIVM7/Z@r3`s">chart1</field>
+                      </block>
+                    </value>
+                    <value name="value">
+                      <shadow type="math_number" id="SKbs37?)v:i,vFqk]A6`">
+                        <field name="NUM">1</field>
+                      </shadow>
+                      <block type="math_random_int" id="ZsVobsf525WqFjR.xx7m">
+                        <value name="FROM">
+                          <shadow type="math_number" id="GPz5C4=Xk4[tY*1IGAQs">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <value name="TO">
+                          <shadow type="math_number" id=".ia%UVgtpg.yaof~ECn-">
+                            <field name="NUM">100</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="new1956_gui_chart_set_next" id="LIn|]hY?zL4m6#6XUuMS">
+                        <field name="index">3</field>
+                        <value name="name">
+                          <block type="variables_get" id="JU#ZeoEkd=OvhyF%YU}A">
+                            <field name="VAR" id="%`aI2.J3sIVM7/Z@r3`s">chart1</field>
+                          </block>
+                        </value>
+                        <value name="value">
+                          <shadow type="math_number" id="]nKa9p;fS-3x3B;OdhwU">
+                            <field name="NUM">1</field>
+                          </shadow>
+                          <block type="math_random_int" id="6wwi}WIsrNL)|[s?,H(N">
+                            <value name="FROM">
+                              <shadow type="math_number" id="c%dvfyYFyqt%Q-1?SIvR">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                            <value name="TO">
+                              <shadow type="math_number" id="7;oP,kn`a(ZHGL^q!34q">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="new1956_gui_chart_set_next" id="d6ra~X`^nvPkDvh8`pCy">
+                            <field name="index">4</field>
+                            <value name="name">
+                              <block type="variables_get" id="[#9^s=iRnL^Nx0;@:8LQ">
+                                <field name="VAR" id="%`aI2.J3sIVM7/Z@r3`s">chart1</field>
+                              </block>
+                            </value>
+                            <value name="value">
+                              <shadow type="math_number" id="05w_nbk*x7WJ8*^}:K}C">
+                                <field name="NUM">1</field>
+                              </shadow>
+                              <block type="math_random_int" id="?]4T=Lj.~=,=a7e[J!3A">
+                                <value name="FROM">
+                                  <shadow type="math_number" id="%%Xvuc4!cI2A(D3spp^a">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="TO">
+                                  <shadow type="math_number" id="FEctxdMj)^%G4o@F3Gem">
+                                    <field name="NUM">100</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms_1956" id="k{IjbJ,?[6e+[IJDIny7">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="uf7xb-B:!J37.RIAxH]A">
+                                    <field name="NUM">0.3</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

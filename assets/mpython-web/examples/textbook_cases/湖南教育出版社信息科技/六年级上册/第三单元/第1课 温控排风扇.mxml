@@ -1,0 +1,129 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="Zu3e-=1I}|MV{9IIT3Km">my_sheding</variable>
+  </variables>
+  <block type="mpython_main" id=".A#sXrdcli%`gsFZgv_)" x="13" y="-112">
+    <next>
+      <block type="variables_set" id="o{*L+p1fJxi:Mv}.Kg,O">
+        <field name="VAR" id="Zu3e-=1I}|MV{9IIT3Km">my_sheding</field>
+        <value name="VALUE">
+          <block type="math_number" id=",y}aS+c(.YN/nXicq1(0">
+            <field name="NUM">28</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="$QWd_||VorK:BB!2(PKQ">
+            <statement name="DO">
+              <block type="mpython_display_fill" id="qx)Ffc]0ay4|X|=Fs(8q">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="FHJf]SmY[..%o)V-2!ZG">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="zF$XHTNvM4^KFV:IEu{V">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="byOTmdJrYrJ[gqPNR^P2">
+                        <field name="TEXT">Hello, world!</field>
+                      </shadow>
+                      <block type="text_join" id="tFr=t}RjXPGaE?v*_wp8">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id="iEDYbkK%Mm~Un=HMkK#V">
+                            <field name="TEXT">温度设定值:</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="variables_get" id="VFE#coV`2cIce?SZc{#:">
+                            <field name="VAR" id="Zu3e-=1I}|MV{9IIT3Km">my_sheding</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="vj%kn5U(u$A`*WNYThJ+">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="Rb95.A,r!%v8?1Z~s^og">
+                            <field name="mpython_4_lines">2</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="Cy~0SL;[x_*I]iq08H`o">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="text_join" id="isJq2rHAE),X~T;l(cU@">
+                            <mutation items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="E0Yy*F//@!Wf8@~D8B0J">
+                                <field name="TEXT">当前温度值:</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="mpython_bluebit_hum_tem" id="LKqNnxJ|C.~1|8VxjrxI">
+                                <field name="hum_tem">temperature</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_Show" id="+mkxueM$f60;rog{@m9,">
+                            <next>
+                              <block type="controls_if" id="!]%|}-|4-qxPFt5Zmxjq">
+                                <mutation else="1"></mutation>
+                                <value name="IF0">
+                                  <block type="logic_compare" id="8LSb!Di6[8VGr/uU{P(L">
+                                    <field name="OP">GTE</field>
+                                    <value name="A">
+                                      <block type="mpython_bluebit_hum_tem" id="O{tVm]T$}+JJ_1umEGq,">
+                                        <field name="hum_tem">temperature</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="variables_get" id="e;qQx!mVnkVD5hWRKVMJ">
+                                        <field name="VAR" id="Zu3e-=1I}|MV{9IIT3Km">my_sheding</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="ledong_bluebit_set_Fan" id="rgSbu^qLH5aDwO86L?Xb">
+                                    <field name="left_right_interface">1</field>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="hsG:uQ:M@VbSb{eS+1HZ">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="g,cvjy[+]siafI5Z=|(S">
+                                            <field name="NUM">60</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <statement name="ELSE">
+                                  <block type="ledong_bluebit_set_Fan_off" id="4~c:3~Y$u6UW?I:Pe@2E">
+                                    <field name="left_right_interface">1</field>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

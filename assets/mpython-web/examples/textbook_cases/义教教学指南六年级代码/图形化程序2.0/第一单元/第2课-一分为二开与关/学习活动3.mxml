@@ -1,0 +1,65 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="sq-Pttj{(tI=;?,~l{5R" x="-337" y="-213">
+    <next>
+      <block type="controls_repeat_forever" id="R%J;g0s3t~p6(QO6EaYe">
+        <statement name="DO">
+          <block type="controls_if" id="c}mJl`sii9xAjr=XCPDk">
+            <mutation elseif="2"></mutation>
+            <value name="IF0">
+              <block type="mpython_button_pressed" id=",BS0(HKw=$GHrnmFnwc+">
+                <field name="BUTTON">a</field>
+                <field name="category">is_pressed</field>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_set_rgb_list_color" id="Xx`U/yl!1ay,}h=H.^pD">
+                <field name="COLOUR">#33ff33</field>
+                <value name="num">
+                  <shadow type="mpython_rgb_list" id="=B7P1uXtY{8Q}`Z}R,xc">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF1">
+              <block type="mpython_button_pressed" id="BHAhgbD%w*+tekM-3!)n">
+                <field name="BUTTON">b</field>
+                <field name="category">is_pressed</field>
+              </block>
+            </value>
+            <statement name="DO1">
+              <block type="mpython_set_rgb_list_color" id="R@l9:PR_Z}spwSgIzyd=">
+                <field name="COLOUR">#ffff66</field>
+                <value name="num">
+                  <shadow type="mpython_rgb_list" id="=VsPb0Ce;jt/~Aqc_P3u">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF2">
+              <block type="mpython_bluebit_read_digital_MAGNETIC" id="/^8wfFUxeG_ZjrTjQy%}">
+                <value name="allPin">
+                  <shadow type="ledong_v2_all" id="c@,ms#o2?MJ3pP]tb]zA">
+                    <field name="ledong_v2_all">0</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <statement name="DO2">
+              <block type="mpython_set_rgb_list_color" id=",XP=Z]%@HsG2FW`lulc}">
+                <field name="COLOUR">#ff0000</field>
+                <value name="num">
+                  <shadow type="mpython_rgb_list" id="1wD)$)1oHN`V8J-)i^JC">
+                    <field name="rgb_list">-1</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

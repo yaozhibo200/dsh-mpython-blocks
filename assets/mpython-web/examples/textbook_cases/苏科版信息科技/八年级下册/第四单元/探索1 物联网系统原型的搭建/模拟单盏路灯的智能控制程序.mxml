@@ -1,0 +1,103 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="MEJAmLyBRB=a,B2PsIiF" x="-737" y="-613">
+    <next>
+      <block type="controls_repeat_forever" id="4L.][iSoe_v{F.`W}=UG">
+        <statement name="DO">
+          <block type="mpython_display_fill" id="dW{fSx/0x|g/PuIC)w+/">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar" id="xX#{L/FU@M)F#pPR}H]r">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="x">
+                  <shadow type="math_number" id="tQ2ur?0T$zqg#s*3bG.n">
+                    <field name="NUM">30</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="y+D%R~5_$b^=_ZoN%=;A">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="o3;vYQPi=K,u9wU0;6*z">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_append_text" id="gA=V#~5rUZ+j//918p+m">
+                    <value name="text_abc">
+                      <shadow type="text" id="ddUZ^r?I6=cLH28jxHO$">
+                        <field name="TEXT">光线值：</field>
+                      </shadow>
+                    </value>
+                    <value name="append_text">
+                      <shadow type="text" id="Us(jRSl?Mr~({`J8qDm.">
+                        <field name="TEXT">光线值</field>
+                      </shadow>
+                      <block type="mpython_read_light" id="T=FSr,F5+7sVPHizRPs("></block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="={`TYnX!GTg*sT/eI^_f">
+                    <next>
+                      <block type="controls_if" id="hG}r0Bxky5o]c=M]#z%,">
+                        <mutation else="1"></mutation>
+                        <value name="IF0">
+                          <block type="logic_compare" id="w}l9Dc`OEq+E#Q,:(t_3">
+                            <field name="OP">LT</field>
+                            <value name="A">
+                              <block type="mpython_read_light" id="4U|l6}MLED~|=[5-nn{a"></block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="nntdYPZBc(YN:a:kQ6Jv">
+                                <field name="NUM">300</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="mpython_set_rgb_list_number" id="!WKxZE`uvBv(EM[mq{_`">
+                            <value name="num">
+                              <shadow type="mpython_rgb_list" id="u5OjVQ;S|+@9Cjp,@l6D">
+                                <field name="rgb_list">-1</field>
+                              </shadow>
+                            </value>
+                            <value name="r">
+                              <shadow type="math_number" id=":LfbH]9Md+R:^uR5IfH`">
+                                <field name="NUM">255</field>
+                              </shadow>
+                            </value>
+                            <value name="g">
+                              <shadow type="math_number" id="?rW%V0gj]Tkas4saxUX@">
+                                <field name="NUM">255</field>
+                              </shadow>
+                            </value>
+                            <value name="b">
+                              <shadow type="math_number" id="$jysMhuXeH~~UzJ6}l2{">
+                                <field name="NUM">255</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </statement>
+                        <statement name="ELSE">
+                          <block type="mpython_off_rgb_list" id=":?,P/)B2sI#4s_]v:6{*">
+                            <value name="num">
+                              <shadow type="mpython_rgb_list" id="ID|n{4zFSbA%D8/a!uR(">
+                                <field name="rgb_list">-1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

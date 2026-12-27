@@ -1,0 +1,8 @@
+<category name="ME007YS 防水超声波传感器（SEN0312）" colour="#0087BD">
+    <block type="dfr_sen0312_update">
+      <field name="TX">16</field>
+      <field name="RX">15</field>
+    </block>
+    <block type="dfr_sen0312_distance"></block>
+    <block type="dfr_sen0312_valid"></block>
+</category>

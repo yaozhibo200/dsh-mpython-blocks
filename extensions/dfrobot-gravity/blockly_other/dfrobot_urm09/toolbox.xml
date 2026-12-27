@@ -1,0 +1,8 @@
+<category name="Gravity URM09 超声波传感器（I2C）（SEN0304）" colour="#0087BD">
+    <block type="dfr_urm09_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_urm09_distance"></block>
+    <block type="dfr_urm09_temperature"></block>
+</category>

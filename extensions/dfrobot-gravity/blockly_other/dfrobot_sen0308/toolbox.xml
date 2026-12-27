@@ -1,0 +1,7 @@
+<category name="Gravity 模拟防水土壤湿度传感器（SEN0308）" colour="#0087BD">
+    <block type="dfr_sen0308_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_sen0308_value"></block>
+    <block type="dfr_sen0308_raw"></block>
+</category>

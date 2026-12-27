@@ -1,0 +1,107 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="pXuw({gD]iJWTUglIE]o">hand_id</variable>
+  </variables>
+  <block type="AIcamera_v4_init" id="bXi#2On|;@Q/1v%~jX,+" x="-538" y="-938">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="kZDKr~GrD?TD}q}UEr3(">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="O6J4Zt-l.F^i3(qXqQ(a">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_ai_init" id=";~cr,,5D1f44!RbVn_n^">
+        <field name="choice_ai">25</field>
+        <next>
+          <block type="controls_repeat_forever" id="nzm2`wM91P7PD~U.sIKf">
+            <statement name="DO">
+              <block type="AIcamera_v4_ai_recognize" id="ziKm)uy;t0#VM)Y2K_gN">
+                <field name="choice_ai">25</field>
+                <next>
+                  <block type="variables_set" id="i[yL;,q}uW#Gis:GfBQx">
+                    <field name="VAR" id="pXuw({gD]iJWTUglIE]o">hand_id</field>
+                    <value name="VALUE">
+                      <block type="AIcamera_v4_dynamic_gesture_get_res" id="6lgpIa10`;O@S]tlwu],">
+                        <field name="type">gesture_id</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="j0pL0zd2gd~TFUCV_r3i">
+                        <value name="IF0">
+                          <block type="logic_compare" id="}np7NR21~0d4?Z~gA+@?">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="@GisV_,/x9x6P5=))~$P">
+                                <field name="VAR" id="pXuw({gD]iJWTUglIE]o">hand_id</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="N:oSB67%Nmm3T=|hSL-h"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="I;Mv5UQIC]v_[^]fM9mZ">
+                            <value name="TEXT">
+                              <shadow type="text" id="{-`QI|$:H~E8V.hc,M3{">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="text_append_text" id="g0V=%F%?p@2(6#VwU%Tc">
+                                <value name="text_abc">
+                                  <shadow type="text" id="c2hn}Q=:!{SeP4[dtKOU">
+                                    <field name="TEXT">手势id：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text" id="8IcKZCmPo=`3MoQ@hd]P">
+                                    <field name="TEXT">def</field>
+                                  </shadow>
+                                  <block type="variables_get" id="E!2um+_a(uhoM${77cJW">
+                                    <field name="VAR" id="pXuw({gD]iJWTUglIE]o">hand_id</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="N3jN1X7bC.=L3%-XCt_G">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="text_append_text" id="Ry[|u$bcd+i7-:IRbpkk">
+                                    <value name="text_abc">
+                                      <shadow type="text" id="k_jrFoMm]J(ys#}o~3qM">
+                                        <field name="TEXT">手势字符串：</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="append_text">
+                                      <shadow type="text" id="TDjM-5-w!_+6Aq=HIu%[">
+                                        <field name="TEXT">def</field>
+                                      </shadow>
+                                      <block type="AIcamera_v4_dynamic_gesture_get_res" id="lZ8H[p4|b:6hQSV,@P,5">
+                                        <field name="type">gesture_str</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,153 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="u+b_?][:=IhEzoV?pq6`">Sound</variable>
+    <variable id="[)]{Y_]^HOnDmG+n]Bjl">Sounds</variable>
+  </variables>
+  <block type="mpython_main" id="h:{:0F}UPEXlhS=Ki,`0" x="188" y="-912">
+    <next>
+      <block type="mpython_init_chart" id="uHQrq4AV6Us2arXOWkqT">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+        <value name="ADD0">
+          <block type="text" id="-k[0.mTf7UAdAb(/_=LX">
+            <field name="TEXT">line1</field>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_return_list" id="X+/5L_R*Kj({Os#iLf^/">
+            <value name="list_name">
+              <block type="variables_get" id="Lb~.Ilj/%XG(99g;71ST">
+                <field name="VAR" id="[)]{Y_]^HOnDmG+n]Bjl">Sounds</field>
+              </block>
+            </value>
+            <value name="list_items">
+              <shadow type="text_list" id="dM_4Cz%RA*_jmkGVLO7:">
+                <field name="TEXT">0, 0, 0</field>
+              </shadow>
+              <block type="lists_create_with" id="+^{*a?=in2A{dA[Qj,O4">
+                <mutation items="0"></mutation>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="b62s+b3}rA_?2Q*zGD;N">
+                <statement name="DO">
+                  <block type="controls_whileUntil" id="jp,tsoo!dbJ0-Yk_zZn/">
+                    <field name="MODE">WHILE</field>
+                    <value name="BOOL">
+                      <block type="mpython_button_is_pressed" id="Br[p3-[-_i.U[$)I.slL">
+                        <field name="button">b</field>
+                      </block>
+                    </value>
+                    <statement name="DO">
+                      <block type="lists_append" id="(iIp@jm!K^:NYHqw{gxg">
+                        <value name="list_name">
+                          <shadow type="text_list" id="`%6TZ@{cg4K#Pz5[$t$R">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="variables_get" id="12|-X_~4tI@RDNA#_nXn">
+                            <field name="VAR" id="[)]{Y_]^HOnDmG+n]Bjl">Sounds</field>
+                          </block>
+                        </value>
+                        <value name="last_item">
+                          <block type="mpython_read_sound" id="-Fqrn!C92FBbGlp7ifGr"></block>
+                        </value>
+                        <next>
+                          <block type="mpython_sleep_ms" id="@{1@.V/}%|hqjmot77;{">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="In-I=(z;0n}z[YllN|RZ">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_Interrupt_AB" id="?sRqhmi*rmvfJ)gmthS)" x="188" y="-537">
+    <field name="button">button_a</field>
+    <field name="action">down</field>
+    <statement name="DO">
+      <block type="mpython_return_list" id="(Af^:L~ZM!;*7c=Lb/yv">
+        <value name="list_name">
+          <block type="variables_get" id="$?[vdc*(~.c$g7y%/Wrq">
+            <field name="VAR" id="[)]{Y_]^HOnDmG+n]Bjl">Sounds</field>
+          </block>
+        </value>
+        <value name="list_items">
+          <shadow type="text_list">
+            <field name="TEXT">0, 0, 0</field>
+          </shadow>
+          <block type="lists_create_with" id="|8i$vXUq^ot^WV|h7rn*">
+            <mutation items="0"></mutation>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython_touch_event" id="EnODv8X_I^v.{#kL~p2C" x="188" y="-412">
+    <field name="touchPad">P</field>
+    <field name="action">pressed</field>
+    <statement name="DO">
+      <block type="text_print" id="?j4iY#$G,63m]JeX/=Z4">
+        <value name="TEXT">
+          <shadow type="text" id="zl`2W=d2NA-#mm)H8hy*">
+            <field name="TEXT"></field>
+          </shadow>
+          <block type="list_to_tuple" id="i%g:o/XvWikAP{Y+X~#u">
+            <value name="list_name">
+              <shadow type="text_list" id="Vbo1%1G?8tc!xY77e8-Q">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="variables_get" id="~3~OkY_L%wnbI)}hV9eA">
+                <field name="VAR" id="[)]{Y_]^HOnDmG+n]Bjl">Sounds</field>
+              </block>
+            </value>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython_touch_event" id="/kB4(,{s4mX]Q$`urr`B" x="188" y="-287">
+    <field name="touchPad">N</field>
+    <field name="action">pressed</field>
+    <statement name="DO">
+      <block type="controls_forEach" id="2z$O)t.|+1M@`,J|]Jo[">
+        <field name="VAR" id="u+b_?][:=IhEzoV?pq6`">Sound</field>
+        <value name="LIST">
+          <block type="variables_get" id="XZeQWxhe`whGJaaC8Wy1">
+            <field name="VAR" id="[)]{Y_]^HOnDmG+n]Bjl">Sounds</field>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="mpython_print_to_chart" id="RfQNRB/!r.[Pki}y/CPM">
+            <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+            <value name="ADD0">
+              <block type="variables_get" id="m;,MP4rXz0YdJ%a]4T{L">
+                <field name="VAR" id="u+b_?][:=IhEzoV?pq6`">Sound</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_sleep_ms" id="jl{DQ2p8sUxF$w*QBX,=">
+                <field name="ms_us">ms</field>
+                <value name="duration">
+                  <shadow type="math_number" id="s*SEiitelYjfj*$9953T">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

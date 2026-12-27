@@ -1,0 +1,366 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="?GTgJb_NE(|?KRum4Rn%">shijian</variable>
+  </variables>
+  <block type="mpython_main" id="(?OG7lZSlsXmoVFOGPG-" x="-338" y="-612">
+    <next>
+      <block type="mpython3_init_wifi" id="0j+AJ4HRG~U/=`R?9sBl">
+        <field name="ssid">Number</field>
+        <field name="password">Password</field>
+        <next>
+          <block type="mpython3_ntptime_settime" id="C=d)F~P6b~mLqO3%/z2i">
+            <field name="timezone">8</field>
+            <value name="server">
+              <block type="mpython_ntp_server" id=":TevCpCpdRRv`Kl}TVZC">
+                <field name="SERVER">"time.windows.com"</field>
+              </block>
+            </value>
+            <next>
+              <block type="process_control_screen_init" id="AewcVot!/m0HjA{#E(6e">
+                <next>
+                  <block type="process_control_screen_show" id="t#AO0zpD,6pZmfgH;#v]">
+                    <field name="size">1</field>
+                    <value name="str">
+                      <shadow type="text" id="dXq9]FjrmxZJzPG4|q,(">
+                        <field name="TEXT">WIFI未连接</field>
+                      </shadow>
+                      <block type="text_append_text" id="kJN=)QPvLRBp|J+-0x92">
+                        <value name="text_abc">
+                          <shadow type="text" id="Y{(z2VSTi]!d53f;M8%!">
+                            <field name="TEXT">Wi-Fi连接状态</field>
+                          </shadow>
+                        </value>
+                        <value name="append_text">
+                          <shadow type="text" id="KmgtM!#bVf@^f0TDHYvN">
+                            <field name="TEXT">def</field>
+                          </shadow>
+                          <block type="mpython_wifi_isconnected" id="8s:ci74Wvn;B1p4+`!I="></block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id="QfcdMpEPZ^5IPXps*bad">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="=;/j!Pxq8*eojuP,4TpT">
+                        <field name="NUM">10</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="xunfei_new_speech_tts2" id="dx5#,*E6uz+7Y[x.tUhe">
+                        <field name="voice_name">x4_xiaoyan</field>
+                        <value name="APPID">
+                          <shadow type="text" id="*sB-oa]#r7NK886BWG;q">
+                            <field name="TEXT">Your APPID</field>
+                          </shadow>
+                        </value>
+                        <value name="APISecret">
+                          <shadow type="text" id="77r#uUh#{M!IetsO~4*I">
+                            <field name="TEXT">Your APISecret</field>
+                          </shadow>
+                        </value>
+                        <value name="APIKey">
+                          <shadow type="text" id="u1wQ~W=?NgHnwa=47Ly8">
+                            <field name="TEXT">Your APIKey</field>
+                          </shadow>
+                        </value>
+                        <value name="Text">
+                          <shadow type="text" id="k|2dx^h)8}UEu17kTy=c">
+                            <field name="TEXT">课间音乐时间到啦</field>
+                          </shadow>
+                        </value>
+                        <value name="AudioFile">
+                          <shadow type="text" id="LiZsYDFy3/xst{}pdr3G">
+                            <field name="TEXT">tts.pcm</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_audio_init" id="{eo,8@6XJpE/q@Xdn~ao">
+                            <next>
+                              <block type="mpython_audio_set_volume" id="A$3l(N]jq7//ei_|kM``">
+                                <value name="volume">
+                                  <shadow type="math_number" id="N9MKkzc87NfDc;|S0Hjh">
+                                    <field name="NUM">100</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="controls_repeat_forever" id="HqfS7S|S?{jL]Nv+sJ$o">
+                                    <statement name="DO">
+                                      <block type="controls_if" id="U$z=bILZoK/l;-,*1k6o">
+                                        <value name="IF0">
+                                          <block type="mpython_wifi_isconnected" id="T.MSf^$=B~eA-fq%(2e_"></block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="variables_set" id="O91lG7cbAvdIn|)=EOv3">
+                                            <field name="VAR" id="?GTgJb_NE(|?KRum4Rn%">shijian</field>
+                                            <value name="VALUE">
+                                              <block type="mpython_wifi_get_time" id=".t4:D7M%=gRU]tt!a+{t"></block>
+                                            </value>
+                                            <next>
+                                              <block type="process_control_screen_clear" id="|H[Y~Wu@.tBNd)yaI+^1">
+                                                <next>
+                                                  <block type="process_control_screen_show" id="L+ZzS?5E`EbX}q8D;$t+">
+                                                    <field name="size">1</field>
+                                                    <value name="str">
+                                                      <shadow type="text" id="r`(-Ng;XYh!l%SEAa4*R">
+                                                        <field name="TEXT">已连接到WIFI</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="#9$=LyvoV:7!@r8vjk_x">
+                                                        <field name="VAR" id="?GTgJb_NE(|?KRum4Rn%">shijian</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="x">
+                                                      <shadow type="math_number" id="7xq2jes/xafxE;M9*#-=">
+                                                        <field name="NUM">10</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="y">
+                                                      <shadow type="math_number" id="XeAV5!oR#F|RZAVJvTzI">
+                                                        <field name="NUM">30</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="process_control_screen_show" id="KM=^-if0`F+Uqc:}C5gT">
+                                                        <field name="size">1</field>
+                                                        <value name="str">
+                                                          <shadow type="text" id=".h{u^oVFmeA{{-qfjA8x">
+                                                            <field name="TEXT">已连接到WIFI</field>
+                                                          </shadow>
+                                                          <block type="text_append_text" id="ZYq9][fgxw5_)VFS2fYV">
+                                                            <value name="text_abc">
+                                                              <shadow type="text" id="LoHc!{nL[d0E@tWq{IhK">
+                                                                <field name="TEXT">星期：</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="append_text">
+                                                              <shadow type="text" id="SlVx{4ypS?)5r?*$s_KF">
+                                                                <field name="TEXT">def</field>
+                                                              </shadow>
+                                                              <block type="mpython_time_localtime" id="%Z5ot0TQi$I*c0EpA9Fo">
+                                                                <field name="time_localtime">[6]+1</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="x">
+                                                          <shadow type="math_number" id="{X:S{uL-L}h|dz{|Hi2_">
+                                                            <field name="NUM">10</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="y">
+                                                          <shadow type="math_number" id="7/4`~@}RDzf6/H{~N*QJ">
+                                                            <field name="NUM">50</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="controls_if" id="t7?kq)cT.0QsYN5V#dD/">
+                                                            <value name="IF0">
+                                                              <block type="logic_negate" id=")Yw6qY4loq*7Jr+j9J+t">
+                                                                <value name="BOOL">
+                                                                  <block type="logic_operation_2" id="(m)1Yl.O,^UQQIXLGn4J">
+                                                                    <field name="OP">AND</field>
+                                                                    <value name="A">
+                                                                      <block type="logic_compare" id="%kFG#%fAMw,xP-$fCH)v">
+                                                                        <field name="OP">EQ</field>
+                                                                        <value name="A">
+                                                                          <block type="mpython_time_localtime" id="YInMf6k-`@%9LNZZ%+pk">
+                                                                            <field name="time_localtime">[6]+1</field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="B">
+                                                                          <block type="math_number" id="DSMP*sNpm]#IH@[rFm.+">
+                                                                            <field name="NUM">6</field>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="B">
+                                                                      <block type="logic_compare" id="VY/V)z}N8M53C1dl$PHa">
+                                                                        <field name="OP">EQ</field>
+                                                                        <value name="A">
+                                                                          <block type="mpython_time_localtime" id="iE0]#$ov4Xo{1+pB;39g">
+                                                                            <field name="time_localtime">[6]+1</field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="B">
+                                                                          <block type="math_number" id=")SM}DaL6T)q+D6t|yCS~">
+                                                                            <field name="NUM">7</field>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <statement name="DO0">
+                                                              <block type="controls_if" id="ULsrkED_J/,M4AQkitFa">
+                                                                <value name="IF0">
+                                                                  <block type="logic_operation_2" id="fIa}cw07d^s|A|B*0RkE">
+                                                                    <field name="OP">OR</field>
+                                                                    <value name="A">
+                                                                      <block type="logic_operation_2" id="k.vhOLWbHI9:ApxtbrWT">
+                                                                        <field name="OP">AND</field>
+                                                                        <value name="A">
+                                                                          <block type="logic_compare" id="TO.`jNHym3{JWo!a$Dcq">
+                                                                            <field name="OP">EQ</field>
+                                                                            <value name="A">
+                                                                              <block type="mpython_time_localtime" id="zC6L:eUV;DI~)9[+l@dy">
+                                                                                <field name="time_localtime">[3]</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="math_number" id="oG.,Sijn{*_lIFO]-m11">
+                                                                                <field name="NUM">9</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="B">
+                                                                          <block type="logic_operation_2" id="1i|!j,c1*cBs|G#SP^t6">
+                                                                            <field name="OP">AND</field>
+                                                                            <value name="A">
+                                                                              <block type="logic_compare" id="Kzr@R}kri:I:X+F`0OMn">
+                                                                                <field name="OP">GTE</field>
+                                                                                <value name="A">
+                                                                                  <block type="mpython_time_localtime" id="c=eD[T3bQaEWI3riHi9p">
+                                                                                    <field name="time_localtime">[4]</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="math_number" id="xuFu5MhFy]tDy;CbI/Jv">
+                                                                                    <field name="NUM">0</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="logic_compare" id="BcTwAQc7j?ra[a!H^u8R">
+                                                                                <field name="OP">LTE</field>
+                                                                                <value name="A">
+                                                                                  <block type="mpython_time_localtime" id="R_:%vReWi7~}x(vDDO0_">
+                                                                                    <field name="time_localtime">[4]</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="math_number" id="OCOOQkp1GC7G0}mICz;1">
+                                                                                    <field name="NUM">10</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="B">
+                                                                      <block type="logic_operation_2" id="=^qa[^WMK50#Fx]%%m^O">
+                                                                        <field name="OP">AND</field>
+                                                                        <value name="A">
+                                                                          <block type="logic_compare" id="|zg!rQHY%P8kemRoUQZ0">
+                                                                            <field name="OP">EQ</field>
+                                                                            <value name="A">
+                                                                              <block type="mpython_time_localtime" id="`9EI11|M3?S[xaPL%d0x">
+                                                                                <field name="time_localtime">[3]</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="math_number" id="t,D]F]RcOR23bam5D7qe">
+                                                                                <field name="NUM">10</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="B">
+                                                                          <block type="logic_operation_2" id="+rEcddF/a|YV7.jAhd{c">
+                                                                            <field name="OP">AND</field>
+                                                                            <value name="A">
+                                                                              <block type="logic_compare" id="P9uw/^SfqB(QnS-B,/qL">
+                                                                                <field name="OP">GTE</field>
+                                                                                <value name="A">
+                                                                                  <block type="mpython_time_localtime" id="ocEN_?m6_p^;|sA:lwVj">
+                                                                                    <field name="time_localtime">[4]</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="math_number" id="n`R5w7]WVC[-2m_xz*~.">
+                                                                                    <field name="NUM">40</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="logic_compare" id="SI4Jo7UPVb0@IH^#RsO!">
+                                                                                <field name="OP">LTE</field>
+                                                                                <value name="A">
+                                                                                  <block type="mpython_time_localtime" id="Bem6:0~AYo)l_y_/d2ar">
+                                                                                    <field name="time_localtime">[4]</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="math_number" id="$TMT_;ry;8#OU!dK4mtH">
+                                                                                    <field name="NUM">50</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                                <statement name="DO0">
+                                                                  <block type="mpython_audio_play" id="31!(#^Ss8*K8zN.d9?7x">
+                                                                    <value name="url">
+                                                                      <shadow type="text" id="1Y^Vj,!j-tMH[WjNFEH@">
+                                                                        <field name="TEXT">tts.pcm</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="mpython_sleep_ms" id="ryQ)tE}PnDhd7PA81G!F">
+                                                                        <field name="ms_us">s</field>
+                                                                        <value name="duration">
+                                                                          <shadow type="math_number" id="^l.4?Apo]6Hj#ZIeS5mn">
+                                                                            <field name="NUM">2</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </statement>
+                                                              </block>
+                                                            </statement>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,242 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="[9X8l4gfp]lcu)rHU+,0">btn1</variable>
+    <variable id=":]Bq/fHLJJKb?FL+ZPM)">label1</variable>
+    <variable id="cm9TlvnY.b-/tnJxtlNo">label2</variable>
+  </variables>
+  <block type="_1956v2_gui_label_init" id="ms]F;kS6Oe0.pXMK|E/." x="162" y="-562">
+    <field name="font">36</field>
+    <field name="color">#ffffff</field>
+    <field name="mode">clip</field>
+    <value name="name">
+      <block type="variables_get" id="8TqWx.acCDAprJ]kk7+Y">
+        <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+      </block>
+    </value>
+    <value name="txt">
+      <shadow type="text" id="lP0rIbOPwg!%]1?k65zx">
+        <field name="TEXT">新标签1</field>
+      </shadow>
+      <block type="_1956v2_light" id=",.z_c,$F2JW)}2a@ShsB"></block>
+    </value>
+    <value name="x">
+      <shadow type="math_number" id="x(uw/Z;B?H9h|GoF+k6G">
+        <field name="NUM">20</field>
+      </shadow>
+    </value>
+    <value name="y">
+      <shadow type="math_number" id="j(`4?xFY8mU6l!3KexXW">
+        <field name="NUM">20</field>
+      </shadow>
+    </value>
+    <value name="w">
+      <shadow type="math_number" id="Ug,a$B?:z*f[^80)8bs@">
+        <field name="NUM">300</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="_1956v2_gui_btn_init" id="7j.[,BD+eO^?HyqMiZ91">
+        <field name="font">36</field>
+        <field name="color">#ffffff</field>
+        <field name="bg_color">#33a3ff</field>
+        <value name="name">
+          <block type="variables_get" id="l)~CchnQe|tW|eKpH9rC">
+            <field name="VAR" id="[9X8l4gfp]lcu)rHU+,0">btn1</field>
+          </block>
+        </value>
+        <value name="txt">
+          <shadow type="text" id="!JA(WXmX}z%]Rc*xfp[p">
+            <field name="TEXT">发送</field>
+          </shadow>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="eI!u6PPHa.G%FOOmI(tj">
+            <field name="NUM">20</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="tK`Y@Zvw0rwkMF?)(2a.">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="_GQ0T@2O*P/INq#_Mu~4">
+            <field name="NUM">120</field>
+          </shadow>
+        </value>
+        <value name="h">
+          <shadow type="math_number" id="YY#)jKc(D)U~=2c/SE;D">
+            <field name="NUM">60</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="_1956v2_gui_label_init" id="(*+@Yyl]tZ*p(.Y$y9Y2">
+            <field name="font">36</field>
+            <field name="color">#ffffff</field>
+            <field name="mode">wrap</field>
+            <value name="name">
+              <block type="variables_get" id="x*Yo?me#r:A.84s;UeV9">
+                <field name="VAR" id="cm9TlvnY.b-/tnJxtlNo">label2</field>
+              </block>
+            </value>
+            <value name="txt">
+              <shadow type="text" id="D]gvoWeAXLhx~B!{y-/D">
+                <field name="TEXT">收到消息：</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id=")7w9#iu+t)pRklgY8!t;">
+                <field name="NUM">20</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="m|:,)C;Dt(+)u:Ue4$|D">
+                <field name="NUM">200</field>
+              </shadow>
+            </value>
+            <value name="w">
+              <shadow type="math_number" id="s0#~`:DL6KaKd0LMyVL7">
+                <field name="NUM">440</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="_1956v2_init_wifi" id="s+w2{~5QHB+wp{dk1L-f">
+                <field name="ssid">my_wifi</field>
+                <field name="password">12345678</field>
+                <next>
+                  <block type="_1956v2_mqtt_labplusiot_setup" id="Pjb;I[l.G?1UmDPHKPPy">
+                    <value name="client_id">
+                      <shadow type="text" id="IQA#=tdcOk.n|:ckE2=:">
+                        <field name="TEXT">5460156689</field>
+                      </shadow>
+                    </value>
+                    <value name="user">
+                      <shadow type="text" id="9avRPEz{PGM15wp.#gPw">
+                        <field name="TEXT">54601g4u8j</field>
+                      </shadow>
+                    </value>
+                    <value name="password">
+                      <shadow type="text" id="4Fn-cH2Q`Wbj;2iyDYNf">
+                        <field name="TEXT">54601rGv88</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="_1956v2_mqtt_connect" id="k}iY?fWHbbMrKErLA1fV">
+                        <next>
+                          <block type="_1956v2_mqtt_received_from_topic" id="k{ngE3|uSk(/t4fxJ}@X">
+                            <field name="topic">546018AT8Q</field>
+                            <statement name="DO">
+                              <block type="text_print" id="+{%P}*W]eRYfvG,%7fG?">
+                                <value name="TEXT">
+                                  <block type="_1956v2_mqtt_message" id="4[(o@?YS|#s4yV)LQ^l:"></block>
+                                </value>
+                                <next>
+                                  <block type="_1956v2_gui_label_set_name" id="It,c^mtUG$DanVVIF8m%">
+                                    <field name="font">36</field>
+                                    <value name="name">
+                                      <block type="variables_get" id="OXvn%^06}s$%.2]9|rT4">
+                                        <field name="VAR" id="cm9TlvnY.b-/tnJxtlNo">label2</field>
+                                      </block>
+                                    </value>
+                                    <value name="txt">
+                                      <shadow type="text" id="$xCvOWja![/iDTfUvg*v">
+                                        <field name="TEXT">新标签1</field>
+                                      </shadow>
+                                      <block type="text_append_text" id="t0A57Z8O$s4i44|Un?j#">
+                                        <value name="text_abc">
+                                          <shadow type="text" id="1Q2$Y?w5dU`W8C68H+g8">
+                                            <field name="TEXT">收到消息：</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="append_text">
+                                          <shadow type="text" id="69$C=d%3y2[*LfGjqX8G">
+                                            <field name="TEXT">def</field>
+                                          </shadow>
+                                          <block type="_1956v2_mqtt_message" id=",*2kn$2S.rw7Rtdag.sl"></block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="controls_repeat_forever" id="A[0~66M_uE%R*}TgtL3=">
+                                <statement name="DO">
+                                  <block type="_1956v2_gui_label_set_name" id="p#?EVXN?_z7=csnv]dIP">
+                                    <field name="font">36</field>
+                                    <value name="name">
+                                      <block type="variables_get" id="fIu*1eSRQJ4qba?^O]xm">
+                                        <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+                                      </block>
+                                    </value>
+                                    <value name="txt">
+                                      <shadow type="text" id="W@YaE#W99X62%iq,BMnd">
+                                        <field name="TEXT">新标签1</field>
+                                      </shadow>
+                                      <block type="text_append_text" id="s@n1?K7cq.1HUU!Ly(+8">
+                                        <value name="text_abc">
+                                          <shadow type="text" id="L,kOyjsg72aME}$f3O8;">
+                                            <field name="TEXT">光照强度：</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="append_text">
+                                          <shadow type="text" id="Z`mP)IodSt!$rBWs-.nh">
+                                            <field name="TEXT">def</field>
+                                          </shadow>
+                                          <block type="_1956v2_light" id="%]abC(o.IX@wfsgTDAfP"></block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="pRNh68gOv-3k5]+(iz4f">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="l/fCv?3jV2EOy.l#0%Bi">
+                                            <field name="NUM">0.1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="_1956v2_gui_btn_event" id="j2HCw`yfIa,g!A$q/~.@" x="162" y="13">
+    <field name="event_type">clicked</field>
+    <value name="name">
+      <block type="variables_get" id=",Q4mR2yuCqGvAF!}gE6I">
+        <field name="VAR" id="[9X8l4gfp]lcu)rHU+,0">btn1</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="_1956v2_mqtt_publish" id="1D_rQ*|jXh}C-d/p#_)3">
+        <value name="msg">
+          <shadow type="text" id="gg^#x!JlRfD:Z/=HOY@*">
+            <field name="TEXT">hello</field>
+          </shadow>
+          <block type="_1956v2_light" id="|E-`/-{$sO:m}v=ctwpq"></block>
+        </value>
+        <value name="topic">
+          <shadow type="text" id="!Lo{}1i*V=mU;KiK%@=@">
+            <field name="TEXT">54601qJn8f</field>
+          </shadow>
+        </value>
+      </block>
+    </statement>
+  </block>
+</xml>

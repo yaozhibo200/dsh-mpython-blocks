@@ -1,0 +1,18 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="c0GbYyI9}nyv.hIEWT-)" x="-488" y="-887">
+    <next>
+      <block type="esp32s3TTSInit" id="jTZNE31#8aTb)+{^#f}a">
+        <next>
+          <block type="esp32s3TTSGenerate" id="MU^@zfpo`_VE_ZTN]KUu">
+            <value name="text">
+              <shadow type="text" id="*ohM$Co?~[CaMTr4.38t">
+                <field name="TEXT">你好，我是掌控板</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

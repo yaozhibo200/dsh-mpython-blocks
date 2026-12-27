@@ -1,0 +1,241 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="1h7`*i_uR/PUChULW]9;">RGBzuiliang</variable>
+    <variable id="PLpk8GYr:~F%tIX2#l9T">Guangzhaozuigao</variable>
+    <variable id="`u7~{iE0]0{HKVw5qF3x">guangzhao</variable>
+    <variable id="fsL%JfLodaZ/$rPzLNg)">liangdu</variable>
+  </variables>
+  <block type="mpython_main" id="K1Ip(h{?lX_X:V^TY0gn" x="-312" y="13">
+    <next>
+      <block type="variables_set" id="L))ZGnHqR[sDR-)[gN~s">
+        <field name="VAR" id="1h7`*i_uR/PUChULW]9;">RGBzuiliang</field>
+        <value name="VALUE">
+          <block type="math_number" id="@F/zP$Ln?8$c0X2gG/PW">
+            <field name="NUM">100</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="IISOY/VyBV)L:zpJsc]i">
+            <field name="VAR" id="PLpk8GYr:~F%tIX2#l9T">Guangzhaozuigao</field>
+            <value name="VALUE">
+              <block type="math_number" id="b!Sc-`K)hIH?JJTcnRZ#">
+                <field name="NUM">3000</field>
+              </block>
+            </value>
+            <next>
+              <block type="process_control_screen_init" id="Nndf,]vFE!JFCaab%O5y">
+                <next>
+                  <block type="controls_repeat_forever" id="nT[av;|Ce.q]ST.zzPqw">
+                    <statement name="DO">
+                      <block type="variables_set" id="ey2AaQ{iM.:pXga[k~Gy">
+                        <field name="VAR" id="`u7~{iE0]0{HKVw5qF3x">guangzhao</field>
+                        <value name="VALUE">
+                          <block type="mpython_read_light" id="A}YoHI_8YfxYI7w.[iv;"></block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="q!k1XCKo~ZPlHCF_(H*H">
+                            <field name="VAR" id="fsL%JfLodaZ/$rPzLNg)">liangdu</field>
+                            <value name="VALUE">
+                              <block type="math_arithmetic" id="Wc9eI+:$5L`b#j^*|zuJ">
+                                <field name="OP">MINUS</field>
+                                <value name="A">
+                                  <shadow type="math_number" id="5a4M})#n%1rP!G.CcuO=">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="variables_get" id="%;+5PIu.pY$|utbc/TUp">
+                                    <field name="VAR" id="1h7`*i_uR/PUChULW]9;">RGBzuiliang</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <shadow type="math_number" id="R#TulVq0GSR9G77Twh!i">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="BdFMpX5(RAi1nS0vX6TM">
+                                    <field name="OP">MULTIPLY</field>
+                                    <value name="A">
+                                      <shadow type="math_number" id="?b$+mg0iIHjHdY,n]t3z">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="math_arithmetic" id="W0)-|3q,@FUix8{a/2`^">
+                                        <field name="OP">DIVIDE</field>
+                                        <value name="A">
+                                          <shadow type="math_number" id="P4bpn+-4%#MEF(PA(5}R">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="?*:$,53R%ZAO0S|La,6y">
+                                            <field name="VAR" id="`u7~{iE0]0{HKVw5qF3x">guangzhao</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="IK5Vd.cRVMDd_e^/Q@=D">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="variables_get" id="/XMw^9/dO(~:2Y]6q$R;">
+                                            <field name="VAR" id="PLpk8GYr:~F%tIX2#l9T">Guangzhaozuigao</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="H}8kdITfec=x!0|HA@=s">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="variables_get" id="{[V).F(my[K:NQo$C?gq">
+                                        <field name="VAR" id="1h7`*i_uR/PUChULW]9;">RGBzuiliang</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="controls_if" id="f;-c;FNu)UQlJA2j!9`}">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="_?{~.kY.?3FY@O.`6!;z">
+                                    <field name="OP">LTE</field>
+                                    <value name="A">
+                                      <block type="variables_get" id=";Yr(qq![mp}$UOnoy/zh">
+                                        <field name="VAR" id="fsL%JfLodaZ/$rPzLNg)">liangdu</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="p,ksZbJ$tBSN@s!orp1d">
+                                        <field name="NUM">0</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="variables_set" id="{)/Ab;m=s,f9_G-a@$#m">
+                                    <field name="VAR" id="fsL%JfLodaZ/$rPzLNg)">liangdu</field>
+                                    <value name="VALUE">
+                                      <block type="math_number" id="u_PaEG.2B@_nd[+W41$6">
+                                        <field name="NUM">0</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="process_control_screen_clear" id="Jt/FKpx0}5u.t~q0bAB:">
+                                    <next>
+                                      <block type="process_control_screen_show" id="eloB$2AB~ostLZ|T^KB@">
+                                        <field name="size">1</field>
+                                        <value name="str">
+                                          <shadow type="text" id="ej4T2_iDYG@mX$jGIA=/">
+                                            <field name="TEXT">信息科技示教板</field>
+                                          </shadow>
+                                          <block type="text_append_text" id="+HlB8!KZ_7E(7q7!4hu9">
+                                            <value name="text_abc">
+                                              <shadow type="text" id="2sJ+/CcRB_J}b4[KU_r5">
+                                                <field name="TEXT">GuangZhao：</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="append_text">
+                                              <shadow type="text" id="}_:^wc-;n}5CqP$,i#.o">
+                                                <field name="TEXT">def</field>
+                                              </shadow>
+                                              <block type="variables_get" id="z_Ie=(pxStxh=UCH5:}^">
+                                                <field name="VAR" id="`u7~{iE0]0{HKVw5qF3x">guangzhao</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="x">
+                                          <shadow type="math_number" id="PAz2)t!X=!NzaT16epNd">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="y">
+                                          <shadow type="math_number" id="UERWVagKy3f95eWcbjcz">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="process_control_screen_show" id="i`vo%ZVCYgiMTTs}_l8P">
+                                            <field name="size">1</field>
+                                            <value name="str">
+                                              <shadow type="text">
+                                                <field name="TEXT">信息科技示教板</field>
+                                              </shadow>
+                                              <block type="text_append_text" id="46l,NyaW73B2c:xDY.cF">
+                                                <value name="text_abc">
+                                                  <shadow type="text" id="uy*K%,8,suQ@h+j4N-CZ">
+                                                    <field name="TEXT">LiangDu：</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="append_text">
+                                                  <shadow type="text">
+                                                    <field name="TEXT">def</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="@?@X%dCOdMm!.9An^:c9">
+                                                    <field name="VAR" id="fsL%JfLodaZ/$rPzLNg)">liangdu</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="x">
+                                              <shadow type="math_number" id="2K=^K}Om*:=vt~BTq}J(">
+                                                <field name="NUM">10</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="y">
+                                              <shadow type="math_number" id="JaUMP)mE}rg73Q;Ft$=X">
+                                                <field name="NUM">30</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="process_control_set_rgb_list_number" id="aK.+s_4{0-Ae;9RQRZYM">
+                                                <field name="rgb_list">-1</field>
+                                                <value name="r">
+                                                  <shadow type="math_number" id="w`mlsYK/goRW1Z4C;T;8">
+                                                    <field name="NUM">255</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="}iTJ7OmmQz.S@;wC2$fz">
+                                                    <field name="VAR" id="fsL%JfLodaZ/$rPzLNg)">liangdu</field>
+                                                  </block>
+                                                </value>
+                                                <value name="g">
+                                                  <shadow type="math_number" id="4)FJ_*{.F|ij]/Mi]#F[">
+                                                    <field name="NUM">0</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="b">
+                                                  <shadow type="math_number" id="Yn87mw1oH7|Tj0W)8GVL">
+                                                    <field name="NUM">0</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_sleep_ms" id="Hp$#xX=AJlR-ZyW}P{}v">
+                                                    <field name="ms_us">s</field>
+                                                    <value name="duration">
+                                                      <shadow type="math_number" id="K^f;u.S%}`^4Nb+H[UK7">
+                                                        <field name="NUM">0.5</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

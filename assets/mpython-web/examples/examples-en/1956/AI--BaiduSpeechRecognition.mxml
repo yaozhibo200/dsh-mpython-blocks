@@ -1,0 +1,60 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="new1956_audio_record" id="1Ijcr#{oS[BdKho4G*KR" x="-87" y="-462">
+    <value name="file_name">
+      <shadow type="text" id="Df]5XX}Z[-%0bTR{.;Te">
+        <field name="TEXT">my.wav</field>
+      </shadow>
+    </value>
+    <value name="record_time">
+      <shadow type="math_number" id="rVs~kAaoq@.0uwGh-Yk.">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="new1956_baidu_speech_iat" id="9lN.Aa;aZT4:AmA~cPK-">
+        <value name="API_Key">
+          <shadow type="text" id="5`+x8*i0Nbrte`nd6H/2">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="Secret_Key">
+          <shadow type="text" id=";6Sfu?k,xV[kkqCVh/R%">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="AudioFile">
+          <shadow type="text" id="M[NMi),IF}zA^b!L$xZb">
+            <field name="TEXT">my.wav</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="text_print" id="qqx4M}YVtHp1=7`pevha">
+            <value name="TEXT">
+              <shadow type="text" id="NhQ{?}Inc)hiAkGy4Ze+">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="new1956_baidu_speech_iat_result" id="B6=SwEx3mLY1:HSCg634"></block>
+            </value>
+            <next>
+              <block type="text_print" id="8P3Yl%By^2MWs8A^+X!o">
+                <value name="TEXT">
+                  <shadow type="text" id=".I*h%+?^39RCG7Jg/,aj">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="new1956_baidu_speech_iat_result_contains" id="U5kzmqDkj#83p3r3S6Ui">
+                    <value name="key">
+                      <shadow type="text" id="8B:GAYJtFCa-C*Bj]E/R">
+                        <field name="TEXT">你好</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

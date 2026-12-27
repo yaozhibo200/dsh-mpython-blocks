@@ -1,0 +1,32 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="=7l7B#aR8x0K9AhJ/MBM" x="-87" y="-137">
+    <next>
+      <block type="mpython_bluebit_CSK6011A_init" id="{H=_ITSX8qf=+92T?*V%">
+        <field name="COMNUM">1</field>
+        <value name="CSK6011A_station_tx">
+          <shadow type="uart_tx_pin" id="`$KG-BgpQu0c@BWmJ0-,">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="CSK6011A_station_rx">
+          <shadow type="uart_rx_pin" id="w+D.kr7/,Q:UeH9Chb@e">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_bluebit_CSK6011A_play" id="TC4cf=g;pWwQ5-|TH`5[">
+            <value name="text">
+              <shadow type="text" id="7]-=hoRD=]4Gdr;vn`IV">
+                <field name="TEXT">行路难（其一）【唐】 李白 金樽清酒斗十千，玉盘珍羞直万钱。停杯投箸不能食，拔剑四顾心茫然。欲渡黄河冰塞川，将登太行雪满山。闲来垂钓碧溪上，忽复乘舟梦日边。行路难，行路难，多歧路，今安在？长风破浪会有时，直挂云帆济沧海。</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_bluebit_CSK6011A_release" id="$}k{B#Q7*^2WZ/,nZ0c)"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

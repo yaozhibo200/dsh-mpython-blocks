@@ -1,0 +1,265 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="Mfwv,^^NaPd)PFLWRcgY">f</variable>
+  </variables>
+  <block type="mpython_main" id="lA0ox5Io46a%$rYL]vs!" x="-237" y="-337">
+    <next>
+      <block type="mpython_audio_init" id="UtOs6sv6cL_oM0$+40D#">
+        <next>
+          <block type="mpython_audio_set_volume" id="53#8IX9gI/1d./,:`,`7">
+            <value name="volume">
+              <shadow type="math_number" id="4q*)}]~ZRFfhe8_W9Ct|">
+                <field name="NUM">100</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_AIcamera_2_uart_init" id="iu;HsH+.kI@/(:U=h*Zu">
+                <value name="tx">
+                  <shadow type="uart_tx_pin" id="{Yq9e8?cQd-XC;h{r:G3">
+                    <field name="uart_tx_pin">16</field>
+                  </shadow>
+                </value>
+                <value name="rx">
+                  <shadow type="uart_rx_pin" id="^SmO#8_:C/)w~xqV(d0_">
+                    <field name="uart_rx_pin">15</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="variables_set" id="T]ziUczY/iUcmYgQTN1S">
+                    <field name="VAR" id="Mfwv,^^NaPd)PFLWRcgY">f</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="YZ^5.a_6_7!5,!,:8u,8">
+                        <field name="NUM">1</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="LeDong_servo" id="s?!*!.Y~M[5(,L+o@eGw">
+                        <value name="pwm_pin">
+                          <shadow type="set_analog" id="k_kJf0`;XZAo:gd_WAvG">
+                            <field name="set_analog">0</field>
+                          </shadow>
+                        </value>
+                        <value name="servo_angle">
+                          <shadow type="math_number" id="HgMIc7)#t{_{AJ.n}7Mn">
+                            <field name="NUM">90</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="process_control_AIcamera_face_recognization_init" id="X7|p=kIc1^msFKzK6gr+">
+                            <value name="face_num">
+                              <block type="math_number" id="mmzk]If]cEpSZ5[tkr!%">
+                                <field name="NUM">1</field>
+                              </block>
+                            </value>
+                            <value name="accuracy">
+                              <block type="math_number" id="]^!k$V4*b7ICO+}Jejfb">
+                                <field name="NUM">80</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_AIcamera_face_recognization_add_face" id="j;dz5577]-=whvzj:J)L">
+                                <next>
+                                  <block type="controls_repeat_forever" id="=w.NBRbmbPs~X_;WI{9W">
+                                    <statement name="DO">
+                                      <block type="text_print" id=")#eI/xHM5|Yu2kjN{ZfY">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="]Uq6Y*yi||Lrpb@Rr+6*">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="variables_get" id="npYNLWAe4sb+8Q)2YI2[">
+                                            <field name="VAR" id="Mfwv,^^NaPd)PFLWRcgY">f</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_AIcamera_face_recognization_recognize" id="hg3C:x:{,|(u~y[,KWlG">
+                                            <next>
+                                              <block type="controls_if" id="GPVF*$YLKK9.J4eMXw0E">
+                                                <value name="IF0">
+                                                  <block type="logic_compare" id="QChgPG:WVVj!pgCt-h7U">
+                                                    <field name="OP">EQ</field>
+                                                    <value name="A">
+                                                      <block type="mpython_AIcamera_face_recognization_recognize_result" id="22W%T{Z|H:,,]TInUw*~">
+                                                        <field name="result">0</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="math_number" id="wc:LCH12v!8!Cjj/FupH">
+                                                        <field name="NUM">0</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="math_change" id="EXRf$4l6M4ny~dHXW7N_">
+                                                    <field name="VAR" id="Mfwv,^^NaPd)PFLWRcgY">f</field>
+                                                    <value name="DELTA">
+                                                      <shadow type="math_number" id="m#-{dVAx(68X#IS6;2zb">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="controls_if" id="=at=QDqc9Yyd~5zg@]{%">
+                                                    <value name="IF0">
+                                                      <block type="logic_compare" id="Sj^5E^*pQo/N2)]!2rW9">
+                                                        <field name="OP">GT</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id="j|=+jPI%!mMrlZ*HB,}v">
+                                                            <field name="VAR" id="Mfwv,^^NaPd)PFLWRcgY">f</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="}Fr7GJQEHR6HLmO=3I8$">
+                                                            <field name="NUM">10</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="text_print" id="^AkTh-/+C}=t0F^IWAUk">
+                                                        <value name="TEXT">
+                                                          <shadow type="text" id="DUlj6s;Xn!(mq%{|Vler">
+                                                            <field name="TEXT">主人，欢迎回家</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_display_fill" id="hewDOqe[iouj!aTt=Ewn">
+                                                            <field name="display_fill">fill(0)</field>
+                                                            <next>
+                                                              <block type="mpython_display_DispChar_5lines" id="PXpEB{s%/KjwRr0;Qgfa">
+                                                                <field name="TEXTMODE">1</field>
+                                                                <field name="AUTORETURN">False</field>
+                                                                <value name="DispChar_5lines">
+                                                                  <shadow type="mpython_4_lines" id="5)01|O]xU@l=_3Y!L=Ej">
+                                                                    <field name="mpython_4_lines">1</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="message">
+                                                                  <shadow type="text" id=":kc~*W@?CF(uDP/fU$cH">
+                                                                    <field name="TEXT">主人，欢迎回家</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="mpython_display_Show" id="Ia,I_gYy9A)(oV@mpcC7">
+                                                                    <next>
+                                                                      <block type="mpython_audio_play" id="U!RJ_|%yQ$95jYS8?[C[">
+                                                                        <value name="url">
+                                                                          <shadow type="text" id="hU#H_4`Y0jJ76Yf@p0$$">
+                                                                            <field name="TEXT">aa.mp3</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="LeDong_servo" id="W!X2w7:zPH;D^!FPU)$-">
+                                                                            <value name="pwm_pin">
+                                                                              <shadow type="set_analog" id="P,^)Q-7a3PiH6hb~t.l7">
+                                                                                <field name="set_analog">0</field>
+                                                                              </shadow>
+                                                                            </value>
+                                                                            <value name="servo_angle">
+                                                                              <shadow type="math_number" id="6wAIgB|n!Un0%3/n9zPE">
+                                                                                <field name="NUM">30</field>
+                                                                              </shadow>
+                                                                            </value>
+                                                                            <next>
+                                                                              <block type="mpython_sleep_ms" id="]9z:s,hxiNFnAbKtMTtp">
+                                                                                <field name="ms_us">s</field>
+                                                                                <value name="duration">
+                                                                                  <shadow type="math_number" id="#r^+Eb+GP^IuS,9oqg3d">
+                                                                                    <field name="NUM">3</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <next>
+                                                                                  <block type="LeDong_servo" id="-wkr^`g?oK{#XpO#f}#a">
+                                                                                    <value name="pwm_pin">
+                                                                                      <shadow type="set_analog" id="yjwV2]ePtpWayYxvPE#~">
+                                                                                        <field name="set_analog">0</field>
+                                                                                      </shadow>
+                                                                                    </value>
+                                                                                    <value name="servo_angle">
+                                                                                      <shadow type="math_number" id="QI;N~M=iT}2$}@cjixQD">
+                                                                                        <field name="NUM">90</field>
+                                                                                      </shadow>
+                                                                                    </value>
+                                                                                    <next>
+                                                                                      <block type="text_print" id="Al@(#}G!XVQ@y1]Mlnue">
+                                                                                        <value name="TEXT">
+                                                                                          <shadow type="text" id="k-6JRdWhT@fwY6zwEMtg">
+                                                                                            <field name="TEXT">===一次识别结束===</field>
+                                                                                          </shadow>
+                                                                                        </value>
+                                                                                        <next>
+                                                                                          <block type="math_change" id="X:J?HW9+LQ:}aK#4n-is">
+                                                                                            <field name="VAR" id="Mfwv,^^NaPd)PFLWRcgY">f</field>
+                                                                                            <value name="DELTA">
+                                                                                              <shadow type="math_number" id=")IPtHzISe6]n-Ae0*]9%">
+                                                                                                <field name="NUM">1</field>
+                                                                                              </shadow>
+                                                                                            </value>
+                                                                                            <next>
+                                                                                              <block type="mpython_sleep_ms" id="Mr?(8LR6;I6*5vzXVTdw">
+                                                                                                <field name="ms_us">ms</field>
+                                                                                                <value name="duration">
+                                                                                                  <shadow type="math_number" id="ew3JLO*$z_~wMs^Nt=(-">
+                                                                                                    <field name="NUM">100</field>
+                                                                                                  </shadow>
+                                                                                                </value>
+                                                                                              </block>
+                                                                                            </next>
+                                                                                          </block>
+                                                                                        </next>
+                                                                                      </block>
+                                                                                    </next>
+                                                                                  </block>
+                                                                                </next>
+                                                                              </block>
+                                                                            </next>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </statement>
+                                                    <next>
+                                                      <block type="mpython_sleep_ms" id="y`Y7)U~wj/9flwa_#Ve)">
+                                                        <field name="ms_us">us</field>
+                                                        <value name="duration">
+                                                          <shadow type="math_number" id="[A9g#9YL;KD~MPLKlt6/">
+                                                            <field name="NUM">20</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

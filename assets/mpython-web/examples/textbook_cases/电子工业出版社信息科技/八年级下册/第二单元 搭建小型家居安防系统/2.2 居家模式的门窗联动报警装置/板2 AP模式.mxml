@@ -1,0 +1,26 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="#yA4lgOVsKbg6FY)4|$E" x="-1063" y="-287">
+    <field name="ssid">ban1</field>
+    <field name="password">11111111</field>
+    <next>
+      <block type="mpython_enable_APWiFi" id=")7{/y!7{d2Fd16MiEx7c">
+        <value name="essid">
+          <shadow type="text" id="_/8fH+_PAPHGhuf$vLx%">
+            <field name="TEXT">ban2</field>
+          </shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id=")gJYD$!#cXH!=Md((:!5">
+            <field name="TEXT">22222222</field>
+          </shadow>
+        </value>
+        <value name="channel">
+          <shadow type="mpython_wifi_channel" id="*vC7`|Ol$}s%wBElERaW">
+            <field name="channel">11</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

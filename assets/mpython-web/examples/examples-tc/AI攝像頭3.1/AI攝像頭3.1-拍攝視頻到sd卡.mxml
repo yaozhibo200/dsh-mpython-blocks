@@ -1,0 +1,49 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_2_uart_init" id="Jik3vj:{Bx][MdoXD}1D" x="-63" y="37">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="_1I(lzLF]`=~r38BY]b^">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="^)I^s=M9Wpg4R8G0En#_">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="process_control_AIcamera_video_capture" id="9:F!f{YDFF3e0.VNW%,^">
+        <value name="path">
+          <shadow type="text" id="Z3ceMzsZK_tW[n7q2RaK">
+            <field name="TEXT">/sd/capture.avi</field>
+          </shadow>
+        </value>
+        <value name="interval">
+          <block type="math_number" id="n-o#L-e;TPoJG9ei}TUr">
+            <field name="NUM">100000</field>
+          </block>
+        </value>
+        <value name="quality">
+          <block type="math_number" id="y*Of^@ST0S{g%c=DPkL^">
+            <field name="NUM">50</field>
+          </block>
+        </value>
+        <value name="width">
+          <block type="math_number" id="?L3C0T]{}55uy.rB8bjn">
+            <field name="NUM">240</field>
+          </block>
+        </value>
+        <value name="height">
+          <block type="math_number" id="q$*%g-J4s=|[qJnCF2#;">
+            <field name="NUM">240</field>
+          </block>
+        </value>
+        <value name="duration">
+          <block type="math_number" id="fbF2VLfjFBLHK.JB|OQ@">
+            <field name="NUM">10</field>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

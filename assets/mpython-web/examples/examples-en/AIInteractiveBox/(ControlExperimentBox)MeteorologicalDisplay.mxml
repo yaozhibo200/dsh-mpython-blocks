@@ -1,0 +1,100 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="W,%9b[Kom*2XFk$Yp^pw" x="-545" y="-313">
+    <statement name="DO">
+      <block type="mpython_display_fill" id="m/])Ha0^tNkTi;WEKJW*">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="$G@D9xL%~~t_n,#=E2Jd">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="KPNM20$o-pWO9IS6Ue8u">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="P|oTlXWXw{*NCo7f$_v;">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="text_join" id="9oe)@Svmo}oH(?uGu-t%">
+                <mutation items="2"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="|XF_/8hJGGpzt.5Ukx;C">
+                    <field name="TEXT">温度</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="mpythonbox_weather" id="itVL?u{zbO-6}=bD6ebb">
+                    <field name="hum_tem_pre">temperature</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="G%j![+xr!eBzh|=:AXcF">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="MQuh7Ug)b_b/s-8?Z;:g">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="P|oTlXWXw{*NCo7f$_v;">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id=",!yc?!R=pRjg7^7G!qwE">
+                    <mutation items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="|0qUtna[Sc5~qTigC;bO">
+                        <field name="TEXT">湿度</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="mpythonbox_weather" id="HJkp]*;-)Gt*J~#~wPUj">
+                        <field name="hum_tem_pre">humidity</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="%CmP`aOp$,8aRblM.J1:">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="eg_raZZ4thS}.Dia~s8$">
+                        <field name="mpython_4_lines">3</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="P|oTlXWXw{*NCo7f$_v;">
+                        <field name="TEXT">Hello, world!</field>
+                      </shadow>
+                      <block type="text_join" id="GC=(5dRm@@^=0P)ie=C.">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id="Hw(p$2GU|-H0sK-):,fx">
+                            <field name="TEXT">气压</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="mpythonbox_weather" id="8Z[aJT.bkEnOy6kavX6q">
+                            <field name="hum_tem_pre">pressure</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="hXo)9r)/gvO2P$5`|Co4"></block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

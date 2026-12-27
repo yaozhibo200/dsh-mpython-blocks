@@ -1,0 +1,102 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id="QDE,flB@zy4+.B7^$VHo" x="-412" y="-437">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_repeat_until" id=",.*._,R(D5qs9erS/=TP">
+        <value name="BOOL">
+          <block type="hunan_mpython_button_pressed" id="4ZHU~O%i+iF-r)TXL77j">
+            <field name="button">b</field>
+            <field name="action">PRESSED</field>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="hunan_mpython_display_fill" id="ueG${+MpO/lWNb[4sNGa">
+            <field name="color">0</field>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="k-$PAC3WdN6XD~VRE90i">
+                <value name="message">
+                  <shadow type="text" id=":vC4=VZ3Kj$,@XO*9W+)">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="hunan_mpython_read_light" id="mCu41]Xl1j[5dUNk^WtZ"></block>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="/!k{qXrLiYwKFd1cVtOi">
+                    <field name="line">2</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_if" id="[XMT^t6vrj_4Uf2(Z#1=">
+                    <mutation else="1"></mutation>
+                    <value name="IF0">
+                      <block type="hunan_logic_compare" id="]%Q*=J!MbbD2R:Pl.Iz|">
+                        <field name="OP">LTE</field>
+                        <value name="A">
+                          <block type="hunan_mpython_read_light" id="me(B#QQH{hzYN*lzgJ}Z"></block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="dR10xjXrZ0E3d;`,1LY{">
+                            <field name="NUM">300</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="hunan_mpython_set_rgb_brightness" id="p^o|j+mxh6P_q,okgNj@">
+                        <value name="BRIGHTNESS">
+                          <shadow type="hunan_brightness_value_shadow" id="/L?!c^ey3HgR?7{F;7%f">
+                            <field name="BRIGHTNESS_VAL">9</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_set_rgb_list_color" id="E~ls[-youVKWL=LFPBUd">
+                            <field name="COLOUR">#ffffff</field>
+                            <value name="num">
+                              <shadow type="hunan_mpython_rgb_list" id="jbp7!^?Xv~V]3Xj3s3:/">
+                                <field name="rgb_list">-1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <statement name="ELSE">
+                      <block type="hunan_mpython_set_rgb_brightness" id="xi$O~QOMsCNnsY3dsO#%">
+                        <value name="BRIGHTNESS">
+                          <shadow type="hunan_brightness_value_shadow" id="gW}4q:x)G;HN1duhP{B]">
+                            <field name="BRIGHTNESS_VAL">2</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_set_rgb_list_color" id="pbH/Y0:~xxW~=[A.r`Up">
+                            <field name="COLOUR">#ff9900</field>
+                            <value name="num">
+                              <shadow type="hunan_mpython_rgb_list" id="3Tdh:sS.f*g!,R{=lxqf">
+                                <field name="rgb_list">-1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <next>
+          <block type="hunan_mpython_off_rgb_list" id="$vOePr^CZ)6)t!OA~QvG">
+            <value name="num">
+              <shadow type="hunan_mpython_rgb_list" id="a!Kt7tby0uEjlM$`?UJ_">
+                <field name="rgb_list">-1</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

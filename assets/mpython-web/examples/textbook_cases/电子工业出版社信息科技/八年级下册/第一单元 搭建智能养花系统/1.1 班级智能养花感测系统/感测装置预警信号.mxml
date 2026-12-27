@@ -1,0 +1,141 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="MHpi(o2NAhlzBa6nud%*" x="-362" y="-562">
+    <statement name="DO">
+      <block type="controls_if" id="+gY_G9Z2!Su;mfU%N.A~">
+        <mutation else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="b2@Sd3LKw35sZWq@6~vb">
+            <field name="OP">LT</field>
+            <value name="A">
+              <block type="SoilMoisture_LeDong_read_soil" id="aIZeH,N{udSq@K8MSZ2I">
+                <value name="read_analog_P">
+                  <shadow type="ledong_analog_pin" id="qrY{HP_}MAoFy-Gr5;qQ">
+                    <field name="ledong_analog_pin">0</field>
+                  </shadow>
+                </value>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="wm$|Pa5^#{e|48%)J99w">
+                <field name="NUM">30</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="microbit_music_play_built_in" id="iB`;^v)3y@_+wod(+y`O">
+            <field name="melody">DADADADUM</field>
+            <field name="wait">FALSE</field>
+            <field name="loop">TRUE</field>
+            <value name="pin">
+              <shadow type="mpython_music_pin_p6" id="gBWwVyj5vN!LV}jx~ly|">
+                <field name="music_pin">6</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_fill" id="xB8OkJe[LZP*tu7_tB8v">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="iO)KDe[d~a#6^drh6Bab">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="ioOJC`TGU#NetCbUJF#[">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="al`nh~690Yh7Y[hA4rsD">
+                        <field name="TEXT">缺水</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id=".(0}=J2wJn7,zTi,3ujp">
+                        <next>
+                          <block type="controls_repeat_ext" id="AU+eT3NwR~m6D1]611A{">
+                            <value name="TIMES">
+                              <shadow type="math_number" id="An5K^=pM3L({{S|B86=u">
+                                <field name="NUM">20</field>
+                              </shadow>
+                            </value>
+                            <statement name="DO">
+                              <block type="mpython_set_rgb_list_color" id="/{Oo%Ph!g_6Y{@5ch1@]">
+                                <field name="COLOUR">#ff0000</field>
+                                <value name="num">
+                                  <shadow type="mpython_rgb_list" id="(,#Ff*G,[8+MIx,Tl?AZ">
+                                    <field name="rgb_list">-1</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_sleep_ms" id="Lhj35ynJc0Kd86XrQLSD">
+                                    <field name="ms_us">ms</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="`Oo{FujB2ipNrxNX.z]6">
+                                        <field name="NUM">500</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_off_rgb_list" id="VW@Z7J6)Xge55Fn5QLp/">
+                                        <value name="num">
+                                          <shadow type="mpython_rgb_list" id="p}ubYDyA7*w6[VEVFzwV">
+                                            <field name="rgb_list">-1</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_sleep_ms" id="|3$mM~s@6UaL7Zqz)Bv]">
+                                            <field name="ms_us">ms</field>
+                                            <value name="duration">
+                                              <shadow type="math_number" id=",(l|@mg!FErs:vaTBOjP">
+                                                <field name="NUM">500</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="mpython_display_fill" id="8L2X}CWvH6dzX0%@+Fr,">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_Show" id="FCcINV4;BJACh%Yh253-">
+                <next>
+                  <block type="microbit_music_stop" id="xS2.c.c-Cl.8/Gv]I$gh">
+                    <value name="pin">
+                      <shadow type="mpython_music_pin_p6" id="Ij{iSZrRyDOh(|HT$ukQ">
+                        <field name="music_pin">6</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_off_rgb_list" id="|;Mv9SUM^Zpd2C@|X=fA">
+                        <value name="num">
+                          <shadow type="mpython_rgb_list" id="OtP1}T:X`$bom,IRtdOl">
+                            <field name="rgb_list">-1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

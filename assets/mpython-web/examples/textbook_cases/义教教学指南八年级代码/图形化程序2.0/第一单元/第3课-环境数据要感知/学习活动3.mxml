@@ -1,0 +1,49 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="R^RT8?mm{3G~ILEq/4gc">sound_value</variable>
+    <variable id="ci2agFR4vK0Gv8RrqqO%">bs</variable>
+  </variables>
+  <block type="controls_repeat_forever" id="irJxK345y46#@bx8r*x5" x="-612" y="-387">
+    <statement name="DO">
+      <block type="variables_set" id="#T/}@mdv6*+w0XI2Z7JN">
+        <field name="VAR" id="R^RT8?mm{3G~ILEq/4gc">sound_value</field>
+        <value name="VALUE">
+          <block type="educore_board_sound_init" id="SrV=ZR9.,C%/l8(+lG5E">
+            <value name="modules">
+              <block type="educore_board_sound_read" id="seg}x/`2)K||87tB@%1/">
+                <value name="name">
+                  <block type="variables_get" id=",!2)2{7XYNa.~@mA;bt*">
+                    <field name="VAR" id="ci2agFR4vK0Gv8RrqqO%">bs</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="educore_oled_print" id="2:HmI2Xm%]qw0BhW[ls^">
+            <value name="txt">
+              <shadow type="text" id=":R2/6Oho/M`V$}n?8EQ|">
+                <field name="TEXT">Hello,\n world!</field>
+              </shadow>
+              <block type="text_join" id="2g{`r4Sq7AR8dS9!-TYY">
+                <mutation items="2"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="}JU0hWu{_7c0]f.+?=#M">
+                    <field name="TEXT">声音响度：</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="variables_get" id="2aJgQ^DIHYpb8,46hnZv">
+                    <field name="VAR" id="R^RT8?mm{3G~ILEq/4gc">sound_value</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

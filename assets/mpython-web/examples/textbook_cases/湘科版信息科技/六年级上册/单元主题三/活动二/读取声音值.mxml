@@ -1,0 +1,51 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id="904R`(ELd#Ec)~U~^J6]" x="-663" y="-412">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_fill" id="rv:U[SZJNZGae(R-#+N5">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_mpython_display_DispChar" id="Gr5JkC%oNFkwxsx*OXdb">
+            <value name="message">
+              <shadow type="text" id="2bU%H{UJ9XP`=R]/q;11">
+                <field name="TEXT">环境声音强度：</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="eYr(g;6wd?XlH.X_%hHP">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="2zOg#V;jw|r#d[$A9;T/">
+                <field name="NUM">12</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar" id="K+V#:8JNhRRzG2}nBV_w">
+                <value name="message">
+                  <shadow type="text" id="AGdy@Cb!Tp@y@zwB|ba!">
+                    <field name="TEXT">环境声音强度：</field>
+                  </shadow>
+                  <block type="hunan_mpython_read_sound" id="Z}Ye|fN!m+7PKuRcvpjb"></block>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="kWYX_iLj@YQT2;`a`7td">
+                    <field name="NUM">42</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="UUp!y@cGUbU1qoxl#~vU">
+                    <field name="NUM">32</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

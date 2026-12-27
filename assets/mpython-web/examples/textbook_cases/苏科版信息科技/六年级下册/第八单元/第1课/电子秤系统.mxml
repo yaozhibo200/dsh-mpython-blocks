@@ -1,0 +1,238 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="+FQT-,dXzupthBvb1$P0">unit_price</variable>
+    <variable id="R[_5SAlS_[j{Vn3;sR`|">total_price</variable>
+  </variables>
+  <block type="mpython_main" id="K1Ip(h{?lX_X:V^TY0gn" x="-62" y="-263">
+    <next>
+      <block type="mpython3_init_wifi" id="0Igi4M)cj7o=bgwUltbz">
+        <field name="ssid">Number</field>
+        <field name="password">Password</field>
+        <next>
+          <block type="variables_set" id="^$Vx:C5l^9V}5Pbnh=wN">
+            <field name="VAR" id="+FQT-,dXzupthBvb1$P0">unit_price</field>
+            <value name="VALUE">
+              <block type="math_number" id="wcdYg#l~-Kg~!7QsmE(e">
+                <field name="NUM">0.02</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="(=9@F){b;=dQFV-pOu%2">
+                <field name="VAR" id="R[_5SAlS_[j{Vn3;sR`|">total_price</field>
+                <value name="VALUE">
+                  <block type="math_number" id="lSOO3G1SPi,+]E)$k]#2">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="process_control_screen_init" id="97G!hu7;rWb28j]r2Q+O">
+                    <next>
+                      <block type="controls_repeat_forever" id="5,^dq[H14vtvR/p!{2ld">
+                        <statement name="DO">
+                          <block type="variables_set" id="hrmQBdA2Yuk.Ij9EnFFx">
+                            <field name="VAR" id="R[_5SAlS_[j{Vn3;sR`|">total_price</field>
+                            <value name="VALUE">
+                              <block type="math_arithmetic" id="hYb5BWnW0nv!1%s#FkPM">
+                                <field name="OP">MULTIPLY</field>
+                                <value name="A">
+                                  <shadow type="math_number" id="/FtL(?5fA2k6:sn[ETNd">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="process_control_get_force_measure" id="_wV{ry561+TBaCo$`B!4">
+                                    <field name="type">1</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <shadow type="math_number" id="v#@HT4D9|/6WHsi[zj|g">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="variables_get" id="VMWxGe4Y6!KXmGBX14*A">
+                                    <field name="VAR" id="+FQT-,dXzupthBvb1$P0">unit_price</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="process_control_screen_clear" id="v~~]g5-2eh~_!R8Vh^8v">
+                                <next>
+                                  <block type="process_control_screen_show" id="myI`c(.a/#?s5l|F3wSz">
+                                    <field name="size">1</field>
+                                    <value name="str">
+                                      <shadow type="text" id="[LIKDxS|nV%kMVdK5mkj">
+                                        <field name="TEXT">信息科技示教板</field>
+                                      </shadow>
+                                      <block type="text_append_text" id="o9w.wTEox@f)(Y;3.R4d">
+                                        <value name="text_abc">
+                                          <shadow type="text" id="T}?Q.1=Pg)kf`r}]h!E-">
+                                            <field name="TEXT">weight：</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="append_text">
+                                          <shadow type="text" id="xD.FlY;JXmKPZ+=SL?H6">
+                                            <field name="TEXT">def</field>
+                                          </shadow>
+                                          <block type="process_control_get_force_measure" id="{^0usg]*Tp!y~2q}a+o8">
+                                            <field name="type">1</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="x">
+                                      <shadow type="math_number" id="5IP7s0B{gOFBhb0rjt~R">
+                                        <field name="NUM">10</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="c2=si0uGLR}gld;`*t[f">
+                                        <field name="NUM">10</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="process_control_screen_show" id="Alh*,@Uv0}_AC!?dBj!K">
+                                        <field name="size">1</field>
+                                        <value name="str">
+                                          <shadow type="text" id="t@YW.k8HG=t{7^UP/I:^">
+                                            <field name="TEXT">信息科技示教板</field>
+                                          </shadow>
+                                          <block type="text_append_text" id="o@n;JRLaL!1vOQgyL]=2">
+                                            <value name="text_abc">
+                                              <shadow type="text" id="RDV2?]6N[j!W^,8QEF8U">
+                                                <field name="TEXT">price：</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="append_text">
+                                              <shadow type="text">
+                                                <field name="TEXT">def</field>
+                                              </shadow>
+                                              <block type="variables_get" id="P2_^Rl?|YNA)Z[_6cWor">
+                                                <field name="VAR" id="R[_5SAlS_[j{Vn3;sR`|">total_price</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="x">
+                                          <shadow type="math_number" id="cAyt5j^yW+K?jY/KBWET">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="y">
+                                          <shadow type="math_number" id="uEH*0hQ=|x}]o.=yiZb3">
+                                            <field name="NUM">30</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="xunfei_new_speech_tts2" id="29~wgRci{@y?|2S8Y#{k">
+                                            <field name="voice_name">x4_xiaoyan</field>
+                                            <value name="APPID">
+                                              <shadow type="text" id="%u=YM)8U*B(0/D-J,fN$">
+                                                <field name="TEXT">Your APPID</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="APISecret">
+                                              <shadow type="text" id="O1R4;yTgK-3x7#B#N5V}">
+                                                <field name="TEXT">Your APISecret</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="APIKey">
+                                              <shadow type="text" id="_psa/|;I[}76z0N!Vq$`">
+                                                <field name="TEXT">Your APIKey</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="Text">
+                                              <shadow type="text" id=".VzU~Bu2OI;(l4v=/}d}">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="text_join" id="+K4~Q{hTDyi`/~Di}D`p" inline="false">
+                                                <mutation items="6"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="text" id="M{?P=-atp+g3e=tD#s-5">
+                                                    <field name="TEXT">质量</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="process_control_get_force_measure" id="h#7iqcdPRy/?IPQP.IeH">
+                                                    <field name="type">1</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD2">
+                                                  <block type="text" id="JrKIoIo})-s=#6N.BEc%">
+                                                    <field name="TEXT">克。</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD3">
+                                                  <block type="text" id="OHmLNabm$Zz,K6ov1aOx">
+                                                    <field name="TEXT">价格</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD4">
+                                                  <block type="variables_get" id="9z0vV`8-oxQsC9boNG=j">
+                                                    <field name="VAR" id="R[_5SAlS_[j{Vn3;sR`|">total_price</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD5">
+                                                  <block type="text" id=".:(|-6/|X+f7as@i6Ixx">
+                                                    <field name="TEXT">元。</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="AudioFile">
+                                              <shadow type="text" id="@#omW#2(Bl3U)jp2at44">
+                                                <field name="TEXT">tts.pcm</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_audio_init" id="JActS]aG~|=MkmD*u%KT">
+                                                <next>
+                                                  <block type="mpython_audio_set_volume" id="B.Lk5J:DHe$nqKcz*w#+">
+                                                    <value name="volume">
+                                                      <shadow type="math_number" id="ZqWyDd]!#f.%-XYkDO#,">
+                                                        <field name="NUM">100</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_audio_play" id="E:hM;D!LP0d7MLfm_t((">
+                                                        <value name="url">
+                                                          <shadow type="text" id="O}sHV=0aU*G:O89)Dx?7">
+                                                            <field name="TEXT">tts.pcm</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_sleep_ms" id="Kus0*m}G9F~o)$ShMNT8">
+                                                            <field name="ms_us">s</field>
+                                                            <value name="duration">
+                                                              <shadow type="math_number" id="zXvZ/dxccxMl1qG:#0OG">
+                                                                <field name="NUM">0.2</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

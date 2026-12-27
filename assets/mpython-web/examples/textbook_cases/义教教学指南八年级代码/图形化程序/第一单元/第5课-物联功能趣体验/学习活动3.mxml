@@ -1,0 +1,277 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="[/1o?xvLf3+3jE[wL=[Q">dhtsensor</variable>
+    <variable id="*O3a2_ni(d^Qq8%WRTTI">lgt</variable>
+  </variables>
+  <block type="educore_wifi" id="3|F67(/|83AgRIJU2g6/" x="-512" y="-787">
+    <value name="ssid">
+      <shadow type="text" id="BI=H2SzytHN2hec*zF-$">
+        <field name="TEXT">盛思科教</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="z7RI.iD`*5^d;+luXYr;">
+        <field name="TEXT">labplus2024</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="@[oo+r3z^V@(2WTy)WA[">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_mqtt_connect" id="),PH@XlT]wwj!`5m-v(j">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="5"></mutation>
+        <field name="KEY2">client_id</field>
+        <field name="KEY3">user</field>
+        <field name="KEY4">psd</field>
+        <value name="ADD0">
+          <block type="text" id="eDc(x0`l}g+m#t@}}0/7">
+            <field name="TEXT">iot.mpython.cn</field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="math_number" id="c{A,5)aoumW`:24}4I(}">
+            <field name="NUM">1883</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text" id="]bZZ-=X8mdef/rLVt=IM">
+            <field name="TEXT">5b47f62620</field>
+          </block>
+        </value>
+        <value name="ADD3">
+          <block type="text" id="BXYG*dly)!J,[N}eQVdc">
+            <field name="TEXT">5b47fR749U</field>
+          </block>
+        </value>
+        <value name="ADD4">
+          <block type="text" id="3O,#SR[AV!d)vi1?U%2s">
+            <field name="TEXT">5b47fX4ArN</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="pB=]T`P-L{Ph,I?o4K5A">
+            <statement name="DO">
+              <block type="controls_if" id="0kI^y68)o#:6OX(5AdG|">
+                <value name="IF0">
+                  <block type="logic_compare" id="{[i?YOQU4Q[WU*LPWoPP">
+                    <field name="OP">GT</field>
+                    <value name="A">
+                      <block type="educore_dht_init" id="zer(F-Kk?94cQ*U#aA$r">
+                        <value name="pin">
+                          <shadow type="educore_button_pin" id="0?jPdiaHmV@3E5H3no|:">
+                            <field name="educore_button_pin">0</field>
+                          </shadow>
+                        </value>
+                        <value name="modules">
+                          <block type="educore_dht11" id="V@0{$@`:?p6hZ6]OFEF(">
+                            <field name="type">0</field>
+                            <value name="name">
+                              <block type="variables_get" id="`b6Rd2KA`JE^_FOUPcBA">
+                                <field name="VAR" id="[/1o?xvLf3+3jE[wL=[Q">dhtsensor</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="}wQmS4Wc-.KYOV~(Zfq?">
+                        <field name="NUM">28</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="educore_mqtt_publish" id="2COKb|djZS%rEq1%Td[W">
+                    <value name="content">
+                      <shadow type="text" id="^a/eVMjd/ilK6FQAlAq2">
+                        <field name="TEXT">温度过高</field>
+                      </shadow>
+                    </value>
+                    <value name="topic">
+                      <shadow type="text" id="{ibaEP$E{1iy*yN+bXJG">
+                        <field name="TEXT">5b47fI3fEl</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <next>
+                  <block type="controls_if" id="-_;822*+d9Uv$_qJ`WV]">
+                    <value name="IF0">
+                      <block type="logic_compare" id="-~gx8tizTCHX^;P)j6Z1">
+                        <field name="OP">LT</field>
+                        <value name="A">
+                          <block type="educore_dht_init" id="Jm9o!cqrw;D-_tNS=rOw">
+                            <value name="pin">
+                              <shadow type="educore_button_pin" id="qv[{j!d%*3PGmJ`B5M#r">
+                                <field name="educore_button_pin">0</field>
+                              </shadow>
+                            </value>
+                            <value name="modules">
+                              <block type="educore_dht11" id="zwb2YDyK,~7R=n[3M.t4">
+                                <field name="type">1</field>
+                                <value name="name">
+                                  <block type="variables_get" id=")G]!%YRgN;55/~V:Rau]">
+                                    <field name="VAR" id="[/1o?xvLf3+3jE[wL=[Q">dhtsensor</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="{LIS!eCFYqi.O?({RT)I">
+                            <field name="NUM">65</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="educore_mqtt_publish" id="gYads_Dm_0Q4]JO2|[tO">
+                        <value name="content">
+                          <shadow type="text" id="})s$+6jK+m`QU?V~-Zf+">
+                            <field name="TEXT">湿度过低</field>
+                          </shadow>
+                        </value>
+                        <value name="topic">
+                          <shadow type="text" id="n2v_nHDUt4|qpX|x[[WN">
+                            <field name="TEXT">5b47fI3fEl</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="controls_if" id="sM@Ko5l=o[aa4%]Kz,s)">
+                        <value name="IF0">
+                          <block type="logic_compare" id="@MqT|vMCPb]+8XQtSrX6">
+                            <field name="OP">LT</field>
+                            <value name="A">
+                              <block type="educore_board_light_init" id="low:|RO?PeS(Tl,cMl?6">
+                                <value name="modules">
+                                  <block type="educore_board_light_read" id="XMS[eI{`A:`=Nzmo8L~W">
+                                    <value name="name">
+                                      <block type="variables_get" id="q]8ub7T=T~[L`D?SQ,oN">
+                                        <field name="VAR" id="*O3a2_ni(d^Qq8%WRTTI">lgt</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="s3e:`TA_)=1GIgKJfT$T">
+                                <field name="NUM">1000</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="educore_mqtt_publish" id="Z%v_FEy!(?-fBXM)lPS*">
+                            <value name="content">
+                              <shadow type="text" id="].:J7knh@(g]2}0-F1[0">
+                                <field name="TEXT">光线过弱</field>
+                              </shadow>
+                            </value>
+                            <value name="topic">
+                              <shadow type="text" id="=}@G}yQTSC!}A9Nxsb[c">
+                                <field name="TEXT">5b47fI3fEl</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="educore_mqtt_publish" id="7Ia,jp-C#D]Y}1L2JJXL">
+                            <value name="content">
+                              <shadow type="text" id="e+63hQD.^N%v`[q;,~D{">
+                                <field name="TEXT">温度过高</field>
+                              </shadow>
+                              <block type="dict_create_with_items_insert" id="Q2O^;3+LbkQFg=C./5SC">
+                                <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                                <field name="KEY0">温度</field>
+                                <field name="KEY1">湿度</field>
+                                <field name="KEY2">光线</field>
+                                <value name="ADD0">
+                                  <block type="educore_dht_init" id="}0Cp:dcyO.M:n*t-yARf">
+                                    <value name="pin">
+                                      <shadow type="educore_button_pin" id="!.29+|/9GxVyzrZX8Idp">
+                                        <field name="educore_button_pin">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="modules">
+                                      <block type="educore_dht11" id="UdyN6lM.M!G#4)Qy~Xrl">
+                                        <field name="type">0</field>
+                                        <value name="name">
+                                          <block type="variables_get" id="U~;SoPb3G2y!AulsaQW~">
+                                            <field name="VAR" id="[/1o?xvLf3+3jE[wL=[Q">dhtsensor</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="educore_dht_init" id="lKQITQ-a3@y:{#EeCQPJ">
+                                    <value name="pin">
+                                      <shadow type="educore_button_pin" id="9iJ,xnILeHS*R}{9l$R%">
+                                        <field name="educore_button_pin">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="modules">
+                                      <block type="educore_dht11" id="!n^|=,g#b{K81NtG!WuP">
+                                        <field name="type">1</field>
+                                        <value name="name">
+                                          <block type="variables_get" id="qQ%`LflFEa7g8NSlP=y2">
+                                            <field name="VAR" id="[/1o?xvLf3+3jE[wL=[Q">dhtsensor</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="ADD2">
+                                  <block type="educore_board_light_init" id="%_QgVcyYg|Fn@P/$K5Hh">
+                                    <value name="modules">
+                                      <block type="educore_board_light_read" id="UYDQoPKI6?ShS]r7,.ph">
+                                        <value name="name">
+                                          <block type="variables_get" id="Iidw{UYDO)?WRF`qcL]T">
+                                            <field name="VAR" id="*O3a2_ni(d^Qq8%WRTTI">lgt</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="topic">
+                              <shadow type="text" id="qVMe^8X9d.r[F{;oa[9G">
+                                <field name="TEXT">5b47fXjgT7</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="JDnLuH9)FC3%OzvA5T4@">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="BMbO26%7IqI];GkauqT?">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

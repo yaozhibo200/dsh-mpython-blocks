@@ -1,0 +1,75 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="|IHlFg.9Hl#67k9KS4wI" x="-312" y="-287">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="mpython_mqtt_setup" id="9u(_ywHN0%*7Vu1m~2lk">
+        <value name="client_id">
+          <shadow type="text" id="tKawx$H|12f`GQ63AtGY">
+            <field name="TEXT">1</field>
+          </shadow>
+        </value>
+        <value name="server">
+          <shadow type="text" id="(v#gc?kbVcH-i-,E@+Et">
+            <field name="TEXT">192.168.1.40</field>
+          </shadow>
+        </value>
+        <value name="port">
+          <shadow type="math_number" id="~T.upkdM|``0/mjlc@HD">
+            <field name="NUM">1883</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mqtt_connect" id="1pYITe[Bjul[Nd~-}s/-">
+            <next>
+              <block type="controls_repeat_forever" id="o6!;n;+PKdfn7tLu{LMS">
+                <statement name="DO">
+                  <block type="mqtt_publish" id="ypu[g_t7,x]sH$q=zL)W">
+                    <value name="msg">
+                      <shadow type="text" id="xB{;9RG=l;z=V4f]/Dbz">
+                        <field name="TEXT">hello</field>
+                      </shadow>
+                      <block type="text_join" id="k^PQ{]lO]4nNXJN~yHCf">
+                        <mutation items="1"></mutation>
+                        <value name="ADD0">
+                          <block type="math_convert" id="6hN}UCzE({F2dqm`P[[#">
+                            <field name="TYPE0">int</field>
+                            <value name="INPUT0">
+                              <block type="SoilMoisture_LeDong_read_soil" id="=0Ab-8b!]q8{rtEA*=#.">
+                                <value name="read_analog_P">
+                                  <shadow type="ledong_analog_pin" id="Tw;(xupr#hiV2ofA6pM4">
+                                    <field name="ledong_analog_pin">0</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="topic">
+                      <shadow type="text" id="PDt,gi_1..:E]pgMY3=t">
+                        <field name="TEXT">flower1</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="76W7W`+[BgUUUA7EFvs8">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="shRe)*{pX=~iIH}1I,H=">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

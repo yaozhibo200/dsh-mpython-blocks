@@ -1,0 +1,249 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="$WH1r7*xStW|*`e$DPEp" x="-191" y="-641">
+    <next>
+      <block type="ble_setup_centeral" id="TZoBIV-zS3R}mFL$y+HU">
+        <value name="NAME">
+          <shadow type="text" id="e}H]|Ih!5HOutfb]MBFf">
+            <field name="TEXT">mpy_centeral</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="/)T48gwY}zVQ_KH^4QVy">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="^nnp:qZgCJB]D,(1aw6h">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="v0_VC^hFbq8D8OGzP1FF">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="im.k?;Si]X7VR~}u#sPJ">
+                    <field name="TEXT">BLE中央设备</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="3Kp%T:ozc0C,L/(A!^1*">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="=2`o^*w4P)hh$)nugme]">
+                        <field name="mpython_4_lines">2</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="fU-O(f~PPQHQbv%(r,*L">
+                        <field name="TEXT">名称：mpy_centeral</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="VTBwq%uZfB$@sB,;(%!V">
+                        <next>
+                          <block type="ble_centeral_connect" id="PWHQalkjd:qm4JPFv4[%">
+                            <field name="TYPE">name</field>
+                            <value name="VALUE">
+                              <shadow type="text" id="jA,|(uu#Qm(Sw/vGz]~:">
+                                <field name="TEXT">mpy_ble</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="controls_if" id="s:FZ,;:0vtB.R}VHl61:">
+                                <value name="IF0">
+                                  <block type="ble_centeral_is_connected" id="O6pKPs?k/*loIl^rf{b="></block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="ble_centeral_def_characteristic" id="^eTrMxy,5SCaopnu`Wvt">
+                                    <field name="NAME">_c1</field>
+                                    <value name="Service">
+                                      <shadow type="ble_uuid" id="=};E0xJQ438EHb8,,#?H">
+                                        <field name="VALUE">0x181A</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="Characteristic">
+                                      <shadow type="ble_uuid" id="FpLZoadqZlMU!6%;pP?`">
+                                        <field name="VALUE">0x2A6E</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="H,Q,4|:m?+4pK|WRf7V!">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="x*`VEkFfEn#EWzRpen^t">
+                                            <field name="mpython_4_lines">3</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="text_join" id="u_F]!v(/|dMwjV|2RHv*">
+                                            <mutation items="2"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="j)?m1}f0t-eJ@-Srr8-]">
+                                                <field name="TEXT">已连接：</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="ble_centeral_connected_info" id="Z{8{olZ5ZHBTlT*E.}F%">
+                                                <field name="INFO">name</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_Show" id="_L[EosjI!b8$e~[u.,T/"></block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="ble_centeral_notify_callback" id="is:W``2l)SYEFiSpD/M5" x="-190" y="-206">
+    <value name="value_handle">
+      <block type="variables_get" id="wpZ,:}rN+Do2iYEuXS:e">
+        <field name="VAR">_value_handle</field>
+      </block>
+    </value>
+    <value name="notify_data">
+      <block type="variables_get" id="LBbe|E[u(z[RuP8}]L2Z">
+        <field name="VAR">_notify_data</field>
+      </block>
+    </value>
+    <statement name="DO">
+      <block type="mpython_clear_dispchar_5lines" id="Y5;~vtEC$K=,0e[1[8$r">
+        <value name="DispChar_5lines">
+          <shadow type="mpython_4_lines" id=":v=%L{^WI@($S#T?dOTD">
+            <field name="mpython_4_lines">4</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="vAcRcD$?6}J6s8hl|{t+">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="yeb^)]wr@yp(1D0AvS.D">
+                <field name="mpython_4_lines">4</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="text_join" id="?EzF#[xt0FZ}GN$iIOAV">
+                <mutation items="2"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="!eh|#koB5F6}ZBRmQ=2t">
+                    <field name="TEXT">已收到：</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="bytes_to_number" id="6WKn85Itr`,B.kHiDJg2">
+                    <field name="ORDER">&lt;</field>
+                    <field name="TYPE">i</field>
+                    <value name="DATA">
+                      <block type="variables_get" id="O1^6E|+ON%FPi~E|^Qha">
+                        <field name="VAR">_notify_data</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="6Gpx-SMh53vqW)8Tgu{%"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="mpython3_button_event" id="^7p|/jY]^!31.o9mryCF" x="-189" y="92">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="variables_set" id="BUPrNTPkBTfc)m3|^$t$">
+        <field name="VAR">v</field>
+        <value name="VALUE">
+          <shadow type="math_number">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="mpython_read_light" id="0@A|1UW7OI7GFq:5c=c4"></block>
+        </value>
+        <next>
+          <block type="ble_centeral_characteristic_write" id="i.ZC4Std-=m(T~GkMAeF">
+            <field name="NAME">_c1</field>
+            <value name="VALUE">
+              <block type="number_to_bytes" id=")J!|qH-Uaw,K:^~.M/m)">
+                <field name="ORDER">&lt;</field>
+                <field name="TYPE">i</field>
+                <value name="NUMBER">
+                  <block type="variables_get" id="YQY+n0k77Kr!`z4zv@eU">
+                    <field name="VAR">v</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_clear_dispchar_5lines" id="m~LE=d.xzf1xJAKa+Dfa">
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="`J1y9ivqGxm5$tCp^x2[">
+                    <field name="mpython_4_lines">4</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="UJiQd6WR_b{./n*dIvR`">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="9-*co-5H8=B8:FpK]^Bi">
+                        <field name="mpython_4_lines">4</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="text_join" id=",tH}]8sHiOoxM!D;H1-6">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id="l+UK7hA9zayyDf+;No_?">
+                            <field name="TEXT">已发送：</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="variables_get" id="sd)}vaPD{L8uh7w[{PlY">
+                            <field name="VAR">v</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="u5#u/n[%$DQ.K0+k?~}2"></block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

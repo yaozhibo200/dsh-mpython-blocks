@@ -1,0 +1,149 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="BO5b,6t$:F_0sx@1Jcvi" x="-262" y="-237">
+    <next>
+      <block type="mpython_v3_show_clear" id="_8!jr!|?9~R8==3LOSZh">
+        <field name="type"></field>
+        <next>
+          <block type="mpython_v3_show_txt_row" id=";4/Qcz4+D0FpmI*_NMaK">
+            <field name="color">#ffffff</field>
+            <field name="wrap">False</field>
+            <value name="row">
+              <shadow type="mpython_v3_show_7_lines" id="[qd@2NK[Xw#Zd*p8PE3G">
+                <field name="row">1</field>
+              </shadow>
+            </value>
+            <value name="title">
+              <shadow type="text" id="FL+Bk[-3r0+W`.np4W$h">
+                <field name="TEXT">A键模拟上行/下行键</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_v3_show_txt_row" id="FBdE]A+s{~6a},Ttee[z">
+                <field name="color">#ffffff</field>
+                <field name="wrap">False</field>
+                <value name="row">
+                  <shadow type="mpython_v3_show_7_lines" id="sFaA;@BvnW%/l!gVcF(j">
+                    <field name="row">2</field>
+                  </shadow>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="KIJUtm1`}vUAIcx4:h$s">
+                    <field name="TEXT">B键模拟开门键</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_v3_show_show" id="kcO%XAB-B.x~#kaU:BL}">
+                    <next>
+                      <block type="controls_repeat_forever" id="fAaK,(h=G[Ss0;O.%8/}">
+                        <statement name="DO">
+                          <block type="controls_if" id="[2)U=7D7gB8iH}y,#3mb">
+                            <mutation else="1"></mutation>
+                            <value name="IF0">
+                              <block type="mpython_button_pressed" id="jxkamY?/2zhh:`A.SlRP">
+                                <field name="BUTTON">a</field>
+                                <field name="category">is_pressed</field>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="controls_if" id="vRYS|%+]c#_o,d58l(^^">
+                                <mutation else="1"></mutation>
+                                <value name="IF0">
+                                  <block type="mpython_button_pressed" id="HKdmfE)]IuU4nt.^tgU2">
+                                    <field name="BUTTON">b</field>
+                                    <field name="category">is_pressed</field>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="LeDong_servo" id="7.]+vsCB@I@G4x/L;=,-">
+                                    <value name="pwm_pin">
+                                      <shadow type="ledong_v2_analog" id="0v`3_QlNh/0uMhW79Kgd">
+                                        <field name="ledong_v2_analog">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="servo_angle">
+                                      <shadow type="math_number" id="Pc+1WXP+(_uH(t]Glo9N">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <statement name="ELSE">
+                                  <block type="LeDong_servo" id="GbKt!VYChAH*x,AWE,6o">
+                                    <value name="pwm_pin">
+                                      <shadow type="ledong_v2_analog" id="=]x{W5`otWQIw7ihE{aw">
+                                        <field name="ledong_v2_analog">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="servo_angle">
+                                      <shadow type="math_number" id="ra;8@AKsNReV.2[lXZvt">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                              </block>
+                            </statement>
+                            <statement name="ELSE">
+                              <block type="controls_if" id="Tx/7yb@~z#cgX]ojM1j+">
+                                <mutation else="1"></mutation>
+                                <value name="IF0">
+                                  <block type="mpython_button_pressed" id="))e;XyNq~}l!1ULO`r]t">
+                                    <field name="BUTTON">b</field>
+                                    <field name="category">is_pressed</field>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="LeDong_servo" id="rn[uPAjI??Fi{pb:!8`|">
+                                    <value name="pwm_pin">
+                                      <shadow type="ledong_v2_analog" id="qwy!8ICn6.01j}TzJpZg">
+                                        <field name="ledong_v2_analog">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="servo_angle">
+                                      <shadow type="math_number" id="@4gV,ZUGc6f|(D5uJ$nq">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <statement name="ELSE">
+                                  <block type="mpython_sleep_ms" id="i[u9P@m[cXqW[un3+H-{">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="lFW^=G9M;EEY_DX|Ke{8">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="LeDong_servo" id="ID#b}p0Y,O#:7Hs5U34U">
+                                        <value name="pwm_pin">
+                                          <shadow type="ledong_v2_analog" id="tn]v~+L3MVq(fEd_o_7+">
+                                            <field name="ledong_v2_analog">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="servo_angle">
+                                          <shadow type="math_number" id="A65rS$|qTxI:Nn-2]De_">
+                                            <field name="NUM">90</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

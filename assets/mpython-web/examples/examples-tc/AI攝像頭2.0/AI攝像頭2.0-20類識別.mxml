@@ -1,0 +1,119 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_AIcamera_2_uart_init" id="mIzLk7:@p9wazI)4B/@z" x="-12" y="-587">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="E*sH)]@Svj|[CL9?Ug`Z">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="ocu:cbaRT2cR.o]s;$ca">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_AIcamera_ai_init" id="]B$u$;7T:7*LB$5n=Q_H">
+        <field name="choice_ai">2</field>
+        <field name="choice">1</field>
+        <next>
+          <block type="controls_repeat_forever" id="sqSH4_O~MHrP/AV?_RY!">
+            <statement name="DO">
+              <block type="mpython_AIcamera_ai_recognize" id="3qy}?,k#9z1yxw]1Y0)U">
+                <field name="choice_ai">2</field>
+                <next>
+                  <block type="controls_if" id="6/#Fo@Xs8ZpUKLTtqwT+">
+                    <value name="IF0">
+                      <block type="logic_compare" id="tDWszB$$z2EH~U!O0Bck">
+                        <field name="OP">NEQ</field>
+                        <value name="A">
+                          <block type="mpython_AIcamera_yolo_detect_result" id="b[`*v~9Ajz{v-.Q80!RP">
+                            <field name="result">1</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="logic_null" id="34*Ak/B:%vg|4`=7gn|("></block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="text_print" id="^1RF?icNP^([3V}pD!O:">
+                        <value name="TEXT">
+                          <shadow type="text" id="dE:k{zbUZN+agOgvc3-s">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="text_append_text" id="Fj0@ddoX82YDp+rnBcu?">
+                            <value name="text_abc">
+                              <shadow type="text" id="Jiw%ZKX|,CFDEH34|P2G">
+                                <field name="TEXT">类别：</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text" id="|0QamF|~X6#)^qw`rCX!">
+                                <field name="TEXT">def</field>
+                              </shadow>
+                              <block type="list_order_item" id="LOlU1=,Kp)slvv@e*=Kc">
+                                <field name="list_order">[</field>
+                                <value name="list_name">
+                                  <shadow type="text_list" id="l4@n2UG/QNt@[cE1JMG[">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_yolo_detect_list_result" id="arNx*#sP|%o||0,1d^lV"></block>
+                                </value>
+                                <value name="list_order_item">
+                                  <shadow type="math_number" id="Z~wpE{Y;mJ5U{5UAUidv">
+                                    <field name="NUM">0</field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_yolo_detect_result" id="UM?r|s,G;n$I@+vSOnga">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="text_print" id="uJt/1m}hNW%C-47.oHth">
+                            <value name="TEXT">
+                              <shadow type="text" id="Q{D5QK,[uwFNT;jf_BOp">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="text_append_text" id="[qW8BK,~T7)DKH0-qXv1">
+                                <value name="text_abc">
+                                  <shadow type="text" id="[dyLxdYsL]pkW#2p#*SX">
+                                    <field name="TEXT">置信度：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text" id="|nr)OZ`-+$O^9VPXvP1)">
+                                    <field name="TEXT">def</field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_yolo_detect_result" id="D$d|}p04m?g0JXbIAprW">
+                                    <field name="result">2</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_sleep_ms" id="d%u++_TLy.hSy=35i19n">
+                        <field name="ms_us">ms</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="yTx,[/PgWDl4H`MZ:`to">
+                            <field name="NUM">20</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

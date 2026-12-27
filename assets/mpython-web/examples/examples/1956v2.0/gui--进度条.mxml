@@ -1,0 +1,166 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="d;ERDN_.]2=|BjfuOt^t">progress</variable>
+    <variable id="%r;]YxL3]]c-.W/r[%L*">bar1</variable>
+    <variable id=":]Bq/fHLJJKb?FL+ZPM)">label1</variable>
+  </variables>
+  <block type="variables_set" id="Z4-UkFTuHr~Q86ahl`Qu" x="162" y="-337">
+    <field name="VAR" id="d;ERDN_.]2=|BjfuOt^t">progress</field>
+    <value name="VALUE">
+      <block type="math_number" id="!uu;n21p94(QTtooil%0">
+        <field name="NUM">0</field>
+      </block>
+    </value>
+    <next>
+      <block type="_1956v2_gui_bar_init" id="MunKxUK%S5CS5W1h0-.4">
+        <value name="name">
+          <block type="variables_get" id="T(6,,nrq*-s%:h_C#)P^">
+            <field name="VAR" id="%r;]YxL3]]c-.W/r[%L*">bar1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="}Ghr]yV#VE.$3Y+[0CDR">
+            <field name="NUM">20</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="MHyH[u*K/0ZVQ*qk)^9l">
+            <field name="NUM">20</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="_s%-K2V^RmI,B)UMqjX?">
+            <field name="NUM">400</field>
+          </shadow>
+        </value>
+        <value name="h">
+          <shadow type="math_number" id="=XmvQgbtc9VaNc~Sq$-?">
+            <field name="NUM">40</field>
+          </shadow>
+        </value>
+        <value name="num1">
+          <shadow type="math_number" id="r_-qjN2P$yB/|3sJ~L#a">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <value name="num2">
+          <shadow type="math_number" id="Kc_[g,R(}RHgn;]Rw73f">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="_1956v2_gui_label_init" id="H;et[UWR*MILv%:*gqUk">
+            <field name="font">36</field>
+            <field name="color">#ffffff</field>
+            <field name="mode">wrap</field>
+            <value name="name">
+              <block type="variables_get" id="T+na;;g6WG?l7ug;*fyq">
+                <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+              </block>
+            </value>
+            <value name="txt">
+              <shadow type="text" id="a5T1z7zSSn-8V6GF3V#a">
+                <field name="TEXT">0</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id=";z_[]Pr471ho}D*LpW)4">
+                <field name="NUM">190</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="A62Gwu}Rs0%FUSQ-Z0-/">
+                <field name="NUM">80</field>
+              </shadow>
+            </value>
+            <value name="w">
+              <shadow type="math_number" id=":A5!`OSJ,-*Qf{h!K+_3">
+                <field name="NUM">480</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="_+b$o8ml2CtUCN.xvTrX">
+                <statement name="DO">
+                  <block type="controls_if" id="wuQxdp:C)[Zt6Q*T:2uQ">
+                    <mutation else="1"></mutation>
+                    <value name="IF0">
+                      <block type="logic_compare" id="$yvpzRz{HL5e0Sjz6?-x">
+                        <field name="OP">GTE</field>
+                        <value name="A">
+                          <block type="variables_get" id="s8hJ5?S$V4}=``ev+^ZU">
+                            <field name="VAR" id="d;ERDN_.]2=|BjfuOt^t">progress</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id=")`BO+]AEECeR5Z3S,U*z">
+                            <field name="NUM">100</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="variables_set" id="EpdOJMxrYO)84X#Paj}+">
+                        <field name="VAR" id="d;ERDN_.]2=|BjfuOt^t">progress</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="-_aO5DsP)JWFaV2U81C6">
+                            <field name="NUM">0</field>
+                          </block>
+                        </value>
+                      </block>
+                    </statement>
+                    <statement name="ELSE">
+                      <block type="math_change" id="xb=N[6f!`Q-|aQ`2QMWU">
+                        <field name="VAR" id="d;ERDN_.]2=|BjfuOt^t">progress</field>
+                        <value name="DELTA">
+                          <shadow type="math_number" id="h3A2,Y]g.vf-5*!)lw2m">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="_1956v2_gui_bar_set_value" id=",aBfu0C:`UN?p#VWi{HL">
+                        <value name="name">
+                          <block type="variables_get" id="#01~Bb498H?eaEca-ig|">
+                            <field name="VAR" id="%r;]YxL3]]c-.W/r[%L*">bar1</field>
+                          </block>
+                        </value>
+                        <value name="val">
+                          <shadow type="math_number" id="kpZ[vA_wr|iW#UB=R4V9">
+                            <field name="NUM">50</field>
+                          </shadow>
+                          <block type="variables_get" id="#!iD5?LDmek$p~-g/2{q">
+                            <field name="VAR" id="d;ERDN_.]2=|BjfuOt^t">progress</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="_1956v2_gui_label_set_name" id="%OG76#hz~-iRA=[@dnS-">
+                            <field name="font">36</field>
+                            <value name="name">
+                              <block type="variables_get" id="sODd$7c--jxXbPnrY*ZN">
+                                <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+                              </block>
+                            </value>
+                            <value name="txt">
+                              <shadow type="text" id="a!=M37,LsikR6Ry7C~=(">
+                                <field name="TEXT">新标签1</field>
+                              </shadow>
+                              <block type="variables_get" id=".N.==sijeEnxaNrHeMp7">
+                                <field name="VAR" id="d;ERDN_.]2=|BjfuOt^t">progress</field>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

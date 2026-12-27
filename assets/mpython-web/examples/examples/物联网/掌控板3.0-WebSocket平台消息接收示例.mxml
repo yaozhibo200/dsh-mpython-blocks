@@ -1,0 +1,56 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="relay-receiver-main" x="-420" y="-360">
+    <next>
+      <block type="mpython3_init_wifi" id="relay-receiver-wifi">
+        <field name="ssid"></field>
+        <field name="password"></field>
+        <next>
+          <block type="mpython_ws_relay_connect" id="relay-receiver-connect">
+            <value name="URL">
+              <shadow type="text" id="relay-receiver-url">
+                <field name="TEXT">wss://iot.mpython.cn/ws/relay</field>
+              </shadow>
+            </value>
+            <value name="PROJECT_KEY">
+              <shadow type="text" id="relay-receiver-key">
+                <field name="TEXT">YOUR_PROJECT_KEY</field>
+              </shadow>
+            </value>
+            <value name="CHANNEL">
+              <shadow type="text" id="relay-receiver-channel">
+                <field name="TEXT">classroom-1</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_repeat_ext" id="relay-receiver-loop">
+                <value name="TIMES">
+                  <shadow type="math_number" id="relay-receiver-loop-count">
+                    <field name="NUM">999999</field>
+                  </shadow>
+                </value>
+                <statement name="DO">
+                  <block type="text_print" id="relay-receiver-print">
+                    <value name="TEXT">
+                      <block type="mpython_bytes_decode" id="relay-receiver-decode">
+                        <value name="bytes_decode">
+                          <shadow type="text" id="relay-receiver-decode-shadow">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="mpython_ws_relay_recv" id="relay-receiver-recv"></block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpython_ws_relay_close" id="relay-receiver-close"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

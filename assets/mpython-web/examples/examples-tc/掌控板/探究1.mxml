@@ -1,0 +1,59 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="1ZpbEKHn3bS.36L[K^TP" x="163" y="113">
+    <next>
+      <block type="mpython_init_chart" id="7/!IV,qyEY+5~]Xe,CJ4">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+        <value name="ADD0">
+          <block type="text" id="h|cHnojh`2*`;_H]`2;:">
+            <field name="TEXT">加速度x</field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="text" id="H=fy/b#LV]V~s`!nvgM]">
+            <field name="TEXT">加速度y</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text" id="j]/Nt)P;e1J(g;Cxt44V">
+            <field name="TEXT">加速度z</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="eycVRB9+KXq8*6@p;qjZ">
+            <statement name="DO">
+              <block type="mpython_print_to_chart" id=";xc)rUYP8/QZQ{Klzbdy">
+                <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                <value name="ADD0">
+                  <block type="mpython_accelerometer_get" id="Kcta?,$32A=@:y$9%^3A">
+                    <field name="axis">X</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="mpython_accelerometer_get" id="c66kg[p(YI2ssz8?@@x;">
+                    <field name="axis">Y</field>
+                  </block>
+                </value>
+                <value name="ADD2">
+                  <block type="mpython_accelerometer_get" id="4P?rGYi!lplv(Buj+:KF">
+                    <field name="axis">Z</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_sleep_ms" id="0P}RUNujw3k~eU_ChQru">
+                    <field name="ms_us">ms</field>
+                    <value name="duration">
+                      <shadow type="math_number" id="duA1:`|%?AEGzZJBI6,{">
+                        <field name="NUM">100</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

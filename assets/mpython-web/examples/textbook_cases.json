@@ -1,0 +1,5301 @@
+[
+  {
+    "name": "义教教学指南五年级代码",
+    "path": "textbook_cases/义教教学指南五年级代码",
+    "type": "directory",
+    "children": [
+      {
+        "name": "python代码",
+        "path": "textbook_cases/义教教学指南五年级代码/python代码",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第七单元",
+            "path": "textbook_cases/义教教学指南五年级代码/python代码/第七单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第26课-寻找最短的路径",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第七单元/第26课-寻找最短的路径",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "传球（依据规则）.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第七单元/第26课-寻找最短的路径/传球（依据规则）.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "传球（穷举）.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第七单元/第26课-寻找最短的路径/传球（穷举）.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第27课-网页排名有策略",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第七单元/第27课-网页排名有策略",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "网页排名（for循环）.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第七单元/第27课-网页排名有策略/网页排名（for循环）.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "网页排名（while循环）.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第七单元/第27课-网页排名有策略/网页排名（while循环）.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/义教教学指南五年级代码/python代码/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第10课-猜数游戏有捷径",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第三单元/第10课-猜数游戏有捷径",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "猜数游戏.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第三单元/第10课-猜数游戏有捷径/猜数游戏.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第12课-闰年平年我知道（2）",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第三单元/第12课-闰年平年我知道（2）",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "依据输入的气温给出提示.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第三单元/第12课-闰年平年我知道（2）/依据输入的气温给出提示.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "判断闰年与平年.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第三单元/第12课-闰年平年我知道（2）/判断闰年与平年.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "购买火车票.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第三单元/第12课-闰年平年我知道（2）/购买火车票.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/义教教学指南五年级代码/python代码/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第8课-算法验证与实现",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第二单元/第8课-算法验证与实现",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "买水果打折算价格.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第二单元/第8课-算法验证与实现/买水果打折算价格.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "买水果算价格.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第二单元/第8课-算法验证与实现/买水果算价格.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "公园购票.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第二单元/第8课-算法验证与实现/公园购票.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "比较两个数并输出较小数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第二单元/第8课-算法验证与实现/比较两个数并输出较小数.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "温度转换.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第二单元/第8课-算法验证与实现/温度转换.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第16课-比较交换找最值",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第16课-比较交换找最值",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "找出最大数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第16课-比较交换找最值/找出最大数.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "找出最小数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第16课-比较交换找最值/找出最小数.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第17课-选择排序轻松做",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第17课-选择排序轻松做",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "从大到小的选择排序.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第17课-选择排序轻松做/从大到小的选择排序.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "用sort函数从小到大排序.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第17课-选择排序轻松做/用sort函数从小到大排序.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第19课-冒泡排序齐体验（2）",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第19课-冒泡排序齐体验（2）",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "冒泡排序-for循环.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第19课-冒泡排序齐体验（2）/冒泡排序-for循环.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "冒泡排序.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第五单元/第19课-冒泡排序齐体验（2）/冒泡排序.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第八单元",
+            "path": "textbook_cases/义教教学指南五年级代码/python代码/第八单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第29课-智能工具再体验",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第八单元/第29课-智能工具再体验",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "BMI指数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第八单元/第29课-智能工具再体验/BMI指数.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "两个数相加.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第八单元/第29课-智能工具再体验/两个数相加.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第六单元",
+            "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第21课-鸡兔同笼巧计算",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第21课-鸡兔同笼巧计算",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "剩余定理.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第21课-鸡兔同笼巧计算/剩余定理.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "用循环结构求解鸡兔同笼问题.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第21课-鸡兔同笼巧计算/用循环结构求解鸡兔同笼问题.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "用算式求解鸡兔同笼问题.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第21课-鸡兔同笼巧计算/用算式求解鸡兔同笼问题.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "韩信点兵.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第21课-鸡兔同笼巧计算/韩信点兵.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第23课-兔子增长有规律（2）",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第23课-兔子增长有规律（2）",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "兔子跳台阶-for循环.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第23课-兔子增长有规律（2）/兔子跳台阶-for循环.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "兔子跳台阶-while循环.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第23课-兔子增长有规律（2）/兔子跳台阶-while循环.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "计算某月的兔子数量-for循环.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第23课-兔子增长有规律（2）/计算某月的兔子数量-for循环.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "计算某月的兔子数量-while循环.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第23课-兔子增长有规律（2）/计算某月的兔子数量-while循环.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "计算第12月的兔子数量.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第六单元/第23课-兔子增长有规律（2）/计算第12月的兔子数量.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第13课-让计算机会数数",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "从1数到100.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数/从1数到100.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "从1数到5.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数/从1数到5.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "找出b和e之间的奇数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数/找出b和e之间的奇数.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "数数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数/数数.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "数数并输出.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数/数数并输出.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "输出1至n的所有偶数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数/输出1至n的所有偶数.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "输出1至n能被5整除的数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数/输出1至n能被5整除的数.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "逢七必过.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第13课-让计算机会数数/逢七必过.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第14课-算法效率比一比",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第14课-算法效率比一比",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "累加1.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第14课-算法效率比一比/累加1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "累加2.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第14课-算法效率比一比/累加2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "计算圆周率1.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第14课-算法效率比一比/计算圆周率1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "计算圆周率2.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第14课-算法效率比一比/计算圆周率2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第15课-简单密码易破解",
+                "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第15课-简单密码易破解",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "三位密码锁.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第15课-简单密码易破解/三位密码锁.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "找到所有水仙花数.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第15课-简单密码易破解/找到所有水仙花数.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "破解时间估算.py",
+                    "path": "textbook_cases/义教教学指南五年级代码/python代码/第四单元/第15课-简单密码易破解/破解时间估算.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "义教教学指南八年级代码",
+    "path": "textbook_cases/义教教学指南八年级代码",
+    "type": "directory",
+    "children": [
+      {
+        "name": "python代码",
+        "path": "textbook_cases/义教教学指南八年级代码/python代码",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第3课-环境数据要感知",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第3课-环境数据要感知",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第3课-环境数据要感知/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第3课-环境数据要感知/拓展与提升.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第4课-物物相连有价值",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第4课-物物相连有价值",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第4课-物物相连有价值/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第4课-物物相连有价值/拓展与提升.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第5课-物联功能趣体验",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第5课-物联功能趣体验",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第5课-物联功能趣体验/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第一单元/第5课-物联功能趣体验/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第12课-刷卡开锁易实现",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第12课-刷卡开锁易实现",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第12课-刷卡开锁易实现/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第12课-刷卡开锁易实现/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第12课-刷卡开锁易实现/拓展与提升.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第13课-门铃通知即时到",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第13课-门铃通知即时到",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2-任务1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第13课-门铃通知即时到/学习活动2-任务1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-任务2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第13课-门铃通知即时到/学习活动2-任务2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第14课-远程控制更便捷",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第14课-远程控制更便捷",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2-任务1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第14课-远程控制更便捷/学习活动2-任务1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-任务2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第14课-远程控制更便捷/学习活动2-任务2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第15课-面容钥匙显智能",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第15课-面容钥匙显智能",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第三单元/第15课-面容钥匙显智能/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第10课-物物互通有新径",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第10课-物物互通有新径",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第10课-物物互通有新径/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第7课-电子标签我揭秘",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第7课-电子标签我揭秘",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第7课-电子标签我揭秘/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第7课-电子标签我揭秘/拓展与提升.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第8课-巧用蓝牙做工具",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第8课-巧用蓝牙做工具",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第8课-巧用蓝牙做工具/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第9课-互联协议仍沿用",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第9课-互联协议仍沿用",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第二单元/第9课-互联协议仍沿用/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第21课-文物保护新手段",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第21课-文物保护新手段",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第21课-文物保护新手段/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第22课-健康生活新设备",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第22课-健康生活新设备",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3-反馈.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第22课-健康生活新设备/学习活动3-反馈.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3-测量.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第22课-健康生活新设备/学习活动3-测量.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第23课-医疗设施新功能",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第23课-医疗设施新功能",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3-预警信息发送端.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第23课-医疗设施新功能/学习活动3-预警信息发送端.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3-预警信息接收端.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第23课-医疗设施新功能/学习活动3-预警信息接收端.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第24课-农业生产新模式",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第24课-农业生产新模式",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第24课-农业生产新模式/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第25课-学习探究新工具",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第25课-学习探究新工具",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第五单元/第25课-学习探究新工具/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第六单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码/第六单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第26课-数字世界有身份",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第六单元/第26课-数字世界有身份",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第六单元/第26课-数字世界有身份/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第六单元/第26课-数字世界有身份/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第30课-系统安全需升级",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第六单元/第30课-系统安全需升级",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第六单元/第30课-系统安全需升级/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-发送.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第六单元/第30课-系统安全需升级/学习活动2-发送.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-接收.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第六单元/第30课-系统安全需升级/学习活动2-接收.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第17课-物联数据需采集",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第17课-物联数据需采集",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第17课-物联数据需采集/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第17课-物联数据需采集/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第18课-数据分析与处理",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第18课-数据分析与处理",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第18课-数据分析与处理/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第18课-数据分析与处理/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第19课-数据呈现可视化",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第19课-数据呈现可视化",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第19课-数据呈现可视化/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升——获取土壤湿度数据.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第19课-数据呈现可视化/拓展与提升——获取土壤湿度数据.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第20课-反馈控制有算法",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第20课-反馈控制有算法",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第20课-反馈控制有算法/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第20课-反馈控制有算法/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码/第四单元/第20课-反馈控制有算法/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "python代码2.0",
+        "path": "textbook_cases/义教教学指南八年级代码/python代码2.0",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第3课-环境数据要感知",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第3课-环境数据要感知",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第3课-环境数据要感知/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第3课-环境数据要感知/拓展与提升.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第4课-物物相连有价值",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第4课-物物相连有价值",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第4课-物物相连有价值/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第4课-物物相连有价值/拓展与提升.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第5课-物联功能趣体验",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第5课-物联功能趣体验",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第5课-物联功能趣体验/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第一单元/第5课-物联功能趣体验/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第12课-刷卡开锁易实现",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第12课-刷卡开锁易实现",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第12课-刷卡开锁易实现/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第12课-刷卡开锁易实现/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第12课-刷卡开锁易实现/拓展与提升.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第13课-门铃通知即时到",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第13课-门铃通知即时到",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2-任务1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第13课-门铃通知即时到/学习活动2-任务1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-任务2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第13课-门铃通知即时到/学习活动2-任务2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第14课-远程控制更便捷",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第14课-远程控制更便捷",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2-任务1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第14课-远程控制更便捷/学习活动2-任务1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-任务2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第14课-远程控制更便捷/学习活动2-任务2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第15课-面容钥匙显智能",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第15课-面容钥匙显智能",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第三单元/第15课-面容钥匙显智能/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第10课-物物互通有新径",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第10课-物物互通有新径",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第10课-物物互通有新径/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第7课-电子标签我揭秘",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第7课-电子标签我揭秘",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第7课-电子标签我揭秘/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第7课-电子标签我揭秘/拓展与提升.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第8课-巧用蓝牙做工具",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第8课-巧用蓝牙做工具",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第8课-巧用蓝牙做工具/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第9课-互联协议仍沿用",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第9课-互联协议仍沿用",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第二单元/第9课-互联协议仍沿用/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第21课-文物保护新手段",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第21课-文物保护新手段",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第21课-文物保护新手段/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第22课-健康生活新设备",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第22课-健康生活新设备",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3-反馈.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第22课-健康生活新设备/学习活动3-反馈.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3-测量.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第22课-健康生活新设备/学习活动3-测量.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第23课-医疗设施新功能",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第23课-医疗设施新功能",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3-预警信息发送端.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第23课-医疗设施新功能/学习活动3-预警信息发送端.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3-预警信息接收端.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第23课-医疗设施新功能/学习活动3-预警信息接收端.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第24课-农业生产新模式",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第24课-农业生产新模式",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第24课-农业生产新模式/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第25课-学习探究新工具",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第25课-学习探究新工具",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第五单元/第25课-学习探究新工具/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第六单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第六单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第26课-数字世界有身份",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第六单元/第26课-数字世界有身份",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第六单元/第26课-数字世界有身份/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第六单元/第26课-数字世界有身份/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第30课-系统安全需升级",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第六单元/第30课-系统安全需升级",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第六单元/第30课-系统安全需升级/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-发送.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第六单元/第30课-系统安全需升级/学习活动2-发送.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-接收.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第六单元/第30课-系统安全需升级/学习活动2-接收.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第17课-物联数据需采集",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第17课-物联数据需采集",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第17课-物联数据需采集/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第17课-物联数据需采集/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第18课-数据分析与处理",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第18课-数据分析与处理",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第18课-数据分析与处理/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第18课-数据分析与处理/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第19课-数据呈现可视化",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第19课-数据呈现可视化",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第19课-数据呈现可视化/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升——获取土壤湿度数据.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第19课-数据呈现可视化/拓展与提升——获取土壤湿度数据.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第20课-反馈控制有算法",
+                "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第20课-反馈控制有算法",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第20课-反馈控制有算法/学习活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第20课-反馈控制有算法/学习活动2.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.py",
+                    "path": "textbook_cases/义教教学指南八年级代码/python代码2.0/第四单元/第20课-反馈控制有算法/学习活动3.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "图形化程序",
+        "path": "textbook_cases/义教教学指南八年级代码/图形化程序",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第3课-环境数据要感知",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第3课-环境数据要感知",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第3课-环境数据要感知/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第3课-环境数据要感知/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第4课-物物相连有价值",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第4课-物物相连有价值",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第4课-物物相连有价值/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第4课-物物相连有价值/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第5课-物联功能趣体验",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第5课-物联功能趣体验",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第5课-物联功能趣体验/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第一单元/第5课-物联功能趣体验/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第12课-刷卡开锁易实现",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第12课-刷卡开锁易实现",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第12课-刷卡开锁易实现/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第12课-刷卡开锁易实现/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第12课-刷卡开锁易实现/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第13课-门铃通知即时到",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第13课-门铃通知即时到",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2-任务1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第13课-门铃通知即时到/学习活动2-任务1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-任务2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第13课-门铃通知即时到/学习活动2-任务2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第14课-远程控制更便捷",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第14课-远程控制更便捷",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2-任务1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第14课-远程控制更便捷/学习活动2-任务1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-任务2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第14课-远程控制更便捷/学习活动2-任务2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第15课-面容钥匙显智能",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第15课-面容钥匙显智能",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第三单元/第15课-面容钥匙显智能/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第10课-物物互通有新径",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第10课-物物互通有新径",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第10课-物物互通有新径/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第7课-电子标签我揭秘",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第7课-电子标签我揭秘",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第7课-电子标签我揭秘/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第7课-电子标签我揭秘/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第8课-巧用蓝牙做工具",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第8课-巧用蓝牙做工具",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第8课-巧用蓝牙做工具/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第9课-互联协议仍沿用",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第9课-互联协议仍沿用",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第二单元/第9课-互联协议仍沿用/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第21课-文物保护新手段",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第21课-文物保护新手段",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第21课-文物保护新手段/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第22课-健康生活新设备",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第22课-健康生活新设备",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3-反馈.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第22课-健康生活新设备/学习活动3-反馈.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3-测量 .mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第22课-健康生活新设备/学习活动3-测量 .mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第23课-医疗设施新功能",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第23课-医疗设施新功能",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3-预警信息发送端.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第23课-医疗设施新功能/学习活动3-预警信息发送端.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3-预警信息接收端.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第23课-医疗设施新功能/学习活动3-预警信息接收端.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第24课-农业生产新模式",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第24课-农业生产新模式",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第24课-农业生产新模式/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第25课-学习探究新工具",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第25课-学习探究新工具",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第五单元/第25课-学习探究新工具/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第六单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第六单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第26课-数字世界有身份",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第六单元/第26课-数字世界有身份",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第六单元/第26课-数字世界有身份/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第六单元/第26课-数字世界有身份/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第30课-系统安全需升级",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第六单元/第30课-系统安全需升级",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第六单元/第30课-系统安全需升级/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-发送.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第六单元/第30课-系统安全需升级/学习活动2-发送.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-接收.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第六单元/第30课-系统安全需升级/学习活动2-接收.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第17课-物联数据需采集",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第17课-物联数据需采集",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第17课-物联数据需采集/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第17课-物联数据需采集/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第19课-数据呈现可视化",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第19课-数据呈现可视化",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升——获取土壤湿度数据.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第19课-数据呈现可视化/拓展与提升——获取土壤湿度数据.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第20课-反馈控制有算法",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第20课-反馈控制有算法",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第20课-反馈控制有算法/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第20课-反馈控制有算法/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序/第四单元/第20课-反馈控制有算法/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "图形化程序2.0",
+        "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第3课-环境数据要感知",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第3课-环境数据要感知",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第3课-环境数据要感知/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第3课-环境数据要感知/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第4课-物物相连有价值",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第4课-物物相连有价值",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第4课-物物相连有价值/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第4课-物物相连有价值/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第5课-物联功能趣体验",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第5课-物联功能趣体验",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第5课-物联功能趣体验/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第一单元/第5课-物联功能趣体验/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第12课-刷卡开锁易实现",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第12课-刷卡开锁易实现",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第12课-刷卡开锁易实现/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第12课-刷卡开锁易实现/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第12课-刷卡开锁易实现/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第13课-门铃通知即时到",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第13课-门铃通知即时到",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2-任务1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第13课-门铃通知即时到/学习活动2-任务1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-任务2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第13课-门铃通知即时到/学习活动2-任务2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第14课-远程控制更便捷",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第14课-远程控制更便捷",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2-任务1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第14课-远程控制更便捷/学习活动2-任务1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-任务2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第14课-远程控制更便捷/学习活动2-任务2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第15课-面容钥匙显智能",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第15课-面容钥匙显智能",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第三单元/第15课-面容钥匙显智能/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第10课-物物互通有新径",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第10课-物物互通有新径",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第10课-物物互通有新径/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第7课-电子标签我揭秘",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第7课-电子标签我揭秘",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第7课-电子标签我揭秘/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第7课-电子标签我揭秘/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第8课-巧用蓝牙做工具",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第8课-巧用蓝牙做工具",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第8课-巧用蓝牙做工具/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第9课-互联协议仍沿用",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第9课-互联协议仍沿用",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第二单元/第9课-互联协议仍沿用/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第21课-文物保护新手段",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第21课-文物保护新手段",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第21课-文物保护新手段/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第22课-健康生活新设备",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第22课-健康生活新设备",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3-反馈.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第22课-健康生活新设备/学习活动3-反馈.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3-测量.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第22课-健康生活新设备/学习活动3-测量.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第23课-医疗设施新功能",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第23课-医疗设施新功能",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3-预警信息发送端.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第23课-医疗设施新功能/学习活动3-预警信息发送端.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3-预警信息接收端.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第23课-医疗设施新功能/学习活动3-预警信息接收端.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第24课-农业生产新模式",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第24课-农业生产新模式",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第24课-农业生产新模式/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第25课-学习探究新工具",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第25课-学习探究新工具",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第五单元/第25课-学习探究新工具/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第六单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第六单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第26课-数字世界有身份",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第六单元/第26课-数字世界有身份",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第六单元/第26课-数字世界有身份/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第六单元/第26课-数字世界有身份/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第30课-系统安全需升级",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第六单元/第30课-系统安全需升级",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第六单元/第30课-系统安全需升级/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-发送.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第六单元/第30课-系统安全需升级/学习活动2-发送.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2-接收.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第六单元/第30课-系统安全需升级/学习活动2-接收.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第17课-物联数据需采集",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第17课-物联数据需采集",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第17课-物联数据需采集/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第17课-物联数据需采集/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第19课-数据呈现可视化",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第19课-数据呈现可视化",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升——获取土壤湿度数据.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第19课-数据呈现可视化/拓展与提升——获取土壤湿度数据.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第20课-反馈控制有算法",
+                "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第20课-反馈控制有算法",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第20课-反馈控制有算法/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第20课-反馈控制有算法/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南八年级代码/图形化程序2.0/第四单元/第20课-反馈控制有算法/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "义教教学指南六年级代码",
+    "path": "textbook_cases/义教教学指南六年级代码",
+    "type": "directory",
+    "children": [
+      {
+        "name": "图形化程序",
+        "path": "textbook_cases/义教教学指南六年级代码/图形化程序",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第2课-一分为二开与关",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第一单元/第2课-一分为二开与关",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第一单元/第2课-一分为二开与关/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第3课-我是小小控制员",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第一单元/第3课-我是小小控制员",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第一单元/第3课-我是小小控制员/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第4课-输入输出与计算",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第一单元/第4课-输入输出与计算",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第一单元/第4课-输入输出与计算/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第七单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第24课-自动熄灭转向灯",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第24课-自动熄灭转向灯",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第24课-自动熄灭转向灯/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第25课-安全带未系提醒",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第25课-安全带未系提醒",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第25课-安全带未系提醒/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第25课-安全带未系提醒/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第26课-倒车防撞请注意",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第26课-倒车防撞请注意",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第26课-倒车防撞请注意/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第26课-倒车防撞请注意/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第27课-定速巡航的控制",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第27课-定速巡航的控制",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第七单元/第27课-定速巡航的控制/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第10课-开环控制应用广",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元/第10课-开环控制应用广",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元/第10课-开环控制应用广/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第11课-通过反馈知效果",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元/第11课-通过反馈知效果",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元/第11课-通过反馈知效果/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第9课-从人工到自动化",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元/第9课-从人工到自动化",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升-自动循迹机器人.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元/第9课-从人工到自动化/拓展与提升-自动循迹机器人.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升-遥控小车-小车端.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元/第9课-从人工到自动化/拓展与提升-遥控小车-小车端.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升-遥控小车-遥控端.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第三单元/第9课-从人工到自动化/拓展与提升-遥控小车-遥控端.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第5课-连续变化的数据",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第二单元/第5课-连续变化的数据",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第二单元/第5课-连续变化的数据/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第7课-开关量的与运算",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第二单元/第7课-开关量的与运算",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第二单元/第7课-开关量的与运算/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第18课-土壤湿度控制好",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第五单元/第18课-土壤湿度控制好",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第五单元/第18课-土壤湿度控制好/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第五单元/第18课-土壤湿度控制好/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第19课-光照温度要适宜",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第五单元/第19课-光照温度要适宜",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第五单元/第19课-光照温度要适宜/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第五单元/第19课-光照温度要适宜/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第五单元/第19课-光照温度要适宜/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第六单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第20课-找找电梯子系统",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元/第20课-找找电梯子系统",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元/第20课-找找电梯子系统/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第21课-到达指定的楼层",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元/第21课-到达指定的楼层",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元/第21课-到达指定的楼层/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第22课-电梯门的开与关",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元/第22课-电梯门的开与关",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元/第22课-电梯门的开与关/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第23课-如果超载电梯停",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元/第23课-如果超载电梯停",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第六单元/第23课-如果超载电梯停/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第13课-控制系统有特点",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第四单元/第13课-控制系统有特点",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第四单元/第13课-控制系统有特点/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第15课-模块组装很灵活",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第四单元/第15课-模块组装很灵活",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序/第四单元/第15课-模块组装很灵活/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "图形化程序2.0",
+        "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第2课-一分为二开与关",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第一单元/第2课-一分为二开与关",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第一单元/第2课-一分为二开与关/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第3课-我是小小控制员",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第一单元/第3课-我是小小控制员",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第一单元/第3课-我是小小控制员/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第4课-输入输出与计算",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第一单元/第4课-输入输出与计算",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第一单元/第4课-输入输出与计算/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第七单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第24课-自动熄灭转向灯",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第24课-自动熄灭转向灯",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第24课-自动熄灭转向灯/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第25课-安全带未系提醒",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第25课-安全带未系提醒",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第25课-安全带未系提醒/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第25课-安全带未系提醒/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第26课-倒车防撞请注意",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第26课-倒车防撞请注意",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第26课-倒车防撞请注意/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第26课-倒车防撞请注意/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第27课-定速巡航的控制",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第27课-定速巡航的控制",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第七单元/第27课-定速巡航的控制/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第10课-开环控制应用广",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元/第10课-开环控制应用广",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元/第10课-开环控制应用广/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第11课-通过反馈知效果",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元/第11课-通过反馈知效果",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元/第11课-通过反馈知效果/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第9课-从人工到自动化",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元/第9课-从人工到自动化",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升-自动循迹机器人.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元/第9课-从人工到自动化/拓展与提升-自动循迹机器人.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升-遥控小车-小车端.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元/第9课-从人工到自动化/拓展与提升-遥控小车-小车端.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升-遥控小车-遥控端.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第三单元/第9课-从人工到自动化/拓展与提升-遥控小车-遥控端.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第5课-连续变化的数据",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第二单元/第5课-连续变化的数据",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第二单元/第5课-连续变化的数据/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第7课-开关量的与运算",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第二单元/第7课-开关量的与运算",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第二单元/第7课-开关量的与运算/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第18课-土壤湿度控制好",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第五单元/第18课-土壤湿度控制好",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第五单元/第18课-土壤湿度控制好/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第五单元/第18课-土壤湿度控制好/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第19课-光照温度要适宜",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第五单元/第19课-光照温度要适宜",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动1.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第五单元/第19课-光照温度要适宜/学习活动1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第五单元/第19课-光照温度要适宜/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第五单元/第19课-光照温度要适宜/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第六单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第20课-找找电梯子系统",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元/第20课-找找电梯子系统",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "拓展与提升.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元/第20课-找找电梯子系统/拓展与提升.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第21课-到达指定的楼层",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元/第21课-到达指定的楼层",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元/第21课-到达指定的楼层/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第22课-电梯门的开与关",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元/第22课-电梯门的开与关",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元/第22课-电梯门的开与关/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第23课-如果超载电梯停",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元/第23课-如果超载电梯停",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第六单元/第23课-如果超载电梯停/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第13课-控制系统有特点",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第四单元/第13课-控制系统有特点",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动3.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第四单元/第13课-控制系统有特点/学习活动3.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第15课-模块组装很灵活",
+                "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第四单元/第15课-模块组装很灵活",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "学习活动2.mxml",
+                    "path": "textbook_cases/义教教学指南六年级代码/图形化程序2.0/第四单元/第15课-模块组装很灵活/学习活动2.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "清华版信息科技A版八上",
+    "path": "textbook_cases/清华版信息科技A版八上",
+    "type": "directory",
+    "children": [
+      {
+        "name": "清华版信息科技A版八上2.0",
+        "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0",
+        "type": "directory",
+        "children": [
+          {
+            "name": "pyboardctl-0.6.0-py3-none-any.whl",
+            "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/pyboardctl-0.6.0-py3-none-any.whl",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "安装.txt",
+            "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/安装.txt",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第2节-物联网的终端设备",
+                "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第2节-物联网的终端设备",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "pyboardctl 库的IO.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第2节-物联网的终端设备/pyboardctl 库的IO.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "“块语言”编程.mxml",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第2节-物联网的终端设备/“块语言”编程.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "控制智能终端.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第2节-物联网的终端设备/控制智能终端.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "纯文本编程.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第2节-物联网的终端设备/纯文本编程.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第3节-物联网的感知",
+                "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第3节-物联网的感知",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "二维码.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第3节-物联网的感知/二维码.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "实践活动3.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第3节-物联网的感知/实践活动3.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "数字量传感器.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第3节-物联网的感知/数字量传感器.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "模拟量传感器.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第3节-物联网的感知/模拟量传感器.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第4节-物联网的通信",
+                "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第4节-物联网的通信",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "HTTP协议.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第4节-物联网的通信/HTTP协议.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "体验活动2.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第4节-物联网的通信/体验活动2.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第5节-物联网的控制",
+                "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第5节-物联网的控制",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "image.png",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第5节-物联网的控制/image.png",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "LED.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第5节-物联网的控制/LED.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "声音模块.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第5节-物联网的控制/声音模块.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "显示屏.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第5节-物联网的控制/显示屏.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "继电器.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第5节-物联网的控制/继电器.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "舵机.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第5节-物联网的控制/舵机.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第6节-物联网系统的搭建",
+                "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第6节-物联网系统的搭建",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "体验活动.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第6节-物联网系统的搭建/体验活动.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "实践活动.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第6节-物联网系统的搭建/实践活动.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "消息的发送.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第6节-物联网系统的搭建/消息的发送.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "消息的订阅.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第一单元/第6节-物联网系统的搭建/消息的订阅.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第2节-数据的采集和整理",
+                "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第2节-数据的采集和整理",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "实践活动1.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第2节-数据的采集和整理/实践活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "网络爬虫采集天气.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第2节-数据的采集和整理/网络爬虫采集天气.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第4节-数据的可视化",
+                "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第4节-数据的可视化",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "实践活动1.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第4节-数据的可视化/实践活动1.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "绘制散点图.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第4节-数据的可视化/绘制散点图.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "绘制柱状图.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第4节-数据的可视化/绘制柱状图.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "绘制正弦曲线图.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第4节-数据的可视化/绘制正弦曲线图.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "绘制线形图.py",
+                    "path": "textbook_cases/清华版信息科技A版八上/清华版信息科技A版八上2.0/第二单元/第4节-数据的可视化/绘制线形图.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "第一单元",
+        "path": "textbook_cases/清华版信息科技A版八上/第一单元",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第2节-物联网的终端设备",
+            "path": "textbook_cases/清华版信息科技A版八上/第一单元/第2节-物联网的终端设备",
+            "type": "directory",
+            "children": [
+              {
+                "name": "pinpong 库的IO.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第2节-物联网的终端设备/pinpong 库的IO.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "“块语言”编程.mxml",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第2节-物联网的终端设备/“块语言”编程.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "控制智能终端.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第2节-物联网的终端设备/控制智能终端.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "纯文本编程.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第2节-物联网的终端设备/纯文本编程.py",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第3节-物联网的感知",
+            "path": "textbook_cases/清华版信息科技A版八上/第一单元/第3节-物联网的感知",
+            "type": "directory",
+            "children": [
+              {
+                "name": "二维码.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第3节-物联网的感知/二维码.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "实践活动3.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第3节-物联网的感知/实践活动3.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "数字量传感器.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第3节-物联网的感知/数字量传感器.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "模拟量传感器.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第3节-物联网的感知/模拟量传感器.py",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第4节-物联网的通信",
+            "path": "textbook_cases/清华版信息科技A版八上/第一单元/第4节-物联网的通信",
+            "type": "directory",
+            "children": [
+              {
+                "name": "HTTP协议.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第4节-物联网的通信/HTTP协议.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "体验活动2.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第4节-物联网的通信/体验活动2.py",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第5节-物联网的控制",
+            "path": "textbook_cases/清华版信息科技A版八上/第一单元/第5节-物联网的控制",
+            "type": "directory",
+            "children": [
+              {
+                "name": "image.png",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第5节-物联网的控制/image.png",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "LED.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第5节-物联网的控制/LED.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "声音模块.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第5节-物联网的控制/声音模块.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "显示屏.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第5节-物联网的控制/显示屏.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "继电器.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第5节-物联网的控制/继电器.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "舵机.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第5节-物联网的控制/舵机.py",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第6节-物联网系统的搭建",
+            "path": "textbook_cases/清华版信息科技A版八上/第一单元/第6节-物联网系统的搭建",
+            "type": "directory",
+            "children": [
+              {
+                "name": "体验活动.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第6节-物联网系统的搭建/体验活动.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "实践活动.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第6节-物联网系统的搭建/实践活动.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "消息的发送.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第6节-物联网系统的搭建/消息的发送.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "消息的订阅.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第一单元/第6节-物联网系统的搭建/消息的订阅.py",
+                "type": "file",
+                "children": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "第二单元",
+        "path": "textbook_cases/清华版信息科技A版八上/第二单元",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第2节-数据的采集和整理",
+            "path": "textbook_cases/清华版信息科技A版八上/第二单元/第2节-数据的采集和整理",
+            "type": "directory",
+            "children": [
+              {
+                "name": "实践活动1.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第二单元/第2节-数据的采集和整理/实践活动1.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "网络爬虫采集天气.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第二单元/第2节-数据的采集和整理/网络爬虫采集天气.py",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第4节-数据的可视化",
+            "path": "textbook_cases/清华版信息科技A版八上/第二单元/第4节-数据的可视化",
+            "type": "directory",
+            "children": [
+              {
+                "name": "实践活动1.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第二单元/第4节-数据的可视化/实践活动1.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "绘制散点图.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第二单元/第4节-数据的可视化/绘制散点图.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "绘制柱状图.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第二单元/第4节-数据的可视化/绘制柱状图.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "绘制正弦曲线图.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第二单元/第4节-数据的可视化/绘制正弦曲线图.py",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "绘制线形图.py",
+                "path": "textbook_cases/清华版信息科技A版八上/第二单元/第4节-数据的可视化/绘制线形图.py",
+                "type": "file",
+                "children": null
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "湖南教育出版社信息科技",
+    "path": "textbook_cases/湖南教育出版社信息科技",
+    "type": "directory",
+    "children": [
+      {
+        "name": "八年级上册",
+        "path": "textbook_cases/湖南教育出版社信息科技/八年级上册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第三课",
+                "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元/第三课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "数字量传感器.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元/第三课/数字量传感器.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "模拟量传感器.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元/第三课/模拟量传感器.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第二课",
+                "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元/第二课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "pinpong 库的IO引脚控制.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元/第二课/pinpong 库的IO引脚控制.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "“块语言”编程.mxml",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元/第二课/“块语言”编程.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "用python程序控制智能终端.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元/第二课/用python程序控制智能终端.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "纯文本编程.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第一单元/第二课/纯文本编程.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第二课",
+                "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第三单元/第二课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "智能花盆.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第三单元/第二课/智能花盆.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "检测课桌上的光照强度.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第三单元/第二课/检测课桌上的光照强度.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第一课",
+                "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第一课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "TinyWebIO服务器.mxml",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第一课/TinyWebIO服务器.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "扩展MQTT协议通信.mxml",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第一课/扩展MQTT协议通信.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第三课",
+                "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第三课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "MQTT消息的发送与接收.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第三课/MQTT消息的发送与接收.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "将消息存入字典变量.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第三课/将消息存入字典变量.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第二课",
+                "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第二课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "LED的连接和编程.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第二课/LED的连接和编程.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "声音模块的连接和编程.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第二课/声音模块的连接和编程.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "探索-蜂鸣器演奏乐曲.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第二课/探索-蜂鸣器演奏乐曲.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "显示屏的连接和编程.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第二课/显示屏的连接和编程.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "继电器的连接和编程.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第二课/继电器的连接和编程.py",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "舵机的连接和编程.py",
+                    "path": "textbook_cases/湖南教育出版社信息科技/八年级上册/第二单元/第二课/舵机的连接和编程.py",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "六年级上册",
+        "path": "textbook_cases/湖南教育出版社信息科技/六年级上册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第1课 灯的开与关.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第一单元/第1课 灯的开与关.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第2课 声控灯.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第一单元/第2课 声控灯.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第2课 获取声音值.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第一单元/第2课 获取声音值.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第3课 噪声提醒装置.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第一单元/第3课 噪声提醒装置.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第3课 输出噪声参数值.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第一单元/第3课 输出噪声参数值.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第4课 楼道信号灯.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第一单元/第4课 楼道信号灯.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第1课 温控排风扇.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第三单元/第1课 温控排风扇.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第2课 感应垃圾桶.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第三单元/第2课 感应垃圾桶.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第3课 坐姿提醒器.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第三单元/第3课 坐姿提醒器.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第4课 智能灯光系统.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第三单元/第4课 智能灯光系统.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第1课 彩色灯光系统.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第二单元/第1课 彩色灯光系统.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第2课 环境监测装置.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第二单元/第2课 环境监测装置.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第3课 翻页功能.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第二单元/第3课 翻页功能.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第4课 单人抢答器.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第二单元/第4课 单人抢答器.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第4课 双人抢答器.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级上册/第二单元/第4课 双人抢答器.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "六年级下册",
+        "path": "textbook_cases/湖南教育出版社信息科技/六年级下册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第1课 红绿灯系统.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第一单元/第1课 红绿灯系统.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第2课 植物生长提醒.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第一单元/第2课 植物生长提醒.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第4课 测量土壤湿度.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第一单元/第4课 测量土壤湿度.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第4课 自控植物园.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第一单元/第4课 自控植物园.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第1课 自动窗帘系统.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第二单元/第1课 自动窗帘系统.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第2课 自动调节音量.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第二单元/第2课 自动调节音量.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第4课 人脸识别.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第二单元/第4课 人脸识别.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "第4课 智能家居.mxml",
+                "path": "textbook_cases/湖南教育出版社信息科技/六年级下册/第二单元/第4课 智能家居.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "湘科版信息科技",
+    "path": "textbook_cases/湘科版信息科技",
+    "type": "directory",
+    "children": [
+      {
+        "name": "八年级上册",
+        "path": "textbook_cases/湘科版信息科技/八年级上册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "单元主题三",
+            "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题三",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题三/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "发布控制指令 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题三/活动三/发布控制指令 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "发布植物环境数据 主控板A.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题三/活动三/发布植物环境数据 主控板A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "接收控制指令 主控板A.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题三/活动三/接收控制指令 主控板A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "接收植物环境数据 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题三/活动三/接收植物环境数据 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题三/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "采集植物环境数据.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题三/活动二/采集植物环境数据.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题二",
+            "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "体验磁场传感器.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动一/体验磁场传感器.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "读取光线强度.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动一/读取光线强度.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "从互联网获取信息.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动三/从互联网获取信息.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "远程采集数据 主控板A.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动三/远程采集数据 主控板A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "远程采集数据 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动三/远程采集数据 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "信息生成二维码.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动二/信息生成二维码.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动四",
+                "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动四",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "从主题接收消息 主控板A.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动四/从主题接收消息 主控板A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "从主题接收消息 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题二/活动四/从主题接收消息 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题四",
+            "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题四",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题四/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "收集加速度强度进行数据筛选.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题四/活动三/收集加速度强度进行数据筛选.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题四/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "运用物联网采集健康大数据.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级上册/单元主题四/活动二/运用物联网采集健康大数据.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "八年级下册",
+        "path": "textbook_cases/湘科版信息科技/八年级下册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "单元主题七",
+            "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题七",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题七/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "卫星定位功能.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题七/活动一/卫星定位功能.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题七/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "智能货架自动售货.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题七/活动三/智能货架自动售货.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题七/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "对照明能耗的监测计算.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题七/活动二/对照明能耗的监测计算.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题五",
+            "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题五",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题五/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "人脸识别远程开门 主控板A.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题五/活动三/人脸识别远程开门 主控板A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "人脸识别远程开门 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题五/活动三/人脸识别远程开门 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题五/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "语音识别远程控制 主控板A.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题五/活动二/语音识别远程控制 主控板A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "语音识别远程控制 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题五/活动二/语音识别远程控制 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题八",
+            "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "厨师端.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动一/厨师端.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "学生端.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动一/学生端.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "山体滑坡自动监测 发送端.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动三/山体滑坡自动监测 发送端.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "山体滑坡自动监测 接收端.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动三/山体滑坡自动监测 接收端.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "智能停车场 发送端.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动二/智能停车场 发送端.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "智能停车场 接收端.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题八/活动二/智能停车场 接收端.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题六",
+            "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "远程求助 主控板A.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动一/远程求助 主控板A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "远程求助 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动一/远程求助 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "三轴加速度传感器数值.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动三/三轴加速度传感器数值.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "跌倒自动远程求助 主控板A.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动三/跌倒自动远程求助 主控板A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "跌倒自动远程求助 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动三/跌倒自动远程求助 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "多人远程求助 主控板A1.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动二/多人远程求助 主控板A1.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "多人远程求助 主控板A2.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动二/多人远程求助 主控板A2.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "多人远程求助 主控板B.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动二/多人远程求助 主控板B.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "多人远程求助 主控板C.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动二/多人远程求助 主控板C.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "多人远程求助 主控板D.mxml",
+                    "path": "textbook_cases/湘科版信息科技/八年级下册/单元主题六/活动二/多人远程求助 主控板D.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "六年级上册",
+        "path": "textbook_cases/湘科版信息科技/六年级上册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "单元主题三",
+            "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "制作光控灯.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动一/制作光控灯.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "读取光线传感器数值.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动一/读取光线传感器数值.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "节能风扇.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动三/节能风扇.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "读取温度值.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动三/读取温度值.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "制作声光控灯.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动二/制作声光控灯.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "读取声音值.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题三/活动二/读取声音值.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题二",
+            "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题二",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题二/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "点亮屏幕.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题二/活动一/点亮屏幕.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题二/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "时间提醒器.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题二/活动二/时间提醒器.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "模拟洗衣机控制过程.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题二/活动二/模拟洗衣机控制过程.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题四",
+            "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "制作走马灯.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四/活动一/制作走马灯.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "主控板A-灯光秀.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四/活动三/主控板A-灯光秀.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "主控板B-灯光秀.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四/活动三/主控板B-灯光秀.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "声光贺卡.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四/活动二/声光贺卡.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "声音控制LED灯闪烁.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级上册/单元主题四/活动二/声音控制LED灯闪烁.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "六年级下册",
+        "path": "textbook_cases/湘科版信息科技/六年级下册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "单元主题七",
+            "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "控制小车直行.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七/活动一/控制小车直行.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "红灯自动停车.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七/活动一/红灯自动停车.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "小车巡线.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七/活动三/小车巡线.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "小车转弯.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七/活动二/小车转弯.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "自动避障.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题七/活动二/自动避障.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题五",
+            "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "可调色温护眼灯.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动一/可调色温护眼灯.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "护眼灯自动调节亮度.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动一/护眼灯自动调节亮度.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "加速度传感器强度值.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动三/加速度传感器强度值.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "户外活动监控器.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动三/户外活动监控器.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "测量室外户外光线.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动三/测量室外户外光线.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "坐姿监控器.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动二/坐姿监控器.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "超声波测距.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题五/活动二/超声波测距.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题八",
+            "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题八",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题八/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "乙.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题八/活动一/乙.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "甲.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题八/活动一/甲.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题八/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "垃圾桶.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题八/活动二/垃圾桶.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "单元主题六",
+            "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题六",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动一",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题六/活动一",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "定时自动投喂器.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题六/活动一/定时自动投喂器.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "按量自动投喂器.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题六/活动一/按量自动投喂器.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动三",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题六/活动三",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "自动孵蛋箱.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题六/活动三/自动孵蛋箱.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "活动二",
+                "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题六/活动二",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "电子围栏系统.mxml",
+                    "path": "textbook_cases/湘科版信息科技/六年级下册/单元主题六/活动二/电子围栏系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "电子工业出版社信息科技",
+    "path": "textbook_cases/电子工业出版社信息科技",
+    "type": "directory",
+    "children": [
+      {
+        "name": "八年级上册",
+        "path": "textbook_cases/电子工业出版社信息科技/八年级上册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元 物联网与互联网",
+            "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第一单元 物联网与互联网",
+            "type": "directory",
+            "children": [
+              {
+                "name": "1.3 城市天气预报员",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第一单元 物联网与互联网/1.3 城市天气预报员",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "获取并显示天气实况.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第一单元 物联网与互联网/1.3 城市天气预报员/获取并显示天气实况.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "获取并显示明天天气预报.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第一单元 物联网与互联网/1.3 城市天气预报员/获取并显示明天天气预报.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第三单元 物联网的关键技术",
+            "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术",
+            "type": "directory",
+            "children": [
+              {
+                "name": "3.1 传感器与检测技术",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.1 传感器与检测技术",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "传感器检测功能的应用.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.1 传感器与检测技术/传感器检测功能的应用.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "体验传感器的数据采集.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.1 传感器与检测技术/体验传感器的数据采集.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "3.2 标识与定位技术",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.2 标识与定位技术",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "模拟用RFID射频卡开门.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.2 标识与定位技术/模拟用RFID射频卡开门.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "获取卡号信息.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.2 标识与定位技术/获取卡号信息.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "3.3 物联网通信技术",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.3 物联网通信技术",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "发送光线数据.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.3 物联网通信技术/发送光线数据.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "接收光线数据.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.3 物联网通信技术/接收光线数据.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "获取智能开发板IP信息.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.3 物联网通信技术/获取智能开发板IP信息.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "3.4 智能控制技术",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.4 智能控制技术",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "模拟智能手环的远程提醒应用.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.4 智能控制技术/模拟智能手环的远程提醒应用.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "项目实施-模拟智能手环的远程吃药提醒应用.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第三单元 物联网的关键技术/3.4 智能控制技术/项目实施-模拟智能手环的远程吃药提醒应用.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元 物联网的基本原理",
+            "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第二单元 物联网的基本原理",
+            "type": "directory",
+            "children": [
+              {
+                "name": "2.2 制作简易噪声检测系统模型",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第二单元 物联网的基本原理/2.2 制作简易噪声检测系统模型",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "简易噪声监测系统模型的应用层.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第二单元 物联网的基本原理/2.2 制作简易噪声检测系统模型/简易噪声监测系统模型的应用层.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "简易噪声监测系统模型的感知层.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第二单元 物联网的基本原理/2.2 制作简易噪声检测系统模型/简易噪声监测系统模型的感知层.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "简易噪声监测系统模型的网络层.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第二单元 物联网的基本原理/2.2 制作简易噪声检测系统模型/简易噪声监测系统模型的网络层.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元 模拟实现物联网应用系统",
+            "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第四单元 模拟实现物联网应用系统",
+            "type": "directory",
+            "children": [
+              {
+                "name": "4.2 模拟停车场自动收费系统的搭建与调试",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第四单元 模拟实现物联网应用系统/4.2 模拟停车场自动收费系统的搭建与调试",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "停车场自动收费系统.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级上册/第四单元 模拟实现物联网应用系统/4.2 模拟停车场自动收费系统的搭建与调试/停车场自动收费系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "跨学科主题学习",
+            "path": "textbook_cases/电子工业出版社信息科技/八年级上册/跨学科主题学习",
+            "type": "directory",
+            "children": [
+              {
+                "name": "活动2 获取气象数据.mxml",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/跨学科主题学习/活动2 获取气象数据.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "活动3 气象站数据采集测试.mxml",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/跨学科主题学习/活动3 气象站数据采集测试.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "活动4 汇总数据到物联网平台.mxml",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级上册/跨学科主题学习/活动4 汇总数据到物联网平台.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "八年级下册",
+        "path": "textbook_cases/电子工业出版社信息科技/八年级下册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元 搭建智能养花系统",
+            "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统",
+            "type": "directory",
+            "children": [
+              {
+                "name": "1.1 班级智能养花感测系统",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.1 班级智能养花感测系统",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "感测装置预警信号.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.1 班级智能养花感测系统/感测装置预警信号.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "采集盆栽土壤湿度.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.1 班级智能养花感测系统/采集盆栽土壤湿度.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "1.2 班级智能养花服务平台",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.2 班级智能养花服务平台",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "发送盆栽土壤湿度数据.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.2 班级智能养花服务平台/发送盆栽土壤湿度数据.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "发送预警信号（优化后程序）.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.2 班级智能养花服务平台/发送预警信号（优化后程序）.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "缺水时向MQTT服务器发送预警信号.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.2 班级智能养花服务平台/缺水时向MQTT服务器发送预警信号.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "1.3 班级智能养花控制系统",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.3 班级智能养花控制系统",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "智能养花控制水泵.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.3 班级智能养花控制系统/智能养花控制水泵.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "用AB按键控制水泵开关.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.3 班级智能养花控制系统/用AB按键控制水泵开关.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "1.4 智能养花与数据分析",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.4 智能养花与数据分析",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "温度与用水量的数据分析.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.4 智能养花与数据分析/温度与用水量的数据分析.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "预测高温时盆栽用水量.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第一单元 搭建智能养花系统/1.4 智能养花与数据分析/预测高温时盆栽用水量.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元 搭建小型家居安防系统",
+            "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统",
+            "type": "directory",
+            "children": [
+              {
+                "name": "2.2 居家模式的门窗联动报警装置",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.2 居家模式的门窗联动报警装置",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "开启AP模式.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.2 居家模式的门窗联动报警装置/开启AP模式.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "板1 AP模式.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.2 居家模式的门窗联动报警装置/板1 AP模式.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "板2 AP模式.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.2 居家模式的门窗联动报警装置/板2 AP模式.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "模拟报警系统预警.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.2 居家模式的门窗联动报警装置/模拟报警系统预警.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "门磁开关感测装置.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.2 居家模式的门窗联动报警装置/门磁开关感测装置.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "2.3 离家模式的远程家居安防系统",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.3 离家模式的远程家居安防系统",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "远程报警系统.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.3 离家模式的远程家居安防系统/远程报警系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "2.4 人脸识别的家居安防应用",
+                "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.4 人脸识别的家居安防应用",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "AI摄像头人脸识别.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.4 人脸识别的家居安防应用/AI摄像头人脸识别.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "AI摄像头记录人脸.mxml",
+                    "path": "textbook_cases/电子工业出版社信息科技/八年级下册/第二单元 搭建小型家居安防系统/2.4 人脸识别的家居安防应用/AI摄像头记录人脸.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "苏科版信息科技",
+    "path": "textbook_cases/苏科版信息科技",
+    "type": "directory",
+    "children": [
+      {
+        "name": "八年级上册",
+        "path": "textbook_cases/苏科版信息科技/八年级上册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第三单元",
+            "path": "textbook_cases/苏科版信息科技/八年级上册/第三单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "探索2 物联网中的近距离数据传输",
+                "path": "textbook_cases/苏科版信息科技/八年级上册/第三单元/探索2 物联网中的近距离数据传输",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "体验智能开发板连接Wi-Fi.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级上册/第三单元/探索2 物联网中的近距离数据传输/体验智能开发板连接Wi-Fi.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "探究蓝牙的数据传输距离——蓝牙主机程序.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级上册/第三单元/探索2 物联网中的近距离数据传输/探究蓝牙的数据传输距离——蓝牙主机程序.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "探究蓝牙的数据传输距离——蓝牙从机程序.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级上册/第三单元/探索2 物联网中的近距离数据传输/探究蓝牙的数据传输距离——蓝牙从机程序.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/苏科版信息科技/八年级上册/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "探索1 物联网的传感技术",
+                "path": "textbook_cases/苏科版信息科技/八年级上册/第二单元/探索1 物联网的传感技术",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "超声波传感器测距程序.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级上册/第二单元/探索1 物联网的传感技术/超声波传感器测距程序.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "采集环境声音数据程序.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级上册/第二单元/探索1 物联网的传感技术/采集环境声音数据程序.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "探索2 物联网的识别技术",
+                "path": "textbook_cases/苏科版信息科技/八年级上册/第二单元/探索2 物联网的识别技术",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "模拟公交卡的充值和扣费过程.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级上册/第二单元/探索2 物联网的识别技术/模拟公交卡的充值和扣费过程.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "八年级下册",
+        "path": "textbook_cases/苏科版信息科技/八年级下册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/苏科版信息科技/八年级下册/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "探索2 简易物联系统搭建",
+                "path": "textbook_cases/苏科版信息科技/八年级下册/第五单元/探索2 简易物联系统搭建",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "实现场馆温湿度调节.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级下册/第五单元/探索2 简易物联系统搭建/实现场馆温湿度调节.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "模拟场馆人数控制-出入口.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级下册/第五单元/探索2 简易物联系统搭建/模拟场馆人数控制-出入口.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/苏科版信息科技/八年级下册/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "探索1 物联网系统原型的搭建",
+                "path": "textbook_cases/苏科版信息科技/八年级下册/第四单元/探索1 物联网系统原型的搭建",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "搭建远程控制多盏路灯系统原型A.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级下册/第四单元/探索1 物联网系统原型的搭建/搭建远程控制多盏路灯系统原型A.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "搭建远程控制多盏路灯系统原型B.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级下册/第四单元/探索1 物联网系统原型的搭建/搭建远程控制多盏路灯系统原型B.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "模拟单盏路灯的智能控制程序.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级下册/第四单元/探索1 物联网系统原型的搭建/模拟单盏路灯的智能控制程序.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "模拟远程控制单盏智能路灯系统.mxml",
+                    "path": "textbook_cases/苏科版信息科技/八年级下册/第四单元/探索1 物联网系统原型的搭建/模拟远程控制单盏智能路灯系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "六年级上册",
+        "path": "textbook_cases/苏科版信息科技/六年级上册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第一单元",
+            "path": "textbook_cases/苏科版信息科技/六年级上册/第一单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "光照传感器当前取值.mxml",
+                "path": "textbook_cases/苏科版信息科技/六年级上册/第一单元/光照传感器当前取值.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "设计一个光控程序.mxml",
+                "path": "textbook_cases/苏科版信息科技/六年级上册/第一单元/设计一个光控程序.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第二单元",
+            "path": "textbook_cases/苏科版信息科技/六年级上册/第二单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "设计可调速电扇系统.mxml",
+                "path": "textbook_cases/苏科版信息科技/六年级上册/第二单元/设计可调速电扇系统.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "第四单元",
+            "path": "textbook_cases/苏科版信息科技/六年级上册/第四单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "ID卡识别程序.mxml",
+                "path": "textbook_cases/苏科版信息科技/六年级上册/第四单元/ID卡识别程序.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "人脸数据信息录入程序.mxml",
+                "path": "textbook_cases/苏科版信息科技/六年级上册/第四单元/人脸数据信息录入程序.mxml",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "设计刷卡和人脸识别门禁模拟系统.mxml",
+                "path": "textbook_cases/苏科版信息科技/六年级上册/第四单元/设计刷卡和人脸识别门禁模拟系统.mxml",
+                "type": "file",
+                "children": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "六年级下册",
+        "path": "textbook_cases/苏科版信息科技/六年级下册",
+        "type": "directory",
+        "children": [
+          {
+            "name": "第七单元",
+            "path": "textbook_cases/苏科版信息科技/六年级下册/第七单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第3课",
+                "path": "textbook_cases/苏科版信息科技/六年级下册/第七单元/第3课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "自动感应灯.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第七单元/第3课/自动感应灯.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第五单元",
+            "path": "textbook_cases/苏科版信息科技/六年级下册/第五单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第2课",
+                "path": "textbook_cases/苏科版信息科技/六年级下册/第五单元/第2课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "微型潜水泵手动启停控制.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第五单元/第2课/微型潜水泵手动启停控制.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第3课",
+                "path": "textbook_cases/苏科版信息科技/六年级下册/第五单元/第3课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "校园农植园自动通风模拟系统.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第五单元/第3课/校园农植园自动通风模拟系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第八单元",
+            "path": "textbook_cases/苏科版信息科技/六年级下册/第八单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第1课",
+                "path": "textbook_cases/苏科版信息科技/六年级下册/第八单元/第1课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "电子秤系统.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第八单元/第1课/电子秤系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第3课",
+                "path": "textbook_cases/苏科版信息科技/六年级下册/第八单元/第3课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "关闭太阳能电池板自动追光.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第八单元/第3课/关闭太阳能电池板自动追光.mxml",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "开启太阳能电池板自动追光.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第八单元/第3课/开启太阳能电池板自动追光.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "第六单元",
+            "path": "textbook_cases/苏科版信息科技/六年级下册/第六单元",
+            "type": "directory",
+            "children": [
+              {
+                "name": "第1课",
+                "path": "textbook_cases/苏科版信息科技/六年级下册/第六单元/第1课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "基于逻辑“与”关系的校园广播模拟系统.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第六单元/第1课/基于逻辑“与”关系的校园广播模拟系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第2课",
+                "path": "textbook_cases/苏科版信息科技/六年级下册/第六单元/第2课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "基于逻辑“或”关系的校园广播模拟系统.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第六单元/第2课/基于逻辑“或”关系的校园广播模拟系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "第3课",
+                "path": "textbook_cases/苏科版信息科技/六年级下册/第六单元/第3课",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "基于多种逻辑关系的校园广播模拟系统.mxml",
+                    "path": "textbook_cases/苏科版信息科技/六年级下册/第六单元/第3课/基于多种逻辑关系的校园广播模拟系统.mxml",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

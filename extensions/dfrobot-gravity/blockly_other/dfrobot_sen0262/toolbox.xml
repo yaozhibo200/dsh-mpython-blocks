@@ -1,0 +1,7 @@
+<category name="电流转电压传感器（SEN0262）" colour="#0087BD">
+    <block type="dfr_sen0262_update">
+      <field name="PIN">0</field>
+    </block>
+    <block type="dfr_sen0262_value"></block>
+    <block type="dfr_sen0262_raw"></block>
+</category>

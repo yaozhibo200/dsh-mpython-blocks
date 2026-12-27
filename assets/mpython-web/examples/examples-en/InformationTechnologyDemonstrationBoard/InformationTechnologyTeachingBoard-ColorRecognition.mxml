@@ -1,0 +1,55 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="I5GwI=BH(.(?oV/9[pBA" x="-262" y="-262">
+    <next>
+      <block type="process_control_AIcamera_uart_init" id="K|Wzu!Q8}m=t$bl_;gm)">
+        <next>
+          <block type="process_control_AIcamera_color_init" id="P1_T/:lJ[Sf=rgx4+_Kd">
+            <next>
+              <block type="process_control_AIcamera_add_color" id="0hnJLCjh+ja]_,4T:Y|y">
+                <value name="num">
+                  <block type="math_number" id="q$s0md.*~iP+Xn;a:b:x">
+                    <field name="NUM">1</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="TbNh5_LY~zj[sBh%Mx3t">
+                    <statement name="DO">
+                      <block type="mpython_AIcamera_color_recognize" id="!:L%twxn$1B.X0}NAMo8">
+                        <next>
+                          <block type="controls_if" id="ta$%zIXWP*K#8=J1F/[V">
+                            <value name="IF0">
+                              <block type="logic_compare" id="IV=EFOYM@lAlI.a$zzy3">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_color_result" id="SAvqW^hw0XVTkmS+A_(v"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_null" id="uXwAwNe33|AmZDrQk}9W"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="B}0VpM?RMf{VamB*F78A">
+                                <value name="TEXT">
+                                  <shadow type="text" id="gQI^A7UI@L+$L/vc-Lg0">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_color_result" id="[LI$1P*m-]*pZCN8Q[,8"></block>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

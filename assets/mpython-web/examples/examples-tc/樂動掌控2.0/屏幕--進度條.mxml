@@ -1,0 +1,172 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="(`na6RRLo@vldS)*fs:L">bar1</variable>
+    <variable id="j@jhBvrl30j1B,8Nlsar">val</variable>
+  </variables>
+  <block type="mpython_main" id="c0GbYyI9}nyv.hIEWT-)" x="-488" y="-887">
+    <next>
+      <block type="mpython_v3_gui_bg_color" id="o#ze*:==ByJ8Od~%M^(@">
+        <field name="color">#ffffff</field>
+        <next>
+          <block type="mpython_v3_gui_txt" id="a.j6Y5u:HgsS(,NIh_[n">
+            <field name="color">#000000</field>
+            <field name="wrap">False</field>
+            <value name="x">
+              <shadow type="math_number" id="OI==]BdGBerPU|1ogCxS">
+                <field name="NUM">120</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="Ki9{5kU^t*cTp+;249Z`">
+                <field name="NUM">120</field>
+              </shadow>
+            </value>
+            <value name="title">
+              <shadow type="text" id="~mTTfx+G$nBWTa#4C1zh">
+                <field name="TEXT">加载中...</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <shadow type="math_number" id="DQ=jhJ]$g}SVS9$s-~|`">
+                <field name="NUM">290</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_v3_gui_show" id="rmfRXY6+/?~df^pK7oRe">
+                <next>
+                  <block type="mpython_v3_gui_bar_init" id="C.mFdOE=+GqOC|9N,a|l">
+                    <value name="key">
+                      <block type="variables_get" id="D!dS]Lw`8txU0|5*hIa=">
+                        <field name="VAR" id="(`na6RRLo@vldS)*fs:L">bar1</field>
+                      </block>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id="n;z2!L_$?*RT2y(!P=7N">
+                        <field name="NUM">60</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="TCGaX{jb]8;DKe`JgA01">
+                        <field name="NUM">80</field>
+                      </shadow>
+                    </value>
+                    <value name="w">
+                      <shadow type="math_number" id="s2nGZ;0AOYJcY76!`|`$">
+                        <field name="NUM">200</field>
+                      </shadow>
+                    </value>
+                    <value name="h">
+                      <shadow type="math_number" id=".*(j!~l_c{i;t|2K!?cO">
+                        <field name="NUM">24</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_v3_gui_bar_set_range" id="Cheb~z:dv1LHMZwMW~/}">
+                        <value name="key">
+                          <block type="variables_get" id="-EMfap!5-cXca8)(F]9r">
+                            <field name="VAR" id="(`na6RRLo@vldS)*fs:L">bar1</field>
+                          </block>
+                        </value>
+                        <value name="min">
+                          <shadow type="math_number" id="6[j48ZzZ]#LHYa3u{Q@G">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                        <value name="max">
+                          <shadow type="math_number" id="BvUV{c1v7GN[FKlh1t^a">
+                            <field name="NUM">100</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="b_6M|Ym!,/oPwT$t%:r5">
+                            <field name="VAR" id="j@jhBvrl30j1B,8Nlsar">val</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="3TzhJvbhYINws6Lg(wxY">
+                                <field name="NUM">0</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="controls_repeat_forever" id="`-ZE36??nZDz`?#(`x)t">
+                                <statement name="DO">
+                                  <block type="controls_if" id="9RKB~WpY_wDI/K_g3=VM">
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="GA3;9f4JEH,y3AHV:q?z">
+                                        <field name="OP">GTE</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="!;SCxYg#4M47tF?*}2`|">
+                                            <field name="VAR" id="j@jhBvrl30j1B,8Nlsar">val</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="^z*8ofhF.Y2lJy6#6LN3">
+                                            <field name="NUM">100</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="variables_set" id="la~5?}ZMvBtT62{;$olA">
+                                        <field name="VAR" id="j@jhBvrl30j1B,8Nlsar">val</field>
+                                        <value name="VALUE">
+                                          <block type="math_number" id="dXiF[N5Pg3Yw`rjaWtWo">
+                                            <field name="NUM">0</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="math_change" id="OE?`a3*#Hmu}MQ=2DVo[">
+                                        <field name="VAR" id="j@jhBvrl30j1B,8Nlsar">val</field>
+                                        <value name="DELTA">
+                                          <shadow type="math_number" id="r;22W0zO!V:I8dFg}HL,">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_v3_gui_bar_set_val" id="n88Gn`48td_~8q}h66B/">
+                                            <value name="key">
+                                              <block type="variables_get" id="k*R3H!OVV|01rk1prD~c">
+                                                <field name="VAR" id="(`na6RRLo@vldS)*fs:L">bar1</field>
+                                              </block>
+                                            </value>
+                                            <value name="val">
+                                              <shadow type="math_number" id="vN6nnJVZ*5eq_fCjBd-t">
+                                                <field name="NUM">10</field>
+                                              </shadow>
+                                              <block type="variables_get" id="|xayw+?OPRXbPQSC?g/_">
+                                                <field name="VAR" id="j@jhBvrl30j1B,8Nlsar">val</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_sleep_ms" id="j#~cu!J]wJyazplphU?m">
+                                                <field name="ms_us">s</field>
+                                                <value name="duration">
+                                                  <shadow type="math_number" id="B$A[w$m4%~ky$rzSa.p4">
+                                                    <field name="NUM">0.05</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

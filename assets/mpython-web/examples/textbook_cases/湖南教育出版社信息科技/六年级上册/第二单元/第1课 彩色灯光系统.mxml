@@ -1,0 +1,361 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="6QC4,iafHmW7an30uZsn">time1</variable>
+    <variable id="OaXc#@)PH=Y](6*+|E`D">time2</variable>
+    <variable id="sw/QUeWqAC{c(qf]lFQC">shengyin</variable>
+    <variable id="YFUI,62#Ol,QFh/~L+}e">i</variable>
+  </variables>
+  <block type="mpython_main" id="cv.u@h7C8.8-IM_O!Du-" x="-87" y="-212">
+    <next>
+      <block type="variables_set" id="s`~$KDvmRP4s;oJ)v^Fd">
+        <field name="VAR" id="6QC4,iafHmW7an30uZsn">time1</field>
+        <value name="VALUE">
+          <block type="math_number" id="n1;9`?Np/Wjci5i/XQ2}">
+            <field name="NUM">5</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="a@S(|,1.oTl*$urIj1=G">
+            <field name="VAR" id="OaXc#@)PH=Y](6*+|E`D">time2</field>
+            <value name="VALUE">
+              <block type="math_number" id="+[ZAo55,Qb{J^2m,j.0E">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_neopixel_init" id="oR*nc.[Gfs^GUt*eeiL}">
+                <field name="neopixel_name">my_rgb</field>
+                <value name="analogP_IO">
+                  <shadow type="pwm_pin" id="g3zQhX=d$U:lh.gKFQWQ">
+                    <field name="pwm_pin">13</field>
+                  </shadow>
+                </value>
+                <value name="n">
+                  <shadow type="math_number" id="MfKtNA7zU-r;L8*j*%E]">
+                    <field name="NUM">7</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_neopixel_brightness" id="s__BS?,#50{QHu;rkE=}">
+                    <field name="neopixel_name">my_rgb</field>
+                    <value name="bright">
+                      <shadow type="math_number" id="Z/P6~OX.dE`OF`)9p?MC">
+                        <field name="NUM">100</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_neopixel_all_gui" id="M-QLP9y4-Ti/}B3jC}#i">
+                        <field name="neopixel_name">my_rgb</field>
+                        <field name="COLOUR">#ff0000</field>
+                        <next>
+                          <block type="mpython_neopixel_show" id="b~Q2E{*.=5`n[hyPow#m">
+                            <field name="neopixel_name">my_rgb</field>
+                            <next>
+                              <block type="controls_repeat_forever" id="CSlHBqp5I(b3bZ0[2C8w">
+                                <statement name="DO">
+                                  <block type="controls_if" id="#8RJw%#|9Ga[@8Ly@on-">
+                                    <value name="IF0">
+                                      <block type="mpython_button_pressed" id=":W^D*K4sE1rVX%9piXFM">
+                                        <field name="BUTTON">a</field>
+                                        <field name="category">is_pressed</field>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="mpython_neopixel_all" id="?qpjJ,+gdmYgV`GS3-T+">
+                                        <field name="neopixel_name">my_rgb</field>
+                                        <value name="r">
+                                          <shadow type="math_number" id="Y^dzsR`@Vbr5nGpYXZ]5">
+                                            <field name="NUM">255</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="g">
+                                          <shadow type="math_number" id="Ox7r{wK~]r!Ro[603mLg">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="b">
+                                          <shadow type="math_number" id="*=Z[8CgA-+aYqgjNDiUn">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_neopixel_show" id="PggM3xMy.31]^vVE_az5">
+                                            <field name="neopixel_name">my_rgb</field>
+                                            <next>
+                                              <block type="mpython_sleep_ms" id="ybMiWPO67!F`Qb?mX+h.">
+                                                <field name="ms_us">s</field>
+                                                <value name="duration">
+                                                  <shadow type="math_number" id="Y:KveF2gZ.0N~ay*wMik">
+                                                    <field name="NUM">1</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="tP,b{=~k7iFI2J.r?U$j">
+                                                    <field name="VAR" id="6QC4,iafHmW7an30uZsn">time1</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_neopixel_all" id="6UE-B,}81iwY$a*do(fU">
+                                                    <field name="neopixel_name">my_rgb</field>
+                                                    <value name="r">
+                                                      <shadow type="math_number" id="8dR8j-t~qcLyK,:g%x;C">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="g">
+                                                      <shadow type="math_number" id="FP4w94mkL;u.{8-6OUej">
+                                                        <field name="NUM">255</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="b">
+                                                      <shadow type="math_number" id="D@`[W8.6v|1#}O`cIE$^">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_neopixel_show" id="7y%KAm[8uwCuPDp~Z_J{">
+                                                        <field name="neopixel_name">my_rgb</field>
+                                                        <next>
+                                                          <block type="mpython_sleep_ms" id="XD7uQA0dttetl3i~:Zje">
+                                                            <field name="ms_us">s</field>
+                                                            <value name="duration">
+                                                              <shadow type="math_number" id="}31iUUd`lalseR;$,__]">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="Cz1-+f:l}ziZp21^18hS">
+                                                                <field name="VAR" id="6QC4,iafHmW7an30uZsn">time1</field>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_neopixel_all" id="o33RdWJerT|1_@JG1]zZ">
+                                                                <field name="neopixel_name">my_rgb</field>
+                                                                <value name="r">
+                                                                  <shadow type="math_number" id="O#HJCE;Ntw@ZON6!6pM-">
+                                                                    <field name="NUM">0</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="g">
+                                                                  <shadow type="math_number" id="h;mP7SWhMOXSHxNTP:o/">
+                                                                    <field name="NUM">0</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="b">
+                                                                  <shadow type="math_number" id="{KTI8Kxo|l|5NgVgNd]4">
+                                                                    <field name="NUM">255</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="mpython_neopixel_show" id="IT9|u_FWra.T=j8%cpc{">
+                                                                    <field name="neopixel_name">my_rgb</field>
+                                                                    <next>
+                                                                      <block type="mpython_sleep_ms" id="7Zt(YbCt;N|J$hEPi0Tc">
+                                                                        <field name="ms_us">s</field>
+                                                                        <value name="duration">
+                                                                          <shadow type="math_number" id="6%y$xZP}Q8)VVla-XD/s">
+                                                                            <field name="NUM">1</field>
+                                                                          </shadow>
+                                                                          <block type="variables_get" id="*l8TNNxot]HddYC%e)ek">
+                                                                            <field name="VAR" id="6QC4,iafHmW7an30uZsn">time1</field>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="controls_if" id="DM-lO|Yz/opQBiB:T3_v">
+                                        <value name="IF0">
+                                          <block type="mpython_button_pressed" id="934kuBK#!5:ZC_.sl82!">
+                                            <field name="BUTTON">b</field>
+                                            <field name="category">is_pressed</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_neopixel_all_gui" id="~]lpTKW=JnlX7=CZD%:+">
+                                            <field name="neopixel_name">my_rgb</field>
+                                            <field name="COLOUR">#ff6600</field>
+                                            <next>
+                                              <block type="mpython_neopixel_show" id="YnMki*)^`N,Tjfw1Phl1">
+                                                <field name="neopixel_name">my_rgb</field>
+                                                <next>
+                                                  <block type="mpython_sleep_ms" id="a3kCo7kFO5SiswpsO[hz">
+                                                    <field name="ms_us">s</field>
+                                                    <value name="duration">
+                                                      <shadow type="math_number">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="QV6o=W)Vf8M.|RU78468">
+                                                        <field name="VAR" id="OaXc#@)PH=Y](6*+|E`D">time2</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_neopixel_off" id="Ire5vOSC8],p^/s11SDa">
+                                                        <field name="neopixel_name">my_rgb</field>
+                                                        <next>
+                                                          <block type="mpython_sleep_ms" id="{A`UcENpL^$2k5;3JyCf">
+                                                            <field name="ms_us">s</field>
+                                                            <value name="duration">
+                                                              <shadow type="math_number">
+                                                                <field name="NUM">1</field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="*wLHw|:MdZKB~fmaK6m1">
+                                                                <field name="VAR" id="OaXc#@)PH=Y](6*+|E`D">time2</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="controls_if" id="~l`S_BG(TH~kQ/QZK6g2">
+                                            <value name="IF0">
+                                              <block type="mpython_bluebit_read_digital_BUTTON" id="4L!G@?an=$g8eyeY@oYK">
+                                                <value name="allPin">
+                                                  <shadow type="set_digital" id="n7LBziZ!]e;_U;fj{fBH">
+                                                    <field name="set_digital">0</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="variables_set" id="/9}L9mI9Zsx`Hz60{{!d">
+                                                <field name="VAR" id="sw/QUeWqAC{c(qf]lFQC">shengyin</field>
+                                                <value name="VALUE">
+                                                  <block type="math_convert" id="-_u%TM0a{+KS%EvVsnB*">
+                                                    <field name="TYPE0">int</field>
+                                                    <value name="INPUT0">
+                                                      <block type="labplus_mapping" id="e@1H}B`n=XxG1sS,AqH.">
+                                                        <value name="inputNum">
+                                                          <shadow type="math_number" id="KS-Zo|;|rRIr,i|xd*-A">
+                                                            <field name="NUM">10</field>
+                                                          </shadow>
+                                                          <block type="mpython_read_sound" id="bCq_E8dOTv^e;4SW:f|E"></block>
+                                                        </value>
+                                                        <value name="bMin">
+                                                          <shadow type="math_number" id="eII*6fEN3K;TG+EN:rr6">
+                                                            <field name="NUM">0</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="bMax">
+                                                          <shadow type="math_number" id="ry[BTmZTr~G3bg`bJH]X">
+                                                            <field name="NUM">4095</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="cMin">
+                                                          <shadow type="math_number" id="kcX8QdYV0;32Ty2dOUL^">
+                                                            <field name="NUM">0</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="cMax">
+                                                          <shadow type="math_number" id="_e:}Fb^!qX.2`b$=K19z">
+                                                            <field name="NUM">7</field>
+                                                          </shadow>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_neopixel_off" id="Z(3kriRtiTDgiyDLIboB">
+                                                    <field name="neopixel_name">my_rgb</field>
+                                                    <next>
+                                                      <block type="controls_for" id="o*,3{4WtF52b6hHw0bSL">
+                                                        <field name="VAR" id="YFUI,62#Ol,QFh/~L+}e">i</field>
+                                                        <value name="FROM">
+                                                          <shadow type="math_number" id="tnBugeZ-xB$TKt72dCn{">
+                                                            <field name="NUM">0</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="TO">
+                                                          <shadow type="math_number" id="Yo2Sorq{tMiPDp6wS.}[">
+                                                            <field name="NUM">10</field>
+                                                          </shadow>
+                                                          <block type="variables_get" id="$vO7{hXnVJunxpa/G?A!">
+                                                            <field name="VAR" id="sw/QUeWqAC{c(qf]lFQC">shengyin</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="BY">
+                                                          <shadow type="math_number" id="o-Id?XCR_7X`)Acj/q{g">
+                                                            <field name="NUM">1</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <statement name="DO">
+                                                          <block type="mpython_neopixel_single" id="I:@Kq%[2[FcF2?gJ(:0[">
+                                                            <field name="neopixel_name">my_rgb</field>
+                                                            <value name="order">
+                                                              <shadow type="math_number" id="q!Gnqo6Ic}TV58YcmQ-n">
+                                                                <field name="NUM">0</field>
+                                                              </shadow>
+                                                              <block type="variables_get" id="~_j~(~V,!`@GS_f~0lLW">
+                                                                <field name="VAR" id="YFUI,62#Ol,QFh/~L+}e">i</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="r">
+                                                              <shadow type="math_number" id="XR|bqAA$pF*b`%Amm4,!">
+                                                                <field name="NUM">255</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="g">
+                                                              <shadow type="math_number" id="-JL2O3x!D:qj/4rWuP0w">
+                                                                <field name="NUM">50</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="b">
+                                                              <shadow type="math_number" id="VWg.=tazK$xhfa%y@QYt">
+                                                                <field name="NUM">0</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_neopixel_show" id="t|d0W#=L}h=!5IK8H07a">
+                                                                <field name="neopixel_name">my_rgb</field>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </statement>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

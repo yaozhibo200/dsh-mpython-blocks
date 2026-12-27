@@ -1,0 +1,122 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="%Sgw/B_B|-v59w=4=RF9" x="-357" y="-277">
+    <next>
+      <block type="mpython3_init_wifi" id="A^X;FlJwCJ|.H)8w;B2c">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="controls_if" id=",jUv@Vy(^En96TUhM*^5">
+            <value name="IF0">
+              <block type="logic_compare" id="AVlYZE5N8F~.3F2d7jT9">
+                <field name="OP">GT</field>
+                <value name="A">
+                  <block type="lists_length" id="4|s781uUD1ir8!)@~/e8">
+                    <value name="VALUE">
+                      <block type="yeelight_search" id="11ALuW^_1O|Ys`0cue*K"></block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="*oUDN,s|]m22,J7z}oSI">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="yeelight_init" id="e,ZU3rF6Q5h8!nT2Qmd1">
+                <field name="yeelight_name">bulb</field>
+                <value name="order">
+                  <shadow type="math_number" id="+XR-s}S~vKjXFg!n;+kk">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="yeelight_switch_state" id="0sIz0;?!08jK{.9h{sV8">
+                    <field name="state">turn_on()</field>
+                    <field name="yeelight_name">bulb</field>
+                    <next>
+                      <block type="yeelight_switch_state" id=".h#L]Ol75{1]ACZ~Wdgr">
+                        <field name="state">turn_off()</field>
+                        <field name="yeelight_name">bulb</field>
+                        <next>
+                          <block type="yeelight_switch_state" id="wR@+:m,9E;==%i{3Uv8P">
+                            <field name="state">toggle()</field>
+                            <field name="yeelight_name">bulb</field>
+                            <next>
+                              <block type="yeelight_set_rgb_color" id="sqmKBeiA!hHtM:y8:dR3">
+                                <field name="yeelight_name">bulb</field>
+                                <field name="COLOUR">#20B2AA</field>
+                                <next>
+                                  <block type="controls_for" id="r}p,3X/-wSTPw{}Sjg=H">
+                                    <field name="VAR">i</field>
+                                    <value name="FROM">
+                                      <shadow type="math_number" id="CzXS9XiHrzDN*fXRq%D5">
+                                        <field name="NUM">10</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="TO">
+                                      <shadow type="math_number" id="+hO9NQwl2(NFx-3:bG=4">
+                                        <field name="NUM">100</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="BY">
+                                      <shadow type="math_number" id="wDVN=KFWSI,H/i:x$SW7">
+                                        <field name="NUM">5</field>
+                                      </shadow>
+                                    </value>
+                                    <statement name="DO">
+                                      <block type="yeelight_set_brightness" id="kjjVj_b~:xPgATB1(rZD">
+                                        <field name="yeelight_name">bulb</field>
+                                        <value name="brightness">
+                                          <shadow type="zero_to_100">
+                                            <field name="count">0</field>
+                                          </shadow>
+                                          <block type="variables_get" id="1usZ,gIscJ|OOewcJGb1">
+                                            <field name="VAR">i</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="yeelight_set_hsv" id="5ursV+q(^+^both{:j+n">
+                                            <field name="yeelight_name">bulb</field>
+                                            <value name="hsv">
+                                              <shadow type="math_number" id="f6cs1nn0EnaVfOZa*m8u">
+                                                <field name="NUM">359</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="saturation">
+                                              <shadow type="math_number">
+                                                <field name="NUM">100</field>
+                                              </shadow>
+                                              <block type="variables_get" id="f3y[YxbL+NE_Hord:OG.">
+                                                <field name="VAR">i</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="yeelight_switch_state" id="vCeVrto-[7hnDF.y~-!U">
+                                        <field name="state">turn_off()</field>
+                                        <field name="yeelight_name">bulb</field>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

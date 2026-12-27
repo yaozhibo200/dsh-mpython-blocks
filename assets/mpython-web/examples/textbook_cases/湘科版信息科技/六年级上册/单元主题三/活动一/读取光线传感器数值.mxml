@@ -1,0 +1,51 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id=";e1)jxQH@9wzS?nn]f((" x="-862" y="-587">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_mpython_display_fill" id="sp?yNE|zG-xs7U+EKZ,V">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_mpython_display_DispChar" id="!/(([_j.Yfnb}{l{RF2w">
+            <value name="message">
+              <shadow type="text" id="5zhjj}$}tC+RVxwXTw|2">
+                <field name="TEXT">环境光强度值</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="#3J*95E56W.,7y(;K7@J">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="uaSXskjX-Z4R.nB,N8oT">
+                <field name="NUM">12</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar" id="MRk:n..5%)2mWTA|x_+u">
+                <value name="message">
+                  <shadow type="text" id="n!wmI{vw[(gJCu*|@OK[">
+                    <field name="TEXT">环境光强度值</field>
+                  </shadow>
+                  <block type="hunan_mpython_read_light" id="R}@V3QNHbg9/V$3/si=b"></block>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="W~(J`KxkB@z@?$2E5W,e">
+                    <field name="NUM">42</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="QRJ/cq}mL,s}~6GH,|XX">
+                    <field name="NUM">32</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,58 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="Xwch6wecAtQmtU?1%ii@" x="-262" y="-237">
+    <next>
+      <block type="mpython_off_rgb_list" id="rlW/Ibm0vl)S3w3c_u}E">
+        <value name="num">
+          <shadow type="mpython_rgb_list" id="ctW0kDWp7zA;}gdG}tiR">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="k@vxSVt},Wr^64nY_JLD">
+            <statement name="DO">
+              <block type="controls_if" id="iy}|/C=)GhjNb:T6lI[?">
+                <value name="IF0">
+                  <block type="mpython_button_pressed" id="4JKD!|b1@P:`#p?fY7[,">
+                    <field name="BUTTON">a</field>
+                    <field name="category">is_pressed</field>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="mpython_set_rgb_list_color" id="v$UrX}G[!EUot;}5H+(B">
+                    <field name="COLOUR">#ff0000</field>
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="ePHuQs`O[|[YLlgq2UH3">
+                        <field name="rgb_list">-1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <next>
+                  <block type="controls_if" id="+cRue8Cjp#woTNRAOB_B">
+                    <value name="IF0">
+                      <block type="mpython_button_pressed" id="iN{QK#)lmptZ4HV_d/b.">
+                        <field name="BUTTON">b</field>
+                        <field name="category">is_pressed</field>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_set_rgb_list_color" id="J#eQfw6qPdhur06kMe@8">
+                        <field name="COLOUR">#000000</field>
+                        <value name="num">
+                          <shadow type="mpython_rgb_list" id=")*pme3p}52[#x*%{A;.]">
+                            <field name="rgb_list">-1</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

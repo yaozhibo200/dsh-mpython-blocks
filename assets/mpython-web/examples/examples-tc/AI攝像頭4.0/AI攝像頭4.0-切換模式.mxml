@@ -1,0 +1,269 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="R:JGg.1mB75VPjs%p8u%">mode</variable>
+  </variables>
+  <block type="mpython_main" id="n+sGBg=v]$0m3s@jD|R]" x="13" y="13">
+    <next>
+      <block type="AIcamera_v4_init" id="6yhBgf5:T]KjH0z]V`bX">
+        <value name="tx">
+          <shadow type="ledong_v2_all" id="kCY}SN-_M*b?N6s7kL$U">
+            <field name="ledong_v2_all">1</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="ledong_v2_all" id="KMtu4rd{Vz@X!/?k6X)w">
+            <field name="ledong_v2_all">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="variables_set" id="9K1nwL|b?Nm58mU:Dv70">
+            <field name="VAR" id="R:JGg.1mB75VPjs%p8u%">mode</field>
+            <value name="VALUE">
+              <block type="math_number" id="(@?~}0I%F=qTDUt2v`,4">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+            <next>
+              <block type="AIcamera_v4_ai_init" id="-6#FI@Q|cl(W+R)i?XLF">
+                <field name="choice_ai">2</field>
+                <next>
+                  <block type="controls_repeat_forever" id="jMdfX574=H:h{EQ,/.|O">
+                    <statement name="DO">
+                      <block type="controls_if" id="J[lB;9kWwC?[8(+N0Qq.">
+                        <mutation elseif="2"></mutation>
+                        <value name="IF0">
+                          <block type="logic_compare" id="kp5eqO8dAVT+o*vxZ6)b">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="^UX^3V#)y$*qIdGye2^O">
+                                <field name="VAR" id="R:JGg.1mB75VPjs%p8u%">mode</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="#1Ek/WmQ;}4{o@ry?Mwa">
+                                <field name="NUM">0</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="AIcamera_v4_ai_recognize" id="!tEyU-=a218^#g7NvxJo">
+                            <field name="choice_ai">2</field>
+                            <next>
+                              <block type="controls_if" id="-EiD5W)v,e(,Wp{u`/e5">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="M*i/o6[XhIg8RP0pi.B_">
+                                    <field name="OP">NEQ</field>
+                                    <value name="A">
+                                      <block type="AIcamera_v4_80_yolo_recognize_get_res" id="s0pQ.AmN8dg+~.Ij-6@s">
+                                        <field name="type">id</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="logic_null" id="zyWKL#5k{;qFk}B8L5H/"></block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="text_print" id="2x6=EaLOCm^a,eBm40YP">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="|Dwu.o^5pwi/.ET4%_#N">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="AIcamera_v4_80_yolo_recognize_get_res" id="d[tNpW6!xfl[wXP70PUy">
+                                        <field name="type">category_name</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="}dxTm=1k@uMWZ{ci#(M`">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="{9Htxz/_s`UPXu;aljG*">
+                                            <field name="TEXT">---</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <value name="IF1">
+                          <block type="logic_compare" id="BOf*D(cN#NtLc~-v*1J^">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="/j/O*7g[YP$lLW:)qm%r">
+                                <field name="VAR" id="R:JGg.1mB75VPjs%p8u%">mode</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="o]2%[o]Cao+hcR$LWTNw">
+                                <field name="NUM">1</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO1">
+                          <block type="AIcamera_v4_ai_recognize" id="niBwQ?fRx;WprA(i^[.6">
+                            <field name="choice_ai">1</field>
+                            <next>
+                              <block type="controls_if" id="J$=%WGMn%^1/j@Q|A!hF">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="7,R[HG)3S#4U$OZb5Aib">
+                                    <field name="OP">NEQ</field>
+                                    <value name="A">
+                                      <block type="AIcamera_v4_face_detect_get_res" id="`uF}E~L=7p_i3JM@^Ml{">
+                                        <field name="type">face_num</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="logic_null" id="BkL?5)jifOsG~iSv0$7("></block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="text_print" id="{P84sx92=?}_O,/)#NT@">
+                                    <value name="TEXT">
+                                      <shadow type="text" id=",1!~5^|,_dwsd]YaG@uc">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="AIcamera_v4_face_detect_get_res" id="uK4mVE/QnsGIf_`NbW%A">
+                                        <field name="type">face_num</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="N^JSc[EQa2n4Ye;NHnL_">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="Bd:`8;?5UmI1J83v:drQ">
+                                            <field name="TEXT">---</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <value name="IF2">
+                          <block type="logic_compare" id="u1Kj;1MomY5=w++%avU/">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="W}W?G{z-OWp#v$q1yUj;">
+                                <field name="VAR" id="R:JGg.1mB75VPjs%p8u%">mode</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="rdRg;mr)Ys3,N,NoE#OW">
+                                <field name="NUM">2</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO2">
+                          <block type="controls_if" id="q#AoU|@6Su!Vfg3{)eUq">
+                            <value name="IF0">
+                              <block type="logic_compare" id="5+0`R6L1)Olt60*t[N]:">
+                                <field name="OP">NEQ</field>
+                                <value name="B">
+                                  <block type="logic_null" id="fQP`p5BA]0$|EiqO8=an"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="kx7endd|7,U9u_r.1o6`">
+                                <value name="TEXT">
+                                  <shadow type="text" id="kr.1ri@r8t*?Xg06/gun">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="US}~uq5m9CIYjPGZ8Uz3">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="fvyd,O7~~DMJGdl*RE_o">
+                                        <field name="TEXT">---</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms" id="0M`sSq2lNA=`$LcP*ECW">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="]:;6%0?#D6=Lbq(+nC`H">
+                                <field name="NUM">10</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id=":u^:v9-E^Mw(i[1o0/)y" x="13" y="863">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="AIcamera_v4_ai_switcher_mode" id="^h$y/Mb||=2])h#;2Ba8">
+        <field name="choice_ai">2</field>
+        <next>
+          <block type="variables_set" id="_d)#*01d+fp(hE-Qv*Hx">
+            <field name="VAR" id="R:JGg.1mB75VPjs%p8u%">mode</field>
+            <value name="VALUE">
+              <block type="math_number" id="Z:%e[#0)pM(?V}0pBl3g">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="HvR:@(Ay$uPFLF]7GwMq" x="13" y="988">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="AIcamera_v4_ai_switcher_mode" id="M(t{m8(4=;V|+:-%iNHT">
+        <field name="choice_ai">1</field>
+        <next>
+          <block type="variables_set" id="0xo)G(yT^[1moq0Di:*h">
+            <field name="VAR" id="R:JGg.1mB75VPjs%p8u%">mode</field>
+            <value name="VALUE">
+              <block type="math_number" id="[sz!1nm.eCHi@5]OrT;6">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="ledong_v2_touchpad_event" id="]Q#{GnTnO{,oL{M`}s8N" x="13" y="1137">
+    <field name="BUTTON">y</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="variables_set" id="4YxB~eY:Vr]GR9G_Nx5u">
+        <field name="VAR" id="R:JGg.1mB75VPjs%p8u%">mode</field>
+        <value name="VALUE">
+          <block type="math_number" id="Xtr3HbC`r0sMrwjFn[qa">
+            <field name="NUM">2</field>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

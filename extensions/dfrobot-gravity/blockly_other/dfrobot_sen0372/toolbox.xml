@@ -1,0 +1,8 @@
+<category name="BMP280 数字气压温度传感器模块（SEN0372）" colour="#0087BD">
+    <block type="dfr_sen0372_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0372_temperature"></block>
+    <block type="dfr_sen0372_pressure"></block>
+</category>

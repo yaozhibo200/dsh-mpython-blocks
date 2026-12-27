@@ -1,0 +1,242 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="DZs=gqiAdi2L[([D7[6r">my_list</variable>
+  </variables>
+  <block type="mpython3_init_wifi" id="DI{Xe[T9o7BQGp2p6,1#" x="-512" y="-587">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="mpython_return_list" id=",k]]UGHDo+UM:A*F+(@;">
+        <value name="list_name">
+          <block type="variables_get" id="e@4=h;qJhs=GOS,,u;b+">
+            <field name="VAR" id="DZs=gqiAdi2L[([D7[6r">my_list</field>
+          </block>
+        </value>
+        <value name="list_items">
+          <shadow type="text_list" id="!a.FWkX3M*/janDeXzt|">
+            <field name="TEXT">0, 0, 0</field>
+          </shadow>
+          <block type="lists_create_with" id="!gCVHV/W7?R(^)9d)J2~">
+            <mutation items="0"></mutation>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="yi2Fsc?RZ3}BS=A[/V2Z">
+            <statement name="DO">
+              <block type="controls_if" id="gUarQnPLg7n}Wpl0p%4^">
+                <value name="IF0">
+                  <block type="logic_operation_2" id="MDGw=6G9rZAZX.8KcuNG">
+                    <field name="OP">AND</field>
+                    <value name="A">
+                      <block type="logic_compare" id="lgX/2{iPPD89Ij/?Inv{">
+                        <field name="OP">EQ</field>
+                        <value name="A">
+                          <block type="mpython_time_localtime" id="9|sl3a-R=+J2NEzMD-%$">
+                            <field name="time_localtime">[4]</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="I?2Xoju@+55RpKK*fy@E">
+                            <field name="NUM">0</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="logic_compare" id="`k[lg.aN?,e*vbda$Z04">
+                        <field name="OP">EQ</field>
+                        <value name="A">
+                          <block type="mpython_time_localtime" id="jp-ASTZ(0Y3*Ob}J[2|T">
+                            <field name="time_localtime">[5]</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="4Axp#shQST6ty0Uir_QC">
+                            <field name="NUM">0</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="lists_append" id=";1h?4eXd@x1DtARZX;z)">
+                    <value name="list_name">
+                      <shadow type="text_list" id="^%a37WqyP,fE(7+%3Bi^">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="variables_get" id="xOc5LVC?GVCYqg}rUQWm">
+                        <field name="VAR" id="DZs=gqiAdi2L[([D7[6r">my_list</field>
+                      </block>
+                    </value>
+                    <value name="last_item">
+                      <block type="SoilMoisture_LeDong_read_soil" id=";_u2s)IzF]dWOm3FtU~O">
+                        <value name="read_analog_P">
+                          <shadow type="ledong_analog_pin" id="j?Apq0$WCr!8,:R#,tKw">
+                            <field name="ledong_analog_pin">0</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_whileUntil" id="T%Zk4`MT:BYAEHiT.neY">
+                        <field name="MODE">WHILE</field>
+                        <value name="BOOL">
+                          <block type="logic_operation_2" id="%c#XX0Ry-W4tmo=4vi+X">
+                            <field name="OP">AND</field>
+                            <value name="A">
+                              <block type="logic_compare" id="jHC1N}C#HyF:y~d^#,.8">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="mpython_time_localtime" id="FG1.:UA[yNm7?D(PXi!;">
+                                    <field name="time_localtime">[4]</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="xmd!b.r!#yc]E=_U3r~P">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_compare" id="TZLd.J~W)cDz6pi_,9u.">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="mpython_time_localtime" id="N74h8Z++^mNJlc7lqUyq">
+                                    <field name="time_localtime">[5]</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id=";@gA3{iqft3P/iV0;R.R">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="controls_if" id="ZoC)15_,h;Kf1afK%]MC">
+                    <value name="IF0">
+                      <block type="mpython_button_pressed" id="j)nw/F?*k2tk#*F~]zKC">
+                        <field name="BUTTON">a</field>
+                        <field name="category">is_pressed</field>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_display_fill" id="gfvYaWmn(T[-k#3EV0Rr">
+                        <field name="display_fill">fill(0)</field>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="p9f[12CB8!am%Salkb1O">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="X|iXvNqf7lBs}u2TW$i}">
+                                <field name="mpython_4_lines">1</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="ztTdMk[a528YuoN_oU:h">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="text_join" id="p3OVnZnKCbfb}FE}i~?I">
+                                <mutation items="2"></mutation>
+                                <value name="ADD0">
+                                  <block type="text" id="=Zf9^g`F8;xLZ%FH9o.u">
+                                    <field name="TEXT">最小值为：</field>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="math_convert" id="V1mNl=MGc}G-O)p,CKO:">
+                                    <field name="TYPE0">int</field>
+                                    <value name="INPUT0">
+                                      <block type="math_on_list" id="=[*)?}(Y-9e.AEt/B4s]">
+                                        <mutation xmlns="http://www.w3.org/1999/xhtml" op="MIN"></mutation>
+                                        <field name="OP">MIN</field>
+                                        <value name="LIST">
+                                          <block type="variables_get" id=";VxKQ_rzmZmaX;Wjr3+j">
+                                            <field name="VAR" id="DZs=gqiAdi2L[([D7[6r">my_list</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id="@n9i24Rm1A8tjB02o5AS">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="qB=Uk!z/7UM~1EiRj;)o">
+                                    <field name="mpython_4_lines">2</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="lTeTl)*K*5Wn}60rk9^K">
+                                    <field name="TEXT">Hello, world!</field>
+                                  </shadow>
+                                  <block type="text_join" id="+`BR:28jTUK=lFM:f+Pe">
+                                    <mutation items="2"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="O9ar~IR9Fu#|_4D%@%i{">
+                                        <field name="TEXT">最大值为：</field>
+                                      </block>
+                                    </value>
+                                    <value name="ADD1">
+                                      <block type="math_convert" id="kI2@LGcz=eCiu#$cs1!:">
+                                        <field name="TYPE0">int</field>
+                                        <value name="INPUT0">
+                                          <block type="math_on_list" id="$23}`_O=is#](k(kw]P4">
+                                            <mutation xmlns="http://www.w3.org/1999/xhtml" op="MAX"></mutation>
+                                            <field name="OP">MAX</field>
+                                            <value name="LIST">
+                                              <block type="variables_get" id="G4_0YAGK@EagDLszhg)y">
+                                                <field name="VAR" id="DZs=gqiAdi2L[([D7[6r">my_list</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="N(IC_2I_hvj#Z.)4pOx@">
+                                    <next>
+                                      <block type="lists_clear" id="aAg[Q.U3}Z:66E/Of6xK">
+                                        <value name="list_name">
+                                          <shadow type="text_list" id="B;8NubZiA;SeoAYkY^vv">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="variables_get" id="Wnm]:by[aJJE.gu+,h9(">
+                                            <field name="VAR" id="DZs=gqiAdi2L[([D7[6r">my_list</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

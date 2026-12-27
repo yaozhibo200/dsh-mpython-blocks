@@ -1,0 +1,275 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="FgXMTi9-OgSb!d_8/G%#" x="238" y="-662">
+    <next>
+      <block type="mpython3_init_wifi" id="HD4(r3;5lcO{a2DT_QU[">
+        <field name="ssid">盛思科教</field>
+        <field name="password">labplus2024</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="B{kjhU8a7g2WUnyFmJL7">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="%nRt*pm+#GR%fU*g6wiS">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="9mvi/mq-U}i$_jmI*_FI">
+                <field name="TEXT">远程控制多盏路灯系统</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="{!DFVckZb2Y)h1Q!lYZ+">
+                <next>
+                  <block type="mqtt_labplusiot_setup" id="nNaw$qKzh{yqH~?qU0kT">
+                    <value name="client_id">
+                      <shadow type="text" id="W*=n-ED6y%N9|KhlS})f">
+                        <field name="TEXT">5b47f57227</field>
+                      </shadow>
+                    </value>
+                    <value name="user">
+                      <shadow type="text" id="m4;sC8?4d(?QVL/6?}8p">
+                        <field name="TEXT">5b47frmlKT</field>
+                      </shadow>
+                    </value>
+                    <value name="password">
+                      <shadow type="text" id="E[t#:M8N3w~:?WpRMPU9">
+                        <field name="TEXT">5b47fLr5H4</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mqtt_connect" id="}vTZDSkeQZ5V)d!p^m(#">
+                        <next>
+                          <block type="controls_repeat_forever" id="JAMnctY+)=8!^Frw$L4w">
+                            <statement name="DO">
+                              <block type="mqtt_publish" id="oq}3kefPVw~4m--Smy5/">
+                                <value name="msg">
+                                  <shadow type="text" id="N5/n=W/l?o/l^U/2oU)h">
+                                    <field name="TEXT">hello</field>
+                                  </shadow>
+                                  <block type="mpython_read_light" id="RvinXTZzLWnHwA*Gp)fx"></block>
+                                </value>
+                                <value name="topic">
+                                  <shadow type="text" id="_Q#BeAA]Rv%bi@}L8*#T">
+                                    <field name="TEXT">5b47fe0oyo</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_sleep_ms" id="|s+ZHwOm`Aj2TT##ePz.">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="?18yL,+p_PU_B41#z*JM">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mqtt_received_from_topic" id="0K5`H39ALZlIaUPM;=zL">
+                                <field name="topic">5b47fe0oyo</field>
+                                <statement name="DO">
+                                  <block type="mpython_clear_dispchar_5lines" id="l8ybGpdbfQh4i?l1gRbg">
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="5?:qzq2BVi]%KTqYA$`k">
+                                        <field name="mpython_4_lines">2</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="jg^%BT@i-yR2nj~|%5Fr">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="c.]}o*l2[x7M~ZT![!-o">
+                                            <field name="mpython_4_lines">2</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="text_append_text" id="{,CFIx))A*NF|Y#aIdc5">
+                                            <value name="text_abc">
+                                              <shadow type="text" id="wK6N1Hy6wU.3Ab%w#?^v">
+                                                <field name="TEXT">A板光线值：</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="append_text">
+                                              <shadow type="text">
+                                                <field name="TEXT">def</field>
+                                              </shadow>
+                                              <block type="mqtt_message" id="SqqiQkeXip2b}t*skd^L"></block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_Show" id="KNw.[+dQc+}Uq)^,V?!1"></block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mqtt_received_from_topic" id="Cva:g|K@gBHTqcq6vQyK">
+                                    <field name="topic">5b47fNOmJX</field>
+                                    <statement name="DO">
+                                      <block type="mpython_clear_dispchar_5lines" id="JKED6@zjkdn{fS/$4BI!">
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="G;3lUNEv1]8tczis*oTf">
+                                            <field name="mpython_4_lines">3</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_DispChar_5lines" id="+Blf@kZCFu~m,aD$;)K)">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="7XE6*/0y;QwLs|Vev9VD">
+                                                <field name="mpython_4_lines">3</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="text_append_text" id="[CHN;K*EfxjEHd3_:C|x">
+                                                <value name="text_abc">
+                                                  <shadow type="text" id="n[f{jpsvK:-;H-dDqPuM">
+                                                    <field name="TEXT">B板光线值：</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="append_text">
+                                                  <shadow type="text">
+                                                    <field name="TEXT">def</field>
+                                                  </shadow>
+                                                  <block type="mqtt_message" id="bg.($CJIxM8^:{`[{H7E"></block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_Show" id="I-.fw)Z`STaridcvX0Bp"></block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="mqtt_received_from_topic" id="GU|ZUrYNi:RnVR}d(9Ne">
+                                        <field name="topic">5b47fQZHXe</field>
+                                        <statement name="DO">
+                                          <block type="mpython_clear_dispchar_5lines" id="H9=`MOPPlN,?P:VPJ3cQ">
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="%F)^ZN7XXSmF|#DOF,X%">
+                                                <field name="mpython_4_lines">4</field>
+                                              </shadow>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_DispChar_5lines" id="!Tj+ckYM|[_jJ4UB)VB$">
+                                                <field name="TEXTMODE">1</field>
+                                                <field name="AUTORETURN">False</field>
+                                                <value name="DispChar_5lines">
+                                                  <shadow type="mpython_4_lines" id="t]03{M}oxlud$kpe0$e,">
+                                                    <field name="mpython_4_lines">4</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="message">
+                                                  <shadow type="text" id="Nou9|L@*8o$fyqyZ0Tny">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="text_append_text" id="Lem)cB7%CMJ9^;L,Ilc8">
+                                                    <value name="text_abc">
+                                                      <shadow type="text" id="[5ej,|ZZFF|N(PC=#3,g">
+                                                        <field name="TEXT">路灯开关状态</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="append_text">
+                                                      <shadow type="text" id="w8kEz4A*L=p5$q#tV0y9">
+                                                        <field name="TEXT">def</field>
+                                                      </shadow>
+                                                      <block type="mqtt_message" id="G!Ef,0u:Cx3sfVG+JB(G"></block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_display_Show" id=")5s]Eq*Vp@)wHDzTpB)Y">
+                                                    <next>
+                                                      <block type="controls_if" id="5X$dNdbzPM(H?|Wo_q=b">
+                                                        <value name="IF0">
+                                                          <block type="logic_compare" id="-s/AOtA;v:|BnOsVSwcK">
+                                                            <field name="OP">EQ</field>
+                                                            <value name="A">
+                                                              <block type="mqtt_message" id="~-Q1Wb(3QaSazyc(_@nt"></block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="text" id="1(Lud2|_A$aoh^^ZD`ty">
+                                                                <field name="TEXT">on</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <statement name="DO0">
+                                                          <block type="mpython_set_rgb_list_color" id=".5V#F2-@x`Nf(FXLy43K">
+                                                            <field name="COLOUR">#ffffff</field>
+                                                            <value name="num">
+                                                              <shadow type="mpython_rgb_list" id="vP7~SzigGe1*:V%P#B21">
+                                                                <field name="rgb_list">-1</field>
+                                                              </shadow>
+                                                            </value>
+                                                          </block>
+                                                        </statement>
+                                                        <next>
+                                                          <block type="controls_if" id="{=Bq46`T|D7mGNdS~X~*">
+                                                            <value name="IF0">
+                                                              <block type="logic_compare" id="_pB$AL:2v?R-2Fjc)Hxd">
+                                                                <field name="OP">EQ</field>
+                                                                <value name="A">
+                                                                  <block type="mqtt_message" id="I(y4@;7KmL@YJ|gK5xQ6"></block>
+                                                                </value>
+                                                                <value name="B">
+                                                                  <block type="text" id="RJyh]!e_fwyGQkV-]4hA">
+                                                                    <field name="TEXT">off</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <statement name="DO0">
+                                                              <block type="mpython_off_rgb_list" id="v-(umWlh^#ahB8S-nN]x">
+                                                                <value name="num">
+                                                                  <shadow type="mpython_rgb_list" id="^]^7.4V$a-s`psnimdfU">
+                                                                    <field name="rgb_list">-1</field>
+                                                                  </shadow>
+                                                                </value>
+                                                              </block>
+                                                            </statement>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

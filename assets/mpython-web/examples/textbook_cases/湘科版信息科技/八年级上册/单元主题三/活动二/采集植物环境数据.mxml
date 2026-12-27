@@ -1,0 +1,157 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="qr7[kWC5eQXu4)qj?=St" x="113" y="-637">
+    <next>
+      <block type="hunan_mpython_display_fill" id="9E+CucskvjujdIGp(F=N">
+        <field name="color">0</field>
+        <next>
+          <block type="hunan_repeat_until" id="Kn;DKDqy}vaj{on#@HUI">
+            <value name="BOOL">
+              <block type="hunan_mpython_button_pressed" id=")`$AB`HpO7Hx49w[ZQ)(">
+                <field name="button">a</field>
+                <field name="action">PRESSED</field>
+              </block>
+            </value>
+            <statement name="DO">
+              <block type="hunan_mpython_display_DispChar_5lines" id="}X2=8bB-xblWbgDA?X@p">
+                <value name="message">
+                  <shadow type="text" id="k.fU*}gj].XG+8,jXJ|B">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="hunan_text_join" id=",B.t$}={g@.#~uQgB%sd">
+                    <value name="TEXT1">
+                      <shadow type="text" id=",xtf2r9v|lAi^e)^$RLX">
+                        <field name="TEXT">光线强度</field>
+                      </shadow>
+                    </value>
+                    <value name="TEXT2">
+                      <shadow type="text" id="B,IKkz1$NHaEV2o^x,pi">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="hunan_mpython_read_light" id="w=lRZBz)0Wy:yt}K(!ds"></block>
+                    </value>
+                  </block>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="oQ,70Ke|,7+qTD*r=_vx">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_display_DispChar_5lines" id=":B8@##fB(kRIV@Ex#x][">
+                    <value name="message">
+                      <shadow type="text" id="1pk$J7A_J7HE5*@b~j-p">
+                        <field name="TEXT">Hello, world!</field>
+                      </shadow>
+                      <block type="hunan_text_join" id="zQ_x,giS|,j8FrR9DYrH">
+                        <value name="TEXT1">
+                          <shadow type="text" id="Lg![{QHS`xP3Pnk/ri@s">
+                            <field name="TEXT">土壤湿度</field>
+                          </shadow>
+                        </value>
+                        <value name="TEXT2">
+                          <shadow type="text" id="xQ,D[MwRW]4U~`LL*(SS">
+                            <field name="TEXT"></field>
+                          </shadow>
+                          <block type="hunan_python_conn_read_analog" id="yj#6kzI),a9ts=U1aF@(">
+                            <value name="allPin">
+                              <shadow type="hunan_mpython_conn_pin_get_analog" id="SNR9qaRo)/hqe=JYw+Rw">
+                                <field name="pin">0</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="DispChar_5lines">
+                      <shadow type="hunan_mpython_4_lines" id="YF{ijs$9T(k}2:FSGj{D">
+                        <field name="line">2</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_display_DispChar_5lines" id="BbwJeUHoSx9?kg.~5?U.">
+                        <value name="message">
+                          <shadow type="text" id="TT=oeL,9`C6aR!W`n!WW">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="hunan_text_join" id="I.tUdi#xLA]`URu~{)Ip">
+                            <value name="TEXT1">
+                              <shadow type="text" id="F/z0D}wd)!EDn8=$q+s,">
+                                <field name="TEXT">环境温度</field>
+                              </shadow>
+                            </value>
+                            <value name="TEXT2">
+                              <shadow type="text" id="7OaP?T)Y=x9NBTYOV^4z">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="hunan_mpython_dh11_hum_tem" id="lw{D@@lKC$^v(f|(fp%}">
+                                <field name="hum_tem">temperature</field>
+                                <value name="dh11_hum_tem_pin">
+                                  <shadow type="dh11_hum_tem_pin" id="csUYoCfJ.m~ZEGh8]knm">
+                                    <field name="dh11_hum_tem_pin">13</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="DispChar_5lines">
+                          <shadow type="hunan_mpython_4_lines" id="%2j)qSdGwSU$p%mD:x8#">
+                            <field name="line">3</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_display_DispChar_5lines" id="J?gY6mw8ypACcaa4T@$$">
+                            <value name="message">
+                              <shadow type="text" id="g3Fw2i3`2!*UA)ehjvYW">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="hunan_text_join" id="Vt.DmMC:e-5~wz{h`;`J">
+                                <value name="TEXT1">
+                                  <shadow type="text" id="x=B[$s09;/jg0+A=,cAf">
+                                    <field name="TEXT">环境湿度</field>
+                                  </shadow>
+                                </value>
+                                <value name="TEXT2">
+                                  <shadow type="text" id="L|a9I#YFB-*?A}RCNa_y">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="hunan_mpython_dh11_hum_tem" id="G-[O,=uY`6zcV$w!N@A9">
+                                    <field name="hum_tem">humidity</field>
+                                    <value name="dh11_hum_tem_pin">
+                                      <shadow type="dh11_hum_tem_pin" id="#AtztnlIJ:kATZ3ut2~Z">
+                                        <field name="dh11_hum_tem_pin">13</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="DispChar_5lines">
+                              <shadow type="hunan_mpython_4_lines" id="xyr.)B=O,GS78r3MF]3)">
+                                <field name="line">4</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="hunan_wait_seconds" id="lu-^YA#g;37Kjs[|)mIs">
+                                <value name="TIME">
+                                  <shadow type="math_number" id="5[r!n%7u`3eWaMBbw~56">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

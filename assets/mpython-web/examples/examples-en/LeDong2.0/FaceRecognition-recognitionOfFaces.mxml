@@ -1,0 +1,118 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="None">face_id</variable>
+  </variables>
+  <block type="ledong_v2_camera_init" id="Qrr,PY$P7z+ZiQTSxe}@" x="-187" y="-412">
+    <field name="mode">FACE_RECOGNITION</field>
+    <next>
+      <block type="controls_repeat_forever" id=",C@][q+nRpfxHm{.[r*m">
+        <statement name="DO">
+          <block type="ledong_v2_camera_face_recognition_detect" id="kDML]d/w7/wt5^,iq,PG">
+            <next>
+              <block type="ledong_v2_camera_is_detect" id="PCam5_0u{H`a_6g8ogtd">
+                <statement name="DO_STATEMENT">
+                  <block type="variables_set" id="1lWK}t6@0sbAkVH@H#rg">
+                    <field name="VAR" id="None">face_id</field>
+                    <value name="VALUE">
+                      <block type="ledong_v2_camera_face_recognition_get_res" id="L4n!Pp{19=|n[.7N)cOE">
+                        <field name="type">id</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="TcauC-WPkdqtu9jenz++">
+                        <mutation elseif="1"></mutation>
+                        <value name="IF0">
+                          <block type="logic_compare" id="6BxD!fPyb~M)X|-.sCyg">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="-*y5;[?Uz:it$G1{yH0@">
+                                <field name="VAR" id="None">face_id</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="h`pOSh.VQN/9L`67?f5G">
+                                <field name="NUM">1</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="9k}}8{:M=ME_He/5.)Rp">
+                            <value name="TEXT">
+                              <shadow type="text" id="iMCE7?(M*5ee*.W+Umxh">
+                                <field name="TEXT">这是张三</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </statement>
+                        <value name="IF1">
+                          <block type="logic_compare" id="2Dxt3;J%o/CR~bo+:*Ua">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="Q=Tt)-2n@@D9sr7PL*0?">
+                                <field name="VAR" id="None">face_id</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="ms^s^pX:_/nGQ]*p$kmZ">
+                                <field name="NUM">2</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO1">
+                          <block type="text_print" id="B{20y1r_5xS(g;S[9xw8">
+                            <value name="TEXT">
+                              <shadow type="text" id="M4;D,/`0R?4:)e5L|w%d">
+                                <field name="TEXT">这是李四</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="text_print" id="`X~+WP;9f#PR=1K%(,)6">
+                            <value name="TEXT">
+                              <shadow type="text">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="ledong_v2_camera_face_recognition_get_res" id="V]{PGb{,N{H(M2m2+2*B">
+                                <field name="type">sim</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="text_print" id="adZY9J]j67?gM){g];G:">
+                                <value name="TEXT">
+                                  <shadow type="text">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="ledong_v2_camera_face_recognition_get_res" id="NI~[=|I!a+._UTYz5z:d">
+                                    <field name="type">pos</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpython_sleep_ms" id="GF[X/I!ZCGZ8N@~dVXuZ">
+                    <field name="ms_us">s</field>
+                    <value name="duration">
+                      <shadow type="math_number" id="7AUB-az77t=kI+BU?Jv:">
+                        <field name="NUM">0.1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

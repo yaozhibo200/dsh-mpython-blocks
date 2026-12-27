@@ -1,0 +1,204 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_tablerobot_drop_sensor_set_ir" id="-N)/8)e=X7)hLHKmHxwo" x="-612" y="238">
+    <field name="choose1">True</field>
+  </block>
+  <block type="mpython_tablerobot_button_event" id="f+]q%Ufx{=.]N0i+_uB." x="-612" y="288">
+    <statement name="DO">
+      <block type="controls_repeat_forever" id="rUg!6!b)e=NsB=u`M;r0">
+        <statement name="DO">
+          <block type="controls_if" id="w#zD[Z_wJ_VZj})#2b#0">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="logic_compare" id="KEq++vomptlhM}46VN*N">
+                <field name="OP">GTE</field>
+                <value name="A">
+                  <block type="mpython_tablerobot_ultrasonic_distance_mm" id="0eNxF44FHYGc5w|$?B{@"></block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="L;-YM*3{2`^[L}9uN-r^">
+                    <field name="NUM">8</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_tablerobot_robot_motion_move" id="O#g0FH:bpX%U1T4BevdH">
+                <field name="choose1"></field>
+                <value name="distance">
+                  <shadow type="math_number" id="cl(mvFw1{Gs}AKf|BN;+">
+                    <field name="NUM">3</field>
+                  </shadow>
+                </value>
+                <value name="speed">
+                  <shadow type="math_number" id="HQUS_#%sqM=tZ*H1tg[=">
+                    <field name="NUM">20</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_sleep_ms" id="A]ykj.fG(sT3A!E8LbFR">
+                    <field name="ms_us">s</field>
+                    <value name="duration">
+                      <shadow type="math_number" id="JrU_Xdj4cbknS83mlZc9">
+                        <field name="NUM">0.1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="mpython_tablerobot_robot_motion_move" id="e!81kRHU1=]cYf7iwoho">
+                <field name="choose1">-</field>
+                <value name="distance">
+                  <shadow type="math_number" id=".6Dq0-LD(C_`u2xk/221">
+                    <field name="NUM">3</field>
+                  </shadow>
+                </value>
+                <value name="speed">
+                  <shadow type="math_number" id="rh]3q-5NxfRJ}|z{fu1W">
+                    <field name="NUM">20</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_sleep_ms" id="v1l)wpYBt;F`aD#Bmh[I">
+                    <field name="ms_us">s</field>
+                    <value name="duration">
+                      <shadow type="math_number" id="eU]H9L3``e`8Xu?+_VP]">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_tablerobot_robot_motion_rotate" id="{p*+xoo;~YTz+vlILIO2">
+                        <field name="choose1">-</field>
+                        <value name="num2">
+                          <shadow type="math_number" id="!5]ulf^;!q.XON,{GUx{">
+                            <field name="NUM">90</field>
+                          </shadow>
+                        </value>
+                        <value name="num1">
+                          <shadow type="math_number" id="ic?L_`X|g9)jmv25j/`A">
+                            <field name="NUM">30</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_sleep_ms" id="tF/{PE7ulKrq8=3RHC+5">
+                            <field name="ms_us">s</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="L13h8pofzwflte{;23-N">
+                                <field name="NUM">1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <next>
+              <block type="controls_if" id="}VL708CMEmUN(0?(0W,h">
+                <value name="IF0">
+                  <block type="logic_operation" id="b:@)CK*6(usUD_D[h0Qy" inline="false">
+                    <field name="OP">OR</field>
+                    <value name="A">
+                      <block type="logic_compare" id="|:cq4Y|8S73Z}vXdeQow">
+                        <field name="OP">GTE</field>
+                        <value name="A">
+                          <block type="mpython_tablerobot_drop_sensor_get_sensor_val" id="Ab#rmc*7]v,)BFnlPQ/[">
+                            <field name="get_sensor_val">0</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="1%T_]UlEZDiwY-Z_aQ8{">
+                            <field name="NUM">1000</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="logic_compare" id="dy{1k@^;]HtD4kpkP|4;">
+                        <field name="OP">GTE</field>
+                        <value name="A">
+                          <block type="mpython_tablerobot_drop_sensor_get_sensor_val" id="nhbNAv)`wMJ1Vv]Fj5%o">
+                            <field name="get_sensor_val">2</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="mE,~8VsczYfPy*-pfX_p">
+                            <field name="NUM">1000</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="mpython_tablerobot_robot_motion_move" id="1S25p(0[^;sZ^[)[zRZI">
+                    <field name="choose1">-</field>
+                    <value name="distance">
+                      <shadow type="math_number" id=".#mWk^bSWXAH0w9SyvU}">
+                        <field name="NUM">3</field>
+                      </shadow>
+                    </value>
+                    <value name="speed">
+                      <shadow type="math_number" id="p3kZ!q9hv0k)@$ig=CFd">
+                        <field name="NUM">20</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="6AR)W[Ja~pwCicyHD7+k">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="VmA}j0@|Z9:,doT2+~.^">
+                            <field name="NUM">1</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_tablerobot_robot_motion_rotate" id="V7cwA$Cq}-wO7eV4[#fy">
+                            <field name="choose1">-</field>
+                            <value name="num2">
+                              <shadow type="math_number" id="vl%j$OO;m#*jex1=pQ|F">
+                                <field name="NUM">90</field>
+                              </shadow>
+                            </value>
+                            <value name="num1">
+                              <shadow type="math_number" id="=Az5-ZMm7`94*UQz3oo{">
+                                <field name="NUM">30</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="=#8KN,N~!{`Y)pKR__6h">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="$%W4#B13ri=HNFwm%hC|">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="mpython_sleep_ms" id="{{_[9b:t3rUxbUqFDg?S">
+                    <field name="ms_us">s</field>
+                    <value name="duration">
+                      <shadow type="math_number" id="qu4D;xxxf03T2A9xD]ZM">
+                        <field name="NUM">0.1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+</xml>

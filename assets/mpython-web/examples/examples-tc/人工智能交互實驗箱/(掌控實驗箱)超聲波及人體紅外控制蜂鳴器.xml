@@ -1,0 +1,93 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="a?Fx?yx~#8vG;]?85`I%" x="-533" y="-200">
+    <statement name="DO">
+      <block type="controls_if" id="4KCZxU/%cXN/f!|$D.5@">
+        <mutation else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_operation" id="Saxu,9DcK.mRWE|L3YZz">
+            <field name="OP">AND</field>
+            <value name="A">
+              <block type="logic_compare" id="=+~_fk+tH7#%zgm){B4W">
+                <field name="OP">LT</field>
+                <value name="A">
+                  <block type="mpythonbox_ultrasonic" id="vL0JG=_L)OTYez_sWC@N"></block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="i=0UO!UmIqte`M[P;nR~">
+                    <field name="NUM">50</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <value name="B">
+              <block type="mpythonbox_Thehumanbodyinfrare" id="/n.Or0R@F6N}JyY,zFAb"></block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="mpython_music_play_until_end" id="/dV@Z+[;FFf1Nr{~1$[2">
+            <field name="melody">DADADADUM</field>
+            <value name="pin">
+              <shadow type="mpython_music_pin_p6" id="~r7bf#prBfY5iYAw?R:C">
+                <field name="music_pin">28</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="microbit_music_stop" id="x|UeI5V]f8$[qt8oATX7">
+            <value name="pin">
+              <shadow type="mpython_music_pin_p6" id="Mclu.0+Mh9JF}@vSR[{o">
+                <field name="music_pin">28</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+        <next>
+          <block type="text_print" id="3D:%g~m8n!`aHKm4fjW2">
+            <value name="TEXT">
+              <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="zB}LLDM`.~l2hE:5+[S9">
+                <field name="TEXT"></field>
+              </shadow>
+              <block type="text_append_text" id="iX2K}|mR|^kxKNn4]+og">
+                <value name="text_abc">
+                  <shadow type="text" id="*JwY9dZ=cg+4c9GS.h~=">
+                    <field name="TEXT">超声波：</field>
+                  </shadow>
+                </value>
+                <value name="append_text">
+                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="Jf$TdNsrl?#=OBZ.yrg?">
+                    <field name="TEXT">def</field>
+                  </shadow>
+                  <block type="mpythonbox_ultrasonic" id="1hWv/G`s{7FsrpqYTCh{"></block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="text_print" id="P-#Q_^%(wyZ?oS3]=j=X">
+                <value name="TEXT">
+                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="cENQcj6lP?N}l:B^6lf;">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="text_append_text" id="@k1l)@5[~IQt6=@9N,8S">
+                    <value name="text_abc">
+                      <shadow type="text" id="a(X~8gmLm6/g*}UCR/rR">
+                        <field name="TEXT">人体红外：</field>
+                      </shadow>
+                    </value>
+                    <value name="append_text">
+                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="Jf$TdNsrl?#=OBZ.yrg?">
+                        <field name="TEXT">def</field>
+                      </shadow>
+                      <block type="mpythonbox_Thehumanbodyinfrare" id=")4[8F^AQb]!:DK)D1Nw$"></block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

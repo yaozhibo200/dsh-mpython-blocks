@@ -1,0 +1,201 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="=wqD~lRul~4SGN+6,Q|u">audio_file</variable>
+    <variable id="-Ri*#mw*Bo*h4AcGPC7c">poem</variable>
+  </variables>
+  <block type="mpython_main" id="OxE7R9-bq8_ocZ;:7YP6" x="438" y="-662">
+    <next>
+      <block type="mpython_init_wifi" id="+(Fxj.1Q,SzupMV{Au%:">
+        <value name="ssid">
+          <shadow type="text" id=")1jItdr*]}4qk`m)Ykd1">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id="22$GpVTONmPp)MT#Fe8:">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="r^+x%.tR]=H#5B+1,,PT">
+            <statement name="DO">
+              <block type="mpython_try_except" id="/{B]?R=w+{V0P3Ow;s9)">
+                <statement name="TRY">
+                  <block type="mpython_ntptime_settime" id="tn730=ry;lGF-Q|tnuP7">
+                    <field name="timezone">8</field>
+                    <field name="server">time.windows.com</field>
+                    <next>
+                      <block type="variables_set" id="#?^u4=hTYpE(+E%a{Rxg">
+                        <field name="VAR" id="-Ri*#mw*Bo*h4AcGPC7c">poem</field>
+                        <value name="VALUE">
+                          <block type="text_join" id="7^CXNCrT9!13k)6bF(G[">
+                            <mutation items="6"></mutation>
+                            <value name="ADD0">
+                              <block type="mpython_time_localtime" id="L`_muz{,kL~!PkPeeq}w">
+                                <field name="time_localtime">[0]</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="text" id="e*([g#0CmL?Q1Q@b_FQ)">
+                                <field name="TEXT">年</field>
+                              </block>
+                            </value>
+                            <value name="ADD2">
+                              <block type="mpython_time_localtime" id="9LQ?U,7a~04p%GBA7113">
+                                <field name="time_localtime">[0]</field>
+                              </block>
+                            </value>
+                            <value name="ADD3">
+                              <block type="text" id="Y|qo)l^sQ/_$(GMBS:t}">
+                                <field name="TEXT">月</field>
+                              </block>
+                            </value>
+                            <value name="ADD4">
+                              <block type="mpython_time_localtime" id="4E-ke4Zq%hfj0^Fek(Wv">
+                                <field name="time_localtime">[0]</field>
+                              </block>
+                            </value>
+                            <value name="ADD5">
+                              <block type="text" id=",r/MmX}#cZr1NLd|id5Z">
+                                <field name="TEXT">日</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_fill" id="X3[?H#a/oW,)V)ShD%W%">
+                            <field name="display_fill">fill(0)</field>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id="Wb[?|-[[GQPn-I%/1j4^">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="|#3[O?`u]s`e#-~BHVB^">
+                                    <field name="mpython_4_lines">1</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="#VM/iAmtlN=+tXn*_FR|">
+                                    <field name="TEXT">Hello, world!</field>
+                                  </shadow>
+                                  <block type="text_join" id="rMhm%b*!(tW|Z-h,:!$O">
+                                    <mutation items="1"></mutation>
+                                    <value name="ADD0">
+                                      <block type="variables_get" id="};Rl`d7LjIzGq{VvJf(I">
+                                        <field name="VAR" id="-Ri*#mw*Bo*h4AcGPC7c">poem</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="?kK}oH$TcaX.7SUMs.,0">
+                                    <next>
+                                      <block type="controls_flow_statements" id="t!NUF`Nzacs5K^wLGQT`">
+                                        <field name="FLOW">BREAK</field>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </statement>
+            <next>
+              <block type="text_print" id="*to+*e:;B=3M6i7HUh$y">
+                <value name="TEXT">
+                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="^gOc7*iQQ_C!HSs@c)|}">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="variables_get" id="-6{NKU%hs4(3/JJ,2`/B">
+                    <field name="VAR" id="-Ri*#mw*Bo*h4AcGPC7c">poem</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set" id="p)91CYzF|cuGC%A);/^I">
+                    <field name="VAR" id="=wqD~lRul~4SGN+6,Q|u">audio_file</field>
+                    <value name="VALUE">
+                      <block type="text" id="SC#VfN#G;fn]|vmd=34D">
+                        <field name="TEXT">tts.pcm</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="xunfei_speech_tts" id="X^|CAj+^7cUA,N|3eK/}">
+                        <value name="APPID">
+                          <shadow type="text" id="}vvX{n$RAuRD)zLl|Lit">
+                            <field name="TEXT"></field>
+                          </shadow>
+                        </value>
+                        <value name="APISecret">
+                          <shadow type="text" id="N0q}()xKs/$ROboEK:TZ">
+                            <field name="TEXT"></field>
+                          </shadow>
+                        </value>
+                        <value name="APIKey">
+                          <shadow type="text" id="[!,|dkz;3jgQ-7-?cKxe">
+                            <field name="TEXT"></field>
+                          </shadow>
+                        </value>
+                        <value name="Text">
+                          <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="~Uu|yk%11)IHH1o]+P^|">
+                            <field name="TEXT">我是李永青，很高兴认识大家，祝大家节日快乐</field>
+                          </shadow>
+                          <block type="variables_get" id="qs,UNh:gGveP7q$vWbk+">
+                            <field name="VAR" id="-Ri*#mw*Bo*h4AcGPC7c">poem</field>
+                          </block>
+                        </value>
+                        <value name="AudioFile">
+                          <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="Q(6K4yYS)6x;YR#b$h/(">
+                            <field name="TEXT">tts.pcm</field>
+                          </shadow>
+                          <block type="variables_get" id="`y`1PjWiISK,69.vqd,D">
+                            <field name="VAR" id="=wqD~lRul~4SGN+6,Q|u">audio_file</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_audio_init" id="MtpT7Y_@J4`)C_DG?T.q">
+                            <next>
+                              <block type="mpython_audio_set_volume" id="O1aksK[=]B[lP_@2qh(Z">
+                                <value name="volume">
+                                  <shadow type="math_number" id="#~dV_WkG79Cl;-*iMf~t">
+                                    <field name="NUM">100</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_Interrupt_AB" id="U7[rGE]Y4(/Ki/J4fc}n" x="942" y="-165">
+    <field name="button">button_a</field>
+    <field name="action">down</field>
+    <statement name="DO">
+      <block type="mpython_audio_play" id="1Dh5)_5w`/er![dYqpP4">
+        <value name="url">
+          <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="KAj!EBWT$%J}xl_Bi13L">
+            <field name="TEXT">http://wiki.labplus.cn/images/4/4e/Music_test.mp3</field>
+          </shadow>
+          <block type="variables_get" id="re)kj_NBVbn)0@mrHo.t">
+            <field name="VAR" id="=wqD~lRul~4SGN+6,Q|u">audio_file</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+</xml>

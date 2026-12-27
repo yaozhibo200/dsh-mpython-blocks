@@ -1,0 +1,178 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="D06WD~r+7(Oa)^,^t7=[">image</variable>
+    <variable id="`z.?,x^biP-d`/Q+,!R.">j</variable>
+  </variables>
+  <block type="mpython_AIcamera_uart_init" id="Cm%v/l(+W30_2HANUP}X" x="-313" y="-762">
+    <value name="tx">
+      <shadow type="uart_tx_pin" id="lARCjb7uOE.@Tx{*nX%4">
+        <field name="uart_tx_pin">16</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="uart_rx_pin" id="~jg@cLo$Ux28sx2TZfo$">
+        <field name="uart_rx_pin">15</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="mpython_AIcamera_kpu_load" id="1voP:}1WFbL#Ul,nvxCf">
+        <field name="choose">0x640000</field>
+        <next>
+          <block type="mpython_AIcamera_kpu_initialize_yolo2_Base" id="+E(7`tz?1/Bp_@s5LNRd">
+            <value name="variables4">
+              <block type="mpython_AIcamera_kpu_face_detect_anchor" id="hglujb!jXngE0`)PY-an">
+                <field name="choose">(1.08, 1.19, 3.42, 4.41, 6.63, 11.38, 9.42, 5.11, 16.62, 10.52)</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="G=jO0G3L2[Tdb{8$;s;2">
+                <statement name="DO">
+                  <block type="variables_set" id="jC/zN]h]X(h;(p2|LSjr">
+                    <field name="VAR" id="D06WD~r+7(Oa)^,^t7=[">image</field>
+                    <value name="VALUE">
+                      <block type="mpython_AIcamera_sensor_camera_snapshot" id="UGMH$)D8e(n$waQ$blQ7"></block>
+                    </value>
+                    <next>
+                      <block type="mpython_AIcamera_kpu_run_yolo2" id="?Jy,gM9s:4yqw*`_FgzJ">
+                        <value name="variables1">
+                          <block type="variables_get" id="WQ_@Xc6E!OL~S4L%~BfV">
+                            <field name="VAR" id="D06WD~r+7(Oa)^,^t7=[">image</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="idmWy0E+D=%!uX;`VxOk">
+                            <value name="IF0">
+                              <block type="logic_compare" id="^vMzAYV!nG^9hi*hz]x[">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_kpu_return_yolo2" id="(tqu+FXeujTxVy}dNPgU"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_null" id="x2WlD#RWf`%*xo2d#3PO"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="controls_forEach" id="eS(KlTM(8!AFmyUlQU)g">
+                                <field name="VAR" id="`z.?,x^biP-d`/Q+,!R.">j</field>
+                                <value name="LIST">
+                                  <block type="mpython_AIcamera_kpu_return_yolo2" id="MW[g1fWb#{IfI4`b4?8t"></block>
+                                </value>
+                                <statement name="DO">
+                                  <block type="text_print" id="DRI.YjJ(PHL[.z[i[#U!">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="j!u~K(C+r8fx9IR|`mr,">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_kpu_return_yolo2" id="ULT~p$ht98rg#onc%N1q"></block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id=";5?`qi29T~aG*vzo_yiT">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="];vKV.3/HP_T5^(,}KnQ">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="dict_key_value" id="|-uOw-y]KJ1=!_(n~DBH">
+                                            <value name="dict_name">
+                                              <shadow type="text_dict" id="SR%{1J@^nU0.TtbD6f+(">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="variables_get" id="^IMJ]K(vkS]f#!h}$5hf">
+                                                <field name="VAR" id="`z.?,x^biP-d`/Q+,!R.">j</field>
+                                              </block>
+                                            </value>
+                                            <value name="dict_items">
+                                              <shadow type="text" id="c.=Yktm~s$,8u.y7`^o,">
+                                                <field name="TEXT">Age</field>
+                                              </shadow>
+                                              <block type="text" id="E[+wu-.DZ/#*!T#1:h@m">
+                                                <field name="TEXT">classid</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="controls_if" id="}#/IZfU#DVo@N_6%=ZrX">
+                                            <mutation else="1"></mutation>
+                                            <value name="IF0">
+                                              <block type="logic_compare" id="9xEg4)_CrdfMP=VTWA.9">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="dict_key_value" id="kEeY#PK7V_BFM|*=tKSX">
+                                                    <value name="dict_name">
+                                                      <shadow type="text_dict">
+                                                        <field name="TEXT"></field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="js-v=HrPX/9p]VZCWqG-">
+                                                        <field name="VAR" id="`z.?,x^biP-d`/Q+,!R.">j</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="dict_items">
+                                                      <shadow type="text" id=",x3G=)b{s+q^n#PwQ5CS">
+                                                        <field name="TEXT">Age</field>
+                                                      </shadow>
+                                                      <block type="text" id="U2}FSw~vyDTm||bz0$l:">
+                                                        <field name="TEXT">classid</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="10bz(Ml/-x!9Do`QM;Hx">
+                                                    <field name="NUM">14</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="mpython_set_rgb_list_color" id="aR=$zjZzg7dhesoiac[;">
+                                                <field name="COLOUR">#ff0000</field>
+                                                <value name="num">
+                                                  <shadow type="mpython_rgb_list" id="Yr-Ilwq+NJN*OWUSvptB">
+                                                    <field name="rgb_list">-1</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                            <statement name="ELSE">
+                                              <block type="mpython_set_rgb_list_color" id="aRw(~9jnYLi~+/W=uSus">
+                                                <field name="COLOUR">#ffffff</field>
+                                                <value name="num">
+                                                  <shadow type="mpython_rgb_list" id=",P(hcoFgZ=M(wOrB6wsv">
+                                                    <field name="rgb_list">-1</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_AIcamera_lcd_display" id="]6U6pdn*C-#DaCvyr87y">
+                                <value name="num1">
+                                  <block type="variables_get" id="_!EIPs[QCga!M(S}WZ=l">
+                                    <field name="VAR" id="D06WD~r+7(Oa)^,^t7=[">image</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

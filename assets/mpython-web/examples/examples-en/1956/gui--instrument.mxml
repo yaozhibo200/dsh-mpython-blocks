@@ -1,0 +1,131 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="A97]bAR?2L12I-Y2_@~0">slider1</variable>
+    <variable id="!q~#7b~$?LBem.g:QiiB">gauge1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="7`1Wy#q9R:DC{(JAbG$)" x="13" y="13">
+    <next>
+      <block type="new1956_gui_gauge" id="{Dl{#J-jfLVLn|T2Zt6k">
+        <field name="pointer">1</field>
+        <value name="name">
+          <block type="variables_get" id="j2CMng+T}DSpJ1svP%#b">
+            <field name="VAR" id="!q~#7b~$?LBem.g:QiiB">gauge1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="CehABgCg|3xUWp]nnb~i">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="cpTsKq3xdsoxy,U4pf7U">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="width">
+          <shadow type="math_number" id="m{LYc+Ltsju:9_NXxmT(">
+            <field name="NUM">220</field>
+          </shadow>
+        </value>
+        <value name="height">
+          <shadow type="math_number" id="$DB0!YFjj2cJqaE9y7%z">
+            <field name="NUM">220</field>
+          </shadow>
+        </value>
+        <value name="min">
+          <shadow type="math_number" id="$r0sj59Dq}C+UV2xv,|M">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <value name="max">
+          <shadow type="math_number" id="b#/y*x0%G$F)~hLdARJD">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_slider" id="T]lA/,J{Rl-E^QVVz|9K">
+            <value name="name">
+              <block type="variables_get" id="3pk=1I]Ux{VR/SZM?i}^">
+                <field name="VAR" id="A97]bAR?2L12I-Y2_@~0">slider1</field>
+              </block>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="YYB]tWedPikW^oz)nsZK">
+                <field name="NUM">20</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="ft@EXo?U9ps5^.jeqxzn">
+                <field name="NUM">250</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <shadow type="math_number" id="N*nm]z|mC#SYi-$@ouWT">
+                <field name="NUM">200</field>
+              </shadow>
+            </value>
+            <value name="height">
+              <shadow type="math_number" id="J=nFo#y*k9]Ly}]4X!kk">
+                <field name="NUM">10</field>
+              </shadow>
+            </value>
+            <value name="min">
+              <shadow type="math_number" id="#xWH(e;}klyW3u3,LV8M">
+                <field name="NUM">0</field>
+              </shadow>
+            </value>
+            <value name="max">
+              <shadow type="math_number" id=",XTM9fs6RLXcCLN^u]xa">
+                <field name="NUM">10</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="new1956_gui_slider_event_happened" id="1j+b1rp=yJBU-|:;plxN" x="13" y="163">
+    <field name="action">value_changed</field>
+    <value name="name">
+      <block type="variables_get" id="m0VoZaU,k?)NCrT_uLX_">
+        <field name="VAR" id="A97]bAR?2L12I-Y2_@~0">slider1</field>
+      </block>
+    </value>
+    <next>
+      <block type="new1956_gui_gauge_set_value" id="GwM?M7L9RH:H;@])d(+h">
+        <field name="count">1</field>
+        <value name="name">
+          <block type="variables_get" id="H]e^AWePE1gzq9ElB,8t">
+            <field name="VAR" id="!q~#7b~$?LBem.g:QiiB">gauge1</field>
+          </block>
+        </value>
+        <value name="value">
+          <shadow type="math_number" id="#Zo_YzN4%E58sle|_Lj-">
+            <field name="NUM">80</field>
+          </shadow>
+          <block type="math_arithmetic" id="#(ARuv,lli(QUpP0CJ2~">
+            <field name="OP">MULTIPLY</field>
+            <value name="A">
+              <shadow type="math_number">
+                <field name="NUM">1</field>
+              </shadow>
+              <block type="new1956_gui_slider_get_val" id="yMB2x5P7u}RI}W,)bz0G">
+                <value name="name">
+                  <block type="variables_get" id="4Q1}@SjdE_=_:#R|x?C2">
+                    <field name="VAR" id="A97]bAR?2L12I-Y2_@~0">slider1</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <value name="B">
+              <shadow type="math_number" id="p]O-|+_OAcDl_+T==R^C">
+                <field name="NUM">10</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

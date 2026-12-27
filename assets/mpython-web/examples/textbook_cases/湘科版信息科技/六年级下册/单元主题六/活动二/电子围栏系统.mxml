@@ -1,0 +1,79 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython3_button_event" id="B?$4wSkT5|F`c8yO5?w#" x="-212" y="-413">
+    <field name="button">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="hunan_repeat_until" id="a4G{)0Q^aRJm=K?zh{Pc">
+        <value name="BOOL">
+          <block type="hunan_mpython_button_pressed" id="f!)0FNGT$3rH;YwqoHq)">
+            <field name="button">b</field>
+            <field name="action">PRESSED</field>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="hunan_if" id="1HuvsAcqwzo=J?gv_vM/">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="hunan_logic_compare" id="P}5I#IWlVX}or,4H9#{W">
+                <field name="OP">EQ</field>
+                <value name="A">
+                  <block type="hunan_python_conn_read_digital" id="%DWRPpzLr1s-UH,sF,.1">
+                    <value name="allPin">
+                      <shadow type="hunan_mpython_conn_pin_get_digital" id="br!^[@zobC|h(lH~9iz?">
+                        <field name="pin">1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="rtSax0z,KO~{DPHn(vS$">
+                    <field name="NUM">1</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="hunan_mpython_display_DispChar_5lines" id="FAAdXC}pUmLGZ1vV.h#C">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="message">
+                  <shadow type="text" id="~ocX^l:gsr[cpP0|Veh)">
+                    <field name="TEXT">一切正常</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="SEB,1h4]W2gd3%NSH?6y">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="hunan_mpython_display_DispChar_5lines" id="8yBP34)g=J*Vp[jm;pT`">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="message">
+                  <shadow type="text" id="l@ptBk}^rNYG_*QcS?:B">
+                    <field name="TEXT">注意！有动物闯入！</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="DRHPymteT8,n!.3)zgFU">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_microbit_music_play_built_in" id="CO$VmC#NyR!O8-Cg#uUO">
+                    <field name="melody">DADADADUM</field>
+                    <field name="REPEAT_MODE">PLAY_ONCE</field>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

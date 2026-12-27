@@ -1,0 +1,6 @@
+<category name="数字钢球倾角传感器（DFR0028）" colour="#0087BD">
+    <block type="dfr_dfr0028_update">
+      <field name="PIN">8</field>
+    </block>
+    <block type="dfr_dfr0028_state"></block>
+</category>

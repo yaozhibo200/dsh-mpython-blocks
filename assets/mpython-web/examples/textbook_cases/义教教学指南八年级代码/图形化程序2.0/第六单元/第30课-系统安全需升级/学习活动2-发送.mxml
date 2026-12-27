@@ -1,0 +1,175 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="W;NQo3$!i!|n7YV-)M8/">k1</variable>
+    <variable id="H?,PEaE=pyB/DF8aU*HO">k2</variable>
+  </variables>
+  <block type="educore_wifi" id="r4(Y@!`]zSe+:?Wc=S*%" x="-337" y="-362">
+    <value name="ssid">
+      <shadow type="text" id="m=g$BgZ~n^xrBX6R2$8)">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="jYmfd8[xX(h*S3el*uhO">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="{g$ere6mTotU!9Ov{^}v">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_mqtt_connect" id="/P|U}c,.CI0Jx3cx/c9.">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="5"></mutation>
+        <field name="KEY2">client_id</field>
+        <field name="KEY3">user</field>
+        <field name="KEY4">psd</field>
+        <value name="ADD0">
+          <block type="text" id="@,3;sk`3d4$Ip%DFs/J^">
+            <field name="TEXT">iot.mpython.cn</field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="math_number" id="F.M^(|)~|I9GB)`hCN$C">
+            <field name="NUM">1883</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text" id="[erG?jbE:%$,ZEk^u(.H">
+            <field name="TEXT">04edc14052</field>
+          </block>
+        </value>
+        <value name="ADD3">
+          <block type="text" id="VTd{TQ^]qWhVT0`/EmVh">
+            <field name="TEXT">04edcZGUpB</field>
+          </block>
+        </value>
+        <value name="ADD4">
+          <block type="text" id="Dhi1I1JHms{[b*ms/f@|">
+            <field name="TEXT">04edcaQ7w6</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="Nm7P!jdiA!)?SG;iN~ce">
+            <field name="VAR" id="W;NQo3$!i!|n7YV-)M8/">k1</field>
+            <value name="VALUE">
+              <block type="educore_board_button_init" id="[C#V3#8D4e95f-~q%vvd">
+                <field name="button">button.a</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="z^FS:,i!*S|#ev=K3@w#">
+                <field name="VAR" id="H?,PEaE=pyB/DF8aU*HO">k2</field>
+                <value name="VALUE">
+                  <block type="educore_board_button_init" id="PoGLT}1}rITQhe4v95|l">
+                    <field name="button">button.b</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="14DM}UugR(%zF3u#}$WI">
+                    <statement name="DO">
+                      <block type="controls_if" id="oUsDq0aNPcxRke{s:p:`">
+                        <value name="IF0">
+                          <block type="logic_compare" id="-i=?[W?,S;2MTbd~66GC">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="educore_board_button_status" id="kw3Gq]u/A,)!OL]86(aY">
+                                <value name="name">
+                                  <block type="variables_get" id="Mvbk9IlSy7#lhsk2!jkh">
+                                    <field name="VAR" id="W;NQo3$!i!|n7YV-)M8/">k1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="_@M3Q+I9,0?RjXNpp=aE">
+                                <field name="NUM">1</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="educore_mqtt_publish" id="psGF8_,qRq0qzipwD+Qg">
+                            <value name="content">
+                              <shadow type="text" id="m+au?dEMBugjZ!QGL2xr">
+                                <field name="TEXT">user1,psd1,open</field>
+                              </shadow>
+                            </value>
+                            <value name="topic">
+                              <shadow type="text" id="e.(=bua/Rmx3Lu3*aTZu">
+                                <field name="TEXT">04edcwHK1N</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_sleep_ms" id="b3Rk)yCABH@RkUdxV{E+">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="[.a`nBYAbU8Q0Dy]Kv/Z">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="controls_if" id=")Qt4A]RsW4:~Q2ebyiNc">
+                            <value name="IF0">
+                              <block type="logic_compare" id="x%6[y$BXJ{{3w(oWW+.a">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="educore_board_button_status" id="Do{EOEH)^ALzXNA{^r0w">
+                                    <value name="name">
+                                      <block type="variables_get" id="clx7Lp8.0Oui0;moUmaY">
+                                        <field name="VAR" id="H?,PEaE=pyB/DF8aU*HO">k2</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="f{kGX(A+GPOOo|ToxO~S">
+                                    <field name="NUM">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="educore_mqtt_publish" id="v4hp@+un|!t%bclNIHKc">
+                                <value name="content">
+                                  <shadow type="text" id="P(O)LZHspXFMoY0o`71a">
+                                    <field name="TEXT">user2,psd2,open</field>
+                                  </shadow>
+                                </value>
+                                <value name="topic">
+                                  <shadow type="text" id="l^x-/,XBsZ4cJylpGb8C">
+                                    <field name="TEXT">04edcwHK1N</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_sleep_ms" id="ZPrROPMxYgui/nIn%t/W">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id=")H#ZR7^{Tc=.hDcuTdr@">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

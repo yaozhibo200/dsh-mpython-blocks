@@ -1,0 +1,116 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="ble_setup_uart" id="i}+@5u/L6YlJLkvD4!a^" x="13" y="13">
+    <value name="NAME">
+      <shadow type="text" id="?]a.E4:ew4.xg4FK2j}0">
+        <field name="TEXT">远程提醒应用</field>
+      </shadow>
+    </value>
+  </block>
+  <block type="ble_uart_received" id="lp}tDTcsIpvasr1o2LnL" x="13" y="63">
+    <next>
+      <block type="controls_if" id="zIF~lOR6Ip.f^G,c9cPr">
+        <value name="IF0">
+          <block type="logic_compare" id="g#ly2cIY18HJIT.okpk8">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="mpython_bytes_decode" id="/WIbP;E8|wT7bX8V@C$a">
+                <value name="bytes_decode">
+                  <block type="ble_uart_read" id=")1$ncP1L*qTe/;pCkJs]"></block>
+                </value>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="h2{^z^QI{LAS//l#r5@k">
+                <field name="TEXT">该吃药了</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="mpython_set_rgb_list_color" id="HJbU?gry0gKh?](wk9~e">
+            <field name="COLOUR">#ff0000</field>
+            <value name="num">
+              <shadow type="mpython_rgb_list" id="DTi,-q{O0_HcW[[xe}Gy">
+                <field name="rgb_list">-1</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_fill" id=";XENX5K}P[LvO_Dx;PZ-">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="7Od;aN*tZS:~H|.Xjm]D">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="08@g:.@.bt@#kZ8XFff]">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="TeSo/oI(|a:Cg8-~a@lj">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="mpython_bytes_decode" id="^nhs9|xgsb?-Fkc[yFXE">
+                        <value name="bytes_decode">
+                          <block type="ble_uart_read" id="}+I`OIkZT1Vx/M+s2z6U"></block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="W4wzj}@dVWCp:1$GPCJ/">
+                        <next>
+                          <block type="microbit_music_play_built_in" id="U}gHHSDBR=Oz$?;*`1jw">
+                            <field name="melody">DADADADUM</field>
+                            <field name="wait">FALSE</field>
+                            <field name="loop">TRUE</field>
+                            <value name="pin">
+                              <shadow type="mpython_music_pin_p6" id="e8/GHA7fRCuKDLdx!;p1">
+                                <field name="music_pin">6</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="ERwO~9npEVuk%c;Zx_=N" x="13" y="388">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_off_rgb_list" id="@#i2o_??9Lp(E5kV%]SU">
+        <value name="num">
+          <shadow type="mpython_rgb_list" id="OSG@2pw}JZR0LGlGi#Ik">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="vapI.tHvM@|]C%Qm}MBh">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_Show" id="v7/lyQ~iZaQ]v$Zjy|M?">
+                <next>
+                  <block type="microbit_music_stop" id="lgg}nmSRyr3G-Ts6Tgy!">
+                    <value name="pin">
+                      <shadow type="mpython_music_pin_p6" id="z#vK}hI*;yU3osm(Pv3}">
+                        <field name="music_pin">6</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,53 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="!$1|,9K~X40k{.NQ5aH!" x="88" y="137">
+    <statement name="DO">
+      <block type="mpython_set_digital" id="nk[KGdffXQJhai[wQ5rW">
+        <value name="allPin">
+          <shadow type="mIoT_digital" id="(rxsSgQZG_T;Ax3Es28T">
+            <field name="mIoT_digital">0</field>
+          </shadow>
+        </value>
+        <value name="num">
+          <shadow type="mpython_high_low" id="x+ZX_x2aQ?ryY$^uycgr">
+            <field name="high_low">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_sleep_ms" id="}}$M$TRuT3qZKfq9zB+s">
+            <field name="ms_us">s</field>
+            <value name="duration">
+              <shadow type="math_number" id="0v~;/xPJWP#6iaTsqvw0">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_set_digital" id="*/J|5ko`bjlqMcD6d|}B">
+                <value name="allPin">
+                  <shadow type="mIoT_digital" id="eY8mxn;gu{g}4Rd|hMeN">
+                    <field name="mIoT_digital">0</field>
+                  </shadow>
+                </value>
+                <value name="num">
+                  <shadow type="mpython_high_low" id="CpRj09J%mV$1`Q@dPz/|">
+                    <field name="high_low">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_sleep_ms" id="?J:v5aq#4(c@#lR+W[co">
+                    <field name="ms_us">s</field>
+                    <value name="duration">
+                      <shadow type="math_number" id="%nWc{Xfu7Z2#5?[I_7lz">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

@@ -1,0 +1,10 @@
+<category name="TCS34725 颜色传感器（SEN0212）" colour="#0087BD">
+    <block type="dfr_sen0212_update">
+      <field name="SCL">19</field>
+      <field name="SDA">20</field>
+    </block>
+    <block type="dfr_sen0212_clear"></block>
+    <block type="dfr_sen0212_red"></block>
+    <block type="dfr_sen0212_green"></block>
+    <block type="dfr_sen0212_blue"></block>
+</category>

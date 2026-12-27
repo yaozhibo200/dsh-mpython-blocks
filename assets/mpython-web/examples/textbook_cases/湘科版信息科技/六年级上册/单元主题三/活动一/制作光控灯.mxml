@@ -1,0 +1,122 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="mKAu1}*Q!IT_((:dF|1P" x="-862" y="-512">
+    <next>
+      <block type="hunan_repeat_until" id="nZxh2xA*g:k+7^So3Hl-">
+        <value name="BOOL">
+          <block type="hunan_logic_compare" id="c1ftFO;g^Y-l2eCq`Qfh">
+            <field name="OP">LT</field>
+            <value name="A">
+              <shadow type="math_number">
+                <field name="NUM">1</field>
+              </shadow>
+              <block type="hunan_mpython_read_light" id="!R#@D{(B(?W2}3jD/}YP"></block>
+            </value>
+            <value name="B">
+              <shadow type="math_number" id="GmJG(n*AJM^f*|R3binZ">
+                <field name="NUM">50</field>
+              </shadow>
+            </value>
+          </block>
+        </value>
+        <statement name="DO">
+          <block type="hunan_mpython_display_DispChar" id="]MD$A~LZZ}624FR}yEJT">
+            <value name="message">
+              <shadow type="text">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="hunan_text_join" id="!m2;SDj;LNk21_nqsM+R">
+                <value name="TEXT1">
+                  <shadow type="text" id="`Geh_(L-EPvYny/KJCy=">
+                    <field name="TEXT">环境光强度值：</field>
+                  </shadow>
+                </value>
+                <value name="TEXT2">
+                  <shadow type="text">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="hunan_mpython_read_light" id="dyf7L7L_:pX6[p,{gre;"></block>
+                </value>
+              </block>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="luzM|IHV%|Rwt!4-F[9,">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="bx0vdJ^kp4q$=?[K#_/9">
+                <field name="NUM">12</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+        <next>
+          <block type="hunan_mpython_display_fill" id="k*2Q+^VTN2$%bjM.7~im">
+            <field name="color">0</field>
+            <next>
+              <block type="hunan_mpython_display_DispChar" id="u*)=G^fm]*D-maYc%oI-">
+                <value name="message">
+                  <shadow type="text">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="hunan_text_join" id="=:1k:v[^Wt}X(cmjNoqq">
+                    <value name="TEXT1">
+                      <shadow type="text" id="^#kV3q,2xvl(^DCw{O-;">
+                        <field name="TEXT">环境光强度值：</field>
+                      </shadow>
+                    </value>
+                    <value name="TEXT2">
+                      <shadow type="text">
+                        <field name="TEXT"></field>
+                      </shadow>
+                      <block type="hunan_mpython_read_light" id="c6C$#P4n,leeenIe54=^"></block>
+                    </value>
+                  </block>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="v9=N6[NpZ_t4s+IF]]h9">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="BPTo9q?RulJJp7sOo~P3">
+                    <field name="NUM">12</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_set_rgb_list_color" id="^js-F11ROa8=Id6iygHB">
+                    <field name="COLOUR">#009900</field>
+                    <value name="num">
+                      <shadow type="hunan_mpython_rgb_list" id="L:@a8f[62PFC{$D*84#z">
+                        <field name="rgb_list">0</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_wait_seconds" id="7HNJqF/^Chlm$3[0N7p=">
+                        <value name="TIME">
+                          <shadow type="math_number" id="z]?cA(z28UBrBc}ZEH76">
+                            <field name="NUM">5</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_off_rgb_list" id="2UUzNer$cJ,rd)y00Q[%">
+                            <value name="num">
+                              <shadow type="hunan_mpython_rgb_list" id="lFR*RtTa_XvKU%m|lIZe">
+                                <field name="rgb_list">-1</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

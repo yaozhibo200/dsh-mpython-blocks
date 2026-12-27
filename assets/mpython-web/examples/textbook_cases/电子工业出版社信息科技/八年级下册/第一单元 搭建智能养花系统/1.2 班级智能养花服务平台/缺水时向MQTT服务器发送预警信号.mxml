@@ -1,0 +1,71 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="|IHlFg.9Hl#67k9KS4wI" x="-312" y="-287">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="mpython_mqtt_setup" id="9u(_ywHN0%*7Vu1m~2lk">
+        <value name="client_id">
+          <shadow type="text" id="tKawx$H|12f`GQ63AtGY">
+            <field name="TEXT">1</field>
+          </shadow>
+        </value>
+        <value name="server">
+          <shadow type="text" id="(v#gc?kbVcH-i-,E@+Et">
+            <field name="TEXT">192.168.1.40</field>
+          </shadow>
+        </value>
+        <value name="port">
+          <shadow type="math_number" id="~T.upkdM|``0/mjlc@HD">
+            <field name="NUM">1883</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mqtt_connect" id="1pYITe[Bjul[Nd~-}s/-">
+            <next>
+              <block type="controls_repeat_forever" id="o6!;n;+PKdfn7tLu{LMS">
+                <statement name="DO">
+                  <block type="controls_if" id="g$,j3i)d3s[PqdT^Bu9v">
+                    <value name="IF0">
+                      <block type="logic_compare" id="fnvn$S(+=V)+.BDWB+PB">
+                        <field name="OP">LT</field>
+                        <value name="A">
+                          <block type="SoilMoisture_LeDong_read_soil" id="~Tw/38*-vujt21BS;dns">
+                            <value name="read_analog_P">
+                              <shadow type="ledong_analog_pin" id="5nZ%/q:|i/IRI;#k+n(t">
+                                <field name="ledong_analog_pin">0</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="math_number" id="wcwR*:iI54ZjRSO==d42">
+                            <field name="NUM">30</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mqtt_publish" id="KhFz=C-9%[!V4s?c@+R.">
+                        <value name="msg">
+                          <shadow type="text" id=",sxC2YIL|.sXB4VkZ/lo">
+                            <field name="TEXT">water</field>
+                          </shadow>
+                        </value>
+                        <value name="topic">
+                          <shadow type="text" id="YVdHiRZO+i~*{xr}E/db">
+                            <field name="TEXT">control</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </statement>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

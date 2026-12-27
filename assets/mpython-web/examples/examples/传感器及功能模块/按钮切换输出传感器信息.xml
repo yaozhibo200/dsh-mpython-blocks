@@ -1,0 +1,380 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython3_button_event" id="m8V!#U31$,Ep`p|{XXaO" x="-114" y="-134">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="math_change" id="||sH@@d8{Y5M~a)_u2M6">
+        <field name="VAR">sensor</field>
+        <value name="DELTA">
+          <shadow type="math_number" id="GtHb6h.v;!Zbrprpa._r">
+            <field name="NUM">-1</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_if" id="s!-T$f%C]GWC#0n@J4Id">
+            <value name="IF0">
+              <block type="logic_compare" id="/+#2=tw7cHQ@I$5S]KQ2">
+                <field name="OP">LT</field>
+                <value name="A">
+                  <block type="variables_get" id="6MoV=w)ZGDh:K1/cfGlF">
+                    <field name="VAR">sensor</field>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id=",=yk+~}[3R}l$_N*=5)Z">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="variables_set" id="zd7~m+~*bqy/#nn1^Tbg">
+                <field name="VAR">sensor</field>
+                <value name="VALUE">
+                  <shadow type="math_number" id=")I6Sn2niV`[ol7nIkL,}">
+                    <field name="NUM">2</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="5M[+SgK7[K^#A2sF^0!D" x="191" y="-136">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="math_change" id="4RQ^!Sh`EI`AF@#JsOiO">
+        <field name="VAR">sensor</field>
+        <value name="DELTA">
+          <shadow type="math_number" id="dD9kWRH`ATFe:}4VV{D2">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_if" id="K}S^*F@dMj2-?Ozg@02J">
+            <value name="IF0">
+              <block type="logic_compare" id="~,G*;6Ou+AeYk;~FUY:E">
+                <field name="OP">GT</field>
+                <value name="A">
+                  <block type="variables_get" id="vxZ97ANtN_PUlaGd/nRV">
+                    <field name="VAR">sensor</field>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="Z+kUD+}+u^rS:!mV.ksl">
+                    <field name="NUM">2</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="variables_set" id="[{TdJ:``|R@SPG4!4VYf">
+                <field name="VAR">sensor</field>
+                <value name="VALUE">
+                  <shadow type="math_number" id="j$)Q!GxQhGzoR`vCbSJI">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_main" id="B5Pc8it=}kvtC39c:6KK" x="-112" y="33">
+    <next>
+      <block type="variables_set" id="^_m_fx=_=TB^@aRV9vf]">
+        <field name="VAR">sensor</field>
+        <value name="VALUE">
+          <shadow type="math_number" id="67F]3.rl]-,{OZ;Xge){">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="Q@?fOF4`.xoGV0-nT+nB">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar" id="N_d}=U4H=GElVW,-L6E~">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="x">
+                  <shadow type="math_number" id="-AHnSf0G8)$3kd4Q_Oo$">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="+fq(MXw)$58g?N-#Mc)@">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="uwOqw*Y2+},3yJcU9A}A">
+                    <field name="TEXT">Prev</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_DispChar" id="A+z0?RN5mBb^9#^28rl1">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="x">
+                      <shadow type="math_number" id="n%?)wn@P%tHj(5zXg_48">
+                        <field name="NUM">91</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="XMdJ1.o]b@n[ueo`+pBS">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="OIDhuikiQQ05y.)GwBWn">
+                        <field name="TEXT">Next</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="controls_repeat_forever" id="2_1Ml@:(%MIJ6.1~zQ@0">
+                        <statement name="DO">
+                          <block type="mpython_display_fill_rect" id="?Abdg./P4]kuv_rHykvN">
+                            <field name="state">0</field>
+                            <value name="x">
+                              <shadow type="math_number" id="W(iYmXvf^u;2t+?0mKzB">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="lk?{S1M*GLvwTNmxq7Y%">
+                                <field name="NUM">16</field>
+                              </shadow>
+                            </value>
+                            <value name="w">
+                              <shadow type="math_number" id="@oCi7JDbZ*SKU-Ts,%~o">
+                                <field name="NUM">128</field>
+                              </shadow>
+                            </value>
+                            <value name="h">
+                              <shadow type="math_number" id=".+QR;QuR#h]G1wGImtq,">
+                                <field name="NUM">48</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="controls_if" id="ZV{2!f8NYuy/eT/6hsVS">
+                                <mutation elseif="1" else="1"></mutation>
+                                <value name="IF0">
+                                  <block type="logic_compare" id="?=C=/Xn.+(h.sbB|9bu4">
+                                    <field name="OP">EQ</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="WX-,32k]n3L2a7Ct5|,A">
+                                        <field name="VAR">sensor</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="EVBaQsq-8fmAjWcscGV^">
+                                        <field name="NUM">1</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="mpython_display_DispChar" id="+UJJS|=D1)E`[iQ8mMZj">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="x">
+                                      <shadow type="math_number" id="_xhXfk!]f5y$NlbwA={|">
+                                        <field name="NUM">10</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="P%atNMgZ9`-T@xb4w%|t">
+                                        <field name="NUM">28</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text">
+                                        <field name="TEXT">计</field>
+                                      </shadow>
+                                      <block type="text_join" id="vPG18y]W!;3V@17=W.{f">
+                                        <mutation items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="|4R{]fFeE^mDd/v88.0|">
+                                            <field name="TEXT">Voice value：</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="mpython_read_sound" id="d`]RxVL![Egx_J)zU.jw"></block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <value name="IF1">
+                                  <block type="logic_compare" id="{Kt,nAmvR]s/VR*x?0ZP">
+                                    <field name="OP">EQ</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="w;3;t(LSwCHJZ;x~W`*w">
+                                        <field name="VAR">sensor</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="e@!Pe}_7kkPRZ$zkap8C">
+                                        <field name="NUM">2</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO1">
+                                  <block type="mpython_display_DispChar" id="`lReGpG,k}{4BQS^?76K">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="x">
+                                      <shadow type="math_number" id="gOi?,BFS:=o./3(~z,x/">
+                                        <field name="NUM">10</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="O4~Oq!LV}aiOxOo0|G1Z">
+                                        <field name="NUM">28</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text">
+                                        <field name="TEXT">计</field>
+                                      </shadow>
+                                      <block type="text_join" id="n:KoRUY*(ISrj#mM=;`/">
+                                        <mutation items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="]P=]bfs#Jm(+x`%nvvs)">
+                                            <field name="TEXT"> Light value：</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="mpython_read_light" id="Z*m9B)I4+|}:;mM*,0)c"></block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <statement name="ELSE">
+                                  <block type="mpython_display_DispChar" id="h0:Z)F6^NG6S%,/Z,-]}">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="x">
+                                      <shadow type="math_number" id="_Nkna(^4-|UczOTM;~5}">
+                                        <field name="NUM">10</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="Ii[ePuXu3Rsm|Q`CC;uL">
+                                        <field name="NUM">15</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text">
+                                        <field name="TEXT">计</field>
+                                      </shadow>
+                                      <block type="text_join" id="3V.)^5ki,*F-+F9Tq*^+">
+                                        <mutation items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="on,|~/J11o=LQmln`VIX">
+                                            <field name="TEXT">X axis：</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="mpython_accelerometer_get" id="`V~kK#YJkP,j_-LYMMIP">
+                                            <field name="axis">X</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_DispChar" id="ARpI9=y^BcFV0l5EvT.k">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="x">
+                                          <shadow type="math_number" id="a[RX3Ho?v^.C-9Rq3AY_">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="y">
+                                          <shadow type="math_number" id="vZ1K?W{%BpI%,nj|}aZ`">
+                                            <field name="NUM">30</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text">
+                                            <field name="TEXT">计</field>
+                                          </shadow>
+                                          <block type="text_join" id="R.Q5xfvP{p[On92Oa82f">
+                                            <mutation items="2"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="vp4I6+!h*St:V8+FebK1">
+                                                <field name="TEXT">Y axis：</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="mpython_accelerometer_get" id="}{I#5uMHKL!Yaw~0dggL">
+                                                <field name="axis">Y</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_DispChar" id="w~iCp::y3$m@=`UnrQr1">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="x">
+                                              <shadow type="math_number" id="O3vnzd.R-G3TjABSuv]u">
+                                                <field name="NUM">10</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="y">
+                                              <shadow type="math_number" id="]45)9)tW2Ti]#}.(9FZy">
+                                                <field name="NUM">45</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text">
+                                                <field name="TEXT">计</field>
+                                              </shadow>
+                                              <block type="text_join" id="L1f4,$_/C2W|B,no!=a0">
+                                                <mutation items="2"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="text" id="~ykqt,I2)~pkMKl$(wS@">
+                                                    <field name="TEXT">Z axis：</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="mpython_accelerometer_get" id="[`zI:[#u9AIou!%UlAyp">
+                                                    <field name="axis">Z</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mpython_display_Show" id=":.kwEG^/c1i@S[Yjwe,V"></block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

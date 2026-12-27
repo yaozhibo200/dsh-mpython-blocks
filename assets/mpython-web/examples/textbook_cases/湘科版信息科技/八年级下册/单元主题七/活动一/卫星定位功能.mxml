@@ -1,0 +1,91 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="]`w_NJlrFydzXctM~?0e" x="-412" y="-687">
+    <next>
+      <block type="hunan_mpython_bluebit_ATGM336H_init" id="jfkV`A|3A(E9h8DCm{aY">
+        <field name="COMNUM">1</field>
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="ajUkE+Nq{c3nz;PFOh$)">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="OWcUBg/H~KFF.4ILP.$]">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="hunan_mpython_display_fill" id="|}P~)}wR;pgKRS_1J0A8">
+            <field name="color">0</field>
+            <next>
+              <block type="hunan_loop" id="Nj@v|j%Zr;e{:vNzM/iA">
+                <statement name="DO">
+                  <block type="hunan_mpython_bluebit_ATGM336H_Parese" id="t|}!1VBl|*pb.hPk!z8}">
+                    <next>
+                      <block type="hunan_mpython_display_DispChar_5lines" id="DmM0^CyY{|AtF|fRAh7D">
+                        <value name="message">
+                          <shadow type="text" id="Qwi0169l4Sa4Hg=k|NJM">
+                            <field name="TEXT">Hello, world!</field>
+                          </shadow>
+                          <block type="hunan_text_join" id="g}NUAX$F`Xepm8w*B0@V">
+                            <value name="TEXT1">
+                              <shadow type="text" id="/Ok)3n%5wx?llc1mM]HZ">
+                                <field name="TEXT">经度</field>
+                              </shadow>
+                            </value>
+                            <value name="TEXT2">
+                              <shadow type="text" id="c@O3iljda+hQ]I:Qe*6B">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="hunan_mpython_bluebit_ATGM336H_data" id="KW8keiD+ICyC%SIWz3fT">
+                                <field name="select">GNSS.longitude+GNSS.E_W</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="DispChar_5lines">
+                          <shadow type="hunan_mpython_4_lines" id="^O%I?og~Rl727lH7+bbp">
+                            <field name="line">1</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="hunan_mpython_display_DispChar_5lines" id="`8e;(WZ8GrFyZ.v}TI;T">
+                            <value name="message">
+                              <shadow type="text" id="5t|Bfh:#@21z!?)g!U)u">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="hunan_text_join" id="qtXIWPb76;g]-YqrMJ`H">
+                                <value name="TEXT1">
+                                  <shadow type="text" id="4-6h~U?-.3*#nYXo++0/">
+                                    <field name="TEXT">纬度</field>
+                                  </shadow>
+                                </value>
+                                <value name="TEXT2">
+                                  <shadow type="text" id="7ABYwPM,UGyaFH1{MC@O">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="hunan_mpython_bluebit_ATGM336H_data" id="6ceFiR9QOrmR9%9wtBuX">
+                                    <field name="select">GNSS.latitude+GNSS.N_S</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="DispChar_5lines">
+                              <shadow type="hunan_mpython_4_lines" id="=ZUXpvG9i~HanHV)*Qrq">
+                                <field name="line">2</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

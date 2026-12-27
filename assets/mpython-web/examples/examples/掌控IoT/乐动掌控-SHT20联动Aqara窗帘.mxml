@@ -1,0 +1,169 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="ledong_aqara_mode_var">curtain_mode</variable>
+    <variable id="ledong_aqara_temp_var">temperature_c</variable>
+  </variables>
+  <block type="mpython_main" id="ledong_aqara_main" x="40" y="40">
+    <comment pinned="false" h="210" w="520">填写 Wi-Fi、项目编程控制密钥，并从 IoT 平台窗帘设备卡片复制设备编号填入积木。连接 Wi-Fi 后请先同步 UTC 网络时间。如工具箱里没有 SHT20 温湿度积木，请先启用对应传感器扩展。程序每 5 秒读取一次乐动掌控 SHT20：温度高于 28℃ 时关闭窗帘，低于 26℃ 时打开；26～28℃（含边界）保持现状，避免阈值附近反复动作。模式变量只记录程序最近提交的动作，不代表窗帘实际位置；请到平台确认设备状态。Aqara 命令是同步 HTTPS 请求，会短暂阻塞循环；不要把命令移入智能家居事件回调。请先在小范围和现场确认窗帘动作安全。</comment>
+    <next>
+      <block type="mpython3_init_wifi" id="ledong_aqara_wifi">
+        <field name="ssid"></field>
+        <field name="password"></field>
+        <next>
+          <block type="aqara_project_init" id="ledong_aqara_init">
+            <value name="KEY">
+              <shadow type="text" id="ledong_aqara_key"><field name="TEXT"></field></shadow>
+            </value>
+            <next>
+              <block type="variables_set" id="ledong_aqara_mode_init">
+                <field name="VAR" id="ledong_aqara_mode_var">curtain_mode</field>
+                <value name="VALUE">
+                  <shadow type="math_number" id="ledong_aqara_mode_initial"><field name="NUM">0</field></shadow>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="ledong_aqara_loop">
+                    <statement name="DO">
+                      <block type="variables_set" id="ledong_aqara_read_temperature">
+                        <field name="VAR" id="ledong_aqara_temp_var">temperature_c</field>
+                        <value name="VALUE">
+                          <block type="mpython_bluebit_hum_tem" id="ledong_aqara_sht20">
+                            <field name="hum_tem">temperature</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="ledong_aqara_close_if">
+                            <value name="IF0">
+                              <block type="logic_operation" id="ledong_aqara_close_condition">
+                                <field name="OP">AND</field>
+                                <value name="A">
+                                  <block type="logic_compare" id="ledong_aqara_hot_compare">
+                                    <field name="OP">GT</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="ledong_aqara_hot_temperature">
+                                        <field name="VAR" id="ledong_aqara_temp_var">temperature_c</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="ledong_aqara_hot_threshold"><field name="NUM">28</field></shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_compare" id="ledong_aqara_not_closed_compare">
+                                    <field name="OP">NEQ</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="ledong_aqara_close_mode">
+                                        <field name="VAR" id="ledong_aqara_mode_var">curtain_mode</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="ledong_aqara_closed_mode"><field name="NUM">1</field></shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="aqara_project_command" id="ledong_aqara_close_command">
+                                <field name="ACTION">close</field>
+                                <value name="ENDPOINT">
+                                  <shadow type="text" id="ledong_aqara_close_endpoint"><field name="TEXT">DEVICE_CODE</field></shadow>
+                                </value>
+                                <next>
+                                  <block type="variables_set" id="ledong_aqara_mark_closed">
+                                    <field name="VAR" id="ledong_aqara_mode_var">curtain_mode</field>
+                                    <value name="VALUE">
+                                      <shadow type="math_number" id="ledong_aqara_closed_value"><field name="NUM">1</field></shadow>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="ledong_aqara_closed_notice">
+                                        <value name="TEXT">
+                                          <shadow type="text" id="ledong_aqara_closed_message"><field name="TEXT">温度高于 28℃，已提交关帘命令</field></shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="controls_if" id="ledong_aqara_open_if">
+                                <value name="IF0">
+                                  <block type="logic_operation" id="ledong_aqara_open_condition">
+                                    <field name="OP">AND</field>
+                                    <value name="A">
+                                      <block type="logic_compare" id="ledong_aqara_cool_compare">
+                                        <field name="OP">LT</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="ledong_aqara_cool_temperature">
+                                            <field name="VAR" id="ledong_aqara_temp_var">temperature_c</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="ledong_aqara_cool_threshold"><field name="NUM">26</field></shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="logic_compare" id="ledong_aqara_not_open_compare">
+                                        <field name="OP">NEQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="ledong_aqara_open_mode">
+                                            <field name="VAR" id="ledong_aqara_mode_var">curtain_mode</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="ledong_aqara_opened_mode"><field name="NUM">2</field></shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="aqara_project_command" id="ledong_aqara_open_command">
+                                    <field name="ACTION">open</field>
+                                    <value name="ENDPOINT">
+                                      <shadow type="text" id="ledong_aqara_open_endpoint"><field name="TEXT">DEVICE_CODE</field></shadow>
+                                    </value>
+                                    <next>
+                                      <block type="variables_set" id="ledong_aqara_mark_open">
+                                        <field name="VAR" id="ledong_aqara_mode_var">curtain_mode</field>
+                                        <value name="VALUE">
+                                          <shadow type="math_number" id="ledong_aqara_opened_value"><field name="NUM">2</field></shadow>
+                                        </value>
+                                        <next>
+                                          <block type="text_print" id="ledong_aqara_opened_notice">
+                                            <value name="TEXT">
+                                              <shadow type="text" id="ledong_aqara_opened_message"><field name="TEXT">温度低于 26℃，已提交开帘命令</field></shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mpython_sleep_ms" id="ledong_aqara_sample_wait">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="ledong_aqara_sample_interval"><field name="NUM">5</field></shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

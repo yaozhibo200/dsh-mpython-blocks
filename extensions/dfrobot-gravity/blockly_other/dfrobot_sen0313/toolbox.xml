@@ -1,0 +1,8 @@
+<category name="A01NYUB 防水超声波传感器（SEN0313）" colour="#0087BD">
+    <block type="dfr_sen0313_update">
+      <field name="TX">16</field>
+      <field name="RX">15</field>
+    </block>
+    <block type="dfr_sen0313_distance"></block>
+    <block type="dfr_sen0313_valid"></block>
+</category>

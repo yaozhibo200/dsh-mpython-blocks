@@ -1,0 +1,39 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="R^RT8?mm{3G~ILEq/4gc">light_value</variable>
+    <variable id="lK!^^AkoH8{X[Qb2n1FA">lgt</variable>
+  </variables>
+  <block type="controls_repeat_forever" id="irJxK345y46#@bx8r*x5" x="-612" y="-312">
+    <statement name="DO">
+      <block type="variables_set" id="#T/}@mdv6*+w0XI2Z7JN">
+        <field name="VAR" id="R^RT8?mm{3G~ILEq/4gc">light_value</field>
+        <value name="VALUE">
+          <block type="educore_board_light_init" id="0zQ!Q75X%b)w%w8;9II7">
+            <value name="modules">
+              <block type="educore_board_light_read" id="fLyj1_(V%msW{y/.@Ow5">
+                <value name="name">
+                  <block type="variables_get" id="Z,B^fX=*:*^@_a4izSeI">
+                    <field name="VAR" id="lK!^^AkoH8{X[Qb2n1FA">lgt</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="educore_oled_print" id="2:HmI2Xm%]qw0BhW[ls^">
+            <value name="txt">
+              <shadow type="text" id=":R2/6Oho/M`V$}n?8EQ|">
+                <field name="TEXT">Hello,\n world!</field>
+              </shadow>
+              <block type="variables_get" id="2aJgQ^DIHYpb8,46hnZv">
+                <field name="VAR" id="R^RT8?mm{3G~ILEq/4gc">light_value</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

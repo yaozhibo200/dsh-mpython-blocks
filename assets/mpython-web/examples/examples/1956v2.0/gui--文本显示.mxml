@@ -1,0 +1,168 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id=":]Bq/fHLJJKb?FL+ZPM)">label1</variable>
+    <variable id="g$:qrXfQ2|={o=^;dw{2">label2</variable>
+    <variable id="`MFHHcbe35vUc_$_3IBF">label3</variable>
+    <variable id="hppIH^4=%aC814n$qL4=">label4</variable>
+    <variable id="606iF+LTfs9x${a?)GAZ">label5</variable>
+  </variables>
+  <block type="_1956v2_gui_label_init" id="w|Le*l1(ab=DNZm)]DJZ" x="37" y="38">
+    <field name="font">30</field>
+    <field name="color">#ff0000</field>
+    <field name="mode">clip</field>
+    <value name="name">
+      <block type="variables_get" id=":9AIr(t.zTcLU])J!fEK">
+        <field name="VAR" id=":]Bq/fHLJJKb?FL+ZPM)">label1</field>
+      </block>
+    </value>
+    <value name="txt">
+      <shadow type="text" id="syf|`5,s]ldFWLd-Iy?S">
+        <field name="TEXT">你好1956！</field>
+      </shadow>
+    </value>
+    <value name="x">
+      <shadow type="math_number" id="[/q6O|B(z0JA1brgzCJ9">
+        <field name="NUM">20</field>
+      </shadow>
+    </value>
+    <value name="y">
+      <shadow type="math_number" id="c8rOCfGvi?f__:6a;lWK">
+        <field name="NUM">100</field>
+      </shadow>
+    </value>
+    <value name="w">
+      <shadow type="math_number" id="[CwM/G_a02t+.tz{=|fE">
+        <field name="NUM">440</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="_1956v2_gui_label_init" id="IvPd6T`,m#,k[#XzP.Xr">
+        <field name="font">36</field>
+        <field name="color">#ff6600</field>
+        <field name="mode">clip</field>
+        <value name="name">
+          <block type="variables_get" id="?iQa;p~c1:,:h?E_^rmW">
+            <field name="VAR" id="g$:qrXfQ2|={o=^;dw{2">label2</field>
+          </block>
+        </value>
+        <value name="txt">
+          <shadow type="text" id="H|ff|Z4+;P:(b(c6Czso">
+            <field name="TEXT">你好1956！</field>
+          </shadow>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="QXv{2fYxoxppG@H?%!gF">
+            <field name="NUM">20</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="?r7j$TTKb7~v$o-S!t}M">
+            <field name="NUM">140</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="}88HC88$88A!_#Q/^!X?">
+            <field name="NUM">440</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="_1956v2_gui_label_init" id="3ZcxWa`Q@KU%t1s6gr4@">
+            <field name="font">48</field>
+            <field name="color">#33cc00</field>
+            <field name="mode">clip</field>
+            <value name="name">
+              <block type="variables_get" id="F5B|l5vqbhA?dKFN{_m9">
+                <field name="VAR" id="`MFHHcbe35vUc_$_3IBF">label3</field>
+              </block>
+            </value>
+            <value name="txt">
+              <shadow type="text" id="|q4HG_X3W}0YDs5b5F/w">
+                <field name="TEXT">你好1956！</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="HTc[*-Ig8;=D]q:|@]A=">
+                <field name="NUM">20</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="=MR|=l5fl}]1=NWqqJu5">
+                <field name="NUM">180</field>
+              </shadow>
+            </value>
+            <value name="w">
+              <shadow type="math_number" id="mC###c4`tAtx,#^yc`R;">
+                <field name="NUM">440</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="_1956v2_gui_label_init" id="3l/f2B~Q`zGA`75WRZXn">
+                <field name="font">60</field>
+                <field name="color">#ffcc33</field>
+                <field name="mode">clip</field>
+                <value name="name">
+                  <block type="variables_get" id="*C@eyetCKyzOK!zmu^k%">
+                    <field name="VAR" id="hppIH^4=%aC814n$qL4=">label4</field>
+                  </block>
+                </value>
+                <value name="txt">
+                  <shadow type="text" id="AT4j/3Bsi66nf7i*lc7{">
+                    <field name="TEXT">你好1956！</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="@]:l/5w2%?ox4qp^VjRm">
+                    <field name="NUM">20</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="v/owmEiNV[_2UIEsZ??i">
+                    <field name="NUM">230</field>
+                  </shadow>
+                </value>
+                <value name="w">
+                  <shadow type="math_number" id="+pIJ|{y#Nlc@dHLc/,Uf">
+                    <field name="NUM">440</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="_1956v2_gui_label_init" id="k(7@fnY8X)q~J/BoD3Z1">
+                    <field name="font">100</field>
+                    <field name="color">#3333ff</field>
+                    <field name="mode">clip</field>
+                    <value name="name">
+                      <block type="variables_get" id="nLM#|].|!r-`~9c}%$1g">
+                        <field name="VAR" id="606iF+LTfs9x${a?)GAZ">label5</field>
+                      </block>
+                    </value>
+                    <value name="txt">
+                      <shadow type="text" id="PDh|lLS#j!y-BYznE!ap">
+                        <field name="TEXT">你好1956！</field>
+                      </shadow>
+                    </value>
+                    <value name="x">
+                      <shadow type="math_number" id="NvuN9U$beb927P4VfFLJ">
+                        <field name="NUM">20</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="6mqO}$@Qj2UJG(`Htlry">
+                        <field name="NUM">290</field>
+                      </shadow>
+                    </value>
+                    <value name="w">
+                      <shadow type="math_number" id="OZUj!{7yBM1cl{@H9S5P">
+                        <field name="NUM">440</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

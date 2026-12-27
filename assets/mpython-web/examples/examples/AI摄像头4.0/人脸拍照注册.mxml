@@ -1,0 +1,20 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="AIcamera_v4_init" id="nZI9%Zn=,Z$uF8M*xj;{" x="38" y="287">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="j6ShoXiP||RjO*-re^-]">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="=Zz.q:I;BL17^C9uHf6u">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_ai_init" id="$wwpqLAPD?jpT,8meZm1">
+        <field name="choice_ai">35</field>
+      </block>
+    </next>
+  </block>
+</xml>

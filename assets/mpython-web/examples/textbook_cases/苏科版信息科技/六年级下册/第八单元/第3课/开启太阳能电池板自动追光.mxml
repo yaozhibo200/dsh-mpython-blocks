@@ -1,0 +1,172 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="K1Ip(h{?lX_X:V^TY0gn" x="-112" y="-37">
+    <next>
+      <block type="process_control_screen_init" id="sq%X[-Ep%VU$*ylXC-},">
+        <next>
+          <block type="process_control_solar_auto_track" id="gLTUWP*Rd+B9gYHl=h6I">
+            <field name="open">True</field>
+            <next>
+              <block type="controls_repeat_forever" id="5,^dq[H14vtvR/p!{2ld">
+                <statement name="DO">
+                  <block type="process_control_screen_clear" id="8kFnR4OWReKnvVEn`1kf">
+                    <next>
+                      <block type="process_control_screen_show" id="wlz~[uBnjB,6zUO_GiP0">
+                        <field name="size">1</field>
+                        <value name="str">
+                          <shadow type="text" id="^;jehE~?m1If](Oh9[DS">
+                            <field name="TEXT">信息科技示教板</field>
+                          </shadow>
+                          <block type="text_append_text" id="sG@$3;:N9vy,[k~4f]ua">
+                            <value name="text_abc">
+                              <shadow type="text" id="tL9oKJ#n[eZZS$b99{pq">
+                                <field name="TEXT">sensor1：</field>
+                              </shadow>
+                            </value>
+                            <value name="append_text">
+                              <shadow type="text" id="987!`x2oGv{qc%Nk#maK">
+                                <field name="TEXT">def</field>
+                              </shadow>
+                              <block type="process_control_solar_get_light_num" id="DKJ?Nq!N2ElO~,vhhh}~">
+                                <field name="num">0</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="x">
+                          <shadow type="math_number" id="HeLuH9R}u0k#@mc?b^Y9">
+                            <field name="NUM">10</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="2wh}qpqgYwpiWEzVZ||3">
+                            <field name="NUM">10</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="process_control_screen_show" id="8+*K)+:|_vE3[=Rykj/)">
+                            <field name="size">1</field>
+                            <value name="str">
+                              <shadow type="text" id="S#1;v.^GRXBOjcpg:ZDt">
+                                <field name="TEXT">信息科技示教板</field>
+                              </shadow>
+                              <block type="text_append_text" id="GTz*5Pmkp9K.y8Z/9zZa">
+                                <value name="text_abc">
+                                  <shadow type="text" id="j^vl3ALT0O,8?gv[N{8q">
+                                    <field name="TEXT">sensor2：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text">
+                                    <field name="TEXT">def</field>
+                                  </shadow>
+                                  <block type="process_control_solar_get_light_num" id="SY=,XQUMIZQ5IlLzBbcC">
+                                    <field name="num">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="x">
+                              <shadow type="math_number" id="`J+$IGOd-EDW]-4#.uiD">
+                                <field name="NUM">10</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="4l?)f}ic!(BI02XGq:F2">
+                                <field name="NUM">30</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="process_control_screen_show" id="D*T]^laUFH*QnB2-I*zl">
+                                <field name="size">1</field>
+                                <value name="str">
+                                  <shadow type="text" id="LV/v[o-lD_/gpwvDXX}J">
+                                    <field name="TEXT">信息科技示教板</field>
+                                  </shadow>
+                                  <block type="text_append_text" id="D{sW15qhV*j[CvKigYOQ">
+                                    <value name="text_abc">
+                                      <shadow type="text" id="|FNIM^DZEziWWbKwxNIh">
+                                        <field name="TEXT">sensor3：</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="append_text">
+                                      <shadow type="text">
+                                        <field name="TEXT">def</field>
+                                      </shadow>
+                                      <block type="process_control_solar_get_light_num" id=":1jpy?hUs:`iY@cxS)3*">
+                                        <field name="num">2</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="x">
+                                  <shadow type="math_number" id="mUrT@n()@iT[3@Nzr3w)">
+                                    <field name="NUM">10</field>
+                                  </shadow>
+                                </value>
+                                <value name="y">
+                                  <shadow type="math_number" id="/HG!+[!xfYwNu$DhQ*$;">
+                                    <field name="NUM">50</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="process_control_screen_show" id="o:MtY`m0l{)t2c$qKNJ:">
+                                    <field name="size">1</field>
+                                    <value name="str">
+                                      <shadow type="text" id=",wjOd`X{D)/BVKJ|pk@I">
+                                        <field name="TEXT">信息科技示教板</field>
+                                      </shadow>
+                                      <block type="text_append_text" id="jtoZPOYTMTX[X,D@4uUu">
+                                        <value name="text_abc">
+                                          <shadow type="text" id="MFJ^!NMH7U]Ra:I#Fo0V">
+                                            <field name="TEXT">sensor4：</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="append_text">
+                                          <shadow type="text">
+                                            <field name="TEXT">def</field>
+                                          </shadow>
+                                          <block type="process_control_solar_get_light_num" id="r+S(rDM7zuknqkA[^[fk">
+                                            <field name="num">3</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="x">
+                                      <shadow type="math_number" id="Y*Jt7T9y9[`DgV#jEoIz">
+                                        <field name="NUM">10</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="q]o12Xv+ZEo%,:NE,|*b">
+                                        <field name="NUM">70</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="*JJef6[Z3S?gpW,*1Hv)">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="jH|(LuXhn[_Q}XyElW+Q">
+                                            <field name="NUM">0.5</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

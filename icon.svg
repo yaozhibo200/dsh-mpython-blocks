@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 40 40">
+  <title>mPython Blocks</title>
+  <defs>
+    <linearGradient id="mpy-bg" x1="5" y1="2" x2="34" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#mpy-bg)"/>
+  <rect x="8.5" y="8" width="23" height="7" rx="2.6" fill="#fff7e6"/>
+  <rect x="8.5" y="17" width="12.5" height="7" rx="2.6" fill="#fde68a"/>
+  <rect x="23" y="17" width="8.5" height="7" rx="2.6" fill="#fff7e6"/>
+  <rect x="8.5" y="26" width="17" height="7" rx="2.6" fill="#fff7e6"/>
+  <circle cx="31.2" cy="29.5" r="3.1" fill="#fbbf24" stroke="#fff7e6" stroke-width="1.3"/>
+</svg>

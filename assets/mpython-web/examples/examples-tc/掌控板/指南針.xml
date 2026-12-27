@@ -1,0 +1,1140 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="{Cg]X/h)tb7X^2Baa/Pr">angle</variable>
+  </variables>
+  <block type="mpython_Interrupt_AB" id="4z$D=?%,g^fs4_m_0vxP" x="-637" y="-487">
+    <field name="button">button_a</field>
+    <field name="action">down</field>
+    <statement name="DO">
+      <block type="mpython_magnetic_calibrate" id="}6QYT`7(kTi4Oiuf*z,t"></block>
+    </statement>
+  </block>
+  <block type="procedures_defnoreturn" id="_J^~IyCV2@tr;00Fd8)," x="263" y="-512">
+    <field name="NAME">DIRECTION</field>
+    <statement name="STACK">
+      <block type="controls_if" id=":d/D{-k@n{Pe8{.y*%6S">
+        <mutation elseif="1" else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="6PS*Y}B8W%A(w.f{!cio">
+            <field name="OP">LT</field>
+            <value name="A">
+              <block type="variables_get" id="L:FH@sg+C~5HAZ)d`SRW">
+                <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="3m-((k-WqcBJ,ueoD7]G">
+                <field name="NUM">10</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="mpython_display_DispChar" id="yG,eyPx;:LWQWwKHV1Ps">
+            <field name="TEXTMODE">1</field>
+            <value name="x">
+              <shadow type="math_number" id=".wl9-5;*BiVI;5#~{j;t">
+                <field name="NUM">62</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="=q-LF~yd$YDOC1t_)imX">
+                <field name="NUM">24</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="text_join" id="i5U^6CKGuzv[;%[s.nPq">
+                <mutation items="1"></mutation>
+                <value name="ADD0">
+                  <block type="math_convert" id="UfvsO0CcHvS5vsXitC/P">
+                    <field name="TYPE0">int</field>
+                    <value name="INPUT0">
+                      <block type="variables_get" id="vBJWfNW2q^.aKMywK36)">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </statement>
+        <value name="IF1">
+          <block type="logic_compare" id="5A[K}d,,dVr_T1h#dM2X">
+            <field name="OP">LT</field>
+            <value name="A">
+              <block type="variables_get" id="6;n_hRKVz8MIB#@vJBo3">
+                <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="?QjwU3k-;~yP|H3ApjdG">
+                <field name="NUM">100</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO1">
+          <block type="mpython_display_DispChar" id="E!7Qk=1EK}|]8r/WOMiY">
+            <field name="TEXTMODE">1</field>
+            <value name="x">
+              <shadow type="math_number" id="HJr[#{@SyyR4(9h+1*92">
+                <field name="NUM">58</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="=E!?]SGfSI?~j$O,:$Uu">
+                <field name="NUM">24</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="text_join" id="rc^sY.F|6MNTp@z9tu]T">
+                <mutation items="1"></mutation>
+                <value name="ADD0">
+                  <block type="math_convert" id="7#;YSfz+(XKp0rt(^58e">
+                    <field name="TYPE0">int</field>
+                    <value name="INPUT0">
+                      <block type="variables_get" id="2volg:HB0^-cDGnI=Bl+">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="mpython_display_DispChar" id="S6AV7B6Tu.ow]p3QeJ7u">
+            <field name="TEXTMODE">1</field>
+            <value name="x">
+              <shadow type="math_number" id="njI:}Xk/Mc?uB(zzX*#g">
+                <field name="NUM">55</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="U/Bbg+_o.vG%*%//8+b+">
+                <field name="NUM">24</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="Q_AqlGBF6BWuL5%=QTL$">
+                <field name="TEXT">Hello, world!</field>
+              </shadow>
+              <block type="text_join" id=",;N2*vNh3n5sU?QhfK7E">
+                <mutation items="1"></mutation>
+                <value name="ADD0">
+                  <block type="math_convert" id="-Qx4qk})Ry.E7h_?2qpR">
+                    <field name="TYPE0">int</field>
+                    <value name="INPUT0">
+                      <block type="variables_get" id="z9-ae2V8]X(pABRh^to4">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </statement>
+        <next>
+          <block type="controls_if" id="#QARb_?Uo/T_2x8q)g.7">
+            <mutation elseif="7"></mutation>
+            <value name="IF0">
+              <block type="logic_operation" id="4U%)@F5g:]~C#q7mH7Qj">
+                <field name="OP">OR</field>
+                <value name="A">
+                  <block type="logic_compare" id="Fo7U*av]1*hc$Fm}u1DL">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="variables_get" id="rG{7ANw~{]EP0sK7zeHV">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="Y(rFIPsXEl$|8R3hyKzE">
+                        <field name="NUM">338</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="logic_compare" id="b,BYj`}uvOBr}=I-qy]K">
+                    <field name="OP">LT</field>
+                    <value name="A">
+                      <block type="variables_get" id="CZ;S[y][U$D|i?;LIAfu">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="V|KgHq;^4h6Ob]D;P$xY">
+                        <field name="NUM">23</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_display_DispChar" id="@h65`([0g?dffs)p_T#e">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="x!68WW}h]0`fX{;AP[Vl">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="aHeEykb3F:`xMkh)h;I-">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="zvkUuZGYrIEX`f*TQNlh">
+                    <field name="TEXT">北</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF1">
+              <block type="logic_operation" id="{8(nQv9[Q(/:?@RVL[jp">
+                <field name="OP">AND</field>
+                <value name="A">
+                  <block type="logic_compare" id="F%Z,p2L/(R,E%X-iypjr">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="variables_get" id="d|i*$+uEQ|c?d$|S/R,e">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="0$4OdY~v%mXmB{$H?(`t">
+                        <field name="NUM">23</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="logic_compare" id="_NlGMKwi);_-4$!Cy=WW">
+                    <field name="OP">LT</field>
+                    <value name="A">
+                      <block type="variables_get" id="6J6?|S|9GMEIgh:dY6d}">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="cM$wwV^n?#EhG!+a(Pjj">
+                        <field name="NUM">68</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO1">
+              <block type="mpython_display_DispChar" id="Ih~6Wp;tma,cx{=RvZZF">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="jdhCjNU;(]3t(I!qKP6O">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="yqlg}JWzB=N#@qen)_#G">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="$x~}4gfG$z_~efzK@=4S">
+                    <field name="TEXT">东北</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF2">
+              <block type="logic_operation" id="f#9EH^09^6tLC.k6KSM(">
+                <field name="OP">AND</field>
+                <value name="A">
+                  <block type="logic_compare" id="muD^5t|N3=9A,t/#3Z_s">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="variables_get" id="wBt}15_Q[9tF03fSg=#C">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="4V;!~GbiQ[uU*s1hu#cf">
+                        <field name="NUM">69</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="logic_compare" id="1/%HTA.2rv/K9lyd{:B-">
+                    <field name="OP">LT</field>
+                    <value name="A">
+                      <block type="variables_get" id="N0[U;c+,7th+`nx*I`e;">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="nR3U*9o;)u|j*4LcejZQ">
+                        <field name="NUM">113</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO2">
+              <block type="mpython_display_DispChar" id="4n;tfhadrHRI-2g.z,#O">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="@+iUs,U[*?%l2w^d57PG">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="[ZA$m!sTkHEWlAXe,+Q%">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="kiLEcV$9tO52b/na!DIc">
+                    <field name="TEXT">东</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF3">
+              <block type="logic_operation" id="o08?(4N@zGIkTx6b}!~V">
+                <field name="OP">AND</field>
+                <value name="A">
+                  <block type="logic_compare" id="CJZ}+Bo#96PlCB/i|H}G">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="variables_get" id="2sZu9K8Nv=|^x4tlw%9,">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="d63,gXYsMhCo+N^,Mx)[">
+                        <field name="NUM">113</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="logic_compare" id="xuatDkCVz(fLj[{?gDTw">
+                    <field name="OP">LT</field>
+                    <value name="A">
+                      <block type="variables_get" id="N(ngMzdZhqL]y9t(FhzN">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="*WG!$HuZ+.qLCB[~}i+^">
+                        <field name="NUM">158</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO3">
+              <block type="mpython_display_DispChar" id="|1%j;snXP5pK8mM8De9H">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="@/Msuu9d.?BVV+YbI0eg">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="5E=95%Ht431/H-L)_k;Y">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="RIO!IWHiB.IpVL=vnCrf">
+                    <field name="TEXT">东南</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF4">
+              <block type="logic_operation" id=";+*Z9G:qN1d5HP`D[)T5">
+                <field name="OP">AND</field>
+                <value name="A">
+                  <block type="logic_compare" id="AA=1Q3!1~.+weA5W81yB">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="variables_get" id=")lf0@[GhwF,3v.fi@Y#l">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="*34#[{J{.m@%Xos@h_fQ">
+                        <field name="NUM">158</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="logic_compare" id="Y~s_.t4)JtXYvhBl|Ozv">
+                    <field name="OP">LT</field>
+                    <value name="A">
+                      <block type="variables_get" id="[_[#@DEy0v?(mC[C0%n^">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id=")}Q9z~#x?-+O8*[8Ut~#">
+                        <field name="NUM">203</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO4">
+              <block type="mpython_display_DispChar" id="]XJ+gZk%~[{?weA1bpk]">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="qh5@yblJRW7,~lqtcBH)">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="U}G#dEehjxi7d{qXQiL0">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="!PcSgSudsRR-y4;3%7xc">
+                    <field name="TEXT">南</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF5">
+              <block type="logic_operation" id="CVH%-AI+J}$azi$uoT]f">
+                <field name="OP">AND</field>
+                <value name="A">
+                  <block type="logic_compare" id="JidRYOJ;}?z2z|N9=VqL">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="variables_get" id="TmpL|`JSakc/bHCSUoWV">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="!t#]+`-9;qu-t](h+#^T">
+                        <field name="NUM">203</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="logic_compare" id="`d@05O$tk*C::Uq;#q%B">
+                    <field name="OP">LT</field>
+                    <value name="A">
+                      <block type="variables_get" id="N%XIb%,F=AWHa@lRKXLD">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="}95v:YR1/Sh^kX2a#n,K">
+                        <field name="NUM">248</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO5">
+              <block type="mpython_display_DispChar" id="qV;X*)C1OSUAbOyex=bP">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="~]];szTUoFGv%ARVFG%L">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id=";vjifgZtif]|!xwGFx1i">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="M|ilS:zI-5MU=)(-vwzT">
+                    <field name="TEXT">西南</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF6">
+              <block type="logic_operation" id="3T*!4TQdY~Ow5IzfNFv@">
+                <field name="OP">AND</field>
+                <value name="A">
+                  <block type="logic_compare" id="F~3=?S#e.,rCOme.p6A,">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="variables_get" id="4{HN7lPc}Xpg)A5a)J3m">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="1R`t*:*om_~87.b.|uFE">
+                        <field name="NUM">248</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="logic_compare" id="/sSZS_9}eB.:J:]G9=?V">
+                    <field name="OP">LT</field>
+                    <value name="A">
+                      <block type="variables_get" id="xhj.oK5I6*gnl`_H^$cu">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="yvTEB*yy?Ej_~4};%aH5">
+                        <field name="NUM">293</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO6">
+              <block type="mpython_display_DispChar" id="RsOgB!NF1nJ6671nmF[[">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="0l3m/2UkpsDUhh#g)Ge4">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="y%ngrk2q-`Nl6,^3[Mqi">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="W+c9s/2e(Rh9=zV6_peY">
+                    <field name="TEXT">西</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <value name="IF7">
+              <block type="logic_operation" id=")u%-*QKVJ.[lKC2aFhpo">
+                <field name="OP">AND</field>
+                <value name="A">
+                  <block type="logic_compare" id="eI)d^jq=hjH8W_z5!@p}">
+                    <field name="OP">GTE</field>
+                    <value name="A">
+                      <block type="variables_get" id="`J.F;$]I-E@#L8@|SI{;">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="*egPNk$uCDQfisKq`@m4">
+                        <field name="NUM">293</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="logic_compare" id="@Vv%^*}.RS22{Um_Ge+j">
+                    <field name="OP">LT</field>
+                    <value name="A">
+                      <block type="variables_get" id="0g7r0#~=8!M?.]#t.lQy">
+                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="math_number" id="%Ls(j7HL/{8~_)PII7p*">
+                        <field name="NUM">338</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO7">
+              <block type="mpython_display_DispChar" id="/O^b/%S.xZ;Xm{fX;[z*">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="vhe?bhO*F#_ofsOIn#(P">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="{K:_S?9~i1aSic2]gCvM">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="Jb$8:Fi-u4jj1hKTHAZq">
+                    <field name="TEXT">西北</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="controls_repeat_forever" id="S*J}W=?5jW-:A,(qPj=T" x="-637" y="-388">
+    <statement name="DO">
+      <block type="variables_set" id="NY)-m{z#UEPmz*#$dWk*">
+        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+        <value name="VALUE">
+          <shadow type="math_number" id="uIj`p{-o$7!_QY}}0g$/">
+            <field name="NUM">200</field>
+          </shadow>
+          <block type="mpython_magnetic_get_heading" id="9I0DG/0#qnv:Ri2RCq5^"></block>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="-8${:jlCoL8cr6G[_2A@">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar" id="cHTXgYS@z1HZ6af_~J:W">
+                <field name="TEXTMODE">1</field>
+                <value name="x">
+                  <shadow type="math_number" id="z6#Lm`32ECx#5+ub6r2}">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="-u|%Ihh409{}~Kv-S`kD">
+                    <field name="NUM">4</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="oC%7P-ctGN:Xivxiu33~">
+                    <field name="TEXT">指南针</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_shape_circle" id="@-OXTO7m/N8}%yQ#fK$?">
+                    <field name="state">1</field>
+                    <field name="shape">fill_circle</field>
+                    <value name="x">
+                      <shadow type="math_number" id="X)/UZytoOVSB?ThLYq*/">
+                        <field name="NUM">64</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="qc)+#v{5VA/);`K_j4:U">
+                        <field name="NUM">32</field>
+                      </shadow>
+                    </value>
+                    <value name="radius">
+                      <shadow type="math_number" id="rDC0]}k/^G~M9@w#+R(1">
+                        <field name="NUM">31</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_shape_circle" id="yC^vevxmkk@1})mS4Vp`">
+                        <field name="state">0</field>
+                        <field name="shape">fill_circle</field>
+                        <value name="x">
+                          <shadow type="math_number" id="ial1_x?IkoTApW#qz$Ea">
+                            <field name="NUM">64</field>
+                          </shadow>
+                        </value>
+                        <value name="y">
+                          <shadow type="math_number" id="%rA[qd7$:j@+sCkFE6-z">
+                            <field name="NUM">32</field>
+                          </shadow>
+                        </value>
+                        <value name="radius">
+                          <shadow type="math_number" id="eP^OYvCy.CPp]%l=L`9@">
+                            <field name="NUM">29</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_display_shape_circle" id="`GEFE{]9lk,YB}S7i~bf" inline="false">
+                            <field name="state">1</field>
+                            <field name="shape">fill_circle</field>
+                            <value name="x">
+                              <shadow type="math_number" id="(_+o=UG]a^hGr;iNboJ:">
+                                <field name="NUM">64</field>
+                              </shadow>
+                              <block type="math_arithmetic" id="wRc[(O^mulhesf*yM}~j">
+                                <field name="OP">ADD</field>
+                                <value name="A">
+                                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="math_convert" id="EQtk1SJ+A2ZWN,fiZavR">
+                                    <field name="TYPE0">int</field>
+                                    <value name="INPUT0">
+                                      <block type="math_arithmetic" id="xgcESSbmGgwPC23O0%9e">
+                                        <field name="OP">MULTIPLY</field>
+                                        <value name="A">
+                                          <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="math_trig" id="wZ3#{cidLb=pG`~/wzHq">
+                                            <field name="OP">SIN</field>
+                                            <value name="NUM">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_angle">
+                                                <field name="angle">45</field>
+                                              </shadow>
+                                              <block type="variables_get" id=")MFfgslYD$^7gIJKq=9G">
+                                                <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id="8m`(6AZwf~%py!#=v%|s">
+                                            <field name="NUM">28</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <shadow type="math_number" id="Os%]Iwooy#px[5wvzMli">
+                                    <field name="NUM">64</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="PCl:mtJFq=f/wma%SR8M">
+                                <field name="NUM">32</field>
+                              </shadow>
+                              <block type="math_arithmetic" id="x{=n9w/3@YY-]G^8yoEd">
+                                <field name="OP">ADD</field>
+                                <value name="A">
+                                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="math_convert" id="g-8CJ-6wf={hfd!4B2$t">
+                                    <field name="TYPE0">int</field>
+                                    <value name="INPUT0">
+                                      <block type="math_arithmetic" id="itp]Ydx{IGf?GhT_T)9N">
+                                        <field name="OP">MULTIPLY</field>
+                                        <value name="A">
+                                          <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                          <block type="math_trig" id="H/7zp0B.9hoNb!8?+u2B">
+                                            <field name="OP">COS</field>
+                                            <value name="NUM">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_angle">
+                                                <field name="angle">45</field>
+                                              </shadow>
+                                              <block type="variables_get" id="uMm5pu!Wg]SUEU$LMT)4">
+                                                <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <shadow type="math_number" id=":#tPNlX9E_^X}DTJa7+Q">
+                                            <field name="NUM">28</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <shadow type="math_number" id="y=lkc/U,jgpGJyerxK0P">
+                                    <field name="NUM">32</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="radius">
+                              <shadow type="math_number" id="KT3LKN;s(.D7$eb:=}pz">
+                                <field name="NUM">2</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_shape_triangle" id=",SB*LJW$*J!LF^4Dzd?i" inline="false" disabled="true">
+                                <field name="state">1</field>
+                                <field name="shape">fill_triangle</field>
+                                <value name="x">
+                                  <shadow type="math_number" id="=Z%YBV`e?|Er+y@Xz|_R">
+                                    <field name="NUM">64</field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="/?[1q]k92P$nxn2F29^P">
+                                    <field name="OP">ADD</field>
+                                    <value name="A">
+                                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="math_convert" id="/wjqKrX6i4`zXw#x]!mV">
+                                        <field name="TYPE0">int</field>
+                                        <value name="INPUT0">
+                                          <block type="math_arithmetic" id="0oPK/ay}Xyn4g34!U1iu">
+                                            <field name="OP">MULTIPLY</field>
+                                            <value name="A">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="math_trig" id="j_n{.q+C1mB9P32m?5WS">
+                                                <field name="OP">SIN</field>
+                                                <value name="NUM">
+                                                  <shadow type="math_angle" id="S4Ukz7grA?L9c_wjUBQ8">
+                                                    <field name="angle">45</field>
+                                                  </shadow>
+                                                  <block type="math_arithmetic" id="_AkSu,GCLyDo1n+QZ*=D">
+                                                    <field name="OP">ADD</field>
+                                                    <value name="A">
+                                                      <shadow type="math_number" id="nMi6]6N1}S1cvm7HqWgX">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="aCy_X)Fts=QnKmhBPhsQ">
+                                                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <shadow type="math_number" id="{!7w7@hmr/],?,f3*or~">
+                                                        <field name="NUM">15</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="sURVV#f=S^yL@4mPkpoy">
+                                                <field name="NUM">25</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="?=t#8(qQ{c8SG}|?F2fz">
+                                        <field name="NUM">64</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="y">
+                                  <shadow type="math_number" id="W|GhXdMV9=xi,!1pXv9j">
+                                    <field name="NUM">32</field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="Gc+~T?AlfV~/N0`y7}zh">
+                                    <field name="OP">ADD</field>
+                                    <value name="A">
+                                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="math_convert" id="m_w*/fYAp5I=pmY%?1--">
+                                        <field name="TYPE0">int</field>
+                                        <value name="INPUT0">
+                                          <block type="math_arithmetic" id=";}sXZ/DA3{/SKF(g=|$q">
+                                            <field name="OP">MULTIPLY</field>
+                                            <value name="A">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="math_trig" id="t@;9=6D::g5pEd}L,@p4">
+                                                <field name="OP">COS</field>
+                                                <value name="NUM">
+                                                  <shadow type="math_angle" id="k,U6@!@R;NZHAEK)jAqV">
+                                                    <field name="angle">45</field>
+                                                  </shadow>
+                                                  <block type="math_arithmetic" id="{yY70irEu2kR~U0`Pz-k">
+                                                    <field name="OP">ADD</field>
+                                                    <value name="A">
+                                                      <shadow type="math_number">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="[UE{VTq!2OK`%/qWm@UE">
+                                                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <shadow type="math_number" id="vPr4E,toMUv+(0~.vrM9">
+                                                        <field name="NUM">15</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="5K53X-:~N%Er$wd#S`N3">
+                                                <field name="NUM">25</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="=wdF`)M4z|MyQ%KonHAe">
+                                        <field name="NUM">32</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="x2">
+                                  <shadow type="math_number" id="~Q/fZ+rQ*bs0B6aTBcGu">
+                                    <field name="NUM">64</field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="8D,3bZ@W,6M!}iU#7E0r">
+                                    <field name="OP">ADD</field>
+                                    <value name="A">
+                                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="math_convert" id="G62`rf$YWC7qmKKJa-9~">
+                                        <field name="TYPE0">int</field>
+                                        <value name="INPUT0">
+                                          <block type="math_arithmetic" id="?3%F@v`$su6^OROC=b:_">
+                                            <field name="OP">MULTIPLY</field>
+                                            <value name="A">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="math_trig" id="X]:u4r}pyLOAx=]l)tuj">
+                                                <field name="OP">SIN</field>
+                                                <value name="NUM">
+                                                  <shadow type="math_angle" id="^{Ije/8)ZI4#!6n4Y,~S">
+                                                    <field name="angle">45</field>
+                                                  </shadow>
+                                                  <block type="math_arithmetic" id="%CDyE=H8mzr%oBwL]t}n">
+                                                    <field name="OP">MINUS</field>
+                                                    <value name="A">
+                                                      <shadow type="math_number">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="0p|va2EpATS6-[l-7H]t">
+                                                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <shadow type="math_number" id="xarcVPC]SQnXf3/wS|@2">
+                                                        <field name="NUM">15</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="{5c*`_ZnLgO`VfdpAVp$">
+                                                <field name="NUM">25</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="+;c-q-5iaMh2vzv@G-Hg">
+                                        <field name="NUM">64</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="y2">
+                                  <shadow type="math_number" id="LvdEf6ebM5-r%qG1zY1?">
+                                    <field name="NUM">32</field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="yK1|y#a~$8,0_.1R%e7q">
+                                    <field name="OP">ADD</field>
+                                    <value name="A">
+                                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="math_convert" id="T^CubI=RTijOg8?J2P@h">
+                                        <field name="TYPE0">int</field>
+                                        <value name="INPUT0">
+                                          <block type="math_arithmetic" id="NJ*1D{qKK@N?G*k)v*!;">
+                                            <field name="OP">MULTIPLY</field>
+                                            <value name="A">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="math_trig" id="VNW@J*qT]II%hdI(Q5#3">
+                                                <field name="OP">COS</field>
+                                                <value name="NUM">
+                                                  <shadow type="math_angle" id="hM,{v~PoR~R1pd~dea7Q">
+                                                    <field name="angle">45</field>
+                                                  </shadow>
+                                                  <block type="math_arithmetic" id="`hhV;x({*nO20pEZM=0[">
+                                                    <field name="OP">MINUS</field>
+                                                    <value name="A">
+                                                      <shadow type="math_number">
+                                                        <field name="NUM">1</field>
+                                                      </shadow>
+                                                      <block type="variables_get" id="D;Bn_jcmoPFM`I%i5iH#">
+                                                        <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <shadow type="math_number" id="Q6vlkMPQB.OvQuzn~cmx">
+                                                        <field name="NUM">15</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="_!-rnKolXJa/{,D~L;TK">
+                                                <field name="NUM">25</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="o~CG$DdyauZ9EdT3/f}$">
+                                        <field name="NUM">32</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="x3">
+                                  <shadow type="math_number" id="P?J::!,yR,KYnZhr-)lq">
+                                    <field name="NUM">40</field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="Zak{oz?%Idzu3I[I8GMs">
+                                    <field name="OP">ADD</field>
+                                    <value name="A">
+                                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="math_convert" id="#nH(/zljVcd1Z_?{cc0k">
+                                        <field name="TYPE0">int</field>
+                                        <value name="INPUT0">
+                                          <block type="math_arithmetic" id="C[-H$md)@JzZRw7p#o9E">
+                                            <field name="OP">MULTIPLY</field>
+                                            <value name="A">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="math_trig" id="kK7T5-:o+vf.q)/oSxUL">
+                                                <field name="OP">SIN</field>
+                                                <value name="NUM">
+                                                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_angle">
+                                                    <field name="angle">45</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="a}6*In~Od:C#OkSL@2Dp">
+                                                    <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="{%$7xznE+0]5oz{`KYVH">
+                                                <field name="NUM">29</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id=")Z??GaJ]VaUiB}kBzoSe">
+                                        <field name="NUM">64</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="y3">
+                                  <shadow type="math_number" id="@+w{oIseoReqV]!`ivx9">
+                                    <field name="NUM">40</field>
+                                  </shadow>
+                                  <block type="math_arithmetic" id="lNIc.kn}Duo70L~92|Zq">
+                                    <field name="OP">ADD</field>
+                                    <value name="A">
+                                      <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                        <field name="NUM">1</field>
+                                      </shadow>
+                                      <block type="math_convert" id="bs[2[V.h^,?vLtP0mO*I">
+                                        <field name="TYPE0">int</field>
+                                        <value name="INPUT0">
+                                          <block type="math_arithmetic" id="9;!+~nA7dJ08WT1wb8Nt">
+                                            <field name="OP">MULTIPLY</field>
+                                            <value name="A">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_number">
+                                                <field name="NUM">1</field>
+                                              </shadow>
+                                              <block type="math_trig" id="JdN*+yD%1vX2fcA0H?Q0">
+                                                <field name="OP">COS</field>
+                                                <value name="NUM">
+                                                  <shadow xmlns="http://www.w3.org/1999/xhtml" type="math_angle">
+                                                    <field name="angle">45</field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="[.R}p)*9xgrXv?NHA#Y*">
+                                                    <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <shadow type="math_number" id="oR8$FyJ8*tgTAF6F4WNO">
+                                                <field name="NUM">29</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <shadow type="math_number" id="DW-iNZF9;g=Si7eTqmN!">
+                                        <field name="NUM">32</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="procedures_callnoreturn" id="[{[Q,PSp_vj15[_*z=EC">
+                                    <mutation name="DIRECTION"></mutation>
+                                    <next>
+                                      <block type="mpython_display_Show" id="]9$vbo%R7E.bTBWfaGRT">
+                                        <next>
+                                          <block type="text_print" id="p=Rd3y.rO[FuQw16?YfF">
+                                            <value name="TEXT">
+                                              <shadow xmlns="http://www.w3.org/1999/xhtml" type="text" id="Vqg}2k?A5xPZVA*iloAB">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="variables_get" id="89}%A^hZ?xTKuU^nwT(m">
+                                                <field name="VAR" id="{Cg]X/h)tb7X^2Baa/Pr">angle</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

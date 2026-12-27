@@ -1,0 +1,222 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="zV_uRJ^MW_DYHnGUP0cu" x="-163" y="-284">
+    <next>
+      <block type="ble_setup_hid" id="K=,n`l=^I.[!xYaM5#C*">
+        <field name="TYPE">mouse</field>
+        <value name="NAME">
+          <shadow type="text" id="TEDj_86f15KsT+)hL=Ux">
+            <field name="TEXT">mpy_hid</field>
+          </shadow>
+        </value>
+        <value name="battery_level">
+          <shadow type="math_number" id="GJ+cm+SPmWHeP!cJJ~3Q">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="ble_hid_advertise" id="UYfXpZowaA/cI.(v[Ex.">
+            <field name="toggle">True</field>
+            <next>
+              <block type="mpython_display_fill" id="_DLyBjfHlV:QK8F0C5v:">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="rufhr2)iiMv6PrUlmBc2">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="HXyiK;W}/-,|wRNIU4OP">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="2#8Ex@!eLY#5O*MP?tIk">
+                        <field name="TEXT">蓝牙鼠标</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="jD+HZkYO;Mk]4];].~Zp">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="|`k(8U+5wivJ4BM=b48C">
+                            <field name="mpython_4_lines">2</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="L3_!%%T-F?8]Jti-2=u~">
+                            <field name="TEXT">A - 左键  B - 右键</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="jeISYTPT-#fqVz|^Y[5W">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id=":-3{yz,A.|K8f=d,Pkij">
+                                <field name="mpython_4_lines">3</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="777cMl;MvE,kc$~gaXE*">
+                                <field name="TEXT">前后左右 鼠标移动</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="zG2^u6I)q^+)Q{y*|cLW">
+                                <next>
+                                  <block type="controls_repeat_forever" id="q8YKSoOIcqe.$Y%rAdr4">
+                                    <statement name="DO">
+                                      <block type="controls_if" id="P-CfPupZxEty(#6ZD7$F">
+                                        <mutation elseif="3"></mutation>
+                                        <value name="IF0">
+                                          <block type="mpython_is_tilted" id="J+|Hh1@s%=d63)EfpKsC">
+                                            <field name="direction">forward</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="ble_hid_mouse_move" id="m/,XoQ?G?EnHi1qd1RF3">
+                                            <value name="X">
+                                              <shadow type="math_number" id="WDJ0`34N[(hdyk+7B:,9">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="Y">
+                                              <shadow type="math_number" id="bIvKykVXZBT:NQej2O:4">
+                                                <field name="NUM">-10</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="WHEEL">
+                                              <shadow type="math_number" id="-*$tC)E-jHnVv^A5}kmc">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <value name="IF1">
+                                          <block type="mpython_is_tilted" id="Th1%#=Bx[Q*Z(O,xZJn`">
+                                            <field name="direction">back</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO1">
+                                          <block type="ble_hid_mouse_move" id=":pjl=d-~*+|WgvHh$^Vr">
+                                            <value name="X">
+                                              <shadow type="math_number" id=".ZHUH[/u?e(-K%=,,Aun">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="Y">
+                                              <shadow type="math_number" id="}Jp[Y56ZA!X#%z{C~b_K">
+                                                <field name="NUM">10</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="WHEEL">
+                                              <shadow type="math_number" id="XUdx7rHE/OFCPU2c-S(~">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <value name="IF2">
+                                          <block type="mpython_is_tilted" id="tU~0acoZ!`D(lzk}^o0?">
+                                            <field name="direction">left</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO2">
+                                          <block type="ble_hid_mouse_move" id=":%riQpl1h}f[X+W-I89y">
+                                            <value name="X">
+                                              <shadow type="math_number" id="jCqjLaLDa3JcuBI;Gh!y">
+                                                <field name="NUM">-10</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="Y">
+                                              <shadow type="math_number" id="QREFqQU[q@7.S!^JcThs">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="WHEEL">
+                                              <shadow type="math_number" id="+,~G~=0bv7,,pIa{:qgN">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <value name="IF3">
+                                          <block type="mpython_is_tilted" id="hn`lC{}:ddb,%rqLm#3G">
+                                            <field name="direction">right</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO3">
+                                          <block type="ble_hid_mouse_move" id="j25+|F}5?CnH`L}!~$Jw">
+                                            <value name="X">
+                                              <shadow type="math_number" id="BgY(`eH@T`KN-;79[(.5">
+                                                <field name="NUM">10</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="Y">
+                                              <shadow type="math_number" id="[wdX).d=feC0;)H(oDR/">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="WHEEL">
+                                              <shadow type="math_number" id="Q+8=W_V$**vftEywq.Ha">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="mpython_sleep_ms" id="3(i~f+K]l@l|#xnUj[pc">
+                                            <field name="ms_us">s</field>
+                                            <value name="duration">
+                                              <shadow type="math_number" id="IlJ}Fc}TuNOx`jZ;Uun@">
+                                                <field name="NUM">0.1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="tL@E{dzJ~4*EqNA!STl^" x="194" y="45">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ble_hid_mouse_click" id="v=h}i@$q4;u#5[RX8_.r">
+        <value name="BUTTON">
+          <shadow type="ble_hid_mouse_buttons" id="A+N|t!@)lnYC$HR!d@p0">
+            <field name="BUTTON">Mouse.LEFT</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id=")j0H$lHO-23cB)%a{=p^" x="196" y="141">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="ble_hid_mouse_click" id="Q/T+c7{kS%K_!;1rfq2|">
+        <value name="BUTTON">
+          <shadow type="ble_hid_mouse_buttons" id=";SDZyh8DSeuKK%7n5f,I">
+            <field name="BUTTON">Mouse.RIGHT</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

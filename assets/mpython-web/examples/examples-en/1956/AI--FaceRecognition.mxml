@@ -1,0 +1,132 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="DlRj@`I#(H=y_lWge`@a">faceId</variable>
+  </variables>
+  <block type="mpython_main_1956" id="`/fM[XeZ5#`w*14gaPSN" x="-212" y="-887">
+    <next>
+      <block type="new1956_ai_face_identify_init" id="`/BDl!}z4pm]gQplk0$!">
+        <field name="type">0</field>
+        <field name="device">0</field>
+        <value name="threshold">
+          <shadow type="math_number" id="WIBu_)W;Ax|D5RiN~SxS">
+            <field name="NUM">70</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_ai_face_identify_start" id="itbz9C3Cbp0D(^Gyl?oI">
+            <next>
+              <block type="controls_repeat_forever" id=";abnF%5O#[*5(O{D5_b=">
+                <statement name="DO">
+                  <block type="variables_set" id="3BfMQ=fDi~~GFjYY%V/J">
+                    <field name="VAR" id="DlRj@`I#(H=y_lWge`@a">faceId</field>
+                    <value name="VALUE">
+                      <block type="new1956_ai_face_identify_get" id=":~i|`v~rSrGY*:9j4^iH">
+                        <field name="type">get_id</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="v3$CwX)B|U8UYtiz`lCN">
+                        <mutation else="1"></mutation>
+                        <value name="IF0">
+                          <block type="logic_compare" id="sO1TKI~]Vqj0Sb[+p$.k">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="ZQK4|lZzf;k1yKOe0{*+">
+                                <field name="VAR" id="DlRj@`I#(H=y_lWge`@a">faceId</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="AZ-GbO)6cWg%-5;I-b:W"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="controls_if" id="xf~z53rL:2uLz9GU^dz3">
+                            <mutation else="1"></mutation>
+                            <value name="IF0">
+                              <block type="logic_compare" id="cEu]LJSKdv{,WGlA*1,p">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="Uy5;G1@8LGw8.1hJt)3*">
+                                    <field name="VAR" id="DlRj@`I#(H=y_lWge`@a">faceId</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="$G;00#y.pTK]vWBD70lA">
+                                    <field name="NUM">-1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="Yqcq7LHO)m/fMvE+cg0E">
+                                <value name="TEXT">
+                                  <shadow type="text" id="C,BPh!W0f,[Zxhxi3]6B">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="text_append_text" id="xB7P{9I8I,X)mU~}/z8(">
+                                    <value name="text_abc">
+                                      <shadow type="text" id="EPjkg[:r9vSV/]|nZj0M">
+                                        <field name="TEXT">人脸id为：</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="append_text">
+                                      <shadow type="text" id="]73@^dUl/*Q1/f|YP@BT">
+                                        <field name="TEXT">def</field>
+                                      </shadow>
+                                      <block type="text_join" id=".Gf[4q^-Trd_dEL(b:Dr">
+                                        <mutation items="1"></mutation>
+                                        <value name="ADD0">
+                                          <block type="variables_get" id="D|N/^Tn,.{U=c+)Rir%s">
+                                            <field name="VAR" id="DlRj@`I#(H=y_lWge`@a">faceId</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                            <statement name="ELSE">
+                              <block type="text_print" id="=t+?[MW?k8J@24?nORtj">
+                                <value name="TEXT">
+                                  <shadow type="text" id="qNb]iBgEW/!;z#(55Qg9">
+                                    <field name="TEXT">陌生人</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                        <statement name="ELSE">
+                          <block type="text_print" id="oGUW7OY!1K`uLBRiglfS">
+                            <value name="TEXT">
+                              <shadow type="text" id="I5];KOKXqiB(HHp2-*JV">
+                                <field name="TEXT">未检测到人脸</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="mpython_sleep_ms_1956" id="Iy6J]CbWr#qv8lTO~|*Q">
+                            <field name="ms_us">s</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="-1wZ1]]VFTsaKb%MpS:X">
+                                <field name="NUM">0.3</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

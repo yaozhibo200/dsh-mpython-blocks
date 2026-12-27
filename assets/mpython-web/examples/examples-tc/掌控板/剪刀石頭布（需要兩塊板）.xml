@@ -1,0 +1,762 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="Nv).BqfeZJ,*4Wod6Uzq" x="-432" y="-400">
+    <next>
+      <block type="mpython_radio_on_off" id="{-@hB}-x{W=vrK=,p_AU">
+        <field name="on_off">on</field>
+        <next>
+          <block type="mpython_radio_channel" id="L{@~4mX)r#Ehf;CEIcP(">
+            <value name="channel">
+              <shadow type="math_number" id="bLbkmf=g0p#a}|!otPCI">
+                <field name="NUM">13</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="variables_set" id=")e)0zlMJ!6EK,grta56l">
+                <field name="VAR">my_hand</field>
+                <value name="VALUE">
+                  <shadow type="math_number">
+                    <field name="NUM">0</field>
+                  </shadow>
+                  <block type="logic_null" id="3IVBKwa|))8UCF1%{e=h"></block>
+                </value>
+                <next>
+                  <block type="variables_set" id="Fmfr3;8rPP!~Z|g:*k*q">
+                    <field name="VAR">friend</field>
+                    <value name="VALUE">
+                      <shadow type="math_number">
+                        <field name="NUM">0</field>
+                      </shadow>
+                      <block type="logic_null" id="Bq[`MQ;Lj2hu^R5y(ptg"></block>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="$?b+WdDes`;N*Ls!YD`=">
+                        <field name="VAR">status</field>
+                        <value name="VALUE">
+                          <shadow type="math_number">
+                            <field name="NUM">0</field>
+                          </shadow>
+                          <block type="logic_boolean" id=".Ka-YY`F?;h0VW)/aAl,">
+                            <field name="BOOL">FALSE</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_display_fill" id="b9C%G*mHq,)6zOv~2T1*">
+                            <field name="display_fill">fill(0)</field>
+                            <next>
+                              <block type="mpython_display_font" id="E5g5fITYv]PmAc[hZGV+">
+                                <field name="font">font.dvsm_12</field>
+                                <field name="wrap">False</field>
+                                <value name="x">
+                                  <shadow type="math_number" id=":bT79UvcMM:$Y2r|SuH7">
+                                    <field name="NUM">0</field>
+                                  </shadow>
+                                </value>
+                                <value name="y">
+                                  <shadow type="math_number" id="EFXuYe6!~hZTx2u2kq4r">
+                                    <field name="NUM">0</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text" id="N!G1yp.ZhWP=^do$u^g.">
+                                    <field name="TEXT">Press A to start</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="crSGX#ARcp6k%6Kwvq$V">
+                                    <next>
+                                      <block type="controls_repeat_forever" id="?9].c^jLXsN_Rc+7a_am">
+                                        <statement name="DO">
+                                          <block type="controls_if" id=":/8J:vymgp/usyI^LYe:">
+                                            <mutation else="1"></mutation>
+                                            <value name="IF0">
+                                              <block type="variables_get" id="$WdlmH`T?Vah@1r}`bRr">
+                                                <field name="VAR">status</field>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="controls_if" id="i5*YM8D$IPV)/}CpJ}wu">
+                                                <value name="IF0">
+                                                  <block type="logic_operation" id="_^gRVE^H?$rUP!=C*m)a">
+                                                    <field name="OP">AND</field>
+                                                    <value name="A">
+                                                      <block type="variables_get" id="9Z!m.HacZZU}dQ.)NZp5">
+                                                        <field name="VAR">my_hand</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="variables_get" id="Y5H0HOA2cz-r+:#E:[Gw">
+                                                        <field name="VAR">friend</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="mpython_display_fill" id="B`PHvZc0|*fN1GtkGYjF">
+                                                    <field name="display_fill">fill(0)</field>
+                                                    <next>
+                                                      <block type="mpython_display_pbm_data" id="#z^FU`yV;m-Qug}A)vfh">
+                                                        <value name="x">
+                                                          <shadow type="math_number" id="-F*a8x1R8RAzQ5mFly^j">
+                                                            <field name="NUM">0</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="y">
+                                                          <shadow type="math_number" id="0AV:c6xpJ5ZF~[}e,Y*u">
+                                                            <field name="NUM">0</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <value name="pbm_data">
+                                                          <block type="mpython_get_pbm_data_custom" id=".#}1l(3cQ?,p#MMd.JSV">
+                                                            <field name="select">0</field>
+                                                            <value name="file_path">
+                                                              <shadow type="text">
+                                                                <field name="TEXT"></field>
+                                                              </shadow>
+                                                              <block type="text_join" id=".aS^5e[*HKAFex%Yj?u;">
+                                                                <mutation items="3"></mutation>
+                                                                <value name="ADD0">
+                                                                  <block type="text" id="pZ4i^?-U7{bSjQ)(Ybp2">
+                                                                    <field name="TEXT">face/</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD1">
+                                                                  <block type="variables_get" id="kr,`w_kn05UH6k9fPE/?">
+                                                                    <field name="VAR">my_hand</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD2">
+                                                                  <block type="text" id="?}h=!Jc5#7A5/Z|^z@Ig">
+                                                                    <field name="TEXT">.pbm</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="mpython_display_font" id="4{8zDItCZg?ghp}$vcfd">
+                                                            <field name="font">font.dvsmb_21</field>
+                                                            <field name="wrap">False</field>
+                                                            <value name="x">
+                                                              <shadow type="math_number" id="?hcBJH9e=:Ws-bmugD21">
+                                                                <field name="NUM">67</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="y">
+                                                              <shadow type="math_number" id="3B[=[b(U)/iLXf2:{v(4">
+                                                                <field name="NUM">8</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="message">
+                                                              <shadow type="text" id="]V0y=cMwH|MBA{h)L)bT">
+                                                                <field name="TEXT">VS</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_display_pbm_data" id="t{f-=HDu,ns4pSwLGSX?">
+                                                                <value name="x">
+                                                                  <shadow type="math_number" id="Xn(E|Q~X;1w9bDOiUIaQ">
+                                                                    <field name="NUM">96</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="y">
+                                                                  <shadow type="math_number" id="O,Bm~MTef9QDTIwQeLh(">
+                                                                    <field name="NUM">0</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="pbm_data">
+                                                                  <block type="mpython_get_pbm_data_custom" id="J$Yx[5%%XI6nl=hjd#UJ">
+                                                                    <field name="select">0</field>
+                                                                    <value name="file_path">
+                                                                      <shadow type="text">
+                                                                        <field name="TEXT"></field>
+                                                                      </shadow>
+                                                                      <block type="text_join" id="!-xMx9TInrF@1uC(xzbr">
+                                                                        <mutation items="3"></mutation>
+                                                                        <value name="ADD0">
+                                                                          <block type="text" id="%_LXkat6!t^Yc_-R~]e;">
+                                                                            <field name="TEXT">face/</field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="ADD1">
+                                                                          <block type="variables_get" id="Ni7p3C1s_Mr?W6i.;Lll">
+                                                                            <field name="VAR">friend</field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="ADD2">
+                                                                          <block type="text" id="0K4{SA5WZz~VMhG7t78.">
+                                                                            <field name="TEXT">_s.pbm</field>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="controls_if" id="Q}upZ^6EVS;EyWv8@R:_">
+                                                                    <mutation else="1"></mutation>
+                                                                    <value name="IF0">
+                                                                      <block type="logic_compare" id="8$@y_)D]ZGF*?|62[yTv">
+                                                                        <field name="OP">EQ</field>
+                                                                        <value name="A">
+                                                                          <block type="variables_get" id="m#h0azj_pN7Oa)MSZfEp">
+                                                                            <field name="VAR">my_hand</field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="B">
+                                                                          <block type="variables_get" id=",Bh#3uds$5QyMuBN84vH">
+                                                                            <field name="VAR">friend</field>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                    <statement name="DO0">
+                                                                      <block type="mpython_display_font" id="t!~09(Jp=d|a{!`.YKU;">
+                                                                        <field name="font">font.dvsm_16</field>
+                                                                        <field name="wrap">False</field>
+                                                                        <value name="x">
+                                                                          <shadow type="math_number" id="4}-wrnJCA1r0y/HFF=j_">
+                                                                            <field name="NUM">80</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                        <value name="y">
+                                                                          <shadow type="math_number" id="p(U3@B81Ns|,U:;~,A#O">
+                                                                            <field name="NUM">40</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                        <value name="message">
+                                                                          <shadow type="text" id="fWyt;XkwgyPT!wGl%iW.">
+                                                                            <field name="TEXT">Draw</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                      </block>
+                                                                    </statement>
+                                                                    <statement name="ELSE">
+                                                                      <block type="controls_if" id="MfVM)B=88~cu3lZ%SBe_">
+                                                                        <mutation elseif="2"></mutation>
+                                                                        <value name="IF0">
+                                                                          <block type="logic_compare" id="hHF56vOLNz/.(C].F;g;">
+                                                                            <field name="OP">EQ</field>
+                                                                            <value name="A">
+                                                                              <block type="variables_get" id="~]CD/B22Vf%*s:8(3]=D">
+                                                                                <field name="VAR">my_hand</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="text" id="kqzC:__SCP:D)6QjK!BD">
+                                                                                <field name="TEXT">rock</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <statement name="DO0">
+                                                                          <block type="controls_if" id="dkJJM/Xh?tEPxqSwR]LB">
+                                                                            <mutation else="1"></mutation>
+                                                                            <value name="IF0">
+                                                                              <block type="logic_compare" id="u$gub-dyfa,x=?{P`t#F">
+                                                                                <field name="OP">EQ</field>
+                                                                                <value name="A">
+                                                                                  <block type="variables_get" id="G:Fn-(|]YPI[ql?8Xgs3">
+                                                                                    <field name="VAR">friend</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="text" id="ho|[Hh{XMZGo9J{}nqIP">
+                                                                                    <field name="TEXT">scissors</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <statement name="DO0">
+                                                                              <block type="mpython_display_font" id="/6XC?8t!I7mI_mp(qP,Q">
+                                                                                <field name="font">font.dvsm_16</field>
+                                                                                <field name="wrap">False</field>
+                                                                                <value name="x">
+                                                                                  <shadow type="math_number" id="G{pHd#kvYt?!ltwrYzBQ">
+                                                                                    <field name="NUM">80</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="y">
+                                                                                  <shadow type="math_number" id="7(aa?}(`tpzt8M+s8d=B">
+                                                                                    <field name="NUM">40</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="message">
+                                                                                  <shadow type="text" id="`s]LK+cO5BT2z5$7]]A:">
+                                                                                    <field name="TEXT">Win</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                              </block>
+                                                                            </statement>
+                                                                            <statement name="ELSE">
+                                                                              <block type="mpython_display_font" id="lKQKE,*,mriZ@hP*mLxb">
+                                                                                <field name="font">font.dvsm_16</field>
+                                                                                <field name="wrap">False</field>
+                                                                                <value name="x">
+                                                                                  <shadow type="math_number" id="ICu0yvV$]VdSI,ich1ni">
+                                                                                    <field name="NUM">80</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="y">
+                                                                                  <shadow type="math_number" id="%;aZwc56sChEg.lv(S3,">
+                                                                                    <field name="NUM">40</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="message">
+                                                                                  <shadow type="text" id="`w_H/zT.D?=MlA_nL0-+">
+                                                                                    <field name="TEXT">Lose</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                              </block>
+                                                                            </statement>
+                                                                          </block>
+                                                                        </statement>
+                                                                        <value name="IF1">
+                                                                          <block type="logic_compare" id="@GpZ?GG!:f)DH6vmEg+O">
+                                                                            <field name="OP">EQ</field>
+                                                                            <value name="A">
+                                                                              <block type="variables_get" id="Dp%4,IYXP+{CI;g0(EVU">
+                                                                                <field name="VAR">my_hand</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="text" id="`}M2r|kFA:;EnJgo9Kam">
+                                                                                <field name="TEXT">scissors</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <statement name="DO1">
+                                                                          <block type="controls_if" id="*pFfS#k1_.}G}:hg+]nI">
+                                                                            <mutation else="1"></mutation>
+                                                                            <value name="IF0">
+                                                                              <block type="logic_compare" id="n{4W6/U_z)GlB([ri=E,">
+                                                                                <field name="OP">EQ</field>
+                                                                                <value name="A">
+                                                                                  <block type="variables_get" id="KvP8!a6txzla,^bgsS5M">
+                                                                                    <field name="VAR">friend</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="text" id="PSax(%X`ixw{SQ/+I;uv">
+                                                                                    <field name="TEXT">paper</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <statement name="DO0">
+                                                                              <block type="mpython_display_font" id="@VjD5lvSbr9r?@hP)Uz8">
+                                                                                <field name="font">font.dvsm_16</field>
+                                                                                <field name="wrap">False</field>
+                                                                                <value name="x">
+                                                                                  <shadow type="math_number" id="t$qBb+FE/1]~DuQ^g7x!">
+                                                                                    <field name="NUM">80</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="y">
+                                                                                  <shadow type="math_number" id="o~2VoqW9ADA_;*$d=O@+">
+                                                                                    <field name="NUM">40</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="message">
+                                                                                  <shadow type="text" id="N(QLAEX_a/HbZ|tF7~AY">
+                                                                                    <field name="TEXT">Win</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                              </block>
+                                                                            </statement>
+                                                                            <statement name="ELSE">
+                                                                              <block type="mpython_display_font" id="5deTmt~;(}f|It3K@b2l">
+                                                                                <field name="font">font.dvsm_16</field>
+                                                                                <field name="wrap">False</field>
+                                                                                <value name="x">
+                                                                                  <shadow type="math_number" id="^MmU)=_WS^NKB0iPE!tR">
+                                                                                    <field name="NUM">80</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="y">
+                                                                                  <shadow type="math_number" id="gIj;U7OENng/9v9w+xJ7">
+                                                                                    <field name="NUM">40</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="message">
+                                                                                  <shadow type="text" id="(PmN8NyONp=D_FhFLD!i">
+                                                                                    <field name="TEXT">Lose</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                              </block>
+                                                                            </statement>
+                                                                          </block>
+                                                                        </statement>
+                                                                        <value name="IF2">
+                                                                          <block type="logic_compare" id=":ID@#2/(tyrHnc(e7Z){">
+                                                                            <field name="OP">EQ</field>
+                                                                            <value name="A">
+                                                                              <block type="variables_get" id="|vCFVU8Fsty39+}5OcuM">
+                                                                                <field name="VAR">my_hand</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="B">
+                                                                              <block type="text" id="MzuerTwWw;1(oxD}T?8u">
+                                                                                <field name="TEXT">paper</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <statement name="DO2">
+                                                                          <block type="controls_if" id="{K.1/R{xqg:f8ogT78IO">
+                                                                            <mutation else="1"></mutation>
+                                                                            <value name="IF0">
+                                                                              <block type="logic_compare" id="pz_|CJWX5G;l8`V-)1m5">
+                                                                                <field name="OP">EQ</field>
+                                                                                <value name="A">
+                                                                                  <block type="variables_get" id="OEN:LLyd^*#Prm;6;wE0">
+                                                                                    <field name="VAR">friend</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="B">
+                                                                                  <block type="text" id="7zs.WELK0eq2(+@-lK:7">
+                                                                                    <field name="TEXT">rock</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <statement name="DO0">
+                                                                              <block type="mpython_display_font" id="FebqhmKcY|m2Nci[L#Kn">
+                                                                                <field name="font">font.dvsm_16</field>
+                                                                                <field name="wrap">False</field>
+                                                                                <value name="x">
+                                                                                  <shadow type="math_number" id="DC1Rk~r^6/8X3yFZ19E!">
+                                                                                    <field name="NUM">80</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="y">
+                                                                                  <shadow type="math_number" id=".JyT_R_{xAD@Lxk0Ab4C">
+                                                                                    <field name="NUM">40</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="message">
+                                                                                  <shadow type="text" id="fM.f^#Ht:JY={~;5lld.">
+                                                                                    <field name="TEXT">Win</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                              </block>
+                                                                            </statement>
+                                                                            <statement name="ELSE">
+                                                                              <block type="mpython_display_font" id="iHJT}[3v!s*oxXe)m~|Q">
+                                                                                <field name="font">font.dvsm_16</field>
+                                                                                <field name="wrap">False</field>
+                                                                                <value name="x">
+                                                                                  <shadow type="math_number" id="u~`Y`JAi:MWRGS#%i^h=">
+                                                                                    <field name="NUM">80</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="y">
+                                                                                  <shadow type="math_number" id="C0yAQAI{ar42?12uOKyi">
+                                                                                    <field name="NUM">40</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                                <value name="message">
+                                                                                  <shadow type="text" id="bH-Ae;_n{tk1^^-SA:5@">
+                                                                                    <field name="TEXT">Lose</field>
+                                                                                  </shadow>
+                                                                                </value>
+                                                                              </block>
+                                                                            </statement>
+                                                                          </block>
+                                                                        </statement>
+                                                                      </block>
+                                                                    </statement>
+                                                                    <next>
+                                                                      <block type="mpython_display_Show" id="_pC%)^}+5yRbEBRc$+Lu">
+                                                                        <next>
+                                                                          <block type="variables_set" id="(iXQQIiZDG//Lj:hc8R-">
+                                                                            <field name="VAR">status</field>
+                                                                            <value name="VALUE">
+                                                                              <shadow type="math_number">
+                                                                                <field name="NUM">0</field>
+                                                                              </shadow>
+                                                                              <block type="logic_boolean" id="`NS[hC/)QxU[Q)bSQuIj">
+                                                                                <field name="BOOL">FALSE</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </statement>
+                                            <statement name="ELSE">
+                                              <block type="variables_set" id="Lv{S[H|N6wQWzaIjOin/">
+                                                <field name="VAR">my_hand</field>
+                                                <value name="VALUE">
+                                                  <shadow type="math_number">
+                                                    <field name="NUM">0</field>
+                                                  </shadow>
+                                                  <block type="logic_null" id="dPh=CC)-/9moHP_]Hr-="></block>
+                                                </value>
+                                                <next>
+                                                  <block type="variables_set" id="Q}SCIf]{,^[)}@gJtmvS">
+                                                    <field name="VAR">friend</field>
+                                                    <value name="VALUE">
+                                                      <shadow type="math_number">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                      <block type="logic_null" id="_GCNHss@@X[cm/e1q_Xr"></block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                            <next>
+                                              <block type="mpython_sleep_ms" id="sSzFV4P?DU]y{H|G,?Ye">
+                                                <field name="ms_us">ms</field>
+                                                <value name="duration">
+                                                  <shadow type="math_number" id="*^5Od$Q],jG@9AV;50Cd">
+                                                    <field name="NUM">100</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="KvXn,t@Fluise/Pmyy_T" x="-125" y="-407">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_display_fill" id="qXqsfW+|6(Ko7it:,{0q">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_font" id="Y[Cv~;r}I2YtXtbPJ5;f">
+            <field name="font">font.dvsm_12</field>
+            <field name="wrap">False</field>
+            <value name="x">
+              <shadow type="math_number" id="fLF)@J3oS]`#dEW=THIq">
+                <field name="NUM">0</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="7^EfS:~[2*B^Q|(pS+o!">
+                <field name="NUM">0</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="phBUFnbg8:t,X]g_w-I%">
+                <field name="TEXT">Ready ...</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_Show" id="FI8hyvG0}USYGefmUbR$">
+                <next>
+                  <block type="variables_set" id="uzim.xZp~j@mOj#,hu(D">
+                    <field name="VAR">status</field>
+                    <value name="VALUE">
+                      <shadow type="math_number">
+                        <field name="NUM">0</field>
+                      </shadow>
+                      <block type="logic_boolean" id="2ecJ9Yn!}Db{$I$sdo87">
+                        <field name="BOOL">TRUE</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="#p%*5eF*#w0]iXv%xo6s">
+                        <field name="VAR">my_hand</field>
+                        <value name="VALUE">
+                          <shadow type="math_number">
+                            <field name="NUM">0</field>
+                          </shadow>
+                          <block type="logic_null" id="*KAk}p=f+f~Fzonk1egu"></block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="AnLGV7^7[J#v3V=b];MJ">
+                            <field name="VAR">friend</field>
+                            <value name="VALUE">
+                              <shadow type="math_number">
+                                <field name="NUM">0</field>
+                              </shadow>
+                              <block type="logic_null" id=";!gAb(^yof5U?0|dbn$%"></block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_shake_detector" id="V1nuel@l~]4:_!%f!TID" x="428" y="-299">
+    <field name="action">shaked</field>
+    <next>
+      <block type="controls_if" id="|((rtH;5fZ/ow6YC$@d~">
+        <value name="IF0">
+          <block type="variables_get" id="axc~;Ka6sz{W[8Lo/s;,">
+            <field name="VAR">status</field>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="variables_set" id="X+.CKm1%8Kbc]g.ycetD">
+            <field name="VAR">my_hand</field>
+            <value name="VALUE">
+              <shadow type="math_number">
+                <field name="NUM">0</field>
+              </shadow>
+              <block type="list_order_item" id="U.$VWV7a[W-a57MvxC}@" inline="false">
+                <field name="list_order">[</field>
+                <value name="list_name">
+                  <shadow type="text_list">
+                    <field name="TEXT"></field>
+                  </shadow>
+                  <block type="lists_create_with" id="b2Jnt,oHbyWTbYZ6`mwp" inline="false">
+                    <mutation items="3"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="vB}m@c~Ix+Mu-_|3=^cA">
+                        <field name="TEXT">rock</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="text" id="r3?/{=pei^=N+2j`3F4H">
+                        <field name="TEXT">paper</field>
+                      </block>
+                    </value>
+                    <value name="ADD2">
+                      <block type="text" id=":.+E?DQ:|1slC`e_3x~]">
+                        <field name="TEXT">scissors</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="list_order_item">
+                  <shadow type="math_number">
+                    <field name="NUM">0</field>
+                  </shadow>
+                  <block type="math_random_int" id="1/OLpPNkIP9dMX|hg,vU">
+                    <value name="FROM">
+                      <shadow type="math_number" id="S:$(*S^P]M}_H%kv;~X?">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                    <value name="TO">
+                      <shadow type="math_number" id="DiA9MOa+A!b/:iWSic(|">
+                        <field name="NUM">2</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_radio_send" id="fsutU24?L#_S0%#o!sFG">
+                <value name="send">
+                  <shadow type="text">
+                    <field name="TEXT">msg</field>
+                  </shadow>
+                  <block type="variables_get" id="_E[a@w;eYqfFi%iwJ4p_">
+                    <field name="VAR">my_hand</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="controls_if" id="qoyT[h1VUa)gwbvM,3j5">
+                    <value name="IF0">
+                      <block type="logic_negate" id=":ev`_;BBXmz:(lrn`/lS">
+                        <value name="BOOL">
+                          <block type="variables_get" id="AG]83n{(Gl4aJbYQv)(8">
+                            <field name="VAR">friend</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_display_fill" id="]e0!$TxP!{)v7n,l#vcj">
+                        <field name="display_fill">fill(0)</field>
+                        <next>
+                          <block type="mpython_display_font" id=";-)Z^5jJn4_HHf!_BRC6" inline="false">
+                            <field name="font">font.dvsm_12</field>
+                            <field name="wrap">False</field>
+                            <value name="x">
+                              <shadow type="math_number" id="G{@Eyx8|1yyp|D.MRmhL">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="LsGU+CWM0sRApx6Hl7+O">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="Dkojg|Z6JN)S_PYt[8D1">
+                                <field name="TEXT">Wait ...</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="*6|ktT0Idd$%4.Ab!)Mi"></block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_radio_recv" id="XeQ|$S^=.(O;IxyNyrs=" x="3" y="-137">
+    <next>
+      <block type="controls_if" id="n}PCNu-^yv0w[465-k9u">
+        <value name="IF0">
+          <block type="variables_get" id="RyU]_GiaSkgeA,a_jpGd">
+            <field name="VAR">status</field>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="variables_set" id=";lY`0$9)YNDlQ[Vt}=-i">
+            <field name="VAR">friend</field>
+            <value name="VALUE">
+              <shadow type="math_number">
+                <field name="NUM">0</field>
+              </shadow>
+              <block type="mpython_radio_msg" id="ZIQ.%o]:ZO*AQRXL_MnB"></block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

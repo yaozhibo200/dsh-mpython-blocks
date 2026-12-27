@@ -1,0 +1,74 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="gD#jz+w;0mZb56HP$?Yg" x="-412" y="-262">
+    <field name="ssid">my_wifi</field>
+    <field name="password">12345678</field>
+    <next>
+      <block type="mpython_define_seniverse_weather" id="[./%DBw`NLp#:wB^hUy#">
+        <field name="var_name">w1</field>
+        <value name="info">
+          <block type="mpython_seniverse_city_weather_new" id="CMFeR|X2DUk7mj(2rd/v">
+            <field name="api">api_1</field>
+            <field name="key">SboqGMxP4tYNXUN8f</field>
+            <field name="language">zh-Hans</field>
+            <field name="unit">c</field>
+            <value name="location">
+              <block type="china_city" id="^0CbfcNJcLF_{7k/O[Wm">
+                <field name="province">宁夏</field>
+                <field name="city">银川</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="ipf17r{HIz-JTQ-mbH{1">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="G%DOJ37z.iqY3+Bw!7N`">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="WC+N[?andntYDzc[]Qv3">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="WaY|cgR$BB7axi~Y-njH">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="mpython_get_seniverse_weather_info" id="-)gLv@9f38Df{i6UlCOa">
+                    <field name="var_name">w1</field>
+                    <field name="type">name</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="Tc0b}$twxU~S3Pb|}R?N">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="-NPRLg_`qxleNB$e_qCc">
+                        <field name="mpython_4_lines">2</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="6j+/5hKRKMkxmI5!?b0#">
+                        <field name="TEXT">Hello, world!</field>
+                      </shadow>
+                      <block type="mpython_get_seniverse_weather_info1" id="z9:4hOV@x`QF!VMGHz-^">
+                        <field name="var_name">w1</field>
+                        <field name="type">text</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="+aF,UwK60IS%[VM%A*d["></block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,139 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_button_event" id="9))qP=M[n)h,n}!.cY7V" x="37" y="-438">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_newrfid_scan" id="bQ7_)qVo}u{[?F.IB6-N">
+        <next>
+          <block type="mpython_bluebit_newrfid_set" id="0oXiT=W2[+-mI~[{yvSW">
+            <next>
+              <block type="mpython_bluebit_newrfid_money" id=".;|WzD)Pz11cPlJGx=as">
+                <field name="select">increment</field>
+                <value name="num">
+                  <shadow type="math_number" id="H)5G*GS@aRQm+$?NW6k6">
+                    <field name="NUM">100</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="ble_setup_uart" id="qlr2VsLG?nM~rT,zcJec" x="37" y="-262">
+    <value name="NAME">
+      <shadow type="text" id=":D2E8cd!]v`Vpt?YM[x:">
+        <field name="TEXT">RFID</field>
+      </shadow>
+    </value>
+  </block>
+  <block type="mpython3_button_event" id="_Ku%tvpWBRB/kI*JAAyX" x="38" y="-213">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="LeDong_servo" id="},{bWD!TP:C7rXE8V~L#">
+        <value name="pwm_pin">
+          <shadow type="set_analog" id="/3!e[A.XR@al@?.R1J*A">
+            <field name="set_analog">0</field>
+          </shadow>
+        </value>
+        <value name="servo_angle">
+          <shadow type="math_number" id="FcB=Z5l:Q^O-L3Xg)1P3">
+            <field name="NUM">0</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="_+yVhzqg-E7-2sg[`euC">
+            <statement name="DO">
+              <block type="mpython_bluebit_newrfid_scan" id="i#v|hZ5@{Ohyh-gywE~S">
+                <next>
+                  <block type="controls_if" id="yi7*6y_rP8Stp*ek;q4;">
+                    <value name="IF0">
+                      <block type="mpython_bluebit_newrfid_scan_assignment" id="6=^;Zz5#C%6o-f7O/Z#m"></block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_bluebit_newrfid_money" id="`I1uwdaiy]q9lLq);b6$">
+                        <field name="select">decrement</field>
+                        <value name="num">
+                          <shadow type="math_number" id="e)N)4|rm3,^%c(yrA7x0">
+                            <field name="NUM">10</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="ble_uart_write" id="Nqt3#yTZuN8s,vHTM4ah">
+                            <value name="DATA">
+                              <block type="text_to_byte" id="NLOqh})3dJY}SQQKU6~1">
+                                <value name="TEXT">
+                                  <shadow type="text" id=".J$ug-++.Qt)!t1kxQgB">
+                                    <field name="TEXT">abc</field>
+                                  </shadow>
+                                  <block type="text_append_text" id="4gfn;lKG4rT1S`_u*ope">
+                                    <value name="text_abc">
+                                      <shadow type="text" id="%Rq+eYh^l?Szz,^T]gv/">
+                                        <field name="TEXT">余额为：</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="append_text">
+                                      <shadow type="text" id=":Cr;K/wXX$*$TOB,9-@2">
+                                        <field name="TEXT">def</field>
+                                      </shadow>
+                                      <block type="mpython_bluebit_newrfid_get" id="BT3m8CJZ4iKeug=uUsi}"></block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="LeDong_servo" id="sa$cWR,8;S;zQPUUVr:J">
+                                <value name="pwm_pin">
+                                  <shadow type="set_analog" id="Kp;dOC^/1hq2%tnL/;/o">
+                                    <field name="set_analog">0</field>
+                                  </shadow>
+                                </value>
+                                <value name="servo_angle">
+                                  <shadow type="math_number" id="-]o3#P|!gK^4rpI#:TqA">
+                                    <field name="NUM">90</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_sleep_ms" id=".WPiBiTIWpNVt!zaWF?5">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="TZ:MboR?,jw*ChIk.n}S">
+                                        <field name="NUM">2</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="LeDong_servo" id="Qg3bC4-l?{Vo7gF?PjWD">
+                                        <value name="pwm_pin">
+                                          <shadow type="set_analog" id=";VKq-WTZh]S9J4[@*c8+">
+                                            <field name="set_analog">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="servo_angle">
+                                          <shadow type="math_number" id="|=^?P%S}LE9bAtbCuXF1">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,9 @@
+<category name="DE-LIDAR TF02 ToF 激光测距（22m）（SEN0238）" colour="#0087BD">
+    <block type="dfr_sen0238_update">
+      <field name="TX">16</field>
+      <field name="RX">15</field>
+    </block>
+    <block type="dfr_sen0238_distance"></block>
+    <block type="dfr_sen0238_strength"></block>
+    <block type="dfr_sen0238_valid"></block>
+</category>

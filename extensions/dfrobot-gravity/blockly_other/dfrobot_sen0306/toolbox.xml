@@ -1,0 +1,8 @@
+<category name="24GHz 微波测距雷达（SEN0306）" colour="#0087BD">
+    <block type="dfr_sen0306_update">
+      <field name="TX">16</field>
+      <field name="RX">15</field>
+    </block>
+    <block type="dfr_sen0306_distance"></block>
+    <block type="dfr_sen0306_valid"></block>
+</category>

@@ -1,0 +1,158 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="H/l+M@HzuE95-q-VRCt=">table1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="7`1Wy#q9R:DC{(JAbG$)" x="38" y="62">
+    <next>
+      <block type="new1956_gui_table" id="UY`|bn6E+/qHkWj;7pXq">
+        <value name="name">
+          <block type="variables_get" id="}Br*PGJx(OAav-/j68g=">
+            <field name="VAR" id="H/l+M@HzuE95-q-VRCt=">table1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="NCob[=jFT*,c=gBPOT1S">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="WaPfQwF~-owX.^.p1#EN">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="width">
+          <shadow type="math_number" id=")4z|[KYBuLN[+3uoT(h+">
+            <field name="NUM">220</field>
+          </shadow>
+        </value>
+        <value name="min">
+          <shadow type="math_number" id="0!@2NSkASrWK%XdP1E4!">
+            <field name="NUM">4</field>
+          </shadow>
+        </value>
+        <value name="max">
+          <shadow type="math_number" id="_;fr#+0D]}(++9:ElmE1">
+            <field name="NUM">2</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_table_set_data" id="rdTq:0lkT~d+IVXAqa{*">
+            <value name="name">
+              <block type="variables_get" id="8c#;eVf/njg0R=6,?:[M">
+                <field name="VAR" id="H/l+M@HzuE95-q-VRCt=">table1</field>
+              </block>
+            </value>
+            <value name="row_num">
+              <shadow type="math_number" id=".c3rD/,u=W|C7B@qcGTe">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+            <value name="list">
+              <block type="gui_table_labels" id="=A+Lh`a$dVV^g2[Au}pI">
+                <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="w[zSh$U/UNf|iBaGLWK9">
+                    <field name="TEXT">水果</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="text" id="KMfAk_aYx!+}MzEQS).J">
+                    <field name="TEXT">价格</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="new1956_gui_table_set_data" id="Ib7!TlKLp)eLFq|3L+T{">
+                <value name="name">
+                  <block type="variables_get" id="j0P?5{zJ2s{|6huw%EMM">
+                    <field name="VAR" id="H/l+M@HzuE95-q-VRCt=">table1</field>
+                  </block>
+                </value>
+                <value name="row_num">
+                  <shadow type="math_number" id="AB1;aIV!8K|0|RS_[WmV">
+                    <field name="NUM">2</field>
+                  </shadow>
+                </value>
+                <value name="list">
+                  <block type="gui_table_labels" id="|9p;b8,KPrR~[@JsSWjO">
+                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="kfixAQV?s}@YG|}GN/v!">
+                        <field name="TEXT">苹果</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="text" id="RPFI~aI?Fmz%:)^q8CM3">
+                        <field name="TEXT">￥3.5</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="new1956_gui_table_set_data" id="d?gc$4,tr1WI$W$Y4ETl">
+                    <value name="name">
+                      <block type="variables_get" id="7U]RCuMKMF@p`E:kDH+P">
+                        <field name="VAR" id="H/l+M@HzuE95-q-VRCt=">table1</field>
+                      </block>
+                    </value>
+                    <value name="row_num">
+                      <shadow type="math_number" id="b%,3Z[2]3jR![Suxy0e$">
+                        <field name="NUM">3</field>
+                      </shadow>
+                    </value>
+                    <value name="list">
+                      <block type="gui_table_labels" id="llRja~J~O[2bnTv6L}0x">
+                        <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id="Ma,2ByKvg$gha6/{x[Rf">
+                            <field name="TEXT">香蕉</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="text" id="-=D0z`a;Q@l]cFh%sDM0">
+                            <field name="TEXT">￥5</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="new1956_gui_table_set_data" id="Mb18_V`}mP8dOm}+JY+p">
+                        <value name="name">
+                          <block type="variables_get" id="ROo3H4|)*hMaSKW~zc!b">
+                            <field name="VAR" id="H/l+M@HzuE95-q-VRCt=">table1</field>
+                          </block>
+                        </value>
+                        <value name="row_num">
+                          <shadow type="math_number" id="U`)`qxPyoNEIoIb~!Ut7">
+                            <field name="NUM">4</field>
+                          </shadow>
+                        </value>
+                        <value name="list">
+                          <block type="gui_table_labels" id="(w7+p/c=]cy*5=4oQn0Y">
+                            <mutation xmlns="http://www.w3.org/1999/xhtml" items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="kYLtpDyj)!SIo6r^OI;f">
+                                <field name="TEXT">西瓜</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="text" id="3Axf-m5V)/Yf_z0|`RzY">
+                                <field name="TEXT">￥4.5</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

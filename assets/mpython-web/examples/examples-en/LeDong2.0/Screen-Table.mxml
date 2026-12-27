@@ -1,0 +1,144 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="c+CyBB;%^cF%]J~ti(HX">table1</variable>
+  </variables>
+  <block type="mpython_main" id="c0GbYyI9}nyv.hIEWT-)" x="-488" y="-887">
+    <next>
+      <block type="mpython_v3_gui_table_init" id="WCRK^ta#7k7KBgCeyg=*">
+        <value name="key">
+          <block type="variables_get" id="jw7N+wm(_D5OHy?9rCTh">
+            <field name="VAR" id="c+CyBB;%^cF%]J~ti(HX">table1</field>
+          </block>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="5u;t(:AdHQQ;SNG1c=_C">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="gaBwuXao+u:AH-D4ND!W">
+            <field name="NUM">10</field>
+          </shadow>
+        </value>
+        <value name="w">
+          <shadow type="math_number" id="L6Yf:nK[Y;JZW#%V8cAp">
+            <field name="NUM">300</field>
+          </shadow>
+        </value>
+        <value name="row">
+          <shadow type="math_number" id="VNT3;~Yx:Iqi)fXC]y.n">
+            <field name="NUM">4</field>
+          </shadow>
+        </value>
+        <value name="col">
+          <shadow type="math_number" id="0S{QV#oWuzL.Cy;enrOY">
+            <field name="NUM">3</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_v3_gui_table_set_data" id="e@muGM3_pcPymxF)!^{T">
+            <value name="key">
+              <block type="variables_get" id="^8m-OK0/Wg-n:*lLq~9*">
+                <field name="VAR" id="c+CyBB;%^cF%]J~ti(HX">table1</field>
+              </block>
+            </value>
+            <value name="row_num">
+              <shadow type="math_number" id="cQA+ApOpwZ=)m=a:/MZ-">
+                <field name="NUM">1</field>
+              </shadow>
+            </value>
+            <value name="list">
+              <block type="gui_table_labels" id="81HDKD.pTS!Sr7?n_DM}">
+                <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="Q!Hw7:W}v(n{C3W%yb=0">
+                    <field name="TEXT">水果</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="text" id="4LsM/ozjr.j,S1kC%2Cj">
+                    <field name="TEXT">价格</field>
+                  </block>
+                </value>
+                <value name="ADD2">
+                  <block type="text" id="UD6NQ1l)cPetr7-MwexM">
+                    <field name="TEXT">产地</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_v3_gui_table_set_data" id="Z74)gR77tW@xUU)3}EW!">
+                <value name="key">
+                  <block type="variables_get" id="-wZxF~M0f|e*+C$}/B!_">
+                    <field name="VAR" id="c+CyBB;%^cF%]J~ti(HX">table1</field>
+                  </block>
+                </value>
+                <value name="row_num">
+                  <shadow type="math_number" id="R).]%2j`/++4_1FCqaPN">
+                    <field name="NUM">2</field>
+                  </shadow>
+                </value>
+                <value name="list">
+                  <block type="gui_table_labels" id="_KgZ[UQS18N/Jbp#qZ|H">
+                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="=7?ttJ;rE*No}!XGFG7=">
+                        <field name="TEXT">苹果</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="text" id="PV7nZR{~{y+t8*F*%U9R">
+                        <field name="TEXT">￥10</field>
+                      </block>
+                    </value>
+                    <value name="ADD2">
+                      <block type="text" id="P4w;-!|{9lVs/LK,%c;|">
+                        <field name="TEXT">惠州</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_v3_gui_table_set_data" id="K!|oW=.H([2Whtq5sO%3">
+                    <value name="key">
+                      <block type="variables_get" id="}lD}O|vK=+]E3i/W}|ox">
+                        <field name="VAR" id="c+CyBB;%^cF%]J~ti(HX">table1</field>
+                      </block>
+                    </value>
+                    <value name="row_num">
+                      <shadow type="math_number" id="yv,;6@%S=sj33kB66=#C">
+                        <field name="NUM">3</field>
+                      </shadow>
+                    </value>
+                    <value name="list">
+                      <block type="gui_table_labels" id="V58eYt5.D|NriVJ`l$$B">
+                        <mutation xmlns="http://www.w3.org/1999/xhtml" items="3"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id="{Y3Q|oSCghY(:J2MuB-K">
+                            <field name="TEXT">西瓜</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="text" id="%4}Zsm_[pkK]`!%~z*:8">
+                            <field name="TEXT">￥6</field>
+                          </block>
+                        </value>
+                        <value name="ADD2">
+                          <block type="text" id="QvAz6YM{7,l_Eht#|{Vv">
+                            <field name="TEXT">广州</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

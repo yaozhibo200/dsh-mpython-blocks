@@ -1,0 +1,173 @@
+<!--mPythonType:1-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_drill_weight" id="G?Ub?1%SWOX,7SlrvWPP" x="-137" y="-87">
+    <value name="notes">
+      <block type="lists_create_with" id="fKnupoFAM*?gjS)Jx,*i">
+        <mutation items="7"></mutation>
+        <value name="ADD0">
+          <block type="text_list" id="3|u|Fx+lki6%RqX}LQcI">
+            <field name="TEXT">20,3 </field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="text_list" id="@q]P`UF.$4*oN[_;7aYR">
+            <field name="TEXT">15,2.3</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text_list" id="~lSpTlt,`XK9Hz)Ze=$%">
+            <field name="TEXT">17,2.4</field>
+          </block>
+        </value>
+        <value name="ADD3">
+          <block type="text_list" id="D?JQXL,G7kzV[@sd2G;m">
+            <field name="TEXT">12,2</field>
+          </block>
+        </value>
+        <value name="ADD4">
+          <block type="text_list" id="QBVu^j[.;;3d9Ed]vt^P">
+            <field name="TEXT">10,2</field>
+          </block>
+        </value>
+        <value name="ADD5">
+          <block type="text_list" id="D3%+1I1Tv!J1i_d4=?@B">
+            <field name="TEXT">12,2.1</field>
+          </block>
+        </value>
+        <value name="ADD6">
+          <block type="text_list" id="Esc^$O/hM3FnAD6-bfvt">
+            <field name="TEXT">8,1.7</field>
+          </block>
+        </value>
+      </block>
+    </value>
+    <next>
+      <block type="mpython_drill_linear_regression" id="l*)AOI?z*N];|5/sUc``">
+        <next>
+          <block type="mpython_drill_title" id=".4LD(SrBDfbezqkSP=nh">
+            <value name="_print">
+              <shadow type="text" id="Bu15qz6lSXzPKS:1P/.M">
+                <field name="TEXT">温度与用水量关系</field>
+              </shadow>
+            </value>
+            <value name="fontsize">
+              <shadow type="math_number" id="R#;A=^ERaWiAQ5{+Jkm5">
+                <field name="NUM">15</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_drill_label" id="sj%OG|?Bu/2togRk],=d">
+                <field name="label">x</field>
+                <value name="_print">
+                  <shadow type="text" id="?n*3EPQmuG$[`.Go(v;w">
+                    <field name="TEXT">温度</field>
+                  </shadow>
+                </value>
+                <value name="fontsize">
+                  <shadow type="math_number" id="TX;km1Pb-oxMFnqk~N@i">
+                    <field name="NUM">15</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_drill_label" id="48U{EHMQ]}sM2`.Qb!e7">
+                    <field name="label">y</field>
+                    <value name="_print">
+                      <shadow type="text" id="w|ML9]3~~;4#}Pxq==#7">
+                        <field name="TEXT">用水量</field>
+                      </shadow>
+                    </value>
+                    <value name="fontsize">
+                      <shadow type="math_number" id="AIu)I4{!va=;1cHPj)|P">
+                        <field name="NUM">15</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_drill_reality_data" id="Y[{_%OoE/^nrPib7P`db">
+                        <field name="label">.</field>
+                        <value name="r">
+                          <shadow type="math_number" id="Av+]5DKij%bf-y{X*6tl">
+                            <field name="NUM">255</field>
+                          </shadow>
+                        </value>
+                        <value name="g">
+                          <shadow type="math_number" id="wxP3OE`~WJTw++F^Au64">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                        <value name="b">
+                          <shadow type="math_number" id="7IKC|}G10s8NVTCa5,OI">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                        <value name="_print">
+                          <shadow type="text" id="rk%9j|r*{=-r=L=28gi]">
+                            <field name="TEXT">温度与用水量数据</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_drill_predicted_data" id="[8k#(DHn]ZOBaw,%|`?7">
+                            <field name="label">-</field>
+                            <value name="r">
+                              <shadow type="math_number" id="i15$V!c`9-7Cm6%61Y{P">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="g">
+                              <shadow type="math_number" id="+f^^m@_P!#{dD6|_Gk28">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="b">
+                              <shadow type="math_number" id="CKg#dcv*]1)3xuy7Y(!m">
+                                <field name="NUM">255</field>
+                              </shadow>
+                            </value>
+                            <value name="_print">
+                              <shadow type="text" id="{Ml!zX-NEOSuoL/H5d}M">
+                                <field name="TEXT">温度与用水量关系</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_drill_show" id="Yt6du]SsU?U.INZrY,GJ">
+                                <next>
+                                  <block type="text_print" id="5n^F*z0IN+Ked`],k1[1">
+                                    <value name="TEXT">
+                                      <shadow type="text" id="5Wcik6=km|[$dU@@~P93">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="text_join" id="{(Dw^Q01l+]4[pUgn%_B">
+                                        <mutation items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="Gfp^k8`$AqSDmy%scm$a">
+                                            <field name="TEXT">该温度下的用水量为：</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="mpython_drill_print" id="g3cZ6LUyjTIjr+5/Xrq0">
+                                            <value name="_print">
+                                              <block type="math_number" id="DkYPmV#IvcGIdg,BjarU">
+                                                <field name="NUM">32</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

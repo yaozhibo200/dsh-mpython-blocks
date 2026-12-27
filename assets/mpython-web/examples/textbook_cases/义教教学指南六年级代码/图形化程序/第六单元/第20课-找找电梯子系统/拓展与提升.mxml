@@ -1,0 +1,61 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="5`k6i{.Q~J#joPM(zi4:" x="-312" y="-287">
+    <next>
+      <block type="controls_repeat_forever" id="4tGn^YJ:[kNPK2+`a+iu">
+        <statement name="DO">
+          <block type="controls_if" id=",TY[O_x,y0n{SBe)$An)">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="logic_compare" id=":nP#E=c6oP6I[Zm5|c:S">
+                <field name="OP">GT</field>
+                <value name="A">
+                  <block type="ledong_read_analog_GAS" id="/-s4~y#{bN|VTLFHWG[8">
+                    <value name="allPin">
+                      <shadow type="read_analog_pin" id="JZK/RP^%eZ`|h9Ec}_8y">
+                        <field name="read_analog_pin">0</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="+Scsyr_5-5b7}gq:IR2N">
+                    <field name="NUM">1000</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="microbit_music_pitch" id="vvf,F+GoY^L7GANsZ;a1">
+                <value name="pitch">
+                  <shadow type="mpython_music_tone" id="dK}/jANDQX*l3..rVH7q">
+                    <field name="music_tone">262</field>
+                  </shadow>
+                </value>
+                <value name="duration">
+                  <shadow type="math_number" id="1am1GqMq.pndP]`k?^%W">
+                    <field name="NUM">1000</field>
+                  </shadow>
+                </value>
+                <value name="pin">
+                  <shadow type="mpython_music_pin_p6" id="3]YKXfi/Meu3q-AK0b|[">
+                    <field name="music_pin">6</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="microbit_music_stop" id=";xIy2k!XcpaZKc$wE.b@">
+                <value name="pin">
+                  <shadow type="mpython_music_pin_p6" id="s,u/sQNZwY_,0+F3L)dA">
+                    <field name="music_pin">6</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

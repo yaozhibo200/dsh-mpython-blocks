@@ -1,0 +1,126 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="hunan_mpython_main" id="Ii8=Oo%Se+{Af[zCy;+r" x="-1187" y="-1287">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="@[ub*n+pJNKPb:MXf_9B">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="hu//~d+4@3_KM,KPuQ(Q">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="}jL0FdiisK4]Rza($%oo"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="4ZC#BM=)qdtl~+k$r`vJ">
+                <value name="message">
+                  <shadow type="text" id=")Ipwy(%I~{JotE?sf232">
+                    <field name="TEXT">WIFI连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="P{?NRVpJ%JiE@x#JK$wF">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="a!5c3lWqLgE0EX`(OTa8">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="ZrLX:8*v:+V$7AXm8nmx">
+                        <field name="TEXT">userB</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="tzAaCXv+H+gbYO3AtbwZ">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="IR80^O-enTb}i#Jfphew">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="JUxa8L`RQ9|9hE4/bAH}">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="pBy_+PUD;s/4S?pL*f95">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="IoUQ9qIiFAbMsoXT1SS9">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="E8`M~2O2h7!p#54b0$#f"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="x=BpWe{X7;^}!c,JtFk5">
+                                <value name="message">
+                                  <shadow type="text" id="WmMY`Rkpo*-XLk,-l!{{">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="Kybdo3:|i:v7q.%J[3J%">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_siot_subscribe" id="0EIuZOl[oYbb`b=?Kg[m">
+                                    <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="JBb2_VoPmNX:n/#3EEvh">
+                                        <field name="TEXT">语音/灯</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_siot_receive_msg" id="6Ie1K{3Buf4NQq$ptU:V" x="-1187" y="-837">
+    <field name="TOPIC">语音/灯</field>
+    <value name="msg">
+      <shadow type="text" id="fCMmE+:-uRIIZdI@l7S3">
+        <field name="TEXT">1</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="hunan_mpython_set_rgb_list_color" id="d}5y@RMLYkv4k}H%zEml">
+        <field name="COLOUR">#ffff66</field>
+        <value name="num">
+          <shadow type="hunan_mpython_rgb_list" id="ByOuOO.@@L6UWlR|An#v">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="hunan_mpython3_siot_receive_msg" id="C|6p(|78qX2]o]lx_*Gv" x="-1187" y="-712">
+    <field name="TOPIC">语音/灯</field>
+    <value name="msg">
+      <shadow type="text" id="n);HqO%3;|O[u![)~Z(4">
+        <field name="TEXT">3</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="hunan_mpython_off_rgb_list" id="O+SqvFQ2}h/y`z~[9z%6">
+        <value name="num">
+          <shadow type="hunan_mpython_rgb_list" id="-09qs*YL=%Xcqf}5~!+y">
+            <field name="rgb_list">-1</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

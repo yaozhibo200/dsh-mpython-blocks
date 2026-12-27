@@ -1,0 +1,79 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="{0Ia2JZ^vj(y0LsM/Yxt" x="-188" y="-262">
+    <next>
+      <block type="mpython_init_wifi" id="FC/vMK10.@#i!Wd@w%u9">
+        <value name="ssid">
+          <shadow type="text" id="jm=.wsln8nosaB$2BTgP">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id="IyUBKFV.?ZUKG3-0=$E`">
+            <field name="TEXT"></field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_ntptime_settime" id="uyDTp!^!MI9x@[7P-~Bj">
+            <field name="timezone">8</field>
+            <field name="server">ntp.ntsc.ac.cn</field>
+            <next>
+              <block type="mpython_def_clock" id="`,z`Ng{$=KV#*y6!CH6x">
+                <field name="clock_name">my_clock</field>
+                <value name="x">
+                  <shadow type="math_number" id="*c@yvTRd:zoN$_b}3MeK">
+                    <field name="NUM">64</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="nibq^n5XZUDKH!w`U1Jn">
+                    <field name="NUM">32</field>
+                  </shadow>
+                </value>
+                <value name="radius">
+                  <shadow type="math_number" id="|l/,SpF0d|gImmY#X9(#">
+                    <field name="NUM">30</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="=d2J3@D%pk*@;IUl7_,Y">
+                    <statement name="DO">
+                      <block type="mpython_display_fill" id="FNQWkFJjJJDhB`uvVp]K">
+                        <field name="display_fill">fill(0)</field>
+                        <next>
+                          <block type="mpython_settime_clock" id="-J7MD/{QJia?FcxOR1rt">
+                            <field name="clock_name">my_clock</field>
+                            <next>
+                              <block type="mpython_draw_clear_clock" id="WQ5oe^-2d^AWj/OHHBIo">
+                                <field name="draw_clear_clock">drawClock</field>
+                                <field name="clock_name">my_clock</field>
+                                <next>
+                                  <block type="mpython_display_Show" id="s$umyy@__zTj0aP3rFSV">
+                                    <next>
+                                      <block type="mpython_sleep_ms" id=".x03+QwE~jgC_V+J!GJj">
+                                        <field name="ms_us">ms</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id=".LL9?blFvY,_H-X:Oq2T">
+                                            <field name="NUM">100</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

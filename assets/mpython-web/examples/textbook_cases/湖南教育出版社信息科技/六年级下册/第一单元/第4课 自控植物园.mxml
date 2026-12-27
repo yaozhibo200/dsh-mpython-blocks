@@ -1,0 +1,266 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="N9k?[yHZA5_-*`Kv,E(p">shiduzhi</variable>
+    <variable id="4jX7Fp|HCC?kZq[p(UM/">wendu</variable>
+    <variable id="[Xb*J]=gyFSMkRklFNjR">shidu</variable>
+    <variable id="@!90v|b}/Q9/:}lho]cl">guangzhao</variable>
+  </variables>
+  <block type="mpython_main" id="/-i9w(?G5*RQgU1}aV^K" x="-13" y="-162">
+    <next>
+      <block type="mpython_bluebit_mp3_1_init" id="OR4p+!v,GaIrbtSc6jOJ">
+        <field name="COMNUM">2</field>
+        <value name="mp3_tx">
+          <shadow type="uart_tx_pin" id="cQt}R4Nevs9;?LX/^G3l">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="mp3_rx">
+          <shadow type="mp3_uart_rx_pin" id="Q`fu0ppHg-PP?xfuY0U6">
+            <field name="uart_rx_pin">-</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_bluebit_mp3_1_volume" id="y==7GfbWJ`NYu4#dw@:~">
+            <field name="COMNUM">2</field>
+            <value name="volume_level">
+              <shadow type="math_number" id="t]$aqhL%=@fr,gP2zcW+">
+                <field name="NUM">30</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="controls_repeat_forever" id="}cEBnqZ5IMo1O@tRj`)y">
+                <statement name="DO">
+                  <block type="variables_set" id="?ZHFauQCn4Gceu=?_7ar">
+                    <field name="VAR" id="N9k?[yHZA5_-*`Kv,E(p">shiduzhi</field>
+                    <value name="VALUE">
+                      <block type="ledong_read_analog_SoilMoisture" id=",RLw*Z?3R%6.Tr*Yef3A">
+                        <value name="allPin">
+                          <shadow type="read_analog_pin" id="^#OX8$)@=WOlx`nj%@OR">
+                            <field name="read_analog_pin">0</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set" id="r(L@~4]OIux{BL6@@ojH">
+                        <field name="VAR" id="4jX7Fp|HCC?kZq[p(UM/">wendu</field>
+                        <value name="VALUE">
+                          <block type="mpython_bluebit_hum_tem" id="5$1Sz`#BdZ,B/tELr6nh">
+                            <field name="hum_tem">temperature</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="/p^99dQ+s;FUFm;em~dC">
+                            <field name="VAR" id="[Xb*J]=gyFSMkRklFNjR">shidu</field>
+                            <value name="VALUE">
+                              <block type="mpython_bluebit_hum_tem" id="qk,zzgI=9o{h.{jA.2dT">
+                                <field name="hum_tem">humidity</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set" id="t.t9ppkxHoD,9@ndVJ)X">
+                                <field name="VAR" id="@!90v|b}/Q9/:}lho]cl">guangzhao</field>
+                                <value name="VALUE">
+                                  <block type="mpython_read_light" id="P`Ll=sovFM=W)dYeMoa~"></block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_fill" id="~Jc1gP{)!eTjS_5Iwh05">
+                                    <field name="display_fill">fill(0)</field>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="pj])mqQ$EDI{W*uV{2?H">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="A}@LSv7TbGe[!k^(Lc@#">
+                                            <field name="mpython_4_lines">1</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text" id="-wV6g]z|(*Nl(ji:GCaY">
+                                            <field name="TEXT">Hello, world!</field>
+                                          </shadow>
+                                          <block type="text_join" id="8pGPT,7TrNl4199uH(lk">
+                                            <mutation items="2"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="yq,UZ4XTa-E/]qC$MYwM">
+                                                <field name="TEXT">植物园光照：</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="variables_get" id="Uf*li6h$Pn5*kW8;KQ`K">
+                                                <field name="VAR" id="@!90v|b}/Q9/:}lho]cl">guangzhao</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_DispChar_5lines" id="x+i`TRJTFf=Pv7!xZnQ@">
+                                            <field name="TEXTMODE">1</field>
+                                            <field name="AUTORETURN">False</field>
+                                            <value name="DispChar_5lines">
+                                              <shadow type="mpython_4_lines" id="WeJMlY*u`|;Ad;?-=`9k">
+                                                <field name="mpython_4_lines">2</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="message">
+                                              <shadow type="text" id="}4NNT.pT$BsrSXP:(vH4">
+                                                <field name="TEXT">Hello, world!</field>
+                                              </shadow>
+                                              <block type="text_join" id="~YUMb,kKgZpTZ`3PO2MK">
+                                                <mutation items="2"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="text" id="PHYj[Kk_^t9lhvjxD:B[">
+                                                    <field name="TEXT">植物园温度：</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="variables_get" id="d.qikj.1,h#k5;k1%B5q">
+                                                    <field name="VAR" id="4jX7Fp|HCC?kZq[p(UM/">wendu</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_display_DispChar_5lines" id="Vi6mX.5NJT%`;*!,lW=y">
+                                                <field name="TEXTMODE">1</field>
+                                                <field name="AUTORETURN">False</field>
+                                                <value name="DispChar_5lines">
+                                                  <shadow type="mpython_4_lines" id="CIO=Na^EzmB}uAf8Qy(N">
+                                                    <field name="mpython_4_lines">3</field>
+                                                  </shadow>
+                                                </value>
+                                                <value name="message">
+                                                  <shadow type="text" id="$O~IzA~UN3Q`__X0O]8C">
+                                                    <field name="TEXT">Hello, world!</field>
+                                                  </shadow>
+                                                  <block type="text_join" id="Px-z{_9T!+u:)/%:_Jl@">
+                                                    <mutation items="2"></mutation>
+                                                    <value name="ADD0">
+                                                      <block type="text" id=";N~HM8F7@w~ChumUoU,,">
+                                                        <field name="TEXT">植物园湿度：</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD1">
+                                                      <block type="variables_get" id="*ioD@KQKrK}ma/mDJ4*`">
+                                                        <field name="VAR" id="[Xb*J]=gyFSMkRklFNjR">shidu</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_display_DispChar_5lines" id=")83:K5/14YV]jO$tZ@v~">
+                                                    <field name="TEXTMODE">1</field>
+                                                    <field name="AUTORETURN">False</field>
+                                                    <value name="DispChar_5lines">
+                                                      <shadow type="mpython_4_lines" id="EqC0sgL)m*djDs~{MS[1">
+                                                        <field name="mpython_4_lines">4</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="message">
+                                                      <shadow type="text" id="tfI:OQa0~7L6sFP8mzhd">
+                                                        <field name="TEXT">Hello, world!</field>
+                                                      </shadow>
+                                                      <block type="text_join" id="zsF2oBWX6kt14MUO}C/a">
+                                                        <mutation items="2"></mutation>
+                                                        <value name="ADD0">
+                                                          <block type="text" id="]RMu.36s{r[@FVPO:c6A">
+                                                            <field name="TEXT">植物园土壤湿度：</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD1">
+                                                          <block type="variables_get" id="Tq.X:-ZO#?}R`=8?%Oh;">
+                                                            <field name="VAR" id="N9k?[yHZA5_-*`Kv,E(p">shiduzhi</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_display_Show" id="A_ChvL)bC?x{g/,`!}:!">
+                                                        <next>
+                                                          <block type="controls_if" id="A#HqQhHg$=OJ[Ku5gSyp">
+                                                            <value name="IF0">
+                                                              <block type="logic_compare" id="@jPvit0p!Lr0`gcW[3I!">
+                                                                <field name="OP">GT</field>
+                                                                <value name="A">
+                                                                  <block type="variables_get" id="..99wg,aBI8ItwwC3663">
+                                                                    <field name="VAR" id="4jX7Fp|HCC?kZq[p(UM/">wendu</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="B">
+                                                                  <block type="math_number" id=".0mN@_|b]k4TQ9:UlLAZ">
+                                                                    <field name="NUM">26</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <statement name="DO0">
+                                                              <block type="mpython_bluebit_mp3_1_play_song" id="*RE}20iy8a+/i)jGK!%q">
+                                                                <field name="COMNUM">2</field>
+                                                                <value name="song_order">
+                                                                  <shadow type="math_number" id="kO}yO61MTOY4j92c)h(B">
+                                                                    <field name="NUM">1</field>
+                                                                  </shadow>
+                                                                </value>
+                                                              </block>
+                                                            </statement>
+                                                            <next>
+                                                              <block type="controls_if" id="=00HvS[XZwk.sofKXJT4">
+                                                                <mutation else="1"></mutation>
+                                                                <value name="IF0">
+                                                                  <block type="logic_compare" id="wjg5qB,r73z3X]eXxCBt">
+                                                                    <field name="OP">LT</field>
+                                                                    <value name="A">
+                                                                      <block type="variables_get" id="1%hDno*GTwwc{D6dpQ$I">
+                                                                        <field name="VAR" id="N9k?[yHZA5_-*`Kv,E(p">shiduzhi</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="B">
+                                                                      <block type="math_number" id="R5a=!t=!Hx5Eed?mksJ8">
+                                                                        <field name="NUM">500</field>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                                <statement name="DO0">
+                                                                  <block type="ledong_bluebit_set_water_pump" id="Gzn`@eaxmVR[ky-.MdX{">
+                                                                    <field name="left_right_interface">2</field>
+                                                                  </block>
+                                                                </statement>
+                                                                <statement name="ELSE">
+                                                                  <block type="ledong_bluebit_set_water_pump_off" id="PBPG0Nhq:LR:JOyZSBe)">
+                                                                    <field name="left_right_interface">2</field>
+                                                                  </block>
+                                                                </statement>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,1937 @@
+[
+  {
+    "name": "1956",
+    "path": "examples/1956",
+    "type": "directory",
+    "children": [
+      {
+        "name": "AI--人脸检测.mxml",
+        "path": "examples/1956/AI--人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI--人脸识别.mxml",
+        "path": "examples/1956/AI--人脸识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI--数字识别.mxml",
+        "path": "examples/1956/AI--数字识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI--百度语音合成.mxml",
+        "path": "examples/1956/AI--百度语音合成.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI--百度语音识别.mxml",
+        "path": "examples/1956/AI--百度语音识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--下拉列表.mxml",
+        "path": "examples/1956/gui--下拉列表.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--仪表.mxml",
+        "path": "examples/1956/gui--仪表.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--图片.mxml",
+        "path": "examples/1956/gui--图片.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--图表.mxml",
+        "path": "examples/1956/gui--图表.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--复选框.mxml",
+        "path": "examples/1956/gui--复选框.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--容器.mxml",
+        "path": "examples/1956/gui--容器.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--开关.mxml",
+        "path": "examples/1956/gui--开关.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--按钮.mxml",
+        "path": "examples/1956/gui--按钮.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--文本显示.mxml",
+        "path": "examples/1956/gui--文本显示.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--滑杆.mxml",
+        "path": "examples/1956/gui--滑杆.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--绘制图形.mxml",
+        "path": "examples/1956/gui--绘制图形.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--表格.mxml",
+        "path": "examples/1956/gui--表格.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--输入框.mxml",
+        "path": "examples/1956/gui--输入框.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--进度条.mxml",
+        "path": "examples/1956/gui--进度条.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "mediapipe-人体骨架.mxml",
+        "path": "examples/1956/mediapipe-人体骨架.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "mediapipe-人脸.mxml",
+        "path": "examples/1956/mediapipe-人脸.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "opencv使用摄像头.mxml",
+        "path": "examples/1956/opencv使用摄像头.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "发送邮件.mxml",
+        "path": "examples/1956/发送邮件.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "心知天气（天气与生活指数）.mxml",
+        "path": "examples/1956/心知天气（天气与生活指数）.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "物联网--接收端.mxml",
+        "path": "examples/1956/物联网--接收端.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "物联网--服务端.mxml",
+        "path": "examples/1956/物联网--服务端.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "1956v2.0",
+    "path": "examples/1956v2.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "AI-80类物体识别.mxml",
+        "path": "examples/1956v2.0/AI-80类物体识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-人脸关键部位.mxml",
+        "path": "examples/1956v2.0/AI-人脸关键部位.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-人脸检测.mxml",
+        "path": "examples/1956v2.0/AI-人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-人脸识别--录入人脸.mxml",
+        "path": "examples/1956v2.0/AI-人脸识别--录入人脸.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-人脸识别.mxml",
+        "path": "examples/1956v2.0/AI-人脸识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-手掌关键点分类.mxml",
+        "path": "examples/1956v2.0/AI-手掌关键点分类.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-文本识别.mxml",
+        "path": "examples/1956v2.0/AI-文本识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-自学习分类.mxml",
+        "path": "examples/1956v2.0/AI-自学习分类.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-跌倒检测.mxml",
+        "path": "examples/1956v2.0/AI-跌倒检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI-车牌识别.mxml",
+        "path": "examples/1956v2.0/AI-车牌识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--开关.mxml",
+        "path": "examples/1956v2.0/gui--开关.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--按钮.mxml",
+        "path": "examples/1956v2.0/gui--按钮.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--文本显示.mxml",
+        "path": "examples/1956v2.0/gui--文本显示.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--滑杆.mxml",
+        "path": "examples/1956v2.0/gui--滑杆.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--表格.mxml",
+        "path": "examples/1956v2.0/gui--表格.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--输入框.mxml",
+        "path": "examples/1956v2.0/gui--输入框.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui--进度条.mxml",
+        "path": "examples/1956v2.0/gui--进度条.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui-图片.mxml",
+        "path": "examples/1956v2.0/gui-图片.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "gui-图表.mxml",
+        "path": "examples/1956v2.0/gui-图表.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "MQTT--掌控IoT.mxml",
+        "path": "examples/1956v2.0/MQTT--掌控IoT.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "AI摄像头",
+    "path": "examples/AI摄像头",
+    "type": "directory",
+    "children": [
+      {
+        "name": "20类别闯红灯.mxml",
+        "path": "examples/AI摄像头/20类别闯红灯.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "20类识别(遍历).mxml",
+        "path": "examples/AI摄像头/20类识别(遍历).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "20类识别(遍历所有人).mxml",
+        "path": "examples/AI摄像头/20类识别(遍历所有人).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "20类识别.mxml",
+        "path": "examples/AI摄像头/20类识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "20类识别_基础程序.mxml",
+        "path": "examples/AI摄像头/20类识别_基础程序.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "5类花的图像分类.xml",
+        "path": "examples/AI摄像头/5类花的图像分类.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "5类花的图像分类2.xml",
+        "path": "examples/AI摄像头/5类花的图像分类2.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头1.0-AprilTag标记跟踪(for循环每一个对象).xml",
+        "path": "examples/AI摄像头/AI摄像头1.0-AprilTag标记跟踪(for循环每一个对象).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头1.0-LCD屏画图.mxml",
+        "path": "examples/AI摄像头/AI摄像头1.0-LCD屏画图.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头1.0-LCD屏画图.xml",
+        "path": "examples/AI摄像头/AI摄像头1.0-LCD屏画图.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AprilTag标记跟踪.xml",
+        "path": "examples/AI摄像头/AprilTag标记跟踪.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸检测.mxml",
+        "path": "examples/AI摄像头/人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸检测_基础程序.mxml",
+        "path": "examples/AI摄像头/人脸检测_基础程序.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "保存图片并且加载显示.xml",
+        "path": "examples/AI摄像头/保存图片并且加载显示.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "巡线.mxml",
+        "path": "examples/AI摄像头/巡线.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "摄像头显示.xml",
+        "path": "examples/AI摄像头/摄像头显示.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "物体追踪.mxml",
+        "path": "examples/AI摄像头/物体追踪.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "颜色追踪(for循环每一个对象).xml",
+        "path": "examples/AI摄像头/颜色追踪(for循环每一个对象).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "颜色追踪.xml",
+        "path": "examples/AI摄像头/颜色追踪.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "AI摄像头2.0",
+    "path": "examples/AI摄像头2.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "AI摄像头2.0-20类识别.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-20类识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-AprilTag识别.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-AprilTag识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-LAB颜色提取.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-LAB颜色提取.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-二维码识别.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-二维码识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-人脸检测.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-人脸识别.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-人脸识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-使用kmodel模型.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-使用kmodel模型.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-使用kmodel目标检测模型.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-使用kmodel目标检测模型.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-切换模式.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-切换模式.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-图像处理.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-图像处理.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-寻找色块.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-寻找色块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-拍摄视频到sd卡.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-拍摄视频到sd卡.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-数字识别.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-数字识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-机器狗示例.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-机器狗示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-自学习分类-训练.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-自学习分类-训练.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-自学习分类-识别.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-自学习分类-识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-自学习分类.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-自学习分类.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-语音识别.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-语音识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-路标识别(停止、左转、右转).mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-路标识别(停止、左转、右转).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-随机动作.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-随机动作.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0-颜色识别.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0-颜色识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0主控模式-显示摄像头画面.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0主控模式-显示摄像头画面.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头2.0示例.mxml",
+        "path": "examples/AI摄像头2.0/AI摄像头2.0示例.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "AI摄像头3.0",
+    "path": "examples/AI摄像头3.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "1000类识别.mxml",
+        "path": "examples/AI摄像头3.0/1000类识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AprilTag识别.mxml",
+        "path": "examples/AI摄像头3.0/AprilTag识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "LAB颜色提取.mxml",
+        "path": "examples/AI摄像头3.0/LAB颜色提取.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "LED RGB.mxml",
+        "path": "examples/AI摄像头3.0/LED RGB.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "二维码识别.mxml",
+        "path": "examples/AI摄像头3.0/二维码识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸检测.mxml",
+        "path": "examples/AI摄像头3.0/人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸识别.mxml",
+        "path": "examples/AI摄像头3.0/人脸识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "保存图像到本地.mxml",
+        "path": "examples/AI摄像头3.0/保存图像到本地.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "切换模型.mxml",
+        "path": "examples/AI摄像头3.0/切换模型.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "图像分类模型.mxml",
+        "path": "examples/AI摄像头3.0/图像分类模型.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "图像寻线.mxml",
+        "path": "examples/AI摄像头3.0/图像寻线.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "寻找色块.mxml",
+        "path": "examples/AI摄像头3.0/寻找色块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "数字识别.mxml",
+        "path": "examples/AI摄像头3.0/数字识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "目标检测模型.mxml",
+        "path": "examples/AI摄像头3.0/目标检测模型.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "自学习分类-训练.mxml",
+        "path": "examples/AI摄像头3.0/自学习分类-训练.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "自学习分类-识别.mxml",
+        "path": "examples/AI摄像头3.0/自学习分类-识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "自学习分类.mxml",
+        "path": "examples/AI摄像头3.0/自学习分类.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "路标识别(停止、左转、右转).mxml",
+        "path": "examples/AI摄像头3.0/路标识别(停止、左转、右转).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "车牌识别.mxml",
+        "path": "examples/AI摄像头3.0/车牌识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "颜色识别.mxml",
+        "path": "examples/AI摄像头3.0/颜色识别.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "AI摄像头3.1",
+    "path": "examples/AI摄像头3.1",
+    "type": "directory",
+    "children": [
+      {
+        "name": "AI摄像头3.1-20类识别.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-20类识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-AprilTag识别.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-AprilTag识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-LAB颜色提取.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-LAB颜色提取.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-二维码识别.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-二维码识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-人脸检测.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-人脸识别.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-人脸识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-切换模式.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-切换模式.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-图像分类模型.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-图像分类模型.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-图像处理.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-图像处理.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-寻找色块.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-寻找色块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-拍摄视频到sd卡.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-拍摄视频到sd卡.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-数字识别.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-数字识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-目标检测模型.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-目标检测模型.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-自学习分类-训练.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-自学习分类-训练.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-自学习分类-识别.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-自学习分类-识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-自学习分类.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-自学习分类.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-路标识别(停止、左转、右转).mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-路标识别(停止、左转、右转).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头3.1-颜色识别.mxml",
+        "path": "examples/AI摄像头3.1/AI摄像头3.1-颜色识别.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "AI摄像头4.0",
+    "path": "examples/AI摄像头4.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "80类物体识别.mxml",
+        "path": "examples/AI摄像头4.0/80类物体识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AI摄像头4.0-切换模式.mxml",
+        "path": "examples/AI摄像头4.0/AI摄像头4.0-切换模式.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "AprilTag识别.mxml",
+        "path": "examples/AI摄像头4.0/AprilTag识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "二维码识别.mxml",
+        "path": "examples/AI摄像头4.0/二维码识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人体姿态识别.mxml",
+        "path": "examples/AI摄像头4.0/人体姿态识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人体检测.mxml",
+        "path": "examples/AI摄像头4.0/人体检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人体骨骼关键点数据.mxml",
+        "path": "examples/AI摄像头4.0/人体骨骼关键点数据.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸拍照注册.mxml",
+        "path": "examples/AI摄像头4.0/人脸拍照注册.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸检测.mxml",
+        "path": "examples/AI摄像头4.0/人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸注册+识别.mxml",
+        "path": "examples/AI摄像头4.0/人脸注册+识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸识别.mxml",
+        "path": "examples/AI摄像头4.0/人脸识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "动态手势识别.mxml",
+        "path": "examples/AI摄像头4.0/动态手势识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "巡线T字路口斑马线识别.mxml",
+        "path": "examples/AI摄像头4.0/巡线T字路口斑马线识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "手掌关键点分类.mxml",
+        "path": "examples/AI摄像头4.0/手掌关键点分类.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "手掌检测.mxml",
+        "path": "examples/AI摄像头4.0/手掌检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "条形码识别.mxml",
+        "path": "examples/AI摄像头4.0/条形码识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "眨眼张嘴检测.mxml",
+        "path": "examples/AI摄像头4.0/眨眼张嘴检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "自训练模型-分类模型.mxml",
+        "path": "examples/AI摄像头4.0/自训练模型-分类模型.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "自训练模型-目标检测.mxml",
+        "path": "examples/AI摄像头4.0/自训练模型-目标检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "自训练模型-路标识别（向右，向左，停止）.mxml",
+        "path": "examples/AI摄像头4.0/自训练模型-路标识别（向右，向左，停止）.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "表情识别.mxml",
+        "path": "examples/AI摄像头4.0/表情识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "跌倒检测.mxml",
+        "path": "examples/AI摄像头4.0/跌倒检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "车牌识别.mxml",
+        "path": "examples/AI摄像头4.0/车牌识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "颜色识别.mxml",
+        "path": "examples/AI摄像头4.0/颜色识别.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "ble蓝牙",
+    "path": "examples/ble蓝牙",
+    "type": "directory",
+    "children": [
+      {
+        "name": "BLE - iBeacon设备示例.xml",
+        "path": "examples/ble蓝牙/BLE - iBeacon设备示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE - PPT翻页笔.xml",
+        "path": "examples/ble蓝牙/BLE - PPT翻页笔.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE - 中央设备示例.xml",
+        "path": "examples/ble蓝牙/BLE - 中央设备示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE - 串口透传主机示例.xml",
+        "path": "examples/ble蓝牙/BLE - 串口透传主机示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE - 串口透传从机示例.xml",
+        "path": "examples/ble蓝牙/BLE - 串口透传从机示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE - 外围设备示例.xml",
+        "path": "examples/ble蓝牙/BLE - 外围设备示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "BLE - 模拟鼠标.xml",
+        "path": "examples/ble蓝牙/BLE - 模拟鼠标.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "python案例",
+    "path": "examples/python案例",
+    "type": "directory",
+    "children": [
+      {
+        "name": "python人脸识别拓展-人脸识别.mxml",
+        "path": "examples/python案例/python人脸识别拓展-人脸识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "python人脸识别拓展-性别识别.mxml",
+        "path": "examples/python案例/python人脸识别拓展-性别识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "python人脸识别拓展-情绪识别.mxml",
+        "path": "examples/python案例/python人脸识别拓展-情绪识别.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "Tello",
+    "path": "examples/Tello",
+    "type": "directory",
+    "children": [
+      {
+        "name": "Tello用法示例.xml",
+        "path": "examples/Tello/Tello用法示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Tello遥控器.xml",
+        "path": "examples/Tello/Tello遥控器.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "乐动掌控2.0",
+    "path": "examples/乐动掌控2.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "lvgl--刻度.mxml",
+        "path": "examples/乐动掌控2.0/lvgl--刻度.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--图表.mxml",
+        "path": "examples/乐动掌控2.0/lvgl--图表.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--按钮.mxml",
+        "path": "examples/乐动掌控2.0/lvgl--按钮.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--显示文本.mxml",
+        "path": "examples/乐动掌控2.0/lvgl--显示文本.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--表格.mxml",
+        "path": "examples/乐动掌控2.0/lvgl--表格.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--进度条.mxml",
+        "path": "examples/乐动掌控2.0/lvgl--进度条.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "二维码识别.mxml",
+        "path": "examples/乐动掌控2.0/二维码识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸检测.mxml",
+        "path": "examples/乐动掌控2.0/人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸识别--录入人脸.mxml",
+        "path": "examples/乐动掌控2.0/人脸识别--录入人脸.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸识别--识别人脸.mxml",
+        "path": "examples/乐动掌控2.0/人脸识别--识别人脸.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "屏幕--折线图.mxml",
+        "path": "examples/乐动掌控2.0/屏幕--折线图.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "屏幕--显示文本.mxml",
+        "path": "examples/乐动掌控2.0/屏幕--显示文本.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "屏幕--柱状图.mxml",
+        "path": "examples/乐动掌控2.0/屏幕--柱状图.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "离线语音--语音合成.mxml",
+        "path": "examples/乐动掌控2.0/离线语音--语音合成.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "离线语音--语音识别.mxml",
+        "path": "examples/乐动掌控2.0/离线语音--语音识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "运动检测.mxml",
+        "path": "examples/乐动掌控2.0/运动检测.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "人工智能交互实验箱",
+    "path": "examples/人工智能交互实验箱",
+    "type": "directory",
+    "children": [
+      {
+        "name": "(掌控实验箱)按键控制rgb灯.xml",
+        "path": "examples/人工智能交互实验箱/(掌控实验箱)按键控制rgb灯.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "(掌控实验箱)气象显示.mxml",
+        "path": "examples/人工智能交互实验箱/(掌控实验箱)气象显示.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "(掌控实验箱)超声波及人体红外控制蜂鸣器.xml",
+        "path": "examples/人工智能交互实验箱/(掌控实验箱)超声波及人体红外控制蜂鸣器.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "20类识别(所有人).xml",
+        "path": "examples/人工智能交互实验箱/20类识别(所有人).xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "20类识别.xml",
+        "path": "examples/人工智能交互实验箱/20类识别.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "LCD屏画图.xml",
+        "path": "examples/人工智能交互实验箱/LCD屏画图.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸检测+坐标定位.xml",
+        "path": "examples/人工智能交互实验箱/人脸检测+坐标定位.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "人脸检测.xml",
+        "path": "examples/人工智能交互实验箱/人脸检测.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "保存图片并且加载显示.xml",
+        "path": "examples/人工智能交互实验箱/保存图片并且加载显示.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "手写数字.xml",
+        "path": "examples/人工智能交互实验箱/手写数字.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "摄像头显示.xml",
+        "path": "examples/人工智能交互实验箱/摄像头显示.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "颜色追踪.xml",
+        "path": "examples/人工智能交互实验箱/颜色追踪.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "传感器及功能模块",
+    "path": "examples/传感器及功能模块",
+    "type": "directory",
+    "children": [
+      {
+        "name": "I2C射频卡.mxml",
+        "path": "examples/传感器及功能模块/I2C射频卡.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动掌控2.0-手势识别模块.mxml",
+        "path": "examples/传感器及功能模块/乐动掌控2.0-手势识别模块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "引脚控制（外接LED）.xml",
+        "path": "examples/传感器及功能模块/引脚控制（外接LED）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "按钮切换输出传感器信息.xml",
+        "path": "examples/传感器及功能模块/按钮切换输出传感器信息.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "数字光线模块_持续暗5秒触发灯亮.xml",
+        "path": "examples/传感器及功能模块/数字光线模块_持续暗5秒触发灯亮.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "旋转的彩虹灯（板载RGB）.xml",
+        "path": "examples/传感器及功能模块/旋转的彩虹灯（板载RGB）.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "信息科技示教板",
+    "path": "examples/信息科技示教板",
+    "type": "directory",
+    "children": [
+      {
+        "name": "信息科技示教板-二维码识别.mxml",
+        "path": "examples/信息科技示教板/信息科技示教板-二维码识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "信息科技示教板-人脸检测.mxml",
+        "path": "examples/信息科技示教板/信息科技示教板-人脸检测.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "信息科技示教板-人脸识别.mxml",
+        "path": "examples/信息科技示教板/信息科技示教板-人脸识别.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "信息科技示教板-屏幕显示.mxml",
+        "path": "examples/信息科技示教板/信息科技示教板-屏幕显示.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "信息科技示教板-颜色识别.mxml",
+        "path": "examples/信息科技示教板/信息科技示教板-颜色识别.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "掌控IoT",
+    "path": "examples/掌控IoT",
+    "type": "directory",
+    "children": [
+      {
+        "name": "Aqara绿米-T1温湿度联动示例.mxml",
+        "path": "examples/掌控IoT/Aqara绿米-T1温湿度联动示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Aqara绿米-项目设备与窗帘控制.mxml",
+        "path": "examples/掌控IoT/Aqara绿米-项目设备与窗帘控制.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动掌控-MQTT温湿度上报.mxml",
+        "path": "examples/掌控IoT/乐动掌控-MQTT温湿度上报.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动掌控-SHT20联动Aqara窗帘.mxml",
+        "path": "examples/掌控IoT/乐动掌控-SHT20联动Aqara窗帘.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动掌控-温度事件回调控制灯带.mxml",
+        "path": "examples/掌控IoT/乐动掌控-温度事件回调控制灯带.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "掌控IoT主控",
+    "path": "examples/掌控IoT主控",
+    "type": "directory",
+    "children": [
+      {
+        "name": "掌控IOT I2C模块示例.mxml",
+        "path": "examples/掌控IoT主控/掌控IOT I2C模块示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控IOT MQTT用法示例.mxml",
+        "path": "examples/掌控IoT主控/掌控IOT MQTT用法示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控IOT 串口模块示例.mxml",
+        "path": "examples/掌控IoT主控/掌控IOT 串口模块示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控IOT 引脚ADC输入示例.mxml",
+        "path": "examples/掌控IoT主控/掌控IOT 引脚ADC输入示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控IOT 引脚PWM输出示例.mxml",
+        "path": "examples/掌控IoT主控/掌控IOT 引脚PWM输出示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控IOT 引脚数字输入示例.mxml",
+        "path": "examples/掌控IoT主控/掌控IOT 引脚数字输入示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控IOT 引脚数字输出示例.mxml",
+        "path": "examples/掌控IoT主控/掌控IOT 引脚数字输出示例.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "掌控板",
+    "path": "examples/掌控板",
+    "type": "directory",
+    "children": [
+      {
+        "name": "CodexPad S10按键.mxml",
+        "path": "examples/掌控板/CodexPad S10按键.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "CodexPad手柄.mxml",
+        "path": "examples/掌控板/CodexPad手柄.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "CodexPad指定MAC.mxml",
+        "path": "examples/掌控板/CodexPad指定MAC.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "PS3手柄.mxml",
+        "path": "examples/掌控板/PS3手柄.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Radio用法示例（发送）.xml",
+        "path": "examples/掌控板/Radio用法示例（发送）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Radio用法示例（接收）.xml",
+        "path": "examples/掌控板/Radio用法示例（接收）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "UDP消息收发示例（多板互动）.xml",
+        "path": "examples/掌控板/UDP消息收发示例（多板互动）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "串口输出（光线）.xml",
+        "path": "examples/掌控板/串口输出（光线）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动-pm2.5模块.mxml",
+        "path": "examples/掌控板/乐动-pm2.5模块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动-北斗GPS模块.mxml",
+        "path": "examples/掌控板/乐动-北斗GPS模块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动-心率模块.mxml",
+        "path": "examples/掌控板/乐动-心率模块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动-语音合成模块.mxml",
+        "path": "examples/掌控板/乐动-语音合成模块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "乐动-语音识别模块.mxml",
+        "path": "examples/掌控板/乐动-语音识别模块.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "从网络同步时间.mxml",
+        "path": "examples/掌控板/从网络同步时间.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "倾斜和摇晃（字典应用）.xml",
+        "path": "examples/掌控板/倾斜和摇晃（字典应用）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "剪刀石头布（需要两块板）.xml",
+        "path": "examples/掌控板/剪刀石头布（需要两块板）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "加速度应用（水平仪）.xml",
+        "path": "examples/掌控板/加速度应用（水平仪）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "发送邮件.mxml",
+        "path": "examples/掌控板/发送邮件.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "图表示例（单点采样）.xml",
+        "path": "examples/掌控板/图表示例（单点采样）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "图表示例（连续采集）.xml",
+        "path": "examples/掌控板/图表示例（连续采集）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "多线程与函数.xml",
+        "path": "examples/掌控板/多线程与函数.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "屏幕输出（传感器信息）.xml",
+        "path": "examples/掌控板/屏幕输出（传感器信息）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "屏幕输出（创新中国）.xml",
+        "path": "examples/掌控板/屏幕输出（创新中国）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "心知天气（多城市三天预报）.xml",
+        "path": "examples/掌控板/心知天气（多城市三天预报）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "心知天气（天气与生活指数）.xml",
+        "path": "examples/掌控板/心知天气（天气与生活指数）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "指南针.xml",
+        "path": "examples/掌控板/指南针.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "指南针（掌控板2.0）.xml",
+        "path": "examples/掌控板/指南针（掌控板2.0）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控板出厂程序.py",
+        "path": "examples/掌控板/掌控板出厂程序.py",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控板机器狗-机械臂示例.mxml",
+        "path": "examples/掌控板/掌控板机器狗-机械臂示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控板机器狗标定示例.mxml",
+        "path": "examples/掌控板/掌控板机器狗标定示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控板机器狗示例.mxml",
+        "path": "examples/掌控板/掌控板机器狗示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "探究1.mxml",
+        "path": "examples/掌控板/探究1.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "探究2.mxml",
+        "path": "examples/掌控板/探究2.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "播放声音.mxml",
+        "path": "examples/掌控板/播放声音.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "播放网络MP3.xml",
+        "path": "examples/掌控板/播放网络MP3.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "数码管时钟.mxml",
+        "path": "examples/掌控板/数码管时钟.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "时钟.mxml",
+        "path": "examples/掌控板/时钟.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "模拟指针时钟.xml",
+        "path": "examples/掌控板/模拟指针时钟.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "正弦与圆的关系.xml",
+        "path": "examples/掌控板/正弦与圆的关系.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "气象站（风向、风速、雨量）.mxml",
+        "path": "examples/掌控板/气象站（风向、风速、雨量）.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "测量角度与水平（三轴加速度）.xml",
+        "path": "examples/掌控板/测量角度与水平（三轴加速度）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "百度AI聊天机器人.mxml",
+        "path": "examples/掌控板/百度AI聊天机器人.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "红外示例-循环发送.mxml",
+        "path": "examples/掌控板/红外示例-循环发送.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "红外示例-红外学习.xml",
+        "path": "examples/掌控板/红外示例-红外学习.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "美图.xml",
+        "path": "examples/掌控板/美图.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "读写文本文件.xml",
+        "path": "examples/掌控板/读写文本文件.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "音乐播放.mxml",
+        "path": "examples/掌控板/音乐播放.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "音乐（触摸键）.xml",
+        "path": "examples/掌控板/音乐（触摸键）.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "掌控板3.0",
+    "path": "examples/掌控板3.0",
+    "type": "directory",
+    "children": [
+      {
+        "name": "lvgl--刻度.mxml",
+        "path": "examples/掌控板3.0/lvgl--刻度.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--图表.mxml",
+        "path": "examples/掌控板3.0/lvgl--图表.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--按钮.mxml",
+        "path": "examples/掌控板3.0/lvgl--按钮.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--显示文本.mxml",
+        "path": "examples/掌控板3.0/lvgl--显示文本.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--表格.mxml",
+        "path": "examples/掌控板3.0/lvgl--表格.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "lvgl--进度条.mxml",
+        "path": "examples/掌控板3.0/lvgl--进度条.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "屏幕--折线图.mxml",
+        "path": "examples/掌控板3.0/屏幕--折线图.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "屏幕--显示文本.mxml",
+        "path": "examples/掌控板3.0/屏幕--显示文本.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "屏幕--柱状图.mxml",
+        "path": "examples/掌控板3.0/屏幕--柱状图.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "离线语音--语音合成.mxml",
+        "path": "examples/掌控板3.0/离线语音--语音合成.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "离线语音--语音识别.mxml",
+        "path": "examples/掌控板3.0/离线语音--语音识别.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "桌面机器人",
+    "path": "examples/桌面机器人",
+    "type": "directory",
+    "children": [
+      {
+        "name": "1、步进电机的控制与应用.mxml",
+        "path": "examples/桌面机器人/1、步进电机的控制与应用.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "2、超声波与防跌落传感器的应用.mxml",
+        "path": "examples/桌面机器人/2、超声波与防跌落传感器的应用.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "3、循迹传感器的应用.mxml",
+        "path": "examples/桌面机器人/3、循迹传感器的应用.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "4、颜色与RGB灯的应用.mxml",
+        "path": "examples/桌面机器人/4、颜色与RGB灯的应用.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "5、光线传感器的应用.mxml",
+        "path": "examples/桌面机器人/5、光线传感器的应用.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "6、WiFi与音频播放的应用.mxml",
+        "path": "examples/桌面机器人/6、WiFi与音频播放的应用.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "7、语音识别与控制.mxml",
+        "path": "examples/桌面机器人/7、语音识别与控制.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "物联网",
+    "path": "examples/物联网",
+    "type": "directory",
+    "children": [
+      {
+        "name": "Blynk用法示例.xml",
+        "path": "examples/物联网/Blynk用法示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "EasyIot用法示例.xml",
+        "path": "examples/物联网/EasyIot用法示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "OneNET用法示例.xml",
+        "path": "examples/物联网/OneNET用法示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "SIoT用法示例.xml",
+        "path": "examples/物联网/SIoT用法示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "TinyWebIO用法示例.xml",
+        "path": "examples/物联网/TinyWebIO用法示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "Yeelight用法示例.xml",
+        "path": "examples/物联网/Yeelight用法示例.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控板3.0-WebSockets客户端示例.mxml",
+        "path": "examples/物联网/掌控板3.0-WebSockets客户端示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控板3.0-WebSocket平台消息发送示例.mxml",
+        "path": "examples/物联网/掌控板3.0-WebSocket平台消息发送示例.mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "掌控板3.0-WebSocket平台消息接收示例.mxml",
+        "path": "examples/物联网/掌控板3.0-WebSocket平台消息接收示例.mxml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  {
+    "name": "语音AI",
+    "path": "examples/语音AI",
+    "type": "directory",
+    "children": [
+      {
+        "name": "百度语音（TTS_用法）.xml",
+        "path": "examples/语音AI/百度语音（TTS_用法）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "百度语音（语音识别）.xml",
+        "path": "examples/语音AI/百度语音（语音识别）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "讯飞语音(语音识别1).mxml",
+        "path": "examples/语音AI/讯飞语音(语音识别1).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "讯飞语音(语音识别2).mxml",
+        "path": "examples/语音AI/讯飞语音(语音识别2).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "讯飞语音(音频合成1).mxml",
+        "path": "examples/语音AI/讯飞语音(音频合成1).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "讯飞语音(音频合成2).mxml",
+        "path": "examples/语音AI/讯飞语音(音频合成2).mxml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "讯飞语音（TTS_用法）.xml",
+        "path": "examples/语音AI/讯飞语音（TTS_用法）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "讯飞语音（语音识别）.xml",
+        "path": "examples/语音AI/讯飞语音（语音识别）.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "语音识别示例1.xml",
+        "path": "examples/语音AI/语音识别示例1.xml",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "语音识别示例2.xml",
+        "path": "examples/语音AI/语音识别示例2.xml",
+        "type": "file",
+        "children": null
+      }
+    ]
+  }
+]

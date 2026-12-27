@@ -1,0 +1,288 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="|;xb+~D7_`jo`k(9.cur">btn_a</variable>
+    <variable id="--uh4D+sQIV+iYmG-%fk">p0</variable>
+    <variable id=";:6YQoBH_h{dxJt2t*7N">state</variable>
+  </variables>
+  <block type="educore_wifi" id="~w*?wU1G~xU)ky6diWU|" x="-637" y="-512">
+    <value name="ssid">
+      <shadow type="text" id="Mo^VLwayK%L{qO#{i#b#">
+        <field name="TEXT">mywifi</field>
+      </shadow>
+    </value>
+    <value name="psd">
+      <shadow type="text" id="c1%t1@.l|7cJ{*vbYO{M">
+        <field name="TEXT">123456789</field>
+      </shadow>
+    </value>
+    <value name="timeout">
+      <shadow type="math_number" id="P7O^~oB#Ln,kQ?l50s_a">
+        <field name="NUM">10</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="educore_mqtt_connect" id="b{DJ.K/B9Aedg)L2V!LU">
+        <mutation xmlns="http://www.w3.org/1999/xhtml" items="5"></mutation>
+        <field name="KEY2">client_id</field>
+        <field name="KEY3">user</field>
+        <field name="KEY4">psd</field>
+        <value name="ADD0">
+          <block type="text" id="F%5n@o61P~ZlcS]tqq2j">
+            <field name="TEXT">iot.mpython.cn</field>
+          </block>
+        </value>
+        <value name="ADD1">
+          <block type="math_number" id="*fa*?`$fFL?0Q92*:UfK">
+            <field name="NUM">1883</field>
+          </block>
+        </value>
+        <value name="ADD2">
+          <block type="text" id="pc+.^BJ2{:9c2i*%qiAU">
+            <field name="TEXT">04edc14052</field>
+          </block>
+        </value>
+        <value name="ADD3">
+          <block type="text" id="f-ZS?@}AGIZL$-?`DoRr">
+            <field name="TEXT">04edcZGUpB</field>
+          </block>
+        </value>
+        <value name="ADD4">
+          <block type="text" id="zsxvss9m~c/ZTdLZ!IT4">
+            <field name="TEXT">04edcaQ7w6</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="Z|KhC6.zvZ=a4N;sy![J">
+            <field name="VAR" id="|;xb+~D7_`jo`k(9.cur">btn_a</field>
+            <value name="VALUE">
+              <block type="educore_board_button_init" id="/_Z-CwBD3hmijKd%p7}d">
+                <field name="button">button.a</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="lsmHsr7%v8D@hkk{!|vH">
+                <field name="VAR" id="--uh4D+sQIV+iYmG-%fk">p0</field>
+                <value name="VALUE">
+                  <block type="educore_pin_init" id="2u{qY(fo5}Wo5=HKBhD4">
+                    <value name="pin">
+                      <shadow type="all_pin" id="^HAqZ=T_wsR,j=Je3V[a">
+                        <field name="all_pin">0</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set" id="-yTTz1`K6S[zp|4VQ52@">
+                    <field name="VAR" id=";:6YQoBH_h{dxJt2t*7N">state</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="6H=USkNjM3Nfpbnno]lJ">
+                        <field name="NUM">0</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="educore_mqtt_receive_event" id="F{:?tyh~:?BcvB..Ch)-">
+                        <field name="topic">04edcwHK1N</field>
+                        <statement name="DO">
+                          <block type="controls_if" id="@K@Zx3=9QZ!#p]7.Js5;">
+                            <mutation elseif="1"></mutation>
+                            <value name="IF0">
+                              <block type="logic_compare" id="RT7YFHz)mqsWDgkARKfe">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="educore_mqtt_message" id="tm(t#3QNW.y`^F]~HLjk"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="text" id="wzq^vH-eFn2oMyv/84G4">
+                                    <field name="TEXT">true</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="variables_set" id="]71W@U-b(SrZXAbhf_%v">
+                                <field name="VAR" id=";:6YQoBH_h{dxJt2t*7N">state</field>
+                                <value name="VALUE">
+                                  <block type="math_number" id="5n2.XJJ8|xqv_v#sRQLn">
+                                    <field name="NUM">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                            <value name="IF1">
+                              <block type="logic_compare" id="83Y]b6Z0Hdjpv.M49pq,">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="educore_mqtt_message" id="q#+X]YTr3q8ivAnLeQ90"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="text" id="HYsc_{CYcGvyn3WqUtSC">
+                                    <field name="TEXT">false</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO1">
+                              <block type="variables_set" id="3qzmL_fQ2XFw~!Z-Ru8G">
+                                <field name="VAR" id=";:6YQoBH_h{dxJt2t*7N">state</field>
+                                <value name="VALUE">
+                                  <block type="math_number" id="Xei(k@^1y_Go[OZ.vx![">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="controls_repeat_forever" id="(uqBDO|fCcE!4qy7^6oN">
+                            <statement name="DO">
+                              <block type="controls_if" id="V#yki+TG=6!r%YK/R]=|">
+                                <value name="IF0">
+                                  <block type="logic_compare" id="QDvw0W?2k^u.Yp}+{b.K">
+                                    <field name="OP">EQ</field>
+                                    <value name="A">
+                                      <block type="educore_board_button_status" id="+^puo8C(=|$}?Ysa#=IT">
+                                        <value name="name">
+                                          <block type="variables_get" id="d;BxPMZMqG)(S9KDM[23">
+                                            <field name="VAR" id="|;xb+~D7_`jo`k(9.cur">btn_a</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="IjYvZrA+V6S+e+^Pu~0$">
+                                        <field name="NUM">1</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="controls_if" id="g#[*bS{%yDxdi`Ni=imM">
+                                    <mutation else="1"></mutation>
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="7X!^fDsg|_Nm*V}S{I`{">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="jmi?d7L1jM*^?AU:mEO=">
+                                            <field name="VAR" id=";:6YQoBH_h{dxJt2t*7N">state</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="@NvZ9%74AR_Mcw:R8K+,">
+                                            <field name="NUM">0</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="variables_set" id="eWj^quDXt5b1#ZxOU!_!">
+                                        <field name="VAR" id=";:6YQoBH_h{dxJt2t*7N">state</field>
+                                        <value name="VALUE">
+                                          <block type="math_number" id="nQ_:IaT1@7`W.M=lCS:V">
+                                            <field name="NUM">1</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <statement name="ELSE">
+                                      <block type="variables_set" id="YwsHWkzp:b-+@^P956:,">
+                                        <field name="VAR" id=";:6YQoBH_h{dxJt2t*7N">state</field>
+                                        <value name="VALUE">
+                                          <block type="math_number" id="McJVaT*[EnBX}`@**z~W">
+                                            <field name="NUM">0</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="controls_if" id="+Q-3]w=`n`$VbiGR-NyL">
+                                    <mutation elseif="1"></mutation>
+                                    <value name="IF0">
+                                      <block type="logic_compare" id="UFl.jT|*KGI}fzX^uY5#">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="TlE_1!;w7ikW0`sLD|tb">
+                                            <field name="VAR" id=";:6YQoBH_h{dxJt2t*7N">state</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="%~yk87D{!`EBomL,49-c">
+                                            <field name="NUM">0</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="educore_pin_set_digital" id="73L8GhA^yN-wRKaZKVy9">
+                                        <value name="name">
+                                          <block type="variables_get" id="0vz?1}KZ|%x+:gwX9xYn">
+                                            <field name="VAR" id="--uh4D+sQIV+iYmG-%fk">p0</field>
+                                          </block>
+                                        </value>
+                                        <value name="num">
+                                          <shadow type="mpython_high_low" id="~xJX[;FaTFErvV%NOv:0">
+                                            <field name="high_low">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <value name="IF1">
+                                      <block type="logic_compare" id="bV0uEc0f%*%Bsu}%qEHc">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="L9Jf7GwkUur7aq[[LHYv">
+                                            <field name="VAR" id=";:6YQoBH_h{dxJt2t*7N">state</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="jGH3{N1$B}bS3{:4C[HF">
+                                            <field name="NUM">1</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO1">
+                                      <block type="educore_pin_set_digital" id="Mmwt[H].B(@rlG|20.|F">
+                                        <value name="name">
+                                          <block type="variables_get" id="7dmQ/5~ZoRsj(%:/EKoS">
+                                            <field name="VAR" id="--uh4D+sQIV+iYmG-%fk">p0</field>
+                                          </block>
+                                        </value>
+                                        <value name="num">
+                                          <shadow type="mpython_high_low" id="|!CI84zA/3sgsxI]CSpc">
+                                            <field name="high_low">1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id="4weAi7_GK2h@YWhTrOtf">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="PskRa=#h{K5A1;aj!v$t">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

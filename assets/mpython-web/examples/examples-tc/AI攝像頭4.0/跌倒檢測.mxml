@@ -1,0 +1,83 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="/[aACt,vu9n9Uzo@c|2m">fall_id</variable>
+  </variables>
+  <block type="AIcamera_v4_init" id="7.anVX|i]:(r;f`zaRMP" x="-237" y="-188">
+    <value name="tx">
+      <shadow type="ledong_v2_all" id="!j0=:|ZKWSH69jO$k@V=">
+        <field name="ledong_v2_all">1</field>
+      </shadow>
+    </value>
+    <value name="rx">
+      <shadow type="ledong_v2_all" id="(0q8BAD/4[?wHJ8ctzKL">
+        <field name="ledong_v2_all">0</field>
+      </shadow>
+    </value>
+    <next>
+      <block type="AIcamera_v4_ai_init" id="0fYz]`K*@f1Oqe$ahR[]">
+        <field name="choice_ai">7</field>
+        <next>
+          <block type="controls_repeat_forever" id="JK29E+^V=a~dzjFBpL9}">
+            <statement name="DO">
+              <block type="AIcamera_v4_ai_recognize" id="*E}x@$QL;CLW~@E1logj">
+                <field name="choice_ai">7</field>
+                <next>
+                  <block type="variables_set" id=";Ow3iW}sun2UTL4`4kOS">
+                    <field name="VAR" id="/[aACt,vu9n9Uzo@c|2m">fall_id</field>
+                    <value name="VALUE">
+                      <block type="AIcamera_v4_fall_recognize_get_res" id="FZ26@HHm[X!C[!RB5yb[">
+                        <field name="type">id</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="C8*qrd~k%^$BXcfDN$K?">
+                        <value name="IF0">
+                          <block type="logic_compare" id="H5!V/C0h2PXKf{+Ec][$">
+                            <field name="OP">NEQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="W3U,Epy6zi-6.jE%6anr">
+                                <field name="VAR" id="/[aACt,vu9n9Uzo@c|2m">fall_id</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_null" id="LyR~{i[(t|J/OyT#Jck?"></block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="jwQthJ^*(xdSx5llYnRY">
+                            <value name="TEXT">
+                              <shadow type="text" id="pHTzqN9cKr;30d2sQwqa">
+                                <field name="TEXT"></field>
+                              </shadow>
+                              <block type="text_append_text" id="@Ai]M~UK:Zvr^T}4iYjZ">
+                                <value name="text_abc">
+                                  <shadow type="text" id="^*:Cn_[-ooqvb3$HAJL,">
+                                    <field name="TEXT">跌倒id：</field>
+                                  </shadow>
+                                </value>
+                                <value name="append_text">
+                                  <shadow type="text" id="`w3k{d}$AtS5t+En)#/f">
+                                    <field name="TEXT">def</field>
+                                  </shadow>
+                                  <block type="variables_get" id="6%Jqi[Udc=/~8K#M44S~">
+                                    <field name="VAR" id="/[aACt,vu9n9Uzo@c|2m">fall_id</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

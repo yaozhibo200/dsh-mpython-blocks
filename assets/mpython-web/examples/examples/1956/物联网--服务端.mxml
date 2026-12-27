@@ -1,0 +1,210 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="3GmX4F!K/qo+S-s@a`|7">btn1</variable>
+    <variable id="^lfNWM+QgJ`M/-9|b{^t">btn2</variable>
+    <variable id="P_~tdVd?#{]Yls5]I4,S">label1</variable>
+  </variables>
+  <block type="mpython_main_1956" id="sDAS0;vF%4r*e]-}I1rJ" x="13" y="13">
+    <next>
+      <block type="new1956_gui_btn" id="f1.qi14kX=EGv~+]9j~a">
+        <field name="color">#000000</field>
+        <value name="name">
+          <block type="variables_get" id="Og.x6*XtC_M{2L#k_zdf">
+            <field name="VAR" id="3GmX4F!K/qo+S-s@a`|7">btn1</field>
+          </block>
+        </value>
+        <value name="title">
+          <shadow type="text" id="+t{|{{}O.i!AQfQp@/W]">
+            <field name="TEXT">open</field>
+          </shadow>
+        </value>
+        <value name="x">
+          <shadow type="math_number" id="~qxq*awu@Mcof=OEkEXJ">
+            <field name="NUM">70</field>
+          </shadow>
+        </value>
+        <value name="y">
+          <shadow type="math_number" id="XG~k;9GMqQ/3w{7w=p84">
+            <field name="NUM">30</field>
+          </shadow>
+        </value>
+        <value name="width">
+          <shadow type="math_number" id="I$cYGMtB_J02h4voNG#0">
+            <field name="NUM">100</field>
+          </shadow>
+        </value>
+        <value name="height">
+          <shadow type="math_number" id="[rL:TCq?$xRb!,WAC?!X">
+            <field name="NUM">30</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_btn" id="VQRC!h?Ax%:hp!2f(`Su">
+            <field name="color">#000000</field>
+            <value name="name">
+              <block type="variables_get" id="L`s!!X[Ti3o+,}]aru=4">
+                <field name="VAR" id="^lfNWM+QgJ`M/-9|b{^t">btn2</field>
+              </block>
+            </value>
+            <value name="title">
+              <shadow type="text" id="m1;ulym;rU}4R$;`pKi_">
+                <field name="TEXT">close</field>
+              </shadow>
+            </value>
+            <value name="x">
+              <shadow type="math_number" id="`_Ivb1HBcW,lL0c=VGe^">
+                <field name="NUM">70</field>
+              </shadow>
+            </value>
+            <value name="y">
+              <shadow type="math_number" id="snTtK|Kee5eI@X(rKcZ_">
+                <field name="NUM">80</field>
+              </shadow>
+            </value>
+            <value name="width">
+              <shadow type="math_number" id="Qtx!i_Fx)tAG5hREVkB-">
+                <field name="NUM">100</field>
+              </shadow>
+            </value>
+            <value name="height">
+              <shadow type="math_number" id="YPi*j*GM?9-MowQd@O@o">
+                <field name="NUM">30</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="new1956_gui_label" id="IEke25X_wT_W}l,5/Iuh">
+                <field name="size">14</field>
+                <field name="color">#000000</field>
+                <field name="font_mode">CROP</field>
+                <value name="name">
+                  <block type="variables_get" id="Nm!s-Gi`iJKhxWG1XbqA">
+                    <field name="VAR" id="P_~tdVd?#{]Yls5]I4,S">label1</field>
+                  </block>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="sY01yJ~X+Y{?$ZI4@z9w">
+                    <field name="TEXT">-----------------</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="tU7LL_+#r5it)!$YvUxt">
+                    <field name="NUM">76</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="Pmz@6-}j)(5+8lnQV9Ha">
+                    <field name="NUM">140</field>
+                  </shadow>
+                </value>
+                <value name="width">
+                  <shadow type="math_number" id="jcAv0?|ZGiY)=ihq;[pF">
+                    <field name="NUM">220</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_siot_connect_1956" id="w)/zAnf|w,X]#?yX,Ruf">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="b^p5A{bwdNJ#@lW?7#?!">
+                        <field name="TEXT">device1</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="Ny/KUr.n}y*X2tl%Drz6">
+                        <field name="TEXT">192.168.50.238</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="]3}eH+:=L.-`*90qyA$%">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="%J/kn;JRn]F]tNQe;8zB">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="new1956_gui_btn_event_happened" id="bY._]/b2%mkyh2F)eneM" x="13" y="363">
+    <field name="action">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="5R+}+i**O8u${8/{R8F!">
+        <field name="VAR" id="3GmX4F!K/qo+S-s@a`|7">btn1</field>
+      </block>
+    </value>
+    <next>
+      <block type="mpython_siot_publish_to_1956" id="|t`W~6zh+NO;4mh1ni~,">
+        <value name="MESSAGE">
+          <shadow type="text" id="O,~t;2:lq)zjLf`69:th">
+            <field name="TEXT">open</field>
+          </shadow>
+        </value>
+        <value name="TOPIC">
+          <shadow type="text" id="Xlt.G)hpW}EB/@mp*j!X">
+            <field name="TEXT">my_topic</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_label_set_text" id="P?k4S1iz~pvtOAfZ{:aD">
+            <field name="color">#000000</field>
+            <value name="name">
+              <block type="variables_get" id="X07dCF[MwO?p)sKYviEN">
+                <field name="VAR" id="P_~tdVd?#{]Yls5]I4,S">label1</field>
+              </block>
+            </value>
+            <value name="text">
+              <shadow type="text" id="Lk9fp+7hxSx-ip1u9jSB">
+                <field name="TEXT">已发送：open</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="new1956_gui_btn_event_happened" id="]nR9IL!`C/{kFh{zC~|b" x="13" y="538">
+    <field name="action">clicked</field>
+    <value name="name">
+      <block type="variables_get" id="j.!RdU)1J,W{1:Naftx-">
+        <field name="VAR" id="^lfNWM+QgJ`M/-9|b{^t">btn2</field>
+      </block>
+    </value>
+    <next>
+      <block type="mpython_siot_publish_to_1956" id="Z0]G?g}^m4l:tn*zC#^X">
+        <value name="MESSAGE">
+          <shadow type="text" id="Rd6c!d-zbU[Oqg1(4NgO">
+            <field name="TEXT">close</field>
+          </shadow>
+        </value>
+        <value name="TOPIC">
+          <shadow type="text" id="WQDY{KkV!BX#aE0iZ*$`">
+            <field name="TEXT">my_topic</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="new1956_gui_label_set_text" id="|40~VG##un~er~YSt75H">
+            <field name="color">#000000</field>
+            <value name="name">
+              <block type="variables_get" id=",yx13RB2*+xliw,==n0Y">
+                <field name="VAR" id="P_~tdVd?#{]Yls5]I4,S">label1</field>
+              </block>
+            </value>
+            <value name="text">
+              <shadow type="text" id="k5_0o|VmRO7qh2E8C.)|">
+                <field name="TEXT">已发送：close</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

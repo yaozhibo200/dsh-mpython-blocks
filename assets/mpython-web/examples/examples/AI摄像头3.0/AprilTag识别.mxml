@@ -1,0 +1,111 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="R%t;JTmX^ppM1@7~.7os" x="-387" y="-187">
+    <next>
+      <block type="mpython_AIcamera_v831_uart_init" id="=sR^-6fw*^#.fO,MDTFy">
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="yWu?RC@PBR)$8P9+jJ%K">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="TubZqdwgE`?N%?a;tOvN">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_AIcamera_v831_AprilTag_init" id="+9%gO`3UZLsoI@7z|zNL">
+            <next>
+              <block type="mpython_AIcamera_v831_AprilTag_set_tag" id="03Bl(bj|jC+1`e{~Ko#0">
+                <field name="x">16</field>
+                <next>
+                  <block type="controls_repeat_forever" id="A,--c906_065k,bGhp+s">
+                    <statement name="DO">
+                      <block type="mpython_AIcamera_v831_AprilTag_recognize" id="7/8g/@|vo~8~a`JCrlgC">
+                        <next>
+                          <block type="controls_if" id="Bo.[+xd8`WLp|U+P:2a!">
+                            <value name="IF0">
+                              <block type="logic_compare" id="g[RX?6#d:M5wks%^S+H|">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="mpython_AIcamera_v831_AprilTag_result" id="Bt(vdSGB`dK@Vo7;;T9Z">
+                                    <field name="result">1</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_null" id="]J+?4H}$JpSAKsXOZG]V"></block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="g4mpZ@|IkC5r=gYl!peX">
+                                <value name="TEXT">
+                                  <shadow type="text" id="o4(:{fp2W)K.8cWH7u2W">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="mpython_AIcamera_v831_AprilTag_result" id="I`@*+5+:G~0Y6(LrhFqo">
+                                    <field name="result">2</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_print" id="3xd1`@MHIm0]evwZ]G2=">
+                                    <value name="TEXT">
+                                      <shadow type="text">
+                                        <field name="TEXT"></field>
+                                      </shadow>
+                                      <block type="mpython_AIcamera_v831_AprilTag_result" id="|XK8z4~O5`v|Np}(r/9R">
+                                        <field name="result">3</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="kAF:j;e^.$aLaj/%,JQD">
+                                        <value name="TEXT">
+                                          <shadow type="text">
+                                            <field name="TEXT"></field>
+                                          </shadow>
+                                          <block type="mpython_AIcamera_v831_AprilTag_result" id="wdJ^{,;$m/F-vo+RGDt}">
+                                            <field name="result">6</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="text_print" id="x:Nz7uxM`W_%V|oJq;hW">
+                                            <value name="TEXT">
+                                              <shadow type="text">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="mpython_AIcamera_v831_AprilTag_result" id="?e=ofaYl0,o1V{.~LNa}">
+                                                <field name="result">9</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_sleep_ms" id="n4s.*XBpJ/-Ayli{(6:%">
+                                <field name="ms_us">ms</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="3yL=`jq.D4]h5v:7;oG|">
+                                    <field name="NUM">20</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

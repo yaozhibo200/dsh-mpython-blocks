@@ -1,0 +1,191 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="mFp0i:I^-A//2[ZZj6,V" x="288" y="-13">
+    <next>
+      <block type="mpython_bluebit_ATGM336H_init" id="[LYGvId@8bovd/L$_f$,">
+        <field name="COMNUM">1</field>
+        <value name="tx">
+          <shadow type="uart_tx_pin" id="-V$3rr%!.ajE=vCof/e:">
+            <field name="uart_tx_pin">16</field>
+          </shadow>
+        </value>
+        <value name="rx">
+          <shadow type="uart_rx_pin" id="jd/+2`N]79S8L45;=0;I">
+            <field name="uart_rx_pin">15</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="=X;#7e3yj+nUFe)`l-06">
+            <statement name="DO">
+              <block type="mpython_bluebit_ATGM336H_Parese" id="#7cQ1p93%F[//AJ|L21{">
+                <next>
+                  <block type="controls_if" id="38ls;c4k4uo5J~i%kAlZ">
+                    <mutation elseif="1"></mutation>
+                    <value name="IF0">
+                      <block type="mpython_bluebit_ATGM336H_is_DataIsUseful" id=".0Ss[8UKN5sd$zm)I.)J"></block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="mpython_display_fill" id="bL,[?lXrijV8|r@V;[a~">
+                        <field name="display_fill">fill(0)</field>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="Hj=N3(4a91%(I|YC4wyw">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="ce.d--^tme23?oCbdU`;">
+                                <field name="mpython_4_lines">1</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="lnXSInx85^#4Xt%xaHRE">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="mpython_bluebit_ATGM336H_data" id="LU92%$QBKZ^+bA/#_6c8">
+                                <field name="select">GNSS.date</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_display_DispChar_5lines" id="ES!hy-35W~bOgmZ(@z:]">
+                                <field name="TEXTMODE">1</field>
+                                <field name="AUTORETURN">False</field>
+                                <value name="DispChar_5lines">
+                                  <shadow type="mpython_4_lines" id="C,e@VeLkRQl4*Py,N^D7">
+                                    <field name="mpython_4_lines">2</field>
+                                  </shadow>
+                                </value>
+                                <value name="message">
+                                  <shadow type="text">
+                                    <field name="TEXT">Hello, world!</field>
+                                  </shadow>
+                                  <block type="mpython_bluebit_ATGM336H_data" id="@*)YYx0%A$IEKJA3E90e">
+                                    <field name="select">GNSS.UTC_Time_Beijing</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_DispChar_5lines" id="u|/v5a*NCCY8?!P`$FM|">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="mpython_4_lines" id="d,ZRf=@q}0zjYZKK?ylh">
+                                        <field name="mpython_4_lines">3</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text">
+                                        <field name="TEXT">Hello, world!</field>
+                                      </shadow>
+                                      <block type="mpython_bluebit_ATGM336H_data" id="L0iZqY%|]GuQ]n@c.-bu">
+                                        <field name="select">GNSS.latitude+GNSS.N_S</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="Az$^ckxkKNkbLn*neEfV">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id="8cL5{7ak{-=6Kjin=YF6">
+                                            <field name="mpython_4_lines">4</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text">
+                                            <field name="TEXT">Hello, world!</field>
+                                          </shadow>
+                                          <block type="mpython_bluebit_ATGM336H_data" id="8:?f]c7D6djvwZ2u~4nS">
+                                            <field name="select">GNSS.longitude+GNSS.E_W</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_display_Show" id="c;8EkWN;$BIV}@I1Bc2q"></block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <value name="IF1">
+                      <block type="logic_negate" id="=G|1n|a9CX?`/%zF(CJp">
+                        <value name="BOOL">
+                          <block type="mpython_bluebit_ATGM336H_is_DataIsUseful" id="h,+FdHecqRxy#,RU|/zF"></block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO1">
+                      <block type="mpython_display_fill" id="FYktcoT$Zy:7/0c6:b5F">
+                        <field name="display_fill">fill(0)</field>
+                        <next>
+                          <block type="mpython_display_DispChar_5lines" id="$KTsyk0dvUef;-a!)eLk">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="DispChar_5lines">
+                              <shadow type="mpython_4_lines" id="}Nz%*pc(o$dglMQWtZE/">
+                                <field name="mpython_4_lines">1</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="(0t++qklnJH-ve$A9tQ0">
+                                <field name="TEXT">没有数据</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_display_Show" id="jz.m7z*rdu3GWZm+uacR">
+                                <next>
+                                  <block type="mpython_set_rgb_list_color" id="8IlPDLD3EtC:G|oHBm2z">
+                                    <field name="COLOUR">#990000</field>
+                                    <value name="num">
+                                      <shadow type="mpython_rgb_list" id="TEICQi9tzELET~`Wgy?9">
+                                        <field name="rgb_list">-1</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_sleep_ms" id=")Q!=6]9b]Z~bz|^DksEN">
+                                        <field name="ms_us">s</field>
+                                        <value name="duration">
+                                          <shadow type="math_number" id="~8O}mW*P@=Ire#4KD(f:">
+                                            <field name="NUM">1</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_off_rgb_list" id="Y)!V.KK4ud!P3PTVNmnZ">
+                                            <value name="num">
+                                              <shadow type="mpython_rgb_list" id="e,P*/Y=ao~`t8~B-cHdk">
+                                                <field name="rgb_list">-1</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="mpython_sleep_ms" id="pfA9|}gGByA0%l;$X:mI">
+                        <field name="ms_us">s</field>
+                        <value name="duration">
+                          <shadow type="math_number" id="t@(4|T+Z[2rY9x(ZjjmH">
+                            <field name="NUM">3</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

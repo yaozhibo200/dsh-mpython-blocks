@@ -1,0 +1,200 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="]bTXK4r+.v_?2Sv_LOXn">yundongqiangdu</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="-=[W]oeXtGzBt57qv6Ss" x="-238" y="-462">
+    <next>
+      <block type="hunan_mpython3_init_wifi" id="mnu)L3l!$o1/|Bi!g,bB">
+        <field name="ssid">my_wifi</field>
+        <field name="password">12345678</field>
+        <next>
+          <block type="hunan_dengdaizhidao" id="PEqO2@uu?{(`l8R*%}fq">
+            <value name="BOOL">
+              <block type="hunan_mpython_wifi_isconnected" id="b3LhCd,9|Q)Z+O~mfuys"></block>
+            </value>
+            <next>
+              <block type="hunan_mpython_display_DispChar_5lines" id="1J4tC!CbA,in[wT)FtG;">
+                <value name="message">
+                  <shadow type="text" id="mz5{.zx3~0xK_N7r}9]W">
+                    <field name="TEXT">WiFi连接成功</field>
+                  </shadow>
+                </value>
+                <value name="DispChar_5lines">
+                  <shadow type="hunan_mpython_4_lines" id="*H(0-GbC}=9VCF|?w3}e">
+                    <field name="line">1</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_mpython_siot_init" id="Kf445VFOKb2Y`!EAz#D-">
+                    <value name="CLIENT_ID">
+                      <shadow type="text" id="Kwp~?D]2fWe08ahQvg^N">
+                        <field name="TEXT">userA</field>
+                      </shadow>
+                    </value>
+                    <value name="SERVER">
+                      <shadow type="text" id="a@5jiz2+LGVI`.6Ghd@n">
+                        <field name="TEXT">192.168.1.150</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_USER">
+                      <shadow type="text" id="P1qN#ZP1~mO@VjXl$gC2">
+                        <field name="TEXT">siot</field>
+                      </shadow>
+                    </value>
+                    <value name="IOT_PWD">
+                      <shadow type="text" id="A97}C|msQ6)phAlt)I}:">
+                        <field name="TEXT">zhangkong</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="hunan_mpython_siot_connect" id="-zZ;ALBWWHM^7v;?N]I!">
+                        <next>
+                          <block type="hunan_dengdaizhidao" id="TP[b)1cPv!E6]1f-#);H">
+                            <value name="BOOL">
+                              <block type="hunan_mpython_siot_isconnected" id="6K|xx_NBsxgIM3P0Vj2Q"></block>
+                            </value>
+                            <next>
+                              <block type="hunan_mpython_display_DispChar_5lines" id="+j!@Q:~,`5jYJF%V)O3)">
+                                <value name="message">
+                                  <shadow type="text" id="uA68vl3VCisiu+R[3`,#">
+                                    <field name="TEXT">MQTT连接成功</field>
+                                  </shadow>
+                                </value>
+                                <value name="DispChar_5lines">
+                                  <shadow type="hunan_mpython_4_lines" id="S.vxhrUQU_ffKO:u;HiF">
+                                    <field name="line">2</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_loop" id="U(mw^tAW)zz3*cA}l6-@">
+                                    <statement name="DO">
+                                      <block type="hunan_mpython_display_DispChar" id="/XTJt}qk(`/$meF/qe6E">
+                                        <value name="message">
+                                          <shadow type="text" id="E}kGhmXSE[LO[SVwf$yv">
+                                            <field name="TEXT">按A键开始采集运动强度</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="x">
+                                          <shadow type="math_number" id="w2Q5XQg?jxD0Hdt,.Yz2">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="y">
+                                          <shadow type="math_number" id=",F=K$=UL`c+Btf%AG@1b">
+                                            <field name="NUM">35</field>
+                                          </shadow>
+                                        </value>
+                                        <next>
+                                          <block type="hunan_if" id=",lvXFW3*nG8p[n--2?(Q">
+                                            <value name="IF0">
+                                              <block type="hunan_mpython_button_pressed" id="puJ%q;qLI$_?#5ACnsPK">
+                                                <field name="button">a</field>
+                                                <field name="action">PRESSED</field>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="hunan_mpython_display_fill" id="a_AFIHwU|u}{|ChO)/4G">
+                                                <field name="color">0</field>
+                                                <next>
+                                                  <block type="hunan_mpython_display_DispChar" id="2en=pUQ^(o+,@Q;p9)Fc">
+                                                    <value name="message">
+                                                      <shadow type="text" id="a9Qv9]4C%SA:}6WhJ|~Z">
+                                                        <field name="TEXT">运动强度</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="x">
+                                                      <shadow type="math_number" id="v(RW5xjk=c1@Ultj]C*f">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="y">
+                                                      <shadow type="math_number" id="]9Ue.Yv?u@Ei).y9d]JD">
+                                                        <field name="NUM">35</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="hunan_repeat_until" id="nk^6,DbmY,^J;0w#-W^i">
+                                                        <value name="BOOL">
+                                                          <block type="hunan_mpython_button_pressed" id="p._m.CGclXbFTS@BYsK/">
+                                                            <field name="button">b</field>
+                                                            <field name="action">PRESSED</field>
+                                                          </block>
+                                                        </value>
+                                                        <statement name="DO">
+                                                          <block type="variables_set" id="Mzn]70hq2OlJ`IUz1L-v">
+                                                            <field name="VAR" id="]bTXK4r+.v_?2Sv_LOXn">yundongqiangdu</field>
+                                                            <value name="VALUE">
+                                                              <block type="hunan_mpython_accelerometer_get" id="yq?Y|0Hz=PZ)Zh}!y?2O">
+                                                                <field name="axis">STRENGTH</field>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="hunan_mpython_display_DispChar" id="x_AWnA,?o+v]JZGn:Ceq">
+                                                                <value name="message">
+                                                                  <shadow type="text" id="`2rvU84#{0p[SBJDIVG$">
+                                                                    <field name="TEXT">运动强度</field>
+                                                                  </shadow>
+                                                                  <block type="variables_get" id="E1qqb}%gzwyugZ`-iw.|">
+                                                                    <field name="VAR" id="]bTXK4r+.v_?2Sv_LOXn">yundongqiangdu</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="x">
+                                                                  <shadow type="math_number" id="+E(@pw}EOsOzlmJt$}hE">
+                                                                    <field name="NUM">58</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="y">
+                                                                  <shadow type="math_number" id="3PcrEIWBIg+$14`{EN`Z">
+                                                                    <field name="NUM">35</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="hunan_mpython_siot_publish_to" id="jt.Hso~6ooJ$Zy6-dtn|">
+                                                                    <value name="MESSAGE">
+                                                                      <shadow type="text" id="WwDoKP8Tp[eXB*4obG*g">
+                                                                        <field name="TEXT"></field>
+                                                                      </shadow>
+                                                                      <block type="variables_get" id="`1jCr/e4s!FE0yF}=Oz{">
+                                                                        <field name="VAR" id="]bTXK4r+.v_?2Sv_LOXn">yundongqiangdu</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="TOPIC">
+                                                                      <shadow type="text" id="6$+UD*IF3m6`s/N]LsYv">
+                                                                        <field name="TEXT">健康/运动</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </statement>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

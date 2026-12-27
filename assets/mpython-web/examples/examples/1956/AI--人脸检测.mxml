@@ -1,0 +1,182 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="9AzmSu4lT1y2o.^lF}@0">label1</variable>
+    <variable id="DlRj@`I#(H=y_lWge`@a">faces</variable>
+  </variables>
+  <block type="mpython_main_1956" id="`/fM[XeZ5#`w*14gaPSN" x="-238" y="-888">
+    <next>
+      <block type="new1956_ai_face_detect_init" id=",zAzEu5KOI=_bSCb{QZX">
+        <field name="type">0</field>
+        <next>
+          <block type="new1956_ai_face_detect_start" id="k_O#IMmy]+0;PX4*Zn$G">
+            <next>
+              <block type="new1956_gui_label" id="kVP}Y}}|oU1|HUPRYb9_">
+                <field name="size">14</field>
+                <field name="color">#ff0000</field>
+                <field name="font_mode">CROP</field>
+                <value name="name">
+                  <block type="variables_get" id="Bm0/.EkuXY52swAwXHh!">
+                    <field name="VAR" id="9AzmSu4lT1y2o.^lF}@0">label1</field>
+                  </block>
+                </value>
+                <value name="title">
+                  <shadow type="text" id="Z,0%IlZE{RDX1y;tT9%/">
+                    <field name="TEXT">未检测到人脸</field>
+                  </shadow>
+                </value>
+                <value name="x">
+                  <shadow type="math_number" id="EnPg2jndzFt/pKkcsEtL">
+                    <field name="NUM">10</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="JXx1f3CyGn^3oLkRjsg;">
+                    <field name="NUM">10</field>
+                  </shadow>
+                </value>
+                <value name="width">
+                  <shadow type="math_number" id="9yyX1R=VVC=E~8y_mpku">
+                    <field name="NUM">220</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id=";abnF%5O#[*5(O{D5_b=">
+                    <statement name="DO">
+                      <block type="variables_set" id="3BfMQ=fDi~~GFjYY%V/J">
+                        <field name="VAR" id="DlRj@`I#(H=y_lWge`@a">faces</field>
+                        <value name="VALUE">
+                          <block type="new1956_ai_face_detect_get" id="Iw(%24/$0Gx8oR4:YKU|">
+                            <field name="type">get_face_count</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="v3$CwX)B|U8UYtiz`lCN">
+                            <mutation else="1"></mutation>
+                            <value name="IF0">
+                              <block type="logic_compare" id="sO1TKI~]Vqj0Sb[+p$.k">
+                                <field name="OP">NEQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="ZQK4|lZzf;k1yKOe0{*+">
+                                    <field name="VAR" id="DlRj@`I#(H=y_lWge`@a">faces</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="DXgcKG*3K-2JHvF]23,R">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="text_print" id="Yqcq7LHO)m/fMvE+cg0E">
+                                <value name="TEXT">
+                                  <shadow type="text" id="C,BPh!W0f,[Zxhxi3]6B">
+                                    <field name="TEXT"></field>
+                                  </shadow>
+                                  <block type="text_append_text" id="xB7P{9I8I,X)mU~}/z8(">
+                                    <value name="text_abc">
+                                      <shadow type="text" id="EPjkg[:r9vSV/]|nZj0M">
+                                        <field name="TEXT">人脸数量为：</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="append_text">
+                                      <shadow type="text" id="]73@^dUl/*Q1/f|YP@BT">
+                                        <field name="TEXT">def</field>
+                                      </shadow>
+                                      <block type="text_join" id=".Gf[4q^-Trd_dEL(b:Dr">
+                                        <mutation items="1"></mutation>
+                                        <value name="ADD0">
+                                          <block type="variables_get" id="D|N/^Tn,.{U=c+)Rir%s">
+                                            <field name="VAR" id="DlRj@`I#(H=y_lWge`@a">faces</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="new1956_gui_label_set_text" id="2PdQr2z6N7P{$^@0Fk4D">
+                                    <field name="color">#33ff33</field>
+                                    <value name="name">
+                                      <block type="variables_get" id="%D1(=%rh5EWh9NA?Gt%[">
+                                        <field name="VAR" id="9AzmSu4lT1y2o.^lF}@0">label1</field>
+                                      </block>
+                                    </value>
+                                    <value name="text">
+                                      <shadow type="text" id="P,cvxwDul+WL[xI/%8u^">
+                                        <field name="TEXT">新标签1</field>
+                                      </shadow>
+                                      <block type="text_append_text" id="wT:FrVRtV?[b8il;hnUY">
+                                        <value name="text_abc">
+                                          <shadow type="text" id="LD#(=cF:#^bo#^fk/qmc">
+                                            <field name="TEXT">人脸数量为：</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="append_text">
+                                          <shadow type="text">
+                                            <field name="TEXT">def</field>
+                                          </shadow>
+                                          <block type="text_join" id="|iAhAx+t(m`j`$(ErT$k">
+                                            <mutation items="1"></mutation>
+                                            <value name="ADD0">
+                                              <block type="variables_get" id="_OU`MS{.eDnkUbDTqhPW">
+                                                <field name="VAR" id="DlRj@`I#(H=y_lWge`@a">faces</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <statement name="ELSE">
+                              <block type="text_print" id="oGUW7OY!1K`uLBRiglfS">
+                                <value name="TEXT">
+                                  <shadow type="text" id="I5];KOKXqiB(HHp2-*JV">
+                                    <field name="TEXT">未检测到人脸</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="new1956_gui_label_set_text" id=",C]+=rh}=y-BxB-X~-Po">
+                                    <field name="color">#ff0000</field>
+                                    <value name="name">
+                                      <block type="variables_get" id="MsK`}|5*%:felsue9]Qi">
+                                        <field name="VAR" id="9AzmSu4lT1y2o.^lF}@0">label1</field>
+                                      </block>
+                                    </value>
+                                    <value name="text">
+                                      <shadow type="text" id="H2@7n|3N!mD:Vg%EhBoH">
+                                        <field name="TEXT">未检测到人脸</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_sleep_ms_1956" id="Iy6J]CbWr#qv8lTO~|*Q">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="-1wZ1]]VFTsaKb%MpS:X">
+                                    <field name="NUM">0.3</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

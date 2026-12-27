@@ -1,0 +1,6 @@
+<category name="FAN Module 风扇模块（DFR0332）" colour="#E67E22">
+    <block type="dfr_dfr0332_set">
+      <field name="PIN">8</field>
+      <field name="DUTY">512</field>
+    </block>
+</category>

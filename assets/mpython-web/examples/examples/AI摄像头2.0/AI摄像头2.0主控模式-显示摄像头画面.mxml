@@ -1,0 +1,39 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_amigo_initialize" id="O4_!,MX{2WL+LST/6f*(" x="38" y="-1162">
+    <next>
+      <block type="mpython_amigo_sensor_camera_initialize" id=";5/1Fj;wsRB+rcvYA%fr">
+        <field name="num">1</field>
+        <next>
+          <block type="mpython_AMIGO_sensor_basic_settings" id="f~bNT;v!Z14n|Z*XkMn-">
+            <field name="set_framesize">QVGA</field>
+            <field name="set_pixformat">RGB565</field>
+            <field name="choose1">1</field>
+            <field name="choose2">0</field>
+            <value name="brightness_num">
+              <block type="math_number" id="nev(jWmlAj5Ud|Qh;GvB">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_AMIGO_sensor_enable" id="I]z+){?3+G=*E#-Fw:.y">
+                <field name="enable">1</field>
+                <next>
+                  <block type="controls_repeat_forever" id="vQOCzO1!E^%p*os9qT6{">
+                    <statement name="DO">
+                      <block type="mpython_AMIGO_lcd_display" id="NrOqRag/GuA#7Og/(XZd">
+                        <value name="num">
+                          <block type="mpython_AMIGO_sensor_camera_snapshot" id="[yW8+}y??jSPz]*1W]hA"></block>
+                        </value>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,43 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="ble_setup_uart" id="i}+@5u/L6YlJLkvD4!a^" x="13" y="13">
+    <value name="NAME">
+      <shadow type="text" id="?]a.E4:ew4.xg4FK2j}0">
+        <field name="TEXT">远程提醒应用</field>
+      </shadow>
+    </value>
+  </block>
+  <block type="ble_uart_received" id="lp}tDTcsIpvasr1o2LnL" x="13" y="63">
+    <next>
+      <block type="controls_if" id="zIF~lOR6Ip.f^G,c9cPr">
+        <value name="IF0">
+          <block type="logic_compare" id="g#ly2cIY18HJIT.okpk8">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="mpython_bytes_decode" id="/WIbP;E8|wT7bX8V@C$a">
+                <value name="bytes_decode">
+                  <block type="ble_uart_read" id=")1$ncP1L*qTe/;pCkJs]"></block>
+                </value>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="h2{^z^QI{LAS//l#r5@k">
+                <field name="TEXT">该吃药了</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="mpython_music_play" id="$igX%!CqxPVnk0eW9OM9">
+            <field name="melody">DADADADUM</field>
+            <value name="pin">
+              <shadow type="mpython_music_pin_p6" id="+m-.h3wrG}S_~0/LakmJ">
+                <field name="music_pin">6</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

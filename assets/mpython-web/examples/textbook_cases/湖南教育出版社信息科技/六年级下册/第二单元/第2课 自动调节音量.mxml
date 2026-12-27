@@ -1,0 +1,409 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="vT[;K!PyI-{a^Vz#cWhJ">my_list</variable>
+    <variable id="Vl,f6Z|q~+XuG@VsL0,Y">yuanshi_shengyin</variable>
+    <variable id="BIRsv]_v?0}u08`d+A*J">yinliang</variable>
+  </variables>
+  <block type="mpython_main" id=".A#sXrdcli%`gsFZgv_)" x="13" y="-112">
+    <next>
+      <block type="mpython_display_fill" id="qx)Ffc]0ay4|X|=Fs(8q">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="FHJf]SmY[..%o)V-2!ZG">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="zF$XHTNvM4^KFV:IEu{V">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="byOTmdJrYrJ[gqPNR^P2">
+                <field name="TEXT">A键继续播放</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="A-{l)D0;fg|iRX0}lE.@">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="rOQVkv;EVfhLsEF^m9aq">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="u};fItQ.uzg6jL#=HzSo">
+                    <field name="TEXT">B键暂停播放</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="-D//e?+[FZ~f#%/Zkn1]">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="q7M`tzoG6=#/y/;HGghn">
+                        <field name="mpython_4_lines">3</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="Qx;{?s+a^wc!18r(,)_S">
+                        <field name="TEXT">PYTHON选择音乐</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="7[K1;9+`o{%;zKYDd`0{">
+                        <next>
+                          <block type="mpython_sleep_ms" id="8K6^xVg%x,NmqAdH4RIo">
+                            <field name="ms_us">s</field>
+                            <value name="duration">
+                              <shadow type="math_number" id="83e]Sv!AhtdTOeQO+ADW">
+                                <field name="NUM">2</field>
+                              </shadow>
+                            </value>
+                            <next>
+                              <block type="mpython_bluebit_mp3_1_init" id="CTK$r;:X-#fiw+EY?M%;">
+                                <field name="COMNUM">2</field>
+                                <value name="mp3_tx">
+                                  <shadow type="uart_tx_pin" id="S?3rp9p^XP{3@`HLbkhN">
+                                    <field name="uart_tx_pin">16</field>
+                                  </shadow>
+                                </value>
+                                <value name="mp3_rx">
+                                  <shadow type="mp3_uart_rx_pin" id="bnan0aD1;2_?ST2H.wt$">
+                                    <field name="uart_rx_pin">-</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_bluebit_mp3_1_cmd" id="n_sZuiZ|QOK1d[XF3y7h">
+                                    <field name="cmd">stop</field>
+                                    <field name="COMNUM">2</field>
+                                    <next>
+                                      <block type="mpython_return_list" id="kDq*vsiR5Dsk!LyI5)Ik">
+                                        <value name="list_name">
+                                          <block type="variables_get" id="??3e-j6PuaPCn`6?k,vB">
+                                            <field name="VAR" id="vT[;K!PyI-{a^Vz#cWhJ">my_list</field>
+                                          </block>
+                                        </value>
+                                        <value name="list_items">
+                                          <shadow type="text_list" id="tP(De/GV`8]tB0pz]Gcx">
+                                            <field name="TEXT">0, 0, 0</field>
+                                          </shadow>
+                                          <block type="lists_create_with" id="Cv^a8qD1/8)BQ%UQJkdO">
+                                            <mutation items="0"></mutation>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="controls_repeat_forever" id="$QWd_||VorK:BB!2(PKQ">
+                                            <statement name="DO">
+                                              <block type="lists_clear" id="z?i(N6j5q!Mvw:2Tu7Ux">
+                                                <value name="list_name">
+                                                  <shadow type="text_list" id="4/#K~X9w($rcuDcC0{lK">
+                                                    <field name="TEXT"></field>
+                                                  </shadow>
+                                                  <block type="variables_get" id="r6Ia$d@=xd-+osnh-~kW">
+                                                    <field name="VAR" id="vT[;K!PyI-{a^Vz#cWhJ">my_list</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="controls_repeat_ext" id="MCKIC1H0o/;@P@a-t4Ba">
+                                                    <value name="TIMES">
+                                                      <shadow type="math_number" id="y~spuXqgD_E(,@r1u^fY">
+                                                        <field name="NUM">1000</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <statement name="DO">
+                                                      <block type="lists_append" id="{~oB:/kK:j!%#,_t5~f_">
+                                                        <value name="list_name">
+                                                          <shadow type="text_list">
+                                                            <field name="TEXT"></field>
+                                                          </shadow>
+                                                          <block type="variables_get" id=".5QCZZCiEbUHKaxL+Jw2">
+                                                            <field name="VAR" id="vT[;K!PyI-{a^Vz#cWhJ">my_list</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="last_item">
+                                                          <block type="mpython_read_sound" id="_dsJXOjJ--tZCSs(x5Tu"></block>
+                                                        </value>
+                                                      </block>
+                                                    </statement>
+                                                    <next>
+                                                      <block type="variables_set" id="8,E6l/~VpujH_JXP~wO#">
+                                                        <field name="VAR" id="Vl,f6Z|q~+XuG@VsL0,Y">yuanshi_shengyin</field>
+                                                        <value name="VALUE">
+                                                          <block type="math_round" id="?1o[;-380GBKmJd[:R#T">
+                                                            <field name="OP">ROUND</field>
+                                                            <value name="NUM">
+                                                              <shadow type="math_number" id="vS?0(XIVhL0Zy)z1*xw*">
+                                                                <field name="NUM">3.1</field>
+                                                              </shadow>
+                                                              <block type="math_on_list" id="Hn1fF1taT{Z|M|FiY;t{">
+                                                                <mutation xmlns="http://www.w3.org/1999/xhtml" op="AVERAGE"></mutation>
+                                                                <field name="OP">AVERAGE</field>
+                                                                <value name="LIST">
+                                                                  <block type="variables_get" id="-_MD.kuYx4KR*):Av8=,">
+                                                                    <field name="VAR" id="vT[;K!PyI-{a^Vz#cWhJ">my_list</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="variables_set" id=":{l6A4T7^o-}~-z}HzW^">
+                                                            <field name="VAR" id="BIRsv]_v?0}u08`d+A*J">yinliang</field>
+                                                            <value name="VALUE">
+                                                              <block type="math_convert" id="6#zk?.FQ%qx1:AfF2G:7">
+                                                                <field name="TYPE0">int</field>
+                                                                <value name="INPUT0">
+                                                                  <block type="labplus_mapping" id="C*[mn%UIG*/2UBxzouQn">
+                                                                    <value name="inputNum">
+                                                                      <shadow type="math_number" id="nQa3Rf6PTI84F{/i^6w7">
+                                                                        <field name="NUM">10</field>
+                                                                      </shadow>
+                                                                      <block type="variables_get" id="ul.9q)Mk{I@jO7^A325k">
+                                                                        <field name="VAR" id="Vl,f6Z|q~+XuG@VsL0,Y">yuanshi_shengyin</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="bMin">
+                                                                      <shadow type="math_number" id="}.C1Jnl{F`NJ`D7L(93F">
+                                                                        <field name="NUM">0</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <value name="bMax">
+                                                                      <shadow type="math_number" id="IAr)@ho)0b)HL@x.p2N)">
+                                                                        <field name="NUM">1700</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <value name="cMin">
+                                                                      <shadow type="math_number" id="JoBa:C`ZFI-X(%u=(WNI">
+                                                                        <field name="NUM">0</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <value name="cMax">
+                                                                      <shadow type="math_number" id="hd:P:Ij/)#^vTCSLdp|#">
+                                                                        <field name="NUM">30</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_bluebit_mp3_1_volume" id="jf$bYtCh7GI$X1:P89`Y">
+                                                                <field name="COMNUM">2</field>
+                                                                <value name="volume_level">
+                                                                  <shadow type="math_number" id="W?9J;R|^TA!Xxn=8nUWY">
+                                                                    <field name="NUM">10</field>
+                                                                  </shadow>
+                                                                  <block type="variables_get" id="w.HKvZNF`+JPf$+PYhJ8">
+                                                                    <field name="VAR" id="BIRsv]_v?0}u08`d+A*J">yinliang</field>
+                                                                  </block>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="mpython_display_fill" id="-rF.@8vjhCG,{A}mya4$">
+                                                                    <field name="display_fill">fill(0)</field>
+                                                                    <next>
+                                                                      <block type="mpython_display_DispChar_5lines" id="(b^]CPliMRr6FtL/NW7T">
+                                                                        <field name="TEXTMODE">1</field>
+                                                                        <field name="AUTORETURN">False</field>
+                                                                        <value name="DispChar_5lines">
+                                                                          <shadow type="mpython_4_lines" id="0_Q1%BQ+:,vmkv7T!7Z4">
+                                                                            <field name="mpython_4_lines">1</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                        <value name="message">
+                                                                          <shadow type="text" id="RMnTC#JRBjEDw*2W*-PA">
+                                                                            <field name="TEXT">Hello, world!</field>
+                                                                          </shadow>
+                                                                          <block type="text_join" id="dF(dFQ#.rr{OYlh8[9$`">
+                                                                            <mutation items="2"></mutation>
+                                                                            <value name="ADD0">
+                                                                              <block type="text" id="9xv5=r76Eg|0ro{8rFc9">
+                                                                                <field name="TEXT">环境音量：</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="ADD1">
+                                                                              <block type="variables_get" id="2^O_+|mp;(x8NrxK%7Nq">
+                                                                                <field name="VAR" id="Vl,f6Z|q~+XuG@VsL0,Y">yuanshi_shengyin</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="mpython_display_DispChar_5lines" id="45GncWzC``}iTjT:ii4T">
+                                                                            <field name="TEXTMODE">1</field>
+                                                                            <field name="AUTORETURN">False</field>
+                                                                            <value name="DispChar_5lines">
+                                                                              <shadow type="mpython_4_lines" id="9;3XR+hf4pBIQc/^GMy@">
+                                                                                <field name="mpython_4_lines">3</field>
+                                                                              </shadow>
+                                                                            </value>
+                                                                            <value name="message">
+                                                                              <shadow type="text" id="h[bxr#?j`r[(~_kXUK4O">
+                                                                                <field name="TEXT">Hello, world!</field>
+                                                                              </shadow>
+                                                                              <block type="text_join" id="QRjYuha-u{ONQDxn/0qt">
+                                                                                <mutation items="2"></mutation>
+                                                                                <value name="ADD0">
+                                                                                  <block type="text" id="Zcp6y#Ek6?PR_+/RFCy%">
+                                                                                    <field name="TEXT">音乐音量：</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <value name="ADD1">
+                                                                                  <block type="text_join" id=",V@xKVB+MOF1{o3VWhNU">
+                                                                                    <mutation items="1"></mutation>
+                                                                                    <value name="ADD0">
+                                                                                      <block type="variables_get" id="9`G?a6Dqs!DDJhcFM}Cw">
+                                                                                        <field name="VAR" id="BIRsv]_v?0}u08`d+A*J">yinliang</field>
+                                                                                      </block>
+                                                                                    </value>
+                                                                                  </block>
+                                                                                </value>
+                                                                              </block>
+                                                                            </value>
+                                                                            <next>
+                                                                              <block type="mpython_display_Show" id="9;fB_XO=p^l5f;1rNYpB"></block>
+                                                                            </next>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id=":Q)8z.kZhSTNx{RW`:HJ" x="662" y="13">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_mp3_1_cmd" id="Flx2}dY{*}jqK8w2d:Ho">
+        <field name="cmd">play</field>
+        <field name="COMNUM">2</field>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="B$Tax-MP]xPB-)xb@Xec" x="663" y="113">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_mp3_1_cmd" id="5/mmK%@E9z?7sW+VB^2A">
+        <field name="cmd">pause</field>
+        <field name="COMNUM">2</field>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="uz!zEk1+phK(J}VfWek@" x="662" y="213">
+    <field name="BUTTON">p</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_mp3_1_play_song" id="_(_:?x9_Np?(mH_yHIqu">
+        <field name="COMNUM">2</field>
+        <value name="song_order">
+          <shadow type="math_number" id="M.DxVvzPW;_x8)gz6jb{">
+            <field name="NUM">1</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="8ocL9+niq*dB7S4I4ifT" x="663" y="313">
+    <field name="BUTTON">y</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_mp3_1_play_song" id="UYu|Bg;s7j}sjaK9?~ME">
+        <field name="COMNUM">2</field>
+        <value name="song_order">
+          <shadow type="math_number" id="%`HU7JDNSY~B-KAqy.Ak">
+            <field name="NUM">2</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="MT,%?HA*qS[omD-)^Q3x" x="888" y="438">
+    <field name="BUTTON">t</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_mp3_1_play_song" id="Xh@ttM2/$@c@g8(}jCxZ">
+        <field name="COMNUM">2</field>
+        <value name="song_order">
+          <shadow type="math_number" id="46+|7btnxwHal6;32WV.">
+            <field name="NUM">3</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="VtNII%ko(fmj,yqlpRS." x="888" y="563">
+    <field name="BUTTON">h</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_mp3_1_play_song" id="--~hs(aGuP_X@}1`v#-W">
+        <field name="COMNUM">2</field>
+        <value name="song_order">
+          <shadow type="math_number" id=")v[{cs!(k1Eg*Kgd|dP%">
+            <field name="NUM">4</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="Y!DrGh{*EV(85beT+%)W" x="888" y="663">
+    <field name="BUTTON">o</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_mp3_1_play_song" id="{=aux];/Ky42G(.G`cun">
+        <field name="COMNUM">2</field>
+        <value name="song_order">
+          <shadow type="math_number" id="v_S([P*Sx~Q5#{=%-*b_">
+            <field name="NUM">5</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="5SAMwc3afO`E*`5s-jD(" x="888" y="763">
+    <field name="BUTTON">n</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_bluebit_mp3_1_play_song" id="GrY;^VUj@D:~MF@wN=BR">
+        <field name="COMNUM">2</field>
+        <value name="song_order">
+          <shadow type="math_number" id="#zCW.L(s8$vHJk(U(TrQ">
+            <field name="NUM">6</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>

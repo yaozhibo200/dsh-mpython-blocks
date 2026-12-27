@@ -1,0 +1,118 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="Hi-:0jqYkol.#XS*:awR" x="-162" y="138">
+    <next>
+      <block type="variables_set" id="{,gEfsY,O~$0;IBI6if0">
+        <field name="VAR">delay</field>
+        <value name="VALUE">
+          <shadow type="math_number" id=",ZUzr+kOr4C5{@GL8g+^">
+            <field name="NUM">2</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="|u,~l0peio~M#_9}3SFL">
+            <statement name="DO">
+              <block type="controls_for" id="72F7_v~.Y^DTovNO,/OV">
+                <field name="VAR">i</field>
+                <value name="FROM">
+                  <shadow type="math_number" id="_?M9bR0|}zN[s*iaBnfZ">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="TO">
+                  <shadow type="math_number" id="J2gi29?(j(qYC+dfG]zR">
+                    <field name="NUM">1023</field>
+                  </shadow>
+                </value>
+                <value name="BY">
+                  <shadow type="math_number" id="?Fg2TI0mf#vOR;vn}Tvf">
+                    <field name="NUM">1</field>
+                  </shadow>
+                </value>
+                <statement name="DO">
+                  <block type="mpython_set_analog" id="zDN4N!Pve_G-A7WPxqPj">
+                    <value name="allPin">
+                      <shadow type="set_analog" id="cz5@7fXF_M`9Hd(mTgfe">
+                        <field name="set_analog">0</field>
+                      </shadow>
+                    </value>
+                    <value name="num">
+                      <shadow type="math_number">
+                        <field name="NUM">1023</field>
+                      </shadow>
+                      <block type="variables_get" id="C^yJ~0T-SHby%Hmlna@H">
+                        <field name="VAR">i</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_sleep_ms" id="JSOgK5TA/*V1Ry,/`)@e">
+                        <field name="ms_us">ms</field>
+                        <value name="duration">
+                          <shadow type="math_number">
+                            <field name="NUM">10</field>
+                          </shadow>
+                          <block type="variables_get" id="WlLPI2jbsPs-JtGiU8%F">
+                            <field name="VAR">delay</field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="controls_for" id="K91zg]!TiNU0j!k(BC2.">
+                    <field name="VAR">i</field>
+                    <value name="FROM">
+                      <shadow type="math_number" id=":D_aUf7G#z?0:!m,j5dz">
+                        <field name="NUM">1023</field>
+                      </shadow>
+                    </value>
+                    <value name="TO">
+                      <shadow type="math_number" id="oo|G`w?uo)~|Q~[?EIxU">
+                        <field name="NUM">0</field>
+                      </shadow>
+                    </value>
+                    <value name="BY">
+                      <shadow type="math_number" id=":Z%:o#|x}+{bUpWL~PWx">
+                        <field name="NUM">1</field>
+                      </shadow>
+                    </value>
+                    <statement name="DO">
+                      <block type="mpython_set_analog" id="*Tp9O_M{ir]U0VJoIBb~">
+                        <value name="allPin">
+                          <shadow type="set_analog" id="N3obk$PTXYx*P5,B%j2;">
+                            <field name="set_analog">0</field>
+                          </shadow>
+                        </value>
+                        <value name="num">
+                          <shadow type="math_number">
+                            <field name="NUM">1023</field>
+                          </shadow>
+                          <block type="variables_get" id="g}bKfjW`p~s.ww/`6dc^">
+                            <field name="VAR">i</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="mpython_sleep_ms" id="d2KJ7IL}cvkbD6+K[!#_">
+                            <field name="ms_us">ms</field>
+                            <value name="duration">
+                              <shadow type="math_number">
+                                <field name="NUM">2</field>
+                              </shadow>
+                              <block type="variables_get" id="{6wBIj^aRRM=`/c)jCL{">
+                                <field name="VAR">delay</field>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

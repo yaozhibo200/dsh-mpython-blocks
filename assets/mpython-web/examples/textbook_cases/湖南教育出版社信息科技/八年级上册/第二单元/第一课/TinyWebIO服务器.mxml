@@ -1,0 +1,51 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="7tFj1!$o.8_~o8BM|Sdt" x="-637" y="-287">
+    <next>
+      <block type="mpython3_init_wifi" id="Ay|bmiM@tO~+B/E/Cjf1">
+        <field name="ssid">盛思科教</field>
+        <field name="password">labplus2024</field>
+        <next>
+          <block type="controls_if" id="?TB*s$NGO!Wa|wRtLy65">
+            <value name="IF0">
+              <block type="mpython_wifi_isconnected" id="6x2ZZ8oVyMw]O*h_(u$g"></block>
+            </value>
+            <statement name="DO0">
+              <block type="mpython_display_fill" id="5aDu?npaLLMoB8k#O=Q3">
+                <field name="display_fill">fill(0)</field>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="#Jcf$QK:lA8-{P#C/|(N">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="Hroh{[3s~i2[87ar`lnI">
+                        <field name="mpython_4_lines">1</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="6itnhphhXTWRgYRLoEIb">
+                        <field name="TEXT">Hello, world!</field>
+                      </shadow>
+                      <block type="mpython_WiFi_config" id="m0H=@NSJHULr.eMTlEN{">
+                        <field name="WiFi_config">0</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="Z.Bu,%e$]Z1!?Ig6Gi%T">
+                        <next>
+                          <block type="mpython_tinywebio_start" id="aH29L_X3A1wZtJVAcUbJ">
+                            <field name="tinywebio_mode">0</field>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,147 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="mpython_main" id="YSl?Y#I5d=x+Ty`ZdBDn" x="180" y="-39">
+    <next>
+      <block type="microbit_music_set_tempo" id=":$71-%@HAlTj=]|Ssh{e">
+        <value name="ticks">
+          <shadow type="math_number" id="`.1Ry4:+9lQI6yPt;@zH">
+            <field name="NUM">4</field>
+          </shadow>
+        </value>
+        <value name="bpm">
+          <shadow type="math_number" id="nj/@42dx-3}NMzH*wOeP">
+            <field name="NUM">120</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_repeat_forever" id="l%4lfIT;YX6NA*L~bN.*">
+            <statement name="DO">
+              <block type="controls_if" id="pC0CW2`lb}o30+H*7F}4">
+                <mutation elseif="5"></mutation>
+                <value name="IF0">
+                  <block type="mpython_touchPad_value" id="%{f{[y*K=~=72#b6S#LP">
+                    <field name="touchPad">P</field>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="mpython_music_tone_tempo" id="*[w0nJC;k;|=kq.I}M(}">
+                    <value name="musical_note">
+                      <shadow type="mpython_music_musical_note" id=".HMUpVOC*Z}HS}/-lhlk">
+                        <field name="musical_note">C4</field>
+                        <field name="music_tick">2</field>
+                      </shadow>
+                    </value>
+                    <value name="pin">
+                      <shadow type="mpython_music_pin_p6" id="JBAc?_q:y7X*k[:e(-Ln">
+                        <field name="music_pin">6</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <value name="IF1">
+                  <block type="mpython_touchPad_value" id="kbWOroyER~fQh^XRAD((">
+                    <field name="touchPad">Y</field>
+                  </block>
+                </value>
+                <statement name="DO1">
+                  <block type="mpython_music_tone_tempo" id="=!^SZN_G$t|=~d;_kL:7">
+                    <value name="musical_note">
+                      <shadow type="mpython_music_musical_note" id=":bAO;:BHM1S/AiMai=b}">
+                        <field name="musical_note">D4</field>
+                        <field name="music_tick">2</field>
+                      </shadow>
+                    </value>
+                    <value name="pin">
+                      <shadow type="mpython_music_pin_p6" id="B(D5T#7?f0Tc0yrQi6MY">
+                        <field name="music_pin">6</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <value name="IF2">
+                  <block type="mpython_touchPad_value" id=":Ak!fO;CMUf%kZ1S-ZVy">
+                    <field name="touchPad">T</field>
+                  </block>
+                </value>
+                <statement name="DO2">
+                  <block type="mpython_music_tone_tempo" id="QX|(`8KokW@IE+3@{0kv">
+                    <value name="musical_note">
+                      <shadow type="mpython_music_musical_note" id="v|fq.1s[-WM68|D+(Wos">
+                        <field name="musical_note">E4</field>
+                        <field name="music_tick">2</field>
+                      </shadow>
+                    </value>
+                    <value name="pin">
+                      <shadow type="mpython_music_pin_p6" id="#eF|?;T`9!K=Pm^ZAS!S">
+                        <field name="music_pin">6</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <value name="IF3">
+                  <block type="mpython_touchPad_value" id="WK3A^Bss%Dwab,Jm=})8">
+                    <field name="touchPad">H</field>
+                  </block>
+                </value>
+                <statement name="DO3">
+                  <block type="mpython_music_tone_tempo" id="r68Q*FgnJb]ep6hG0ig4">
+                    <value name="musical_note">
+                      <shadow type="mpython_music_musical_note" id="VU[K8c4xr_Ej,[no{ASG">
+                        <field name="musical_note">F4</field>
+                        <field name="music_tick">2</field>
+                      </shadow>
+                    </value>
+                    <value name="pin">
+                      <shadow type="mpython_music_pin_p6" id="XD=%.8mT4SjTwg_tFbrT">
+                        <field name="music_pin">6</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <value name="IF4">
+                  <block type="mpython_touchPad_value" id="rUGBv{a?n4vMt8+0-./x">
+                    <field name="touchPad">O</field>
+                  </block>
+                </value>
+                <statement name="DO4">
+                  <block type="mpython_music_tone_tempo" id="NG)ekj/,@LjssRgbG,Bc">
+                    <value name="musical_note">
+                      <shadow type="mpython_music_musical_note" id="6n-m4r=Ih@idj/mPBbte">
+                        <field name="musical_note">G4</field>
+                        <field name="music_tick">2</field>
+                      </shadow>
+                    </value>
+                    <value name="pin">
+                      <shadow type="mpython_music_pin_p6" id="8MAg)zD1To3LGulsk5nm">
+                        <field name="music_pin">6</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+                <value name="IF5">
+                  <block type="mpython_touchPad_value" id=",_QE=]z[m9%lf_NKZ;C4">
+                    <field name="touchPad">N</field>
+                  </block>
+                </value>
+                <statement name="DO5">
+                  <block type="mpython_music_tone_tempo" id="OR}OOW=QIC7-|aNfy-jK">
+                    <value name="musical_note">
+                      <shadow type="mpython_music_musical_note" id="[3p5rD2Ag[lB*g/%qh0/">
+                        <field name="musical_note">A4</field>
+                        <field name="music_tick">2</field>
+                      </shadow>
+                    </value>
+                    <value name="pin">
+                      <shadow type="mpython_music_pin_p6" id="tKeyO[~pWAj+j`.I{eQ(">
+                        <field name="music_pin">6</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </statement>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

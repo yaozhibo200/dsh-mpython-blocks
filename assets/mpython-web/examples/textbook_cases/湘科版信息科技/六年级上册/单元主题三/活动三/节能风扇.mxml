@@ -1,0 +1,142 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="l)1(Xc7cgZ=`qBWzaOv`">wendu</variable>
+  </variables>
+  <block type="hunan_mpython_main" id="v=m8OAEt5F3khKSTe}G/" x="-687" y="-637">
+    <next>
+      <block type="hunan_loop" id="vHa4B#$q.W#d$LQM(kNu">
+        <statement name="DO">
+          <block type="hunan_if" id=")ILGayE(RO{rYsuLYM$8">
+            <value name="IF0">
+              <block type="hunan_mpython_button_pressed" id="s.U=^PU}j6]:Y7CJ(P3i">
+                <field name="button">a</field>
+                <field name="action">PRESSED</field>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="hunan_ledon_m1m2_Forward_mPython" id="Zfs.E8q2*inYMYrx*Ypd">
+                <field name="left_right_interface">M1</field>
+                <field name="status">CLOCKWISE</field>
+                <value name="on">
+                  <shadow type="math_number" id="MMe5v|%8kzfW`b%-=75P">
+                    <field name="NUM">30</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="hunan_repeat_until" id="B`(|QU#1M|m-MWy#d:wq">
+                    <value name="BOOL">
+                      <block type="hunan_mpython_button_pressed" id="fQ|H7h#)*+eyH$qfM@dQ">
+                        <field name="button">b</field>
+                        <field name="action">PRESSED</field>
+                      </block>
+                    </value>
+                    <statement name="DO">
+                      <block type="variables_set" id="ewzX**9;8QYK|a3,Qkv@">
+                        <field name="VAR" id="l)1(Xc7cgZ=`qBWzaOv`">wendu</field>
+                        <value name="VALUE">
+                          <block type="hunan_mpython_dh11_hum_tem" id="fMsj*oF]VGN_tXNKD)0Q">
+                            <field name="hum_tem">temperature</field>
+                            <value name="dh11_hum_tem_pin">
+                              <shadow type="dh11_hum_tem_pin" id="8X:@`-t!?KSFr]?K)PN9">
+                                <field name="dh11_hum_tem_pin">13</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="hunan_if" id=",i3@|0v-Mq*~pb)={p%9">
+                            <mutation else="1"></mutation>
+                            <value name="IF0">
+                              <block type="hunan_logic_compare" id="(Kv]{B2r0kXKCZ%wDi(;">
+                                <field name="OP">LT</field>
+                                <value name="A">
+                                  <shadow type="math_number" id="8F5dx#_^_f_@wzw]tvAy">
+                                    <field name="NUM">1</field>
+                                  </shadow>
+                                  <block type="variables_get" id="_T#vD3br]4DyVamE57X1">
+                                    <field name="VAR" id="l)1(Xc7cgZ=`qBWzaOv`">wendu</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <shadow type="math_number" id="9I1W@R+c3ob+KjSn,f?g">
+                                    <field name="NUM">31</field>
+                                  </shadow>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="hunan_ledon_m1m2_Forward_mPython" id="f{jWR;||m#i_llmGWL_H">
+                                <field name="left_right_interface">M1</field>
+                                <field name="status">CLOCKWISE</field>
+                                <value name="on">
+                                  <shadow type="math_number" id="r2OOcQ_z{usAdE0)DS$(">
+                                    <field name="NUM">60</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_display_DispChar_5lines" id="K}qA4q}V-k]JivzGa]i!">
+                                    <value name="message">
+                                      <shadow type="text" id="rvTN:K2R7}wzs{yD:,(#">
+                                        <field name="TEXT">一档</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="hunan_mpython_4_lines" id="wLZr}FzsFh5itrmx[=OM">
+                                        <field name="line">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <statement name="ELSE">
+                              <block type="hunan_ledon_m1m2_Forward_mPython" id="EP:*y?OjL%y}@pg8:ufu">
+                                <field name="left_right_interface">M1</field>
+                                <field name="status">CLOCKWISE</field>
+                                <value name="on">
+                                  <shadow type="math_number" id="SWs/e)7R8ii$1ww?,}*L">
+                                    <field name="NUM">100</field>
+                                  </shadow>
+                                </value>
+                                <next>
+                                  <block type="hunan_mpython_display_DispChar_5lines" id="=,}aJa9#aIL`ya)]=8-8">
+                                    <value name="message">
+                                      <shadow type="text" id="zP7W%o7}vn=^UL!WNd!d">
+                                        <field name="TEXT">二挡</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="DispChar_5lines">
+                                      <shadow type="hunan_mpython_4_lines" id="t|C_~|#bmOQBsN*-9FOa">
+                                        <field name="line">1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="hunan_ledon_m1m2_Forward_mPython" id="04AbA6We6ITcz~RehZvX">
+                        <field name="left_right_interface">M1</field>
+                        <field name="status">CLOCKWISE</field>
+                        <value name="on">
+                          <shadow type="math_number" id="U1w}9Sm#0aA4v/EZ}WO2">
+                            <field name="NUM">0</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

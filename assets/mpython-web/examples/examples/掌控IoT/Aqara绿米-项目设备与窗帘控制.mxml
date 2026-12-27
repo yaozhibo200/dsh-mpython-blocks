@@ -1,0 +1,98 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython_main" id="aqara_demo_main" x="40" y="40">
+    <comment pinned="false" h="150" w="430">使用前请先在平台为项目创建编程控制密钥，并确认掌控板固件和平台接口已启用。填写 Wi-Fi、项目密钥，并从平台窗帘设备卡片复制设备编号填入积木。连接 Wi-Fi 后请先同步 UTC 网络时间。按 A 查询窗帘状态，按 B 发送打开命令并查询命令状态。真实密钥不要分享此工程。</comment>
+    <next>
+      <block type="mpython_init_wifi" id="aqara_demo_wifi">
+        <value name="ssid">
+          <shadow type="text" id="aqara_demo_ssid"><field name="TEXT"></field></shadow>
+        </value>
+        <value name="password">
+          <shadow type="text" id="aqara_demo_wifi_password"><field name="TEXT"></field></shadow>
+        </value>
+        <next>
+          <block type="aqara_project_init" id="aqara_demo_init">
+            <value name="KEY">
+              <shadow type="text" id="aqara_demo_key"><field name="TEXT"></field></shadow>
+            </value>
+            <next>
+              <block type="text_print" id="aqara_demo_list_print">
+                <value name="TEXT">
+                  <block type="aqara_project_devices" id="aqara_demo_devices"></block>
+                </value>
+                <next>
+                  <block type="controls_repeat_forever" id="aqara_demo_loop">
+                    <statement name="DO">
+                      <block type="controls_if" id="aqara_demo_if_a">
+                        <value name="IF0">
+                          <block type="mpython2_button_was_pressed" id="aqara_demo_button_a">
+                            <field name="BUTTON">a</field>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="text_print" id="aqara_demo_state_print">
+                            <value name="TEXT">
+                              <block type="aqara_project_state" id="aqara_demo_state">
+                                <value name="ENDPOINT">
+                                  <shadow type="text" id="aqara_demo_state_endpoint"><field name="TEXT">DEVICE_CODE</field></shadow>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="controls_if" id="aqara_demo_if_b">
+                            <value name="IF0">
+                              <block type="mpython2_button_was_pressed" id="aqara_demo_button_b">
+                                <field name="BUTTON">b</field>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="aqara_project_command" id="aqara_demo_open">
+                                <field name="ACTION">open</field>
+                                <value name="ENDPOINT">
+                                  <shadow type="text" id="aqara_demo_command_endpoint"><field name="TEXT">DEVICE_CODE</field></shadow>
+                                </value>
+                                <next>
+                                  <block type="mpython_sleep_ms" id="aqara_demo_wait">
+                                    <field name="ms_us">s</field>
+                                    <value name="duration">
+                                      <shadow type="math_number" id="aqara_demo_wait_seconds"><field name="NUM">1</field></shadow>
+                                    </value>
+                                    <next>
+                                      <block type="text_print" id="aqara_demo_status_print">
+                                        <value name="TEXT">
+                                          <block type="aqara_project_command_status" id="aqara_demo_command_status">
+                                            <value name="COMMAND_ID">
+                                              <block type="aqara_project_last_command_id" id="aqara_demo_last_command_id"></block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="mpython_sleep_ms" id="aqara_demo_loop_wait">
+                                <field name="ms_us">s</field>
+                                <value name="duration">
+                                  <shadow type="math_number" id="aqara_demo_loop_wait_seconds"><field name="NUM">0.1</field></shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,112 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="mpython3_init_wifi" id="ur6O_Ao/f@%=!HP2hID9" x="37" y="-337">
+    <field name="ssid">盛思科教</field>
+    <field name="password">labplus2024</field>
+    <next>
+      <block type="mpython_siot_connect" id="+usj#04AHkphzXM*od_E">
+        <value name="CLIENT_ID">
+          <shadow type="text" id="Z]Lfn$yDbSK^P3tW5,Ga">
+            <field name="TEXT">zkb</field>
+          </shadow>
+        </value>
+        <value name="SERVER">
+          <shadow type="text" id="i=2Px5Uy8R~49ux`y5wo">
+            <field name="TEXT">192.168.1.151</field>
+          </shadow>
+        </value>
+        <value name="IOT_USER">
+          <shadow type="text" id="ZD7*QKhlUBuO`Y(y@l@X">
+            <field name="TEXT">siot</field>
+          </shadow>
+        </value>
+        <value name="IOT_PWD">
+          <shadow type="text" id="{a,$UN_YH@ae|O9#4H_v">
+            <field name="TEXT">zhangkong</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mpython_siot_subscribe" id="3X-{H:mJNO2z5_(W:Zl:">
+            <mutation xmlns="http://www.w3.org/1999/xhtml" items="1"></mutation>
+            <value name="ADD0">
+              <block type="text" id="CFJ_2snvHUre0WvwB8Uz">
+                <field name="TEXT">zk/001</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_siot_receive_from" id="U4SAf.9;gRbM/9P0W}F|" x="37" y="-87">
+    <field name="TOPIC">zk/001</field>
+    <next>
+      <block type="text_print" id="|sa/wAXiZ5+fG11s$GN)">
+        <value name="TEXT">
+          <block type="mpython_siot_message" id="|WQycijf5i!l_80@D8D#"></block>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="@2q]l+Jqv/$gHH274(s9">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="8GzI|G{g|QrMG?5COlY[">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="V$I+G]YlSpgh/,1/!7y~">
+                    <field name="mpython_4_lines">1</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="mpython_siot_message" id="ssoUR?qwrj#9NzMg-L|."></block>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="r9VE#zcTfi?1`HG|N_2u"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="Qf6OP54g2c:)8(Jn3xBp" x="38" y="163">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_siot_publish_to" id="[4qM_izIj{d@J/(#uVXA">
+        <value name="MESSAGE">
+          <shadow type="text" id="F,.3hQfPj6Ef0yCU-8+E">
+            <field name="TEXT">A</field>
+          </shadow>
+        </value>
+        <value name="TOPIC">
+          <shadow type="text" id="*[zvu^*e-]/|}+akx1[f">
+            <field name="TEXT">zk/001</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="^,fQL$rZ{EaC@}Rq#w~x" x="463" y="163">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_siot_publish_to" id="h^^jPNc!FT?kAUf@f:My">
+        <value name="MESSAGE">
+          <shadow type="text" id="M2MSS5g$KGi?+uoT|e8^">
+            <field name="TEXT">B</field>
+          </shadow>
+        </value>
+        <value name="TOPIC">
+          <shadow type="text" id="L:2xGy*oW7t8[C3(s~~E">
+            <field name="TEXT">zk/001</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+</xml>
