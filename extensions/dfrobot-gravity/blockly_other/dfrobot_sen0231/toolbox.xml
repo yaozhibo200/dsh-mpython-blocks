@@ -1,7 +1,0 @@
-<category name="甲醛传感器（DAC 模式）（SEN0231）" colour="#0087BD">
-    <block type="dfr_sen0231_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0231_value"></block>
-    <block type="dfr_sen0231_raw"></block>
-</category>

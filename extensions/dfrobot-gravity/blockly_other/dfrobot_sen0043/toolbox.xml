@@ -1,7 +1,0 @@
-<category name="TEMT6000 模拟环境光传感器（SEN0043）" colour="#0087BD">
-    <block type="dfr_sen0043_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0043_value"></block>
-    <block type="dfr_sen0043_raw"></block>
-</category>

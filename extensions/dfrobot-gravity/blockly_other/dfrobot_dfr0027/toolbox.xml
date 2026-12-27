@@ -1,6 +1,0 @@
-<category name="数字震动传感器（DFR0027）" colour="#0087BD">
-    <block type="dfr_dfr0027_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_dfr0027_state"></block>
-</category>

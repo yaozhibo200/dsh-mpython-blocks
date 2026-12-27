@@ -1,8 +1,0 @@
-<category name="URM06-UART 大功率超声波测距模块（SEN0150）" colour="#0087BD">
-    <block type="dfr_sen0150_update">
-      <field name="TX">16</field>
-      <field name="RX">15</field>
-    </block>
-    <block type="dfr_sen0150_distance"></block>
-    <block type="dfr_sen0150_valid"></block>
-</category>

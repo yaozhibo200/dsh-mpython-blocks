@@ -1,9 +1,0 @@
-<category name="8421 Encoder - Horizontal（水平版 16 档编码开关）（DFR0722）" colour="#0087BD">
-    <block type="dfr_dfr0722_update">
-      <field name="P8">8</field>
-      <field name="P4">9</field>
-      <field name="P2">10</field>
-      <field name="P1">11</field>
-    </block>
-    <block type="dfr_dfr0722_code"></block>
-</category>

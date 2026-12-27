@@ -1,7 +1,0 @@
-<category name="模拟声音传感器（DFR0034）" colour="#0087BD">
-    <block type="dfr_dfr0034_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_dfr0034_value"></block>
-    <block type="dfr_dfr0034_raw"></block>
-</category>

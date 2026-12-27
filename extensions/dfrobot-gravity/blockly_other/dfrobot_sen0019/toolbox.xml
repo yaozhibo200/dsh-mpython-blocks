@@ -1,6 +1,0 @@
-<category name="红外数字避障传感器（SEN0019）" colour="#0087BD">
-    <block type="dfr_sen0019_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_sen0019_state"></block>
-</category>

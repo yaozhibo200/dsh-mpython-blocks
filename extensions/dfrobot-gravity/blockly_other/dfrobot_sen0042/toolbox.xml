@@ -1,6 +1,0 @@
-<category name="数字防跌落传感器（SEN0042）" colour="#0087BD">
-    <block type="dfr_sen0042_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_sen0042_state"></block>
-</category>

@@ -1,7 +1,0 @@
-<category name="高精度 DHT22 温湿度传感器（SEN0137）" colour="#0087BD">
-    <block type="dfr_sen0137_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_sen0137_temperature"></block>
-    <block type="dfr_sen0137_humidity"></block>
-</category>

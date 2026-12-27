@@ -1,7 +1,0 @@
-<category name="Analog ORP Meter 模拟 ORP 计（SEN0165）" colour="#0087BD">
-    <block type="dfr_sen0165_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0165_value"></block>
-    <block type="dfr_sen0165_raw"></block>
-</category>

@@ -2,7 +2,7 @@
   "name": "dsh-mpython-blocks",
   "version": "3.5.0",
   "type": "module",
-  "description": "mPython graphical-block authoring studio for DeepSeek Harness: read, edit and validate real .mxml projects step by step, watch before/after snapshots in the process panel, and open finished projects in mPython. Includes 110 DFRobot independent extensions.",
+  "description": "mPython graphical-block authoring studio for DeepSeek Harness: read, edit and validate real .mxml projects step by step, watch before/after snapshots in the process panel, and open finished projects in mPython.",
   "license": "MIT",
   "exports": {
     ".": "./index.js",
@@ -20,9 +20,7 @@
     "scripts",
     "tests",
     "README.md",
-    "docs",
     "examples",
-    "extensions",
     "LICENSE",
     "THIRD-PARTY-NOTICES.md",
     "licenses",
@@ -58,8 +56,7 @@
     "dsh-plugin",
     "mpython",
     "blockly",
-    "micropython",
-    "dfrobot"
+    "micropython"
   ],
   "author": "yaozhibo200",
   "repository": {

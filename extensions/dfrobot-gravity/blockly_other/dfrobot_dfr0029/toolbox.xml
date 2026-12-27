@@ -1,6 +1,0 @@
-<category name="数字大按钮模块 V2（DFR0029）" colour="#0087BD">
-    <block type="dfr_dfr0029_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_dfr0029_state"></block>
-</category>

@@ -1,9 +1,0 @@
-<category name="BME280 环境传感器（温度/湿度/气压）（SEN0236）" colour="#0087BD">
-    <block type="dfr_sen0236_update">
-      <field name="SCL">19</field>
-      <field name="SDA">20</field>
-    </block>
-    <block type="dfr_sen0236_temperature"></block>
-    <block type="dfr_sen0236_humidity"></block>
-    <block type="dfr_sen0236_pressure"></block>
-</category>

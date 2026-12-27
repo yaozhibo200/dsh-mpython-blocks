@@ -1,8 +1,0 @@
-<category name="SHT20 I2C 防水型温湿传感器（SEN0227）" colour="#0087BD">
-    <block type="dfr_sen0227_update">
-      <field name="SCL">19</field>
-      <field name="SDA">20</field>
-    </block>
-    <block type="dfr_sen0227_temperature"></block>
-    <block type="dfr_sen0227_humidity"></block>
-</category>

@@ -1,7 +1,0 @@
-<category name="Sharp GP2D120X 红外测距传感器（4–30cm）（SEN0143）" colour="#0087BD">
-    <block type="dfr_sen0143_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0143_value"></block>
-    <block type="dfr_sen0143_raw"></block>
-</category>

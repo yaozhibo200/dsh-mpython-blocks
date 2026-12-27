@@ -1,7 +1,0 @@
-<category name="浊度传感器（SEN0189）" colour="#0087BD">
-    <block type="dfr_sen0189_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0189_value"></block>
-    <block type="dfr_sen0189_raw"></block>
-</category>

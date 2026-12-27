@@ -1,7 +1,0 @@
-<category name="TMP100 数字温度传感器（Gadgeteer）（TOY0045）" colour="#0087BD">
-    <block type="dfr_toy0045_update">
-      <field name="SCL">19</field>
-      <field name="SDA">20</field>
-    </block>
-    <block type="dfr_toy0045_temperature"></block>
-</category>

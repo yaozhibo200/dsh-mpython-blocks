@@ -1,7 +1,0 @@
-<category name="TS01 红外线温度传感器（0–3V）（SEN0256）" colour="#0087BD">
-    <block type="dfr_sen0256_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0256_value"></block>
-    <block type="dfr_sen0256_raw"></block>
-</category>

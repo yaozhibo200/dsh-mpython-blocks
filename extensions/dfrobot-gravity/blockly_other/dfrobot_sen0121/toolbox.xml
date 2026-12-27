@@ -1,7 +1,0 @@
-<category name="水分传感器（SEN0121）" colour="#0087BD">
-    <block type="dfr_sen0121_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0121_value"></block>
-    <block type="dfr_sen0121_raw"></block>
-</category>

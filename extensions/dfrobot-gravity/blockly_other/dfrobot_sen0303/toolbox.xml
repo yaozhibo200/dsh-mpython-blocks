@@ -1,9 +1,0 @@
-<category name="VEML6075 紫外线传感器（SEN0303）" colour="#0087BD">
-    <block type="dfr_sen0303_update">
-      <field name="SCL">19</field>
-      <field name="SDA">20</field>
-    </block>
-    <block type="dfr_sen0303_uva"></block>
-    <block type="dfr_sen0303_uvb"></block>
-    <block type="dfr_sen0303_uvi"></block>
-</category>

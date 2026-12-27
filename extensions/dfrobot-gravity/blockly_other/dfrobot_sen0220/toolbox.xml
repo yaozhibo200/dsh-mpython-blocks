@@ -1,8 +1,0 @@
-<category name="红外二氧化碳传感器（0–50000ppm）（SEN0220）" colour="#0087BD">
-    <block type="dfr_sen0220_update">
-      <field name="TX">16</field>
-      <field name="RX">15</field>
-    </block>
-    <block type="dfr_sen0220_co2"></block>
-    <block type="dfr_sen0220_valid"></block>
-</category>

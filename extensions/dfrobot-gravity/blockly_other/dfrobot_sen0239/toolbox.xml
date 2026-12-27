@@ -1,6 +1,0 @@
-<category name="漫反射红外线光电开关（SEN0239）" colour="#0087BD">
-    <block type="dfr_sen0239_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_sen0239_state"></block>
-</category>

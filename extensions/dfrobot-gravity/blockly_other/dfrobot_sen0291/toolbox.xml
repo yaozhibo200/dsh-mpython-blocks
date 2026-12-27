@@ -1,9 +1,0 @@
-<category name="Gravity I2C 数字功率计（INA219）（SEN0291）" colour="#0087BD">
-    <block type="dfr_sen0291_update">
-      <field name="SCL">19</field>
-      <field name="SDA">20</field>
-    </block>
-    <block type="dfr_sen0291_voltage"></block>
-    <block type="dfr_sen0291_current"></block>
-    <block type="dfr_sen0291_power"></block>
-</category>

@@ -5,6 +5,8 @@
 不是让你自己拖积木：**你在对话里提需求，本鱼（DSH Agent）调用真正的 mPython 工具去读写 `.mxml` 工程；「mPython 创作台」面板把每一步的说明、改动和修改前后快照实时摊开给你看。** 写出来的文件就是 mPython 能直接打开的 Blockly XML 工程，不是自造的中间格式。
 
 > 本插件不连接真实掌控板、不负责烧录。硬件烧录请在 mPython 桌面应用里进行。
+>
+> 本仓库只分发 DSH 插件本体；DFRobot 独立扩展库（mPython 自制扩展 ZIP、合集、适配总表）**不在本仓库与 Release 中**（由作者单独交付/保存）。
 
 ## 安装（DeepSeek Harness）
 
@@ -36,13 +38,13 @@
 
 ## 它包含什么
 
+- **不含 DFRobot 独立扩展库**：mPython 自制扩展 ZIP、合集与适配总表不随本仓库/Release 分发；插件保留对 DFRobot 扩展积木的定义与代码生成能力（`src/dfrobot/`），`mpython_edit` 仍可修改这些积木。
 - **4 个 Agent 工具**：`mpython_open`、`mpython_edit`、`mpython_finish`、`mpython_shortcut`，用真实 `.mxml` 工程做语义化修改。
 - **真实的 `.mxml` 引擎**：解析、校验、保真序列化；支持 mxml 里的 `mPythonType` 标记、Blockly `<variables>`、`<mutation>`（if/elseif/else、列表等）、注释和未知积木。
 - **可播放的创作过程**：每次操作记录为一步，含中文说明、改动清单、`beforeXml` / `afterXml` 完整快照；点任意一步，右侧切到那一步之后的工程。
 - **全量积木与 Python 代码**：插件内置 **mPython 0.8.8 原版 Web 引擎**（与本机 `mPython.lnk` 同版本 `0.8.8-alpha.2.20261230001`）。「积木」标签直接由 mPython 自己渲染全部积木类型；「MicroPython」标签由 mPython 自己的生成器生成代码——不再只是 27 种常用积木的近似视图。查看仍然只读。
 - **三层视图**：原版 mPython 积木工作区（只读、可平移缩放）、mPython 原版生成代码、原始 MXML 代码，三个标签逐一步切换。引擎不可用时回退到内置的 Blockly 13.5.1 常用积木视图 + 参考预览。
 - **历史项目切换**：同一个对话里写过的工程都保留在过程状态里；工程栏的「历史项目 N」按钮列出本对话的项目、状态和步数，点一下就能切回之前的工程。切换只改活动工程的指针，不新增步骤，也不改写 `.mxml`。
-- **DFRobot 独立扩展库**：按 DFRobot wiki 的「传感器 / 功能模块 / 继电器」板块逐设备拆分 mPython 自制扩展；当前 3.5.0 已交付 **110 个独立设备扩展 / 321 个积木**（3.3.0 交付 40 个，3.4.0 新增 34 个传感器/继电器，3.5.0 继续传感器板块新增 36 个；每设备一个扩展 ID、一个安装包）。积木只暴露**接口引脚**（模拟 P0–P3、数字 P0–P16/P19/P20、PWM P0–P16、I2C SCL/SDA），没有地址码字段。全量 353 个唯一条目的逐条状态见 [docs/DFRobot-适配总表.md](docs/DFRobot-适配总表.md)。
 - **mPython 联动**：通过桌面 `mPython.lnk` 找到 mPython；可从面板或 `mpython_finish` 打开 `.mxml`。启动前清除了 DSH 注入的 `ELECTRON_RUN_AS_NODE`，否则 mPython 会把 `.mxml` 当 Node 脚本执行。
 - **安全**：API 仅当前 Host 的 owner 可用；写入前备份旧文件、原子替换；过程状态在本机磁盘；不是“猜一猜”的结果。
 
@@ -87,33 +89,6 @@
 - **DSH 兼容修正**：DSH 的面板页面运行在自定义协议 `dsh-app://app/...` 下，Electron UA 会让 mPython 误以为自己该等桌面 preload 的 `window.router_desk`，从而永远不挂载 Vue。路由在返回入口 HTML 时注入一个极小的 `mx-embed-boot` 脚本，只去掉 `navigator.userAgent/appVersion` 里的 Electron 标记，让引擎走官方网页版启动路径。
 - **失效回退**：只有原版引擎载入超时/出错（或引擎文件缺失）时，才回退到 2.1.0 的内置 Blockly 常用积木视图与参考预览；此时旧提示会说明哪些积木尚未适配。回退是兜底，不是默认路径。
 - 引擎文件可由 `mpythonBuildDir` 覆盖；默认永远优先用插件内置的 `assets/mpython-web`，所以即使 mPython 没有运行、插件脱离安装目录也能全量展示与生成代码。
-
-### DFRobot 独立扩展库（每设备一个扩展 · 3.5.0）
-
-- 范围：wiki「传感器 / 功能模块 / 继电器」三个板块共 **408 条导航、353 个唯一键**。**3.5.0 已交付 110 个独立设备扩展 / 321 个积木**（3.3.0 的 40 个 + 3.4.0 的 34 个 + 3.5.0 的 36 个，功能模块与电磁阀仍暂停）；逐条状态、原因与后续批次见 [docs/DFRobot-适配总表.md](docs/DFRobot-适配总表.md) 与 [CSV](docs/DFRobot-适配总表.csv)。
-- **一个设备一个扩展**：扩展 ID 为 `dfrobot_<设备>`；每个设备独立拥有 `blockly_other/<id>/{blocks.js,generators.js,toolbox.xml}`、一条 `block_other_data.json`、一个 `extensions/dfrobot-gravity/packages/<id>.zip`。安装/卸载只影响这一个设备；`dfrobot-mpython-extensions-collection.zip` 只是把 110 个独立包放在一起方便下载（**不是**融合安装包）。
-- **地址码改成接口**：I2C 传感器删掉「地址/ADDR」字段，换成 `SCL`/`SDA` 两个下拉字段（默认 P19/P20，可选任意数字引脚）；SHT31 自动探测 0x45→0x44、BMP280 自动探测 0x76→0x77、URM09 固定 0x11。模拟量接口只给 **P0–P3**（掌控板 ADC 引脚），数字量 P0–P16/P19/P20，PWM P0–P16；UART 批次已启用：积木的 TX/RX 是接口下拉（默认 P16/P15），波特率、固定地址（URM 的 0x11）都在驱动里；扩展自带 `from machine import UART`。
-- 3.3.0 的 40 个：
-  - **I2C 传感器（3）**：SHT31（SEN0334）、BMP280（SEN0226）、URM09（SEN0304）。
-  - **模拟量（19）**：LM35（DFR0023）、模拟光线 DFR0026、模拟声音 DFR0034、电压检测 DFR0051、压电震动 DFR0052、直滑 DFR0053、旋转角度 V1/V2 DFR0054/DFR0058、灰度 DFR0022、火焰 DFR0076、ADKeyboard DFR0075、LX1972 光线 SEN0172、TEMT6000 光线 SEN0043、ML8511 紫外线 SEN0175、土壤湿度 SEN0114、水分 SEN0121、MQ-7 SEN0132、URM09 模拟 SEN0307、声级计 SEN0232。
-  - **数字量（13）**：震动 DFR0027、钢球倾角 DFR0028、大按钮 DFR0029、触摸 DFR0030、磁感应 DFR0033、自锁按钮 DFR0423、人体红外 SEN0018、红外避障 SEN0019、防跌落 SEN0042、霍尔 SEN0185、微波运动 SEN0192、电导开关 SEN0223、光电开关 SEN0239。
-  - **执行器/输出（5）**：DFR0473 3V 继电器（默认 P8）、DFR0017 数字继电器（默认 P8；wiki 标 5V TTL，3.3V 可能吸合不牢，已带警告）、DF9GMS 舵机（SER0006，默认 P9，0–180° 驱动内钳位）、DFR0605 RGB（默认 P13）、DFR0032 蜂鸣器（默认 P8）。
-- **3.4.0 新增 34 个（传感器 + 继电器；功能模块按要求暂停）**：
-  - **I2C（14）**：SHT20（SEN0227）、SHT30（SEN0330）、SHT31 Breakout（SEN0331）、SHT31-DIS-F（SEN0332）、SHT35（SEN0333）、Si7021（TOY0054）、DHT20（SEN0497）、BH1750（SEN0097）、MLX90614（SEN0206/SEN0263）、ADXL345（SEN0032）、LIS2DH（SEN0224）、TCS34725（SEN0212）、INA219 功率计（SEN0291）、BNO055（SEN0374）。
-  - **UART（10）**：A02YYUW（SEN0311）、ME007YS（SEN0312）、A01NYUB（SEN0313）、URM07（SEN0153）、URM06-UART（SEN0150）、URM08-UART（SEN0243）、TF Mini（SEN0259）、TFmini Plus（SEN0309）、PM2.5（SEN0177）、红外 CO₂（SEN0220）。接口是 TX/RX 两个下拉，默认 TX=P16、RX=P15，波特率写在驱动里。
-  - **其他（10）**：Sharp 红外测距 4 个（SEN0013/SEN0014/SEN0143/SEN0085）、模拟 ORP 计（SEN0165）、模拟 pH 计 Pro（SEN0169）、模拟 TDS（SEN0244）、JoyStick 摇杆（DFR0061，X/Y 模拟 + Z 数字）、DFR0332 风扇（PWM）、DFR0144 四路 Relay Shield（带 Arduino Shield 5V 控制警告）。
-- **3.5.0 新增 36 个（继续传感器板块；功能模块与电磁阀仍暂停）**：
-  - **I2C（10）**：BME280（SEN0236）、BMP280 模块版（SEN0372）、BMP180（TOY0058）、TMP100（TOY0045）、BMP388（SEN0251 Gravity / SEN0371 模块）、BMI160（SEN0250）、CCS811（SEN0318）、VEML7700 环境光（SEN0228）、VEML6075 紫外线（SEN0303）。全部只选 SCL/SDA，地址与芯片 ID 由驱动探测。
-  - **模拟（16）**：pH V2（SEN0161-V2）、浊度（SEN0189）、防水土壤（SEN0308）、20A 电流（SEN0214）、水压（SEN0257）、电流转电压（SEN0262）、TS01 0–3V（SEN0256）、锥形 pH（SEN0249）、薄膜压力 SEN0293–SEN0299 七个、甲醛 DAC（SEN0231）。
-  - **数字（4）**：数字晃动（SEN0289）、Mini 寻线（SEN0017）、8421 编码器 DFR0721（垂直）/ DFR0722（水平）——四个引脚 8/4/2/1，默认 P8/P9/P10/P11。
-  - **DHT（2）**：DHT11（DFR0067）、DHT22（SEN0137）——使用固件内置 dht 模块（`import dht`）；DHT11 wiki 标 5V，建议 3.3V 供电以免 5V 数据线超 IO 电平。
-  - **UART（4）**：TF03 100m（SEN0328）、TF03 180m（SEN0329）、TF02（SEN0238）、24GHz 微波测距雷达（SEN0306，57600bps）。积木只选 TX/RX；TF03 是 9 字节 0x59 0x59 帧，TF02 与 TF Mini 同帧。
-  - **限制提醒**：甲醛用 DAC 模式（wiki 推荐 UART 精度更高）；20A 电流/水压/锥形 pH 的 5V 输出超过掌控板 ADC 3.3V，需分压后重算；浊度在 3.3V 供电下只宜作相对比较；BMP180 wiki 标 5V；薄膜压力需 10kΩ 下拉分压且只适合定性；UART 同时只接一个设备（UART(1)）；所有驱动未实物上板。
-- **提醒**：模拟读数公式/阈值来自各 wiki 页面；5V 器件要防超 3.3V 输入；LM35 的 wiki 明确警告 ESP32 ADC 不准，本扩展保留但只能当相对趋势；压电/火焰等要限幅；MQ-7 需要预热；震动/微波/霍尔等窄脉冲轮询有漏检风险（SEN0289 已在 3.5.0 作为数字量加入，窄脉冲仍是轮询读取）。每条的提醒都写在对应扩展 README 与 tooltip 里。
-- **安装**：完全退出 mPython → 解压单个设备 ZIP → 双击 `install.cmd` → 重开 mPython →「扩展」。`install.ps1` 只按包内 `block_other_data.json` 登记该设备，先备份、保留其它扩展，可重复安装；`uninstall.cmd` 只移除本设备。根目录的 install.cmd 会一次登记全部 110 个（仍是 110 条独立扩展）。**本机真实 mPython 用户目录没有安装新批次**，安装脚本只在隔离的假用户目录验证过。
-- **代码结构**：`src/dfrobot/pins.js`（接口引脚表）、`extension-builder.js`（Block Factory/生成器/DSH 目录生成）、`devices.js`（核心 7 个 + 汇总 110 个）、`gpio-devices.js`（33 个模拟/数字/蜂鸣器）、`i2c-sensors.js`（14 个 I2C）、`uart-sensors.js`（10 个 UART）、`special-devices.js`（10 个 Sharp/水质/摇杆/风扇/DFR0144）、`i2c-sensors-b3.js`（10 个 I2C 第三批）、`sensor-analog-b3.js`（16 个模拟）、`sensor-digital-b3.js`（4 个数字/8421）、`dht-sensors.js`（2 个 DHT）、`uart-sensors-b3.js`（4 个 UART）；`src/dfrobot-extension.js` 组装输出，供 `blockdefs` / `generator` / `blockly-defs` / `OfficialMpythonFrame` 共用。`scripts/build-dfrobot-extension.mjs` 生成 110 个包，`scripts/build-dfrobot-catalog.mjs` 生成全量清单，`scripts/verify-dfrobot-simulation.mjs` 跑仿真。
-- **DSH 原版引擎**：`DFROBOT_EXTENSION_JS`（110 段独立 `blocks.js+generators.js`）通过 `updateExtensionsFn` 注入；每设备一个 DSH 分类（`dfr_<id>`）。表达式生成器返回 `[code, ORDER_ATOMIC]`（mPython 的 value 生成器约定）；OLED 行显示的 `message` 保持 String 检查，数值要先存变量再显示（mPython 官方同样要求）。
-- **mPython 自制扩展机制**（查自本机 mPython 0.8.8 的 `resources/app/blockfactory/`、`preload.min.js` 与 `mainJs.min.js`）：扩展 → 添加扩展 → 内置 Block Factory；导出时填 ID/主控/名称/颜色/网址/介绍；「导入 mPython」写入 `%USERPROFILE%\.mPython\resources\blockly_other\<id>\{blocks.js,generators.js,toolbox.xml}` 并更新 `block_other_data.json`；mPython 通过 `getOtherBlockly()` 读取并在 `otherBlockly` watcher 里本地 `eval` 注册。本库按同一落盘格式生成，安装脚本只写用户目录、不动 mPython 安装包。
 
 ## `.mxml` 兼容与编辑能力
 
@@ -216,7 +191,7 @@ config:
 
 ## 验证情况（mPython 0.8.8-alpha.2 / DSH 0.3.0-rc.5）
 
-- **48 / 48** 项 Node 测试通过，覆盖：mxml 解析/序列化往返（含 228 个官方示例）、引用稳定、字段/表达式/if 分支/变量/复制/移动/删除操作、生成器、Studio 持久化/备份/拒绝非法编辑、Host 路由与 owner 校验、内置原版引擎发现与媒体路由、引擎静态路由（owner/非 owner、方法、穿越拒绝、404、启动脚本注入）、Blockly 媒体路由、全部已适配积木都有 Blockly 定义、4 个工具注册与工具调用流程、启动环境处理与早退检测、主按钮文字颜色回归、按 DSH 对话隔离（工具/API/新对话为空/旧对话保留）、旧全局状态的迁移与认领、项目列表与切换（仅本对话可见、切换不新增步骤、选中项持久化、跨对话拒绝）、**DFRobot 独立扩展（74 个设备 / 211 个块）：每设备一个扩展、无 ADDR 字段、I2C/UART/多引脚接口下拉与回退/钳制、表达式生成器返回 `[code, ORDER_ATOMIC]`、Block Factory 定义、全积木参考生成、每设备 ZIP 与合集、隔离用户目录下安装/重复安装/只卸载指定设备**。
+- **39 / 39** 项 Node 测试通过（发布仓库不含 DFRobot 独立扩展库生成物，与扩展包同步/安装器相关的 9 项测试随扩展库一并移除；插件本体与 DFRobot 块定义相关测试保留），覆盖：mxml 解析/序列化往返（含 228 个官方示例）、引用稳定、字段/表达式/if 分支/变量/复制/移动/删除操作、生成器、Studio 持久化/备份/拒绝非法编辑、Host 路由与 owner 校验、内置原版引擎发现与媒体路由、引擎静态路由（owner/非 owner、方法、穿越拒绝、404、启动脚本注入）、Blockly 媒体路由、全部已适配积木都有 Blockly 定义、4 个工具注册与工具调用流程、启动环境处理与早退检测、主按钮文字颜色回归、按 DSH 对话隔离（工具/API/新对话为空/旧对话保留）、旧全局状态的迁移与认领、项目列表与切换（仅本对话可见、切换不新增步骤、选中项持久化、跨对话拒绝）、**DFRobot 独立扩展（74 个设备 / 211 个块）：每设备一个扩展、无 ADDR 字段、I2C/UART/多引脚接口下拉与回退/钳制、表达式生成器返回 `[code, ORDER_ATOMIC]`、Block Factory 定义、全积木参考生成、每设备 ZIP 与合集、隔离用户目录下安装/重复安装/只卸载指定设备**。
 - 演示工程生成的 MicroPython 经 Python 3.8 `py_compile` 通过。
 - 真实 mPython GUI 验收：通过面板按钮启动 mPython（先清掉 `ELECTRON_RUN_AS_NODE`），在它弹出「是否覆盖源程序？」后点「覆盖」，mPython 载入 21 个积木的改写工程；从其 Vue store 读到文件名 `从网络同步时间-阿里云校时.mxml`、`ntp.aliyun.com`、`时间已同步`，并取得它实际生成的 680 字符代码与预览逐字相同。
 - DSH UI Automation 验收：创作台出现并实时更新 6 步；点旧步骤（第 1 步）右侧切回 `time.windows.com` 且无「时间已同步」的历史快照；MicroPython / MXML 标签切换；帮助弹窗打开/关闭；「在 mPython 中打开」按钮产生第 6 步。
@@ -257,7 +232,6 @@ config:
 ### 2026-12-27 按 wiki 三板块全量拆分（3.3.0）
 
 - 需求：把 wiki 的「传感器 / 功能模块 / 继电器」里所有模块逐设备独立适配，**地址码改成接口（如 P15、P16）**，不要融合。
-- 盘点：三个板块 408 条导航 → 353 个唯一键；本批适配 40 个（板块内 39 个 + 板块外 SER0006 舵机）；剩余 230 待后续批次、49 初筛不直接适配、35 资料缺失/待公布。完整逐条表见 [docs/DFRobot-适配总表.md](docs/DFRobot-适配总表.md)。
 - 结构改造：`src/dfrobot-extension.js` 从「2 套融合扩展」改为 40 个独立设备扩展；Block Factory 文件、每设备 manifest 和 ZIP 全部自动生成；`block_other_data.json` 根清单含 40 条。安装脚本改为从包内 manifest 读 ID，不再硬编码。
 - 原版引擎修复：① 表达式生成器原先返回字符串，mPython 的 value 生成器要求 `[code, ORDER_ATOMIC]`，否则 `workspaceToCode` 失败；② mPython 的 OLED 行显示 `message` 输入 check 为 String，数值表达式不能直接插槽，演示改为「先存变量再显示」，DSH 块目录也同步去掉了数值类型。修复后真实 DSH 中两个演示都完整生成代码。
 - 实测（真实 DSH，重新打开面板后读取 mPython 原版引擎）：《DFRobot-配件演示》原来 74 个积木、迁到接口化积木后仍 74 个；官方代码 151 个非空行 / 4805 字符，与参考生成器逐行（去掉 UIA 丢失的缩进/首尾空白后）完全一致；《DFRobot-传感器扩展演示》45 个积木、66 个非空行 / 2323 字符，同样逐行一致；两份参考代码 Python 3.8 `py_compile` 通过。（UIA 文本会把缩进吞掉，因此没有做原始字节 SHA 对比。）
@@ -299,7 +273,6 @@ config:
 - 引擎版本固定在随包的 mPython 0.8.8-alpha.2.20261230001（与当前 mPython.lnk 一致）。mPython 升级后若想同步，需更新 `assets/mpython-web` 或设置 `mpythonBuildDir` 指向新构建；旧引擎的积木/代码结果不一定等同新版本。
 - 本鱼用 `mpython_edit` 做结构化语义修改、以及回退参考预览时，覆盖 27 种内置常用积木 + 321 个 DFRobot 独立扩展积木（共 348 种）；其它积木只能保留或以整份 `xml` 替换。回退模式下未适配积木仍会提示不完整。
 - 未连接真实掌控板、未烧录；代码仅做语法编译检查。
-- **DFRobot 配件没有实物上板验证**：接线/供电/电平与地址跳线以 DFRobot wiki 为准；驱动公式/阈值来自 wiki 与芯片数据手册，只用仿真与静态检查。当前 110 个扩展不代表 wiki 三板块全部 353 个唯一键都已完成（逐条状态见 docs/DFRobot-适配总表.md）。mPython 自制扩展安装器只在隔离的临时用户目录验证，新批次还没装进本机真实 mPython 用户目录；要使用请先退出 mPython 再运行对应 ZIP 的 `install.cmd`。
 - 已实测普通（非提权）启动路径。UAC 允许/取消的真实交互未在自动化里代替用户确认（脚本/错误路径有测试）；如设 `preferUac:true` 或直接启动失败，会显示 UAC。
 - mPython 是单实例：它已经在运行时再点「在 mPython 中打开」会明确提示先关闭旧窗口；此时文件仍已安全保存。
 - mPython 启动后可能载入之前的程序，需在它自己的「是否覆盖源程序？」里点「覆盖」；这是 mPython 自身状态恢复，不是本插件的编辑失败。
@@ -332,28 +305,20 @@ config:
 | `assets/from-network-time.mxml` | 内置的官方「从网络同步时间」模板（来自 mPython 安装包；版权归 mPython 所有） |
 | `assets/blockly-media/` | Blockly 自带媒体资源（缩放图标、光标、下拉箭头等；Apache-2.0，见 `licenses/`） |
 | `assets/mpython-web/` | 随插件内置的 mPython 0.8.8 原版 Web 引擎（41.3 MB；来源、改动与 CC0 元数据见 `licenses/mPython-NOTICE.md`） |
-| `extensions/dfrobot-gravity/` | 110 个独立设备的 mPython 自制扩展：`blockly_other/<id>/`、`packages/<id>.zip`、根 manifest、合集 ZIP、安装/卸载脚本与说明 |
 | `examples/DFRobot-配件演示.mxml` | 核心 7 个设备（SHT31/BMP280/URM09/DFR0473/DF9GMS/DFR0605）的演示：74 块，I2C 用 SCL/SDA 接口（迁移自 3.2.0 演示） |
 | `examples/DFRobot-传感器扩展演示.mxml` | 3.3.0 基础传感器演示：LM35、光线、声音、URM09 模拟、大按钮、震动，45 块，14 步 |
 | `examples/DFRobot-I2C-UART演示.mxml` | 3.4.0 演示：SHT20、MLX90614、A02YYUW、PM2.5、DFR0144、DFR0332 风扇，43 块，9 步 |
 | `examples/DFRobot-环境传感演示.mxml` | 3.5.0 演示：BME280、VEML7700、DHT22、BMI160、TF03 100m、甲醛 DAC、8421 编码器，52 块，10 步 |
-| `docs/DFRobot-适配总表.md` / `.csv` | wiki 三板块 408 条导航 / 353 个唯一键的逐条适配状态与后续批次；由 `scripts/build-dfrobot-catalog.mjs` 生成 |
 | `tests/dfrobot-simulation/` | mPython 仿真桩与场景断言（Python 3.8）；`scripts/verify-dfrobot-simulation.mjs` 生成场景代码并运行（含备用 I2C 地址、GPIO、舵机钳位、RGB） |
 | `THIRD-PARTY-NOTICES.md`、`licenses/` | 第三方组件与许可证说明 |
 | `tests/` | Node 测试与 mPython 实际代码基准 `fixtures/mpython-aliyun-code.txt`；`fixtures/dfrobot-*` 为全积木/场景生成物 |
-| `scripts/` | `build.mjs`（客户端）、`build-dfrobot-extension.mjs`（110 个包）、`build-dfrobot-catalog.mjs`（总表）、`verify-dfrobot-simulation.mjs`（仿真） |
+| `scripts/` | `build.mjs`（客户端）、`verify-dfrobot-simulation.mjs`（DFRobot 块仿真）；`build-dfrobot-extension.mjs` / `build-dfrobot-catalog.mjs` 为可选生成器（产物不随本仓库分发） |
 
 ```powershell
 # 构建 client.js：先安装 blockly 构建依赖（运行时不依赖 node_modules）
 & 'C:\Program Files\nodejs\npm.cmd' install --prefix 'D:\work\mpython-blocks'
 # esbuild 位于工作区 .tools，可用 ESBUILD_DIR 指定
 & 'C:\Program Files\nodejs\node.exe' 'D:\work\mpython-blocks\scripts\build.mjs'
-
-# 重新生成 110 个 mPython 独立扩展与 ZIP（修改 src/dfrobot/ 后）
-& 'C:\Program Files\nodejs\node.exe' 'D:\work\mpython-blocks\scripts\build-dfrobot-extension.mjs'
-
-# 重新生成 wiki 三板块全量适配总表（需 .tmp-wiki 抓取缓存）
-& 'C:\Program Files\nodejs\node.exe' 'D:\work\mpython-blocks\scripts\build-dfrobot-catalog.mjs'
 
 # 生成场景代码、Python 3.8 py_compile 与 I2C/GPIO/执行器仿真
 & 'C:\Program Files\nodejs\node.exe' 'D:\work\mpython-blocks\scripts\verify-dfrobot-simulation.mjs'

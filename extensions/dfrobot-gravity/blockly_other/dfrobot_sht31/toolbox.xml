@@ -1,8 +1,0 @@
-<category name="Gravity SHT31 数字温湿度传感器（SEN0334）" colour="#0087BD">
-    <block type="dfr_sht31_update">
-      <field name="SCL">19</field>
-      <field name="SDA">20</field>
-    </block>
-    <block type="dfr_sht31_temperature"></block>
-    <block type="dfr_sht31_humidity"></block>
-</category>

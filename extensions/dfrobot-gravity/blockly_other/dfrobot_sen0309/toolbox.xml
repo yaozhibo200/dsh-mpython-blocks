@@ -1,9 +1,0 @@
-<category name="TFmini Plus 激光测距传感器（12m）（SEN0309）" colour="#0087BD">
-    <block type="dfr_sen0309_update">
-      <field name="TX">16</field>
-      <field name="RX">15</field>
-    </block>
-    <block type="dfr_sen0309_distance"></block>
-    <block type="dfr_sen0309_strength"></block>
-    <block type="dfr_sen0309_valid"></block>
-</category>

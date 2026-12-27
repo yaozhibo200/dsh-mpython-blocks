@@ -1,7 +1,0 @@
-<category name="URM09 模拟超声波传感器（SEN0307）" colour="#0087BD">
-    <block type="dfr_sen0307_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0307_value"></block>
-    <block type="dfr_sen0307_raw"></block>
-</category>

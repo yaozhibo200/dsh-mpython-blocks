@@ -1,7 +1,0 @@
-<category name="DHT11 数字温湿度传感器 V2（DFR0067）" colour="#0087BD">
-    <block type="dfr_dfr0067_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_dfr0067_temperature"></block>
-    <block type="dfr_dfr0067_humidity"></block>
-</category>

@@ -1,9 +1,0 @@
-<category name="TF Mini LiDAR ToF 激光测距（12m）（SEN0259）" colour="#0087BD">
-    <block type="dfr_sen0259_update">
-      <field name="TX">16</field>
-      <field name="RX">15</field>
-    </block>
-    <block type="dfr_sen0259_distance"></block>
-    <block type="dfr_sen0259_strength"></block>
-    <block type="dfr_sen0259_valid"></block>
-</category>

@@ -1,7 +1,0 @@
-<category name="火焰传感器（模拟）（DFR0076）" colour="#0087BD">
-    <block type="dfr_dfr0076_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_dfr0076_value"></block>
-    <block type="dfr_dfr0076_raw"></block>
-</category>

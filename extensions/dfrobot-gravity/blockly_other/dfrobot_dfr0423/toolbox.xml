@@ -1,6 +1,0 @@
-<category name="自锁按钮模块（DFR0423）" colour="#0087BD">
-    <block type="dfr_dfr0423_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_dfr0423_state"></block>
-</category>

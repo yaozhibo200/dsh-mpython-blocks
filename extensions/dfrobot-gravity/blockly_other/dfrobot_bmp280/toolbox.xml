@@ -1,8 +1,0 @@
-<category name="Gravity I2C BMP280 气压温度传感器（SEN0226）" colour="#0087BD">
-    <block type="dfr_bmp280_update">
-      <field name="SCL">19</field>
-      <field name="SDA">20</field>
-    </block>
-    <block type="dfr_bmp280_temperature"></block>
-    <block type="dfr_bmp280_pressure"></block>
-</category>

@@ -1,7 +1,0 @@
-<category name="模拟锥形 pH 计（SEN0249）" colour="#0087BD">
-    <block type="dfr_sen0249_update">
-      <field name="PIN">0</field>
-    </block>
-    <block type="dfr_sen0249_value"></block>
-    <block type="dfr_sen0249_raw"></block>
-</category>

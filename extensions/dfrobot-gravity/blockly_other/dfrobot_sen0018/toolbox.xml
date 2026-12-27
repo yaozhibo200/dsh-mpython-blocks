@@ -1,6 +1,0 @@
-<category name="数字人体红外热释电运动传感器（SEN0018）" colour="#0087BD">
-    <block type="dfr_sen0018_update">
-      <field name="PIN">8</field>
-    </block>
-    <block type="dfr_sen0018_state"></block>
-</category>

@@ -1,8 +1,0 @@
-<category name="SHT30 温湿度传感器（Breakout）（SEN0330）" colour="#0087BD">
-    <block type="dfr_sen0330_update">
-      <field name="SCL">19</field>
-      <field name="SDA">20</field>
-    </block>
-    <block type="dfr_sen0330_temperature"></block>
-    <block type="dfr_sen0330_humidity"></block>
-</category>
