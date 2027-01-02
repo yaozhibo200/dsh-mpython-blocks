@@ -9,6 +9,7 @@ import {
 } from './blockdefs.js'
 import {
   cloneProgram, locateBlock, walkBlocks, fieldOf, findBlock, countBlocks,
+  sanitizeXmlChars,
 } from './mxml.js'
 import {
   addStatement, deleteStatement, duplicateStatement, moveStatement, defaultTarget,
@@ -300,6 +301,9 @@ function applyField(program, blockId, fieldName, rawValue) {
   if (!block) throw refError('要修改的积木已不存在。')
   if (rawValue === undefined || rawValue === null) throw new Error(`字段 ${fieldName} 缺少 value。`)
   const value = String(rawValue)
+  if (sanitizeXmlChars(value) !== value) {
+    throw new Error(`字段 ${fieldName} 包含 XML 不允许的字符（控制字符或孤立代理项），无法写入 .mxml。`)
+  }
   const def = BLOCK_DEFS[block.type]
   const fieldDef = def?.fields?.[fieldName]
   const exists = (block.fields ?? []).some(field => field.name === fieldName)

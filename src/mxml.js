@@ -42,8 +42,27 @@ export function decodeXmlEntities(text) {
   })
 }
 
+/**
+ * XML 1.0 cannot represent most C0 control characters, lone surrogates or
+ * U+FFFE/U+FFFF, even as character references.  Replace them with U+FFFD so a
+ * generated .mxml file always stays well-formed for mPython/Blockly.
+ */
+export function sanitizeXmlChars(value) {
+  const text = String(value ?? '')
+  let out = ''
+  for (const char of text) {
+    const code = char.codePointAt(0)
+    const allowed = code === 0x9 || code === 0xa || code === 0xd
+      || (code >= 0x20 && code <= 0xd7ff)
+      || (code >= 0xe000 && code <= 0xfffd)
+      || (code >= 0x10000 && code <= 0x10ffff)
+    out += allowed ? char : '\uFFFD'
+  }
+  return out
+}
+
 export function escapeXmlText(value) {
-  return String(value ?? '')
+  return sanitizeXmlChars(value)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -53,7 +72,7 @@ export function escapeXmlText(value) {
 }
 
 export function escapeXmlAttr(value) {
-  return String(value ?? '')
+  return sanitizeXmlChars(value)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -482,7 +501,9 @@ function attrText(pairs) {
 
 function inlineGeneric(node) {
   if (node.kind === 'text') return escapeXmlText(node.text)
-  if (node.kind === 'comment') return `<!--${String(node.text).replace(/--/g, '- -')}-->`
+  if (node.kind === 'comment') {
+    return `<!--${sanitizeXmlChars(node.text).replace(/--/g, '- -').replace(/-$/, '- ')}-->`
+  }
   const inner = (node.children ?? []).map(inlineGeneric).join('')
   return `<${node.tag}${attrText(Object.entries(node.attrs ?? {}))}>${inner}</${node.tag}>`
 }

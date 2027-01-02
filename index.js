@@ -23,7 +23,7 @@ import { MPYTHON_WEB_ROUTE } from './mpython-web.js'
 export const name = 'mpython-blocks'
 
 /** Host services this plugin needs. */
-export const inject = ['webServer', 'tools']
+export const inject = ['webServer', 'tools', 'sessions']
 
 const MAX_BODY_BYTES = 64 * 1024
 const BLOCKLY_MEDIA_ROUTE = '/mpython-blocks/blockly-media'

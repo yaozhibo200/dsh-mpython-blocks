@@ -15,7 +15,9 @@ function selectMainSessionId(list) {
     const seen = new Set()
     while (current && (current.origin === 'subagent' || current.origin === 'side') && current.parentId && !seen.has(current.id)) {
       seen.add(current.id)
-      current = list.byId[current.parentId]
+      const parent = list?.byId?.[current.parentId]
+      if (!parent) break
+      current = parent
     }
     return current?.id ?? null
   } catch {

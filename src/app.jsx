@@ -246,8 +246,17 @@ export function MpythonStudioPage({ sessionId = null }) {
   const timelineRef = useRef(null)
   const projectMenuRef = useRef(null)
 
-  async function refreshState() {
-    if (pollingRef.current) return null
+  async function refreshState({ force = false } = {}) {
+    if (pollingRef.current) {
+      if (!force) return null
+      // A mutation just finished while the periodic read was in flight.
+      // Wait for it to settle, then read again instead of dropping the refresh.
+      const started = Date.now()
+      while (pollingRef.current && Date.now() - started < 5000) {
+        await new Promise(resolve => window.setTimeout(resolve, 30))
+      }
+      if (pollingRef.current) return null
+    }
     pollingRef.current = true
     try {
       const data = await callApi({
@@ -380,7 +389,7 @@ export function MpythonStudioPage({ sessionId = null }) {
       } else {
         showToast('error', result?.message || '没能打开 mPython；成品仍然安全保存着。')
       }
-      await refreshState()
+      await refreshState({ force: true })
     } catch (error) {
       showToast('error', error instanceof Error ? error.message : String(error))
     } finally {
@@ -408,7 +417,7 @@ export function MpythonStudioPage({ sessionId = null }) {
     try {
       const data = await callApi({ op: 'studio.select', projectId, sessionId })
       if (data?.result?.ok === false) throw new Error(data.result.message || '切换项目失败。')
-      await refreshState()
+      await refreshState({ force: true })
     } catch (error) {
       showToast('error', error instanceof Error ? error.message : String(error))
     } finally {
@@ -421,7 +430,10 @@ export function MpythonStudioPage({ sessionId = null }) {
     let label = ''
     if (tab === 'code') { text = displayCode; label = officialEngineOn ? 'mPython 原版 MicroPython' : 'MicroPython 预览' }
     else if (tab === 'xml') { text = snapshotXml; label = 'MXML 源码' }
-    if (!text) return
+    if (!text) {
+      showToast('info', tab === 'code' ? '还没有可复制的代码（原版引擎可能还在生成，或这个工程没有语句）。' : '还没有可复制的 XML。')
+      return
+    }
     const ok = await copyTextToClipboard(text)
     if (ok) showToast('success', `${label}已复制。`)
     else showToast('error', '复制失败，请在内容区里手动选择再复制。')
@@ -450,6 +462,7 @@ export function MpythonStudioPage({ sessionId = null }) {
     ? `mPython.lnk → ${runtime.exe || runtime.shortcutTarget || '（目标未解析）'}`
     : `mPython：${runtime?.exe || '（未找到）'}`
   const paths = payload?.paths
+  const copyAvailable = tab === 'code' ? Boolean(displayCode.trim()) : tab === 'xml' ? Boolean(snapshotXml.trim()) : false
 
   if (!payload) {
     return (
@@ -464,7 +477,7 @@ export function MpythonStudioPage({ sessionId = null }) {
             </div>
           </div>
         </header>
-        <ConnectingState error={loadError} onRetry={() => { refreshState() }} />
+        <ConnectingState error={loadError} onRetry={() => { refreshState({ force: true }) }} />
         {helpOpen ? <HelpModal paths={paths} runtime={runtime} onClose={() => setHelpOpen(false)} /> : null}
       </div>
     )
@@ -706,7 +719,7 @@ export function MpythonStudioPage({ sessionId = null }) {
                     </span>
                   ) : null}
                   {tab !== 'blocks' && snapshotXml ? (
-                    <button type="button" className="mx-copy-btn" onClick={handleCopy}>
+                    <button type="button" className="mx-copy-btn" onClick={handleCopy} disabled={!copyAvailable} title={copyAvailable ? undefined : '当前还没有可复制的内容'}>
                       <Icon name="copy" size={13} /><span>{tab === 'code' ? '复制代码' : '复制 XML'}</span>
                     </button>
                   ) : null}

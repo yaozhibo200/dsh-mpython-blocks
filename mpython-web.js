@@ -34,9 +34,9 @@ function hasAppScript(buildDir) {
 /**
  * Resolve the mPython Web build.
  *
- * `config.mpythonBuildDir` wins when set; otherwise the build beside the
- * resolved `mPython.exe` is used.  Returns `{ available, dir, version }` and
- * never throws for a missing/corrupt install.
+ * `config.mpythonBuildDir` wins when set; otherwise the bundled build is used,
+ * then the build beside the resolved `mPython.exe`.  Returns
+ * `{ available, dir, version }` and never throws for a missing/corrupt install.
  */
 export function resolveMpythonWebBuild(mpythonInfo = {}, config = {}) {
   const candidates = []

@@ -51,6 +51,7 @@ const GUIDANCE = [
   '流程：mpython_open（打开已有工程，或 create:true + template 新建；从返回的积木目录里取 ref）→ mpython_edit（用 ops 做语义修改；每次写一句中文 note 说明这一步；不要暴露内部思考）→ 全部完成后 mpython_finish（summary 写给用户看；用户明确要打开 mPython 时再 open_in_mpython:true）。',
   '能语义修改时不要用通用文件工具直接覆盖 .mxml，也尽量别整份 xml 替换，否则用户看不到逐步过程。用户要看当前进度或你要刷新积木目录时，调用不带参数的 mpython_open（只读，不产生步骤）。',
   '每一步只写用户值得看的说明：比如“把 Wi-Fi 名称改为家里网络”“把 NTP 服务器改成 ntp.aliyun.com”“新增一行显示当前时间”。',
+  '在 Agent Teams / 子代理里调用这些工具时，记录会归到所在对话（根会话）的创作台；主代理和子代理共用同一套工程与步骤，请先 mpython_open 确认当前工程再改动。',
 ].join('\n')
 
 /* ── parameter schemas ───────────────────────────────────────────────── */
@@ -120,12 +121,11 @@ const SHORTCUT_PARAMETERS = {
   type: 'object',
   additionalProperties: false,
   properties: {
-    action: { type: 'string', enum: ['inspect', 'create'], description: 'inspect 查看 mPython.lnk 指向；create 为当前工程创建 .lnk。' },
+    action: { type: 'string', enum: ['inspect', 'create'], description: 'inspect 查看 mPython.lnk 指向（默认）；create 为当前工程创建 .lnk。' },
     shortcut_path: { type: 'string', description: 'create 时的快捷方式路径。相对路径按桌面目录解析；默认桌面\\工程名.lnk。' },
     overwrite: { type: 'boolean', description: '快捷方式已存在时是否覆盖；默认 false。' },
     note: { type: 'string', description: '给用户看的短说明。' },
   },
-  required: ['action'],
 }
 
 /* ── helpers ─────────────────────────────────────────────────────────── */
@@ -183,13 +183,16 @@ function editText(value) {
 }
 
 function finishText(value) {
-  const { project, summaryText, launch } = value
+  const { project, summaryText, launch, diskDiffers } = value
   const lines = [
     `《${project.title}》编写完成。`,
     summaryText || `工程已保存：${project.path}`,
     `文件：${project.path}`,
     `状态：已完成 · 共记录 ${project.stepCount} 步`,
   ]
+  if (diskDiffers) {
+    lines.push('', '注意：磁盘上的文件与创作台当前快照不一致（可能在外部被修改过）。本鱼没有覆盖外部修改；请确认以哪一份为准，必要时重新用 mpython_open 读取磁盘版本。')
+  }
   if (launch) {
     lines.push('', launch.ok
       ? `已交给 mPython 打开：${launch.note || '已启动 mPython'}`
@@ -206,7 +209,7 @@ function shortcutText(value) {
       `mPython.lnk：${m.shortcutPath || '（未配置）'}${m.shortcutExists ? '' : '（不存在）'}`,
       `解析目标：${m.shortcutTarget || '（未解析到）'}`,
       `实际可执行文件：${m.exe || '（未找到）'}${m.exeExists ? '' : '（不存在）'}`,
-      `来源：${m.via === 'shortcut' ? 'mPython.lnk' : m.via === 'config' ? '配置的 mpythonExe' : '无'}`,
+      `来源：${m.via === 'shortcut' ? 'mPython.lnk' : m.via === 'config' ? '配置的 mpythonExe' : m.via === 'auto' ? '自动发现' : '无'}`,
     ].join('\n')
   }
   return `快捷方式已创建：${value.shortcutPath}\n目标程序：${value.targetExe}\n将打开：${value.projectPath}`
@@ -214,10 +217,42 @@ function shortcutText(value) {
 
 /* ── registration ────────────────────────────────────────────────────── */
 
+/**
+ * The studio belongs to the conversation the user is looking at.  In Agent
+ * Teams / subagent runs the tool executes under a child Session, while the
+ * panel (and the Lead) live in the root conversation.  Walk the durable
+ * parentSession lineage while the Session is a subagent or side conversation
+ * so every teammate writes into the same studio bucket the panel displays.
+ * Ordinary forks and rewind children keep their own bucket.
+ */
+function rootSessionId(session, ctx) {
+  let current = session
+  const seen = new Set()
+  while (current && !seen.has(current.id)) {
+    seen.add(current.id)
+    const header = current.header ?? {}
+    if (header.origin !== 'subagent' && header.origin !== 'side') break
+    const parentId = header.parentSession
+    if (!parentId) break
+    let parent
+    try {
+      parent = ctx?.sessions?.get?.(parentId)
+        ?? ctx?.sessions?.list?.().find(candidate => candidate.id === parentId)
+    } catch {
+      parent = undefined
+    }
+    if (!parent) break
+    current = parent
+  }
+  return current?.id
+}
+
 /** Session id carried by the owning agent's ToolRunContext (undefined outside an agent). */
-function sessionIdOf(exec) {
+export function sessionIdOf(exec, ctx) {
   try {
-    return exec?.agent?.session?.id ?? exec?.agent?.sessionId ?? exec?.sessionId ?? undefined
+    const session = exec?.agent?.session
+    if (session) return rootSessionId(session, ctx) ?? session.id
+    return exec?.agent?.sessionId ?? exec?.sessionId ?? undefined
   } catch {
     return undefined
   }
@@ -243,7 +278,7 @@ export function registerAuthoringTools(ctx, studio) {
       ensureBoolean(args.create, 'create')
       ensureBoolean(args.overwrite, 'overwrite')
       if (args.template !== undefined && !['blank', 'sync_time'].includes(args.template)) throw new Error('template 只能是 "blank" 或 "sync_time"。')
-      return studio.open(args, { sessionId: sessionIdOf(exec) })
+      return studio.open(args, { sessionId: sessionIdOf(exec, ctx) })
     },
   }))
 
@@ -264,7 +299,7 @@ export function registerAuthoringTools(ctx, studio) {
       if (args.ops !== undefined && !Array.isArray(args.ops)) throw new Error('ops 应该是操作数组。')
       if (args.xml !== undefined) ensureString(args.xml, 'xml', { max: 2 * 1024 * 1024 })
       if (args.ops === undefined && args.xml === undefined) throw new Error('需要提供 ops 或 xml。')
-      return studio.edit(args, { sessionId: sessionIdOf(exec) })
+      return studio.edit(args, { sessionId: sessionIdOf(exec, ctx) })
     },
   }))
 
@@ -284,7 +319,7 @@ export function registerAuthoringTools(ctx, studio) {
       ensureString(args.summary, 'summary', { max: 2500 })
       ensureString(args.note, 'note', { max: 600 })
       ensureBoolean(args.open_in_mpython, 'open_in_mpython')
-      return studio.finish(args, { sessionId: sessionIdOf(exec) })
+      return studio.finish(args, { sessionId: sessionIdOf(exec, ctx) })
     },
   }))
 
@@ -301,11 +336,12 @@ export function registerAuthoringTools(ctx, studio) {
     },
     async execute(rawArgs, exec) {
       const args = objectArgs(rawArgs, 'mpython_shortcut')
-      if (!['inspect', 'create'].includes(args.action)) throw new Error('action 只能是 "inspect" 或 "create"。')
+      const action = args.action ?? 'inspect'
+      if (!['inspect', 'create'].includes(action)) throw new Error('action 只能是 "inspect" 或 "create"。')
       ensureString(args.shortcut_path, 'shortcut_path', { max: 500 })
       ensureString(args.note, 'note', { max: 600 })
       ensureBoolean(args.overwrite, 'overwrite')
-      return studio.shortcut(args, { sessionId: sessionIdOf(exec) })
+      return studio.shortcut({ ...args, action }, { sessionId: sessionIdOf(exec, ctx) })
     },
   }))
 

@@ -25515,6 +25515,8 @@ var styles_default = `/* \u2500\u2500 mPython \u521B\u4F5C\u53F0 \u2500\u2500\u2
   cursor: pointer;
 }
 .mx-copy-btn:hover { background: color-mix(in srgb, var(--dsw-alias-label-primary) 6%, transparent); color: var(--dsw-alias-label-primary); }
+.mx-copy-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.mx-copy-btn:disabled:hover { background: transparent; color: var(--dsw-alias-label-secondary); }
 
 .mx-page button:focus-visible,
 .mx-page [tabindex]:focus-visible {
@@ -30834,7 +30836,7 @@ function pythonName(raw) {
   return value;
 }
 function quotePython(value) {
-  let text = String(value ?? "").replace(/\\/g, "\\\\").replace(/\n/g, "\\\n");
+  let text = String(value ?? "").replace(/\\/g, "\\\\").replace(/\r/g, "\\r").replace(/\n/g, "\\n").replace(/\t/g, "\\t");
   let quote = "'";
   if (text.includes("'")) {
     if (!text.includes('"')) quote = '"';
@@ -31004,6 +31006,7 @@ ${this.bodyOrPass(block, "DO", depth)}`;
       counter = `count${suffix}`;
       suffix += 1;
     }
+    this.usedNames.add(counter);
     return `${"    ".repeat(depth)}for ${counter} in range(${times}):
 ${this.bodyOrPass(block, "DO", depth)}`;
   },
@@ -33627,7 +33630,8 @@ function BlocklyTreeView({ snapshotXml, program }) {
 
 // src/OfficialMpythonFrame.jsx
 var import_react4 = __toESM(require("react"), 1);
-var READY_TIMEOUT_MS = 3e4;
+var READY_TIMEOUT_MS = 12e3;
+var LOAD_TIMEOUT_MS = 4e3;
 var APPLY_POLL_MS = 60;
 var APPLY_MAX_POLLS = 55;
 var READY_POLL_MS = 120;
@@ -33713,6 +33717,7 @@ function OfficialMpythonFrame({ entryUrl, snapshotXml, title, visible, onResult,
     if (appliedRef.current.xml === xml) return;
     const { win, store } = found;
     const request = ++appliedRef.current.request;
+    const previousXml = appliedRef.current.xml;
     appliedRef.current.xml = xml;
     prepareEmbed(win);
     if (!extensionsRef.current.loaded) {
@@ -33726,10 +33731,34 @@ function OfficialMpythonFrame({ entryUrl, snapshotXml, title, visible, onResult,
       } catch {
       }
     }
+    const expectedTitle = `${fileTitle || "mPython \u5FEB\u7167"} \xB7 #${request}`;
     try {
-      store.commit("loadXMLCode", { title: fileTitle || "mPython \u5FEB\u7167", xmlCode: xml, notClear: false });
+      store.commit("loadXMLCode", { title: expectedTitle, xmlCode: xml, notClear: false });
     } catch (error) {
-      if (appliedRef.current.request === request) fail(`mPython \u539F\u7248\u5F15\u64CE\u62D2\u7EDD\u8F7D\u5165\u8FD9\u4E2A\u5FEB\u7167\uFF1A${messageOf(error)}`);
+      if (appliedRef.current.request === request) {
+        appliedRef.current.xml = previousXml;
+        fail(`mPython \u539F\u7248\u5F15\u64CE\u62D2\u7EDD\u8F7D\u5165\u8FD9\u4E2A\u5FEB\u7167\uFF1A${messageOf(error)}`);
+      }
+      return;
+    }
+    let loaded = false;
+    for (let i = 0; i < Math.ceil(LOAD_TIMEOUT_MS / APPLY_POLL_MS); i += 1) {
+      await sleep(APPLY_POLL_MS);
+      if (appliedRef.current.request !== request || !readyRef.current) return;
+      try {
+        if (store.state.xmlFileName === expectedTitle) {
+          loaded = true;
+          break;
+        }
+      } catch {
+        break;
+      }
+    }
+    if (!loaded) {
+      if (appliedRef.current.request === request) {
+        appliedRef.current.xml = previousXml;
+        fail("mPython \u539F\u7248\u5F15\u64CE\u6CA1\u6709\u63A5\u53D7\u8FD9\u4E2A\u5FEB\u7167\uFF08\u53EF\u80FD\u542B\u4E0D\u652F\u6301\u7684\u79EF\u6728\u6216 XML \u7ED3\u6784\uFF09\u3002\u5DF2\u56DE\u9000\u5230\u5185\u7F6E\u5E38\u7528\u79EF\u6728\u89C6\u56FE\u4E0E\u53C2\u8003\u9884\u89C8\u3002");
+      }
       return;
     }
     let lastCode = null;
@@ -33812,13 +33841,32 @@ function OfficialMpythonFrame({ entryUrl, snapshotXml, title, visible, onResult,
       timer = window.setInterval(tryReady, READY_POLL_MS);
       tryReady();
     };
+    const onError2 = () => {
+      if (cancelled) return;
+      if (timer) window.clearInterval(timer);
+      timer = 0;
+      setPhase("error");
+      fail("mPython \u539F\u7248\u5F15\u64CE iframe \u65E0\u6CD5\u52A0\u8F7D\u3002");
+    };
     iframe.addEventListener("load", onLoad);
+    iframe.addEventListener("error", onError2);
+    if (typeof fetch === "function") {
+      fetch(entryUrl, { method: "HEAD", credentials: "same-origin" }).then((response) => {
+        if (cancelled || response.ok) return;
+        setPhase("error");
+        fail(`mPython \u539F\u7248\u5F15\u64CE\u5165\u53E3\u4E0D\u53EF\u7528\uFF08HTTP ${response.status}\uFF09\u3002`);
+      }).catch(() => {
+      });
+    }
     tryReady();
     if (!timer && !readyRef.current) timer = window.setInterval(tryReady, READY_POLL_MS);
     return () => {
       cancelled = true;
+      readyRef.current = false;
+      appliedRef.current.request += 1;
       if (timer) window.clearInterval(timer);
       iframe.removeEventListener("load", onLoad);
+      iframe.removeEventListener("error", onError2);
     };
   }, [entryUrl, applyCurrent, fail]);
   (0, import_react4.useEffect)(() => {
@@ -34025,8 +34073,15 @@ function MpythonStudioPage({ sessionId = null }) {
   const projectRef = (0, import_react5.useRef)(null);
   const timelineRef = (0, import_react5.useRef)(null);
   const projectMenuRef = (0, import_react5.useRef)(null);
-  async function refreshState() {
-    if (pollingRef.current) return null;
+  async function refreshState({ force = false } = {}) {
+    if (pollingRef.current) {
+      if (!force) return null;
+      const started = Date.now();
+      while (pollingRef.current && Date.now() - started < 5e3) {
+        await new Promise((resolve) => window.setTimeout(resolve, 30));
+      }
+      if (pollingRef.current) return null;
+    }
     pollingRef.current = true;
     try {
       const data = await callApi({
@@ -34152,7 +34207,7 @@ function MpythonStudioPage({ sessionId = null }) {
       } else {
         showToast("error", result?.message || "\u6CA1\u80FD\u6253\u5F00 mPython\uFF1B\u6210\u54C1\u4ECD\u7136\u5B89\u5168\u4FDD\u5B58\u7740\u3002");
       }
-      await refreshState();
+      await refreshState({ force: true });
     } catch (error) {
       showToast("error", error instanceof Error ? error.message : String(error));
     } finally {
@@ -34178,7 +34233,7 @@ function MpythonStudioPage({ sessionId = null }) {
     try {
       const data = await callApi({ op: "studio.select", projectId, sessionId });
       if (data?.result?.ok === false) throw new Error(data.result.message || "\u5207\u6362\u9879\u76EE\u5931\u8D25\u3002");
-      await refreshState();
+      await refreshState({ force: true });
     } catch (error) {
       showToast("error", error instanceof Error ? error.message : String(error));
     } finally {
@@ -34195,7 +34250,10 @@ function MpythonStudioPage({ sessionId = null }) {
       text = snapshotXml;
       label = "MXML \u6E90\u7801";
     }
-    if (!text) return;
+    if (!text) {
+      showToast("info", tab === "code" ? "\u8FD8\u6CA1\u6709\u53EF\u590D\u5236\u7684\u4EE3\u7801\uFF08\u539F\u7248\u5F15\u64CE\u53EF\u80FD\u8FD8\u5728\u751F\u6210\uFF0C\u6216\u8FD9\u4E2A\u5DE5\u7A0B\u6CA1\u6709\u8BED\u53E5\uFF09\u3002" : "\u8FD8\u6CA1\u6709\u53EF\u590D\u5236\u7684 XML\u3002");
+      return;
+    }
     const ok = await copyTextToClipboard(text);
     if (ok) showToast("success", `${label}\u5DF2\u590D\u5236\u3002`);
     else showToast("error", "\u590D\u5236\u5931\u8D25\uFF0C\u8BF7\u5728\u5185\u5BB9\u533A\u91CC\u624B\u52A8\u9009\u62E9\u518D\u590D\u5236\u3002");
@@ -34218,9 +34276,10 @@ function MpythonStudioPage({ sessionId = null }) {
   const runtime = payload?.mpython;
   const launcherText = runtime?.shortcutExists ? `mPython.lnk \u2192 ${runtime.exe || runtime.shortcutTarget || "\uFF08\u76EE\u6807\u672A\u89E3\u6790\uFF09"}` : `mPython\uFF1A${runtime?.exe || "\uFF08\u672A\u627E\u5230\uFF09"}`;
   const paths = payload?.paths;
+  const copyAvailable = tab === "code" ? Boolean(displayCode.trim()) : tab === "xml" ? Boolean(snapshotXml.trim()) : false;
   if (!payload) {
     return /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-page", role: "region", "aria-label": "mPython \u521B\u4F5C\u53F0" }, /* @__PURE__ */ import_react5.default.createElement("style", null, styles_default), /* @__PURE__ */ import_react5.default.createElement("header", { className: "mx-topbar" }, /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-brand" }, /* @__PURE__ */ import_react5.default.createElement(BlockMark, { size: 34, className: "mx-brand-mark" }), /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-brand-text" }, /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-brand-title-row" }, /* @__PURE__ */ import_react5.default.createElement("h1", null, "mPython \u521B\u4F5C\u53F0"), /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-badge" }, "MXML")), /* @__PURE__ */ import_react5.default.createElement("p", { className: "mx-brand-sub" }, "\u672C\u9C7C\u4EE3\u5199 \xB7 \u6BCF\u4E00\u6B65\u90FD\u770B\u5F97\u89C1")))), /* @__PURE__ */ import_react5.default.createElement(ConnectingState, { error: loadError, onRetry: () => {
-      refreshState();
+      refreshState({ force: true });
     } }), helpOpen ? /* @__PURE__ */ import_react5.default.createElement(HelpModal, { paths, runtime, onClose: () => setHelpOpen(false) }) : null);
   }
   return /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-page", role: "region", "aria-label": "mPython \u521B\u4F5C\u53F0\uFF1A\u672C\u9C7C\u7684\u7F16\u5199\u8FC7\u7A0B" }, /* @__PURE__ */ import_react5.default.createElement("style", null, styles_default), /* @__PURE__ */ import_react5.default.createElement("header", { className: "mx-topbar" }, /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-brand" }, /* @__PURE__ */ import_react5.default.createElement(BlockMark, { size: 34, className: "mx-brand-mark" }), /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-brand-text" }, /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-brand-title-row" }, /* @__PURE__ */ import_react5.default.createElement("h1", null, "mPython \u521B\u4F5C\u53F0"), /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-badge" }, "MXML"), /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-viewer-badge" }, "\u89C2\u666F\u53F0 \xB7 \u53EA\u8BFB")), /* @__PURE__ */ import_react5.default.createElement("p", { className: "mx-brand-sub" }, "\u672C\u9C7C\u4EE3\u5199 mPython \u5DE5\u7A0B \xB7 \u6BCF\u4E00\u6B65\u90FD\u770B\u5F97\u89C1"))), /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-topbar-right" }, /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-sync-pill", title: "\u521B\u4F5C\u53F0\u6BCF\u79D2\u81EA\u52A8\u540C\u6B65\u4E00\u6B21\u672C\u673A\u7684\u521B\u4F5C\u8BB0\u5F55" }, /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-sync-dot", "aria-hidden": "true" }), "\u8FC7\u7A0B\u76F4\u64AD"), /* @__PURE__ */ import_react5.default.createElement("button", { type: "button", className: "mx-iconbtn", "aria-label": "\u4F7F\u7528\u8BF4\u660E", title: "\u4F7F\u7528\u8BF4\u660E", onClick: () => setHelpOpen(true) }, /* @__PURE__ */ import_react5.default.createElement(Icon, { name: "help", size: 18 })))), loadError ? /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-connection-banner", role: "status" }, /* @__PURE__ */ import_react5.default.createElement(Icon, { name: "alert", size: 14 }), /* @__PURE__ */ import_react5.default.createElement("span", null, "\u4E0E\u521B\u4F5C\u53F0\u7684\u8FDE\u63A5\u6682\u65F6\u4E0D\u7A33\uFF1A", loadError, "\u3002\u9875\u9762\u4F1A\u81EA\u52A8\u91CD\u8BD5\u3002")) : null, !active ? /* @__PURE__ */ import_react5.default.createElement(EmptyState, null) : /* @__PURE__ */ import_react5.default.createElement(import_react5.default.Fragment, null, /* @__PURE__ */ import_react5.default.createElement("section", { className: "mx-project", "aria-label": "\u5F53\u524D\u5DE5\u7A0B" }, /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-project-main" }, /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-project-title-row" }, /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-file-glyph", "aria-hidden": "true" }, /* @__PURE__ */ import_react5.default.createElement(Icon, { name: "file", size: 15 })), /* @__PURE__ */ import_react5.default.createElement("h2", { className: "mx-project-title", title: active.path }, active.title), /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-status", "data-status": active.status === "done" ? "done" : "writing" }, /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-status-dot", "aria-hidden": "true" }), active.status === "done" ? "\u5DF2\u5B8C\u6210" : "\u672C\u9C7C\u6B63\u5728\u7F16\u5199")), /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-project-sub" }, /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-project-path", title: active.path }, active.path), /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-dot-sep", "aria-hidden": "true" }, "\xB7"), /* @__PURE__ */ import_react5.default.createElement("span", null, currentSummary?.activeBlockCount ?? "\u2014", " \u4E2A\u79EF\u6728"), /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-dot-sep", "aria-hidden": "true" }, "\xB7"), /* @__PURE__ */ import_react5.default.createElement("span", null, events.length, " \u6B65\u8BB0\u5F55")), /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-launch-hint", title: launcherText }, /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-launch-label" }, "\u542F\u52A8\u5668"), /* @__PURE__ */ import_react5.default.createElement("code", null, "mPython.lnk"), /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-launch-arrow", "aria-hidden": "true" }, "\u2192"), /* @__PURE__ */ import_react5.default.createElement("code", null, runtime?.exe || runtime?.shortcutTarget || "\uFF08\u672A\u627E\u5230 mPython\uFF09"))), /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-project-actions" }, /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-project-switcher", ref: projectMenuRef }, /* @__PURE__ */ import_react5.default.createElement(
@@ -34288,7 +34347,7 @@ function MpythonStudioPage({ sessionId = null }) {
     },
     /* @__PURE__ */ import_react5.default.createElement(Icon, { name: item.icon, size: 14 }),
     /* @__PURE__ */ import_react5.default.createElement("span", null, item.label)
-  ))), /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-viewbar-right" }, snapshotSummary ? /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-view-meta", title: officialEngineOn ? `\u7531 mPython \u539F\u7248\u5F15\u64CE\u63D0\u4F9B\uFF1A${mpythonWeb?.version || "mPython 0.8.8"}` : void 0 }, officialCurrent?.blockCount ?? snapshotSummary.activeBlockCount, " \u4E2A\u79EF\u6728", officialEngineOn ? " \xB7 mPython \u539F\u7248\u5F15\u64CE" : useBlockly ? " \xB7 Blockly \u53EA\u8BFB" : "") : null, tab !== "blocks" && snapshotXml ? /* @__PURE__ */ import_react5.default.createElement("button", { type: "button", className: "mx-copy-btn", onClick: handleCopy }, /* @__PURE__ */ import_react5.default.createElement(Icon, { name: "copy", size: 13 }), /* @__PURE__ */ import_react5.default.createElement("span", null, tab === "code" ? "\u590D\u5236\u4EE3\u7801" : "\u590D\u5236 XML")) : null)), /* @__PURE__ */ import_react5.default.createElement(
+  ))), /* @__PURE__ */ import_react5.default.createElement("div", { className: "mx-viewbar-right" }, snapshotSummary ? /* @__PURE__ */ import_react5.default.createElement("span", { className: "mx-view-meta", title: officialEngineOn ? `\u7531 mPython \u539F\u7248\u5F15\u64CE\u63D0\u4F9B\uFF1A${mpythonWeb?.version || "mPython 0.8.8"}` : void 0 }, officialCurrent?.blockCount ?? snapshotSummary.activeBlockCount, " \u4E2A\u79EF\u6728", officialEngineOn ? " \xB7 mPython \u539F\u7248\u5F15\u64CE" : useBlockly ? " \xB7 Blockly \u53EA\u8BFB" : "") : null, tab !== "blocks" && snapshotXml ? /* @__PURE__ */ import_react5.default.createElement("button", { type: "button", className: "mx-copy-btn", onClick: handleCopy, disabled: !copyAvailable, title: copyAvailable ? void 0 : "\u5F53\u524D\u8FD8\u6CA1\u6709\u53EF\u590D\u5236\u7684\u5185\u5BB9" }, /* @__PURE__ */ import_react5.default.createElement(Icon, { name: "copy", size: 13 }), /* @__PURE__ */ import_react5.default.createElement("span", null, tab === "code" ? "\u590D\u5236\u4EE3\u7801" : "\u590D\u5236 XML")) : null)), /* @__PURE__ */ import_react5.default.createElement(
     "div",
     {
       className: `mx-view-body${officialEngineOn && tab === "blocks" ? " mx-view-body-official" : ""}${useBlockly ? " mx-view-body-blockly" : ""}`,
@@ -34349,7 +34408,9 @@ function selectMainSessionId(list) {
     const seen = /* @__PURE__ */ new Set();
     while (current && (current.origin === "subagent" || current.origin === "side") && current.parentId && !seen.has(current.id)) {
       seen.add(current.id);
-      current = list.byId[current.parentId];
+      const parent = list?.byId?.[current.parentId];
+      if (!parent) break;
+      current = parent;
     }
     return current?.id ?? null;
   } catch {

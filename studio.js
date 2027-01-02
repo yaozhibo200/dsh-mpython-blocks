@@ -7,14 +7,14 @@
  * go through this object so the agent tools and the panel stay consistent.
  */
 
-import { existsSync, mkdirSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync, copyFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync, copyFileSync, realpathSync } from 'node:fs'
 import { basename, dirname, extname, isAbsolute, join, normalize, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { homedir } from 'node:os'
 import { newId, parseMxml, serializeProgram, blankProgram } from './src/mxml.js'
 import { refreshRefs, outlineProgram, summarizeProgram, fieldHints, applyOps, describeSnapshotChanges } from './src/authoring.js'
 import { generateCode } from './src/generator.js'
-import { getMpythonRuntime, launchMpython, writeProjectShortcut } from './mpython-system.js'
+import { getMpythonRuntime, launchMpython, writeProjectShortcut, resolveDesktopDirectory } from './mpython-system.js'
 import { resolveMpythonWebBuild } from './mpython-web.js'
 
 export const STUDIO_VERSION = 1
@@ -45,6 +45,7 @@ const DEFAULTS = {
   mpythonShortcut: process.env.MPYTHON_SHORTCUT || '',
   mpythonExe: process.env.MPYTHON_EXE || '',
   mpythonBuildDir: process.env.MPYTHON_BUILD_DIR || '',
+  desktopDir: process.env.MPYTHON_DESKTOP_DIR || '',
   elevate: true,
   preferUac: false,
 }
@@ -100,6 +101,7 @@ export class Studio {
       mpythonShortcut: String(config.mpythonShortcut ?? ''),
       mpythonExe: String(config.mpythonExe ?? ''),
       mpythonBuildDir: String(config.mpythonBuildDir ?? ''),
+      desktopDir: String(config.desktopDir ?? ''),
       elevate: config.elevate !== false,
       preferUac: config.preferUac === true,
     }
@@ -107,6 +109,7 @@ export class Studio {
     this.mpythonInfo = null
     this.mpythonWeb = null
     this._launchLock = false
+    this._lastPayload = null
   }
 
   /* ── state storage ───────────────────────────────────────────────── */
@@ -190,7 +193,6 @@ export class Studio {
   _scope(sessionId, create = false) {
     const key = normalizeSessionId(sessionId)
     if (key === UNBOUND_SESSION) return null
-    this._claimLegacy(key)
     let scope = this.state.sessions[key]
     if (!scope && create) {
       scope = { activeProjectId: null, updatedAt: nowIso() }
@@ -216,6 +218,7 @@ export class Studio {
     for (const project of Object.values(this.state.projects)) {
       if (project.sessionId === LEGACY_SESSION) project.sessionId = key
     }
+    this._lastPayload = null
     try { this._writeState() } catch { /* best effort; the next commit persists it */ }
   }
 
@@ -251,8 +254,14 @@ export class Studio {
     const entries = Object.values(this.state.projects).filter(project => project.sessionId === key)
     if (entries.length <= MAX_PROJECTS) return
     entries.sort((a, b) => String(b.updatedAt ?? '').localeCompare(String(a.updatedAt ?? '')))
-    for (const project of entries.slice(MAX_PROJECTS)) {
-      if (project.id === keepId) continue
+    // Keep the project that was just opened even if it is older than the
+    // newest MAX_PROJECTS entries; drop the next-oldest project instead.
+    const keep = entries.find(project => project.id === keepId)
+    const rest = entries.filter(project => project.id !== keepId)
+    const survivors = keep ? [keep, ...rest.slice(0, MAX_PROJECTS - 1)] : rest.slice(0, MAX_PROJECTS)
+    const survivorIds = new Set(survivors.map(project => project.id))
+    for (const project of entries) {
+      if (survivorIds.has(project.id)) continue
       delete this.state.projects[project.id]
       const scope = this.state.sessions[key]
       if (scope?.activeProjectId === project.id) scope.activeProjectId = null
@@ -335,12 +344,24 @@ export class Studio {
   }
 
   statePayload({ sinceRev, sessionId } = {}) {
-    if (sinceRev !== undefined && sinceRev !== null && Number(sinceRev) === this.state.rev) {
-      return { ok: true, rev: this.state.rev, unchanged: true }
-    }
     const key = normalizeSessionId(sessionId)
+    // `rev` is global, so an unchanged short-circuit is only safe when the
+    // last full response was for this same conversation scope.  Otherwise a
+    // client that switches conversations with a stale rev would receive no
+    // payload at all.
+    if (
+      sinceRev !== undefined && sinceRev !== null && Number(sinceRev) === this.state.rev
+      && (
+        (this._lastPayload && this._lastPayload.rev === this.state.rev && this._lastPayload.sessionId === key)
+        // Backwards compatibility for legacy callers that omit sessionId on a
+        // freshly reloaded Studio: the default scope cannot have been switched.
+        || (this._lastPayload === null && sessionId === undefined)
+      )
+    ) {
+      return { ok: true, rev: this.state.rev, sessionId: key === UNBOUND_SESSION ? null : key, unchanged: true }
+    }
     const project = this._activeProject(key)
-    return {
+    const payload = {
       ok: true,
       rev: this.state.rev,
       unchanged: false,
@@ -365,9 +386,12 @@ export class Studio {
       },
       limits: {
         maxEventsPerProject: MAX_EVENTS_PER_PROJECT,
+        maxProjects: MAX_PROJECTS,
         note: '创作记录和工程快照只保存在这台电脑上。',
       },
     }
+    this._lastPayload = { rev: payload.rev, sessionId: key }
+    return payload
   }
 
   /* ── paths & templates ───────────────────────────────────────────── */
@@ -472,15 +496,22 @@ export class Studio {
       if (args.template !== undefined) throw new Error('template 只能和 create:true 一起使用。')
       return this.resume({ sessionId })
     }
-    const filePath = this._resolveUserPath(args.path)
+    let filePath = this._resolveUserPath(args.path)
+    if (existsSync(filePath)) {
+      // Writing through a symlink/junction would replace the link itself, so
+      // operate on the real target and keep the user's link intact.
+      try { filePath = realpathSync(filePath) } catch { /* keep the resolved path */ }
+    }
     if (create && args.template !== undefined && !['blank', 'sync_time'].includes(args.template)) {
       throw new Error('template 只能是 "blank" 或 "sync_time"。')
     }
+    this._claimLegacy(sessionId)
     const note = cleanText(args.note, MAX_NOTE)
     const previousState = this._snapshotState()
+    let openedXml = ''
+    let createRollback = null
     try {
       let project = this._findProjectByPath(filePath, sessionId)
-      let openedXml
       let templateDescription = ''
       let event
       const now = nowIso()
@@ -488,15 +519,17 @@ export class Studio {
         const template = this._templateProgram(args.template)
         templateDescription = template.description
         openedXml = serializeProgram(template.program)
+        let overwriteBackup = null
         if (existsSync(filePath)) {
           if (!args.overwrite) {
             throw new Error(`目标文件已存在：${filePath}。如需覆盖请传 overwrite:true（旧文件会先备份）。`)
           }
-          this._backupFile(filePath, 'before-create')
+          overwriteBackup = this._backupFile(filePath, 'before-create')
         } else if (existsSync(dirname(filePath)) === false) {
           mkdirSync(dirname(filePath), { recursive: true })
         }
         atomicWrite(filePath, openedXml)
+        createRollback = { path: filePath, backupPath: overwriteBackup }
         if (!project) {
           project = {
             id: newId('prj'), sessionId, title: safeTitleFromPath(filePath), path: filePath, xml: openedXml,
@@ -550,6 +583,16 @@ export class Studio {
       return this._result(project, { eventSeq: event.seq, created: create, template: create ? (args.template ?? 'blank') : null, outline: outlineProgram(parseMxml(openedXml).program, project.refs) })
     } catch (error) {
       if (this.state !== previousState) this.state = previousState
+      if (createRollback) {
+        // The project file was written but the state commit (or a later step)
+        // failed.  Put the previous file back so disk and state agree again.
+        try {
+          if (existsSync(createRollback.path) && readFileSync(createRollback.path, 'utf8') === openedXml) {
+            if (createRollback.backupPath) copyFileSync(createRollback.backupPath, createRollback.path)
+            else unlinkSync(createRollback.path)
+          }
+        } catch { /* best effort */ }
+      }
       throw error
     }
   }
@@ -557,7 +600,9 @@ export class Studio {
   /* ── edit ────────────────────────────────────────────────────────── */
 
   edit(args = {}, options = {}) {
-    const project = this._requireActive(options.sessionId)
+    const sessionId = normalizeSessionId(options.sessionId)
+    this._claimLegacy(sessionId)
+    const project = this._requireActive(sessionId)
     const hasOps = args.ops !== undefined
     const hasXml = args.xml !== undefined
     if (hasOps && hasXml) throw new Error('ops 和 xml 只能提供一种。')
@@ -592,9 +637,9 @@ export class Studio {
     if (!recheck.ok) throw new Error(`编辑后的 XML 校验失败：${recheck.error.message}`)
 
     const previousState = this._snapshotState()
+    const beforeXml = project.xml
     try {
       const backupPath = this._writeArtifact(project.path, newXml)
-      const beforeXml = project.xml
       project.xml = newXml
       project.refs = refsState.refs
       project.nextRef = refsState.nextRef
@@ -616,6 +661,13 @@ export class Studio {
       return this._result(project, { changes, eventSeq: event.seq, refsReset, backupPath: backupPath ?? null })
     } catch (error) {
       if (this.state !== previousState) this.state = previousState
+      // Restore the file when the write succeeded but the state commit did
+      // not, so a reported failure never leaves the project silently changed.
+      try {
+        if (existsSync(project.path) && readFileSync(project.path, 'utf8') === newXml) {
+          atomicWrite(project.path, beforeXml)
+        }
+      } catch { /* best effort; the backup in backupDir remains available */ }
       throw error
     }
   }
@@ -633,27 +685,36 @@ export class Studio {
   }
 
   async finish(args = {}, options = {}) {
-    const project = this._requireActive(options.sessionId)
+    const sessionId = normalizeSessionId(options.sessionId)
+    this._claimLegacy(sessionId)
+    const project = this._requireActive(sessionId)
     const summary = cleanText(args.summary, MAX_SUMMARY)
     const note = cleanText(args.note, MAX_NOTE)
     const previousState = this._snapshotState()
     let event
+    let diskDiffers = false
     try {
       const parsed = parseMxml(project.xml)
       if (!parsed.ok) throw new Error(`工程 XML 无法解析：${parsed.error.message}`)
+      if (existsSync(project.path)) {
+        try { diskDiffers = readFileSync(project.path, 'utf8') !== project.xml } catch { diskDiffers = false }
+      }
       // Ensure the current snapshot exists on disk; do not overwrite a newer external edit.
       if (!existsSync(project.path)) atomicWrite(project.path, project.xml)
       project.status = 'done'
       project.finishedAt = nowIso()
       project.updatedAt = nowIso()
+      const detail = summary || `工程已保存：${project.path}`
       event = this._appendEvent(project, {
         kind: 'finish',
         title: note || '编写完成',
-        detail: summary || `工程已保存：${project.path}`,
+        detail: diskDiffers
+          ? `${detail}（注意：磁盘文件与创作台快照不同，可能是外部修改；创作台没有覆盖它。）`
+          : detail,
         changes: [],
         beforeXml: project.xml,
         afterXml: project.xml,
-        meta: { summary, openInMpythonRequested: args.open_in_mpython === true },
+        meta: { summary, openInMpythonRequested: args.open_in_mpython === true, diskDiffers },
       })
       this._setActive(project)
       this._commit(previousState)
@@ -665,11 +726,13 @@ export class Studio {
     if (args.open_in_mpython === true) {
       launch = await this.launchActive({ note: '用 mPython 打开成品' }, options)
     }
-    return this._result(project, { eventSeq: event.seq, summaryText: summary, launch })
+    return this._result(project, { eventSeq: event.seq, summaryText: summary, launch, diskDiffers })
   }
 
   async launchActive(args = {}, options = {}) {
-    const project = this._requireActive(options.sessionId)
+    const sessionId = normalizeSessionId(options.sessionId)
+    this._claimLegacy(sessionId)
+    const project = this._requireActive(sessionId)
     if (this._launchLock) throw new Error('上一次打开 mPython 的操作还在进行中。')
     const note = cleanText(args.note, MAX_NOTE)
     let runtime = this.mpythonInfo ?? await this.initSystem()
@@ -678,8 +741,6 @@ export class Studio {
     if (!existsSync(filePath)) {
       atomicWrite(filePath, project.xml)
     }
-    const diskDiffers = existsSync(filePath) && readFileSync(filePath, 'utf8') !== project.xml
-    const previousState = this._snapshotState()
     this._launchLock = true
     let result
     try {
@@ -692,6 +753,14 @@ export class Studio {
     if (result.ok) {
       result.note = `${result.note || '已启动 mPython。'} 如果 mPython 先打开旧程序并提示「是否覆盖源程序？」，请点「覆盖」，就会载入这份新工程。`
     }
+    // The launch awaits for the grace period or a UAC prompt.  Other edits and
+    // project switches may have happened meanwhile, so snapshot and append only
+    // after the await, and never force the user's active project back.
+    if (this.state.projects[project.id] !== project) {
+      return { ...result, eventSeq: null, filePath, projectPath: project.path, runtime, warning: '工程在打开 mPython 期间已从创作台移除，未记录这一步。' }
+    }
+    const diskDiffers = existsSync(filePath) && readFileSync(filePath, 'utf8') !== project.xml
+    const previousState = this._snapshotState()
     try {
       const event = this._appendEvent(project, {
         kind: 'launch',
@@ -708,7 +777,8 @@ export class Studio {
           diskDiffers, message: result.message ?? null,
         },
       })
-      this._setActive(project)
+      const activeNow = this._activeProject(sessionId)?.id ?? null
+      if (activeNow === null || activeNow === project.id) this._setActive(project)
       this._commit(previousState)
       return { ...result, eventSeq: event.seq, filePath, projectPath: project.path, runtime }
     } catch (error) {
@@ -726,16 +796,20 @@ export class Studio {
       return { ok: true, action: 'inspect', mpython: runtime }
     }
     if (action !== 'create') throw new Error('action 只能是 "inspect" 或 "create"。')
-    const project = this._requireActive(options.sessionId)
+    const sessionId = normalizeSessionId(options.sessionId)
+    this._claimLegacy(sessionId)
+    const project = this._requireActive(sessionId)
     const runtime = this.mpythonInfo?.exe && existsSync(this.mpythonInfo.exe) ? this.mpythonInfo : await this.refreshSystem()
     if (!runtime?.exe || !existsSync(runtime.exe)) throw new Error('找不到 mPython 可执行文件，无法创建快捷方式。')
-    const desktopDir = dirname(runtime.shortcutPath || this.config.mpythonShortcut || '')
+    const desktopDir = this.config.desktopDir
+      ? resolve(this.config.desktopDir)
+      : await resolveDesktopDirectory()
     let shortcutPath
     if (args.shortcut_path) {
       const value = String(args.shortcut_path).trim().replace(/^["']|["']$/g, '')
-      shortcutPath = isAbsolute(value) ? normalize(value) : resolve(desktopDir || this.config.projectDir, value)
+      shortcutPath = isAbsolute(value) ? normalize(value) : resolve(desktopDir, value)
     } else {
-      shortcutPath = join(desktopDir || this.config.projectDir, `${project.title}.lnk`)
+      shortcutPath = join(desktopDir, `${project.title}.lnk`)
     }
     if (extname(shortcutPath).toLowerCase() !== '.lnk') shortcutPath = `${shortcutPath}.lnk`
     if (runtime.shortcutPath && samePath(shortcutPath, runtime.shortcutPath)) {

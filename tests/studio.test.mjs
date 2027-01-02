@@ -257,7 +257,7 @@ test('legacy global studio state migrates to its original DSH session, not to ne
   }
 })
 
-test('legacy state without a Host session env is claimed by the first real conversation only', async () => {
+test('legacy state without a Host session env is claimed by the first mutating real conversation only', async () => {
   const root = await mkdtemp(join(tmpdir(), 'mpython-studio-'))
   const previous = process.env.DSH_SESSION_ID
   try {
@@ -279,6 +279,11 @@ test('legacy state without a Host session env is claimed by the first real conve
     assert.equal(studio.statePayload({ sessionId: null }).active, null)
     assert.equal(studio.state.sessions.__legacy__.activeProjectId, 'prj_claim')
 
+    // Read-only panel polling never claims the old history for a new chat.
+    assert.equal(studio.statePayload({ sessionId: 'session-first' }).active, null)
+    assert.equal(studio.state.sessions.__legacy__.activeProjectId, 'prj_claim')
+    const selected = studio.selectProject('prj_claim', { sessionId: 'session-first' })
+    assert.equal(selected.ok, true)
     const claimed = studio.statePayload({ sessionId: 'session-first' })
     assert.equal(claimed.active.title, 'claim-demo')
     assert.equal(claimed.sessionId, 'session-first')

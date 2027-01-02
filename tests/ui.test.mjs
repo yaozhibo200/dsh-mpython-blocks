@@ -41,3 +41,19 @@ test('every adapted mPython block is covered by a Blockly definition or a stock 
   assert.deepEqual([...custom].filter(type => !KNOWN_TYPES.has(type)), [])
   for (const type of stock) assert.ok(!custom.has(type), `stock block ${type} is not redefined`)
 })
+
+test('official mPython engine results are verified against the loaded snapshot before use', () => {
+  const frame = readFileSync(join(here, '..', 'src', 'OfficialMpythonFrame.jsx'), 'utf8')
+  const app = readFileSync(join(here, '..', 'src', 'app.jsx'), 'utf8')
+  // mPython's loadXMLCode swallows errors and leaves teachPyCode stale, so the
+  // frame must confirm the unique title marker reached state.xmlFileName first.
+  assert.match(frame, /xmlFileName === expectedTitle/)
+  assert.match(frame, /appliedRef\.current\.xml = previousXml/)
+  // Unmounting must also invalidate an in-flight apply loop.
+  assert.match(frame, /readyRef\.current = false/)
+  assert.match(frame, /appliedRef\.current\.request \+= 1/)
+  // Mutating actions force a fresh read even when a poll is in flight; empty
+  // content disables the copy action instead of silently doing nothing.
+  assert.match(app, /refreshState\(\{ force: true \}\)/)
+  assert.match(app, /disabled=\{!copyAvailable\}/)
+})

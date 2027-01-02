@@ -44,7 +44,14 @@ function pythonName(raw) {
 }
 
 function quotePython(value) {
-  let text = String(value ?? '').replace(/\\/g, '\\\\').replace(/\n/g, '\\\n')
+  // Escape newlines as \n / \r: a backslash followed by a real newline inside
+  // a Python string literal is a line continuation and would silently drop
+  // the newline (and a raw CR would break the literal).
+  let text = String(value ?? '')
+    .replace(/\\/g, '\\\\')
+    .replace(/\r/g, '\\r')
+    .replace(/\n/g, '\\n')
+    .replace(/\t/g, '\\t')
   let quote = "'"
   if (text.includes("'")) {
     if (!text.includes('"')) quote = '"'
@@ -221,6 +228,7 @@ const STATEMENT_HANDLERS = {
     let counter = 'count'
     let suffix = 2
     while (this.usedNames.has(counter)) { counter = `count${suffix}`; suffix += 1 }
+    this.usedNames.add(counter)
     return `${'    '.repeat(depth)}for ${counter} in range(${times}):\n${this.bodyOrPass(block, 'DO', depth)}`
   },
   mpython_sleep_ms(block, depth) {

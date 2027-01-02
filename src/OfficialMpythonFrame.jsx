@@ -16,7 +16,8 @@ import { DFROBOT_EXTENSION_JS } from './dfrobot-extension.js'
  * between the 积木 / MicroPython / MXML tabs only toggles its visibility.
  */
 
-const READY_TIMEOUT_MS = 30000
+const READY_TIMEOUT_MS = 12000
+const LOAD_TIMEOUT_MS = 4000
 const APPLY_POLL_MS = 60
 const APPLY_MAX_POLLS = 55
 const READY_POLL_MS = 120
@@ -109,6 +110,7 @@ export function OfficialMpythonFrame({ entryUrl, snapshotXml, title, visible, on
 
     const { win, store } = found
     const request = ++appliedRef.current.request
+    const previousXml = appliedRef.current.xml
     appliedRef.current.xml = xml
     prepareEmbed(win)
 
@@ -127,10 +129,33 @@ export function OfficialMpythonFrame({ entryUrl, snapshotXml, title, visible, on
       } catch { /* built-in projects keep working even if the hook is missing */ }
     }
 
+    // mPython's loadXMLCode mutation swallows its own load errors and leaves
+    // teachPyCode untouched, so "code stopped changing" alone can be the OLD
+    // snapshot's code.  A unique title is only committed after a successful
+    // load; wait for that marker before trusting teachPyCode / block counts.
+    const expectedTitle = `${fileTitle || 'mPython 快照'} · #${request}`
     try {
-      store.commit('loadXMLCode', { title: fileTitle || 'mPython 快照', xmlCode: xml, notClear: false })
+      store.commit('loadXMLCode', { title: expectedTitle, xmlCode: xml, notClear: false })
     } catch (error) {
-      if (appliedRef.current.request === request) fail(`mPython 原版引擎拒绝载入这个快照：${messageOf(error)}`)
+      if (appliedRef.current.request === request) {
+        appliedRef.current.xml = previousXml
+        fail(`mPython 原版引擎拒绝载入这个快照：${messageOf(error)}`)
+      }
+      return
+    }
+    let loaded = false
+    for (let i = 0; i < Math.ceil(LOAD_TIMEOUT_MS / APPLY_POLL_MS); i += 1) {
+      await sleep(APPLY_POLL_MS)
+      if (appliedRef.current.request !== request || !readyRef.current) return
+      try {
+        if (store.state.xmlFileName === expectedTitle) { loaded = true; break }
+      } catch { break }
+    }
+    if (!loaded) {
+      if (appliedRef.current.request === request) {
+        appliedRef.current.xml = previousXml
+        fail('mPython 原版引擎没有接受这个快照（可能含不支持的积木或 XML 结构）。已回退到内置常用积木视图与参考预览。')
+      }
       return
     }
 
@@ -210,15 +235,35 @@ export function OfficialMpythonFrame({ entryUrl, snapshotXml, title, visible, on
       timer = window.setInterval(tryReady, READY_POLL_MS)
       tryReady()
     }
+    const onError = () => {
+      if (cancelled) return
+      if (timer) window.clearInterval(timer)
+      timer = 0
+      setPhase('error')
+      fail('mPython 原版引擎 iframe 无法加载。')
+    }
     iframe.addEventListener('load', onLoad)
+    iframe.addEventListener('error', onError)
+    // Fail fast on an unavailable/forbidden entry instead of waiting for the
+    // full readiness timeout.  The iframe itself still loads normally on 200.
+    if (typeof fetch === 'function') {
+      fetch(entryUrl, { method: 'HEAD', credentials: 'same-origin' }).then(response => {
+        if (cancelled || response.ok) return
+        setPhase('error')
+        fail(`mPython 原版引擎入口不可用（HTTP ${response.status}）。`)
+      }).catch(() => { /* let the iframe's own load/error path decide */ })
+    }
     // A cached iframe can finish before this effect attaches; poll once now.
     tryReady()
     if (!timer && !readyRef.current) timer = window.setInterval(tryReady, READY_POLL_MS)
 
     return () => {
       cancelled = true
+      readyRef.current = false
+      appliedRef.current.request += 1
       if (timer) window.clearInterval(timer)
       iframe.removeEventListener('load', onLoad)
+      iframe.removeEventListener('error', onError)
     }
   }, [entryUrl, applyCurrent, fail])
 

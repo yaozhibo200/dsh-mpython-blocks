@@ -219,6 +219,8 @@
   cursor: pointer;
 }
 .mx-copy-btn:hover { background: color-mix(in srgb, var(--dsw-alias-label-primary) 6%, transparent); color: var(--dsw-alias-label-primary); }
+.mx-copy-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.mx-copy-btn:disabled:hover { background: transparent; color: var(--dsw-alias-label-secondary); }
 
 .mx-page button:focus-visible,
 .mx-page [tabindex]:focus-visible {

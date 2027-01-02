@@ -10,12 +10,13 @@
 
 ## 安装（DeepSeek Harness）
 
-- **插件市场**：在 DSH 的插件市场（dshmarket / Discover）搜索 `mpython-blocks`（收录 PR 合并后可见）。
-- **从 GitHub Release 安装**（推荐，预构建 tarball）：在 DSH Desktop 的「插件 → 添加插件」里填入
-  `https://github.com/yaozhibo200/dsh-mpython-blocks/releases/download/v3.5.0/dsh-mpython-blocks-3.5.0.tgz`；
-  或命令行：`dsh plugin --profile <profile> add https://github.com/yaozhibo200/dsh-mpython-blocks/releases/download/v3.5.0/dsh-mpython-blocks-3.5.0.tgz`。
+- **npm 安装**（推荐）：`dsh plugin --profile <profile> add dsh-mpython-blocks`（npm 包 `<https://www.npmjs.com/package/dsh-mpython-blocks>`）。
+- **从 GitHub Release 安装**（预构建 tarball）：在 DSH Desktop 的「插件 → 添加插件」里填入
+  `https://github.com/yaozhibo200/dsh-mpython-blocks/releases/download/v3.6.0/dsh-mpython-blocks-3.6.0.tgz`；
+  或命令行：`dsh plugin --profile <profile> add https://github.com/yaozhibo200/dsh-mpython-blocks/releases/download/v3.6.0/dsh-mpython-blocks-3.6.0.tgz`。
 - **从 GitHub 源码安装**：`dsh plugin --profile <profile> add github:yaozhibo200/dsh-mpython-blocks`（需要能访问 GitHub；会安装 `blockly` 依赖）。
-- 本包名称为 `dsh-mpython-blocks`，`package.json` 已声明 `dsh.bundle` 与 `cordis.patch.yml`；`engines.dsh` 为 `^0.4.0-rc.1`。
+- **插件市场**：在 DSH 的插件市场（dshmarket / Discover）搜索 `mpython-blocks`（收录 PR 合并后可见）。
+- 本包名称为 `dsh-mpython-blocks`，`package.json` 已声明 `dsh.bundle` 与 `cordis.patch.yml`；`engines.dsh` 为 `^0.4.0-rc.2`（适配 DSH 0.4.0-rc.2）。
 - 仓库：<https://github.com/yaozhibo200/dsh-mpython-blocks>（MIT 许可；问题/建议走 Issues）。
 
 ### 配置（可选）
@@ -28,12 +29,14 @@
 | `projectDir` | `MPYTHON_PROJECT_DIR` | `~/mpython-projects` |
 | `studioFile` | `MPYTHON_STUDIO_FILE` | `~/mpython-studio/studio.json` |
 | `backupDir` | `MPYTHON_BACKUP_DIR` | `~/mpython-studio/backups` |
-| `mpythonShortcut` | `MPYTHON_SHORTCUT` | 空（自动读取 `.lnk` 目标） |
-| `mpythonExe` | `MPYTHON_EXE` | 空（需指向 `mPython.exe`） |
+| `mpythonShortcut` | `MPYTHON_SHORTCUT` | 空（自动查找桌面/开始菜单的 `mPython.lnk`） |
+| `mpythonExe` | `MPYTHON_EXE` | 空（自动查找常见安装位置） |
 | `mpythonBuildDir` | `MPYTHON_BUILD_DIR` | 空（使用内置 mPython 0.8.8 引擎） |
+| `desktopDir` | `MPYTHON_DESKTOP_DIR` | 空（使用系统桌面目录，兼容 OneDrive 重定向） |
 | `elevate` / `preferUac` | — | `true` / `false` |
 
-没有安装 mPython 桌面版时，**读写 `.mxml`、原版积木/代码预览仍可使用**；只有「在 mPython 中打开」需要配置 `mpythonShortcut` 或 `mpythonExe`。
+`mpythonShortcut` 与 `mpythonExe` **都留空**时，插件会自动查找桌面/开始菜单里的 `mPython.lnk`，再查找常见安装位置（`Program Files`、`LocalAppData\Programs` 等）；任何一项显式配置后，就只按配置解析，找不到会明确报错，不会偷偷换用别的安装。
+没有安装 mPython 桌面版时，**读写 `.mxml`、原版积木/代码预览仍可使用**；只有「在 mPython 中打开」和创建工程快捷方式需要找到 mPython 可执行文件。
 `mpythonBuildDir` 留空时使用包内自带的 `assets/mpython-web`，也能通过它覆盖为本机 mPython 的 build 目录。
 
 ## 它包含什么
@@ -185,13 +188,31 @@ config:
 - mPython 原版引擎：`GET`/`HEAD /mpython-blocks/mpython-app/<path>`，`auth: 'required'` + owner 校验；默认读取随包的 `assets/mpython-web/`（可用 `mpythonBuildDir` 覆盖）。拒绝目录穿越，只返回构建目录内普通文件；入口 HTML 注入 `mx-embed-boot` 并带 `X-Frame-Options: SAMEORIGIN`。
 - Blockly 媒体：`GET`/`HEAD /mpython-blocks/blockly-media/<文件名>`，同样 `auth: 'required'` + owner 校验；只按扁平文件名读取随包的 `assets/blockly-media/` 资源（拒绝目录分隔符、点文件和穿越），带 `nosniff`。
 - 文件写入：只接受 `.mxml` / `.xml`；写入前重新解析校验；写前备份；临时文件 + 原子替换。
-- 过程与快照保存在 `studioFile` 指定的本机文件，按对话的 DSH `sessionId` 隔离；旧 `studio.json` 每次写入前留 `.bak`；损坏/不支持的旧状态会被备份为 `.corrupt-*` / `.unsupported-*`，不会静默丢弃。升级前的全局旧状态会迁移到旧记录所属的对话（Host 环境没有当前 session id 时由第一个真实对话认领），不会带到之后新建的对话。
+- 过程与快照保存在 `studioFile` 指定的本机文件，按对话的 DSH `sessionId` 隔离；旧 `studio.json` 每次写入前留 `.bak`；损坏/不支持的旧状态会被备份为 `.corrupt-*` / `.unsupported-*`，不会静默丢弃。升级前的全局旧状态会迁移到旧记录所属的对话（Host 环境没有当前 session id 时由第一个真实**写入**会话认领），不会带到之后新建的对话。
+- 旧状态的 `__legacy__` 桶只由真实会话的**写入操作**（open/edit/finish/launch/shortcut/select）认领；面板只读轮询与空白新会话不会抢走旧记录。Agent Teams/子代理的写入归到根会话的创作台，普通 fork/rewind 仍是独立会话。
 - 工具只有本机 DSH Agent 能调用；不会上传工程内容。演示中的 Wi-Fi 字段是官方示例自带的占位值，不是真实凭据。
 - 不替用户确认 UAC；不自动修改桌面上的原始示例（除非 Agent 明确用 `mpython_open` 打开它并编辑）。
 
-## 验证情况（mPython 0.8.8-alpha.2 / DSH 0.3.0-rc.5）
+### 2027-01-02 维护版 3.6.0（DSH 0.4.0-rc.2 适配 + BUG 修复）
 
-- **39 / 39** 项 Node 测试通过（发布仓库不含 DFRobot 独立扩展库生成物，与扩展包同步/安装器相关的 9 项测试随扩展库一并移除；插件本体与 DFRobot 块定义相关测试保留），覆盖：mxml 解析/序列化往返（含 228 个官方示例）、引用稳定、字段/表达式/if 分支/变量/复制/移动/删除操作、生成器、Studio 持久化/备份/拒绝非法编辑、Host 路由与 owner 校验、内置原版引擎发现与媒体路由、引擎静态路由（owner/非 owner、方法、穿越拒绝、404、启动脚本注入）、Blockly 媒体路由、全部已适配积木都有 Blockly 定义、4 个工具注册与工具调用流程、启动环境处理与早退检测、主按钮文字颜色回归、按 DSH 对话隔离（工具/API/新对话为空/旧对话保留）、旧全局状态的迁移与认领、项目列表与切换（仅本对话可见、切换不新增步骤、选中项持久化、跨对话拒绝）、**DFRobot 独立扩展（74 个设备 / 211 个块）：每设备一个扩展、无 ADDR 字段、I2C/UART/多引脚接口下拉与回退/钳制、表达式生成器返回 `[code, ORDER_ATOMIC]`、Block Factory 定义、全积木参考生成、每设备 ZIP 与合集、隔离用户目录下安装/重复安装/只卸载指定设备**。
+- **DSH 适配**：`engines.dsh` 从 `^0.4.0-rc.1` 提升到 `^0.4.0-rc.2`（当前 `latest` 通道；本机实跑 0.4.0-rc.2）。对照 0.4.0-rc.2 的安装源码与升级指南核对 Host/Client 接口；`inject` 增加 `sessions` 用于解析子代理会话链；`exports` 补 `./package.json`。0.4.0 的破坏性变更（timer 服务、`agentLoop.create()`、workspace 环境、forge 子服务等）本插件均未使用。
+- **子代理 / Agent Teams 会话归属**：工具沿 `session.header.parentSession`（`origin` 为 `subagent` / `side`）归到根会话，面板同样上溯到根会话；teammate 的 mpython 操作与主代理共用同一个创作台（普通 fork/rewind 保持独立）。
+- **mPython 原版引擎校验**：`loadXMLCode` 会吞掉加载异常并保留旧 `teachPyCode`；现在用一次性标题标记确认 `xmlFileName` 真的切换成功后才读取积木数/代码，失败则回退并报错；入口预检（HEAD）、iframe error 监听、ready 超时 30s→12s、卸载时取消进行中的加载/轮询。
+- **编辑事务性**：状态文件写入失败时把已写的 `.mxml` 回滚（`edit` 恢复旧内容、`open create` 恢复覆盖前备份或删除新文件），不再出现“报错但磁盘已改”。
+- **快捷方式位置**：默认与相对 `shortcut_path` 改为系统真实桌面（`[Environment]::GetFolderPath('Desktop')`，兼容 OneDrive 重定向），不再落到进程当前目录；新增可选 `desktopDir` 配置。
+- **mPython 自动发现**：`mpythonShortcut` 与 `mpythonExe` 都留空时自动查找桌面/开始菜单的 `mPython.lnk` 和常见安装位置（`Program Files`、`LocalAppData\Programs`、`LocalAppData\mPython`）。
+- **完成时磁盘差异**：`finish` 比较磁盘与快照；外部修改过就返回 `diskDiffers` 并在工具文本/事件里明说，不再宣称“已保存”而实际保留外部版本。
+- **并发保护**：`launchActive` 在 2 秒启动宽限 / UAC 等待期间不覆盖并发的 `edit`、不把用户切走的工程强行切回、`rev` 不再回退；面板操作后强制补读，不再被 1 秒轮询窗口吞掉刷新。
+- **跨会话 `sinceRev`**：只有同一会话作用域才返回 `unchanged`，换会话不会再拿到空 payload。
+- **旧状态认领**：只有真实会话的写入操作才认领升级前的 `__legacy__` 记录；面板只读轮询/空白新会话不会抢走旧历史。
+- **生成器 / XML 健壮性**：参考生成器把换行、回车、制表符正确转义为 `\n`/`\r`/`\t`（之前多行文本会被吞）、嵌套重复循环计数器不再同名；写入拒绝 XML 非法控制字符/孤立代理项，序列化时兜底替换为 `U+FFFD`；编辑符号链接时改写链接指向的真实文件，不再把链接替换成普通文件。
+- **小修**：`mpython_shortcut` 省略 `action` 时按说明默认 `inspect`（去掉 schema 的 required）；“复制代码/XML”无内容时禁用并提示；`_pruneProjects` 保留刚打开的工程；步数/项目数裁剪写入“已知限制”。
+
+## 验证情况（mPython 0.8.8-alpha.2 / DSH 0.4.0-rc.2）
+
+- **50 / 50** 项 Node 测试通过（新增 `tests/regression.test.mjs` 的 10 项：Agent Teams 子代理归属、跨会话 `sinceRev`、`shortcut` 默认 action、`finish` 磁盘差异、多行文本生成、XML 控制字符、状态提交失败回滚、桌面快捷方式、自动发现、启动期间并发编辑），覆盖：mxml 解析/序列化往返（含 228 个官方示例）、引用稳定、字段/表达式/if 分支/变量/复制/移动/删除操作、生成器、Studio 持久化/备份/拒绝非法编辑、Host 路由与 owner 校验、内置原版引擎发现与媒体路由、引擎静态路由（owner/非 owner、方法、穿越拒绝、404、启动脚本注入）、Blockly 媒体路由、全部已适配积木都有 Blockly 定义、4 个工具注册与工具调用流程、启动环境处理与早退检测、主按钮文字颜色回归、按 DSH 对话隔离（工具/API/新对话为空/旧对话保留）、旧全局状态的迁移与认领、项目列表与切换（仅本对话可见、切换不新增步骤、选中项持久化、跨对话拒绝）。
+- **DSH 0.4.0-rc.2 实机**：`Runtime.getVersion` 返回 0.4.0-rc.2；当前 profile 中 4 个 mpython 工具已注册、`main` 槽与 `sidebar.panellist` 槽中的 `mpython-blocks` 均为 active；隔离 profile 安装、`--dump-config`、模块 import 与面板静态资源均验证通过。本次未重新启动真实 mPython 桌面版做 3.6.0 GUI 验收（沿用历史记录；3.6.0 的引擎校验改动见上）。
+- 以下为 3.0.0–3.5.0 在 DSH 0.3.0-rc.5 / mPython 0.8.8 上的历史验收记录：
 - 演示工程生成的 MicroPython 经 Python 3.8 `py_compile` 通过。
 - 真实 mPython GUI 验收：通过面板按钮启动 mPython（先清掉 `ELECTRON_RUN_AS_NODE`），在它弹出「是否覆盖源程序？」后点「覆盖」，mPython 载入 21 个积木的改写工程；从其 Vue store 读到文件名 `从网络同步时间-阿里云校时.mxml`、`ntp.aliyun.com`、`时间已同步`，并取得它实际生成的 680 字符代码与预览逐字相同。
 - DSH UI Automation 验收：创作台出现并实时更新 6 步；点旧步骤（第 1 步）右侧切回 `time.windows.com` 且无「时间已同步」的历史快照；MicroPython / MXML 标签切换；帮助弹窗打开/关闭；「在 mPython 中打开」按钮产生第 6 步。
@@ -265,7 +286,7 @@ config:
 
 ### 2026-12-27 按钮显示修复
 
-浅色主题下，右上角「在 mPython 中打开」和帮助弹窗的「知道了，去看本鱼写」主按钮曾显示成纯黑矩形：通用 `.mx-page button { color: inherit; }` 的优先级高于 `.mx-btn-primary`，把白字覆盖成了深色。现已改为零优先级的 `.mx-page :where(button)` reset，并增加 `tests/ui.test.mjs` 回归测试（当前共 46 项全部通过）。修复后已用系统截图确认按钮文字和外跳图标清晰可见。
+浅色主题下，右上角「在 mPython 中打开」和帮助弹窗的「知道了，去看本鱼写」主按钮曾显示成纯黑矩形：通用 `.mx-page button { color: inherit; }` 的优先级高于 `.mx-btn-primary`，把白字覆盖成了深色。现已改为零优先级的 `.mx-page :where(button)` reset，并增加 `tests/ui.test.mjs` 回归测试（当前共 50 项全部通过）。修复后已用系统截图确认按钮文字和外跳图标清晰可见。
 
 ## 已知限制与未验证
 
@@ -278,6 +299,10 @@ config:
 - mPython 启动后可能载入之前的程序，需在它自己的「是否覆盖源程序？」里点「覆盖」；这是 mPython 自身状态恢复，不是本插件的编辑失败。
 - CUA 窗口截图在本会话不可用（`WINDOW_CHANGED`）；已用无障碍树与系统截图核对，但未做深色主题、英文 locale 与全部积木类型的逐像素对比；mPython 侧栏/工具栏与本创作台的面板壳不追求一致。
 - mPython 原版 Web 引擎不是专门为嵌入设计的：本插件隐藏了它的大部分界面并强制只读；若后续升级 mPython 后其 DOM/启动逻辑变化，可能需要重新适配 UA 注入与隐藏选择器。隐藏区域里的远程图片（例如推荐位）可能仍由引擎自行请求；面板只负责本地积木与代码。UAC/管理员启动、真实烧录、串口通信不在本插件的验收范围内。
+- **历史裁剪**：每个对话最多保留 **8 个工程**，每个工程最多保留 **80 步**（`studio.js` 的 `MAX_PROJECTS` / `MAX_EVENTS_PER_PROJECT`）。超出时最旧的项目/最早的步骤会被**静默删除**；`statePayload.limits` 给出上限值。每步事件保存 `beforeXml`/`afterXml` 两份完整快照，接近 2 MiB 的大工程写很多步会让 `studio.json` 明显变大、每次提交更慢；重要工程请自行留存副本。
+- **XML 注释与非积木内容**：`mPythonType` 之外的顶层注释不保留；根元素里两个积木之间的注释会保留但被移到文件末尾；`<statement>`/`<next>` 里的非 `<block>` 内容（包括注释）不保留；块内 `<comment>` 会被移动到字段之后。官方 228 个示例不含这类注释，所以结构往返测试通过；手工带注释的 `.mxml` 经本插件编辑后注释可能丢失或移位，请以 mPython 桌面版或 Git 里的原文件为准。
+- **子代理/团队会话**：Agent Teams 或子代理调用 mpython 工具时，记录归到所在对话（根会话）的创作台；普通 fork/rewind 会话各自独立。被归档的父会话若已不在运行时列表里，子会话会退回自己的作用域（面板与工具规则一致）。
+- **界面语言与主题**：面板正文固定简体中文（英文仅用于侧栏入口名与插件详情元数据）；3.6.0 未重新做深色主题、英文 locale 与全部 228 示例的逐像素对比。
 
 ## 开发
 

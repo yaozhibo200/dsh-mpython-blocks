@@ -11,6 +11,7 @@
 import { spawn, execFile } from 'node:child_process'
 import { existsSync } from 'node:fs'
 import { basename, dirname, join } from 'node:path'
+import { homedir } from 'node:os'
 
 const PS = join(process.env.SystemRoot || 'C:\\Windows', 'System32', 'WindowsPowerShell', 'v1.0', 'powershell.exe')
 export const ELEVATION_TIMEOUT_MS = 120_000
@@ -75,21 +76,128 @@ export async function resolveShortcutTarget(shortcutPath) {
   return target || null
 }
 
-/** Resolve the configured shortcut first, then fall back to the explicit exe. */
+/** Candidate Desktop directories (OneDrive-redirected desktops included). */
+export function desktopDirectoryCandidates(env = process.env, home = homedir()) {
+  const list = []
+  const add = value => { if (value && !list.includes(value)) list.push(value) }
+  for (const key of ['OneDrive', 'OneDriveConsumer', 'OneDriveCommercial']) {
+    if (env[key]) {
+      add(join(env[key], 'Desktop'))
+      add(join(env[key], '桌面'))
+    }
+  }
+  add(join(home, 'Desktop'))
+  add(join(home, '桌面'))
+  add(join(home, 'OneDrive', 'Desktop'))
+  add(join(home, 'OneDrive', '桌面'))
+  if (env.PUBLIC) add(join(env.PUBLIC, 'Desktop'))
+  return list
+}
+
+/**
+ * The real Desktop directory.  Windows can redirect it (OneDrive, another
+ * drive), so ask the shell first and only fall back to path guesses.
+ */
+export async function resolveDesktopDirectory() {
+  if (process.platform === 'win32') {
+    const result = await runPowerShell("[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; [Console]::Out.Write([Environment]::GetFolderPath('Desktop'))")
+    const dir = result.ok ? (result.stdout || '').trim() : ''
+    if (dir && existsSync(dir)) return dir
+  }
+  for (const candidate of desktopDirectoryCandidates()) {
+    if (existsSync(candidate)) return candidate
+  }
+  return join(homedir(), 'Desktop')
+}
+
+/** Candidate mPython.lnk paths when no explicit shortcut/exe is configured. */
+export function shortcutCandidatePaths(env = process.env) {
+  const list = []
+  const add = value => { if (value && !list.includes(value)) list.push(value) }
+  for (const dir of desktopDirectoryCandidates(env)) add(join(dir, 'mPython.lnk'))
+  if (env.APPDATA) {
+    add(join(env.APPDATA, 'Microsoft', 'Windows', 'Start Menu', 'Programs', 'mPython', 'mPython.lnk'))
+    add(join(env.APPDATA, 'Microsoft', 'Windows', 'Start Menu', 'Programs', 'mPython.lnk'))
+  }
+  if (env.ProgramData) {
+    add(join(env.ProgramData, 'Microsoft', 'Windows', 'Start Menu', 'Programs', 'mPython', 'mPython.lnk'))
+    add(join(env.ProgramData, 'Microsoft', 'Windows', 'Start Menu', 'Programs', 'mPython.lnk'))
+  }
+  return list
+}
+
+/** Common mPython.exe install locations when no explicit shortcut/exe is configured. */
+export function exeCandidatePaths(env = process.env) {
+  const list = []
+  const add = value => { if (value && !list.includes(value)) list.push(value) }
+  for (const root of [env.ProgramFiles, env['ProgramFiles(x86)'], env.ProgramW6432]) {
+    if (root) add(join(root, 'mPython', 'mPython.exe'))
+  }
+  if (env.LOCALAPPDATA) {
+    add(join(env.LOCALAPPDATA, 'Programs', 'mPython', 'mPython.exe'))
+    add(join(env.LOCALAPPDATA, 'mPython', 'mPython.exe'))
+  }
+  return list
+}
+
+/**
+ * Find an installed mPython when both mpythonShortcut and mpythonExe are empty.
+ * Shortcuts win over guessed executable paths because they also give us the
+ * user's actual install location.
+ */
+export async function discoverMpythonRuntime(options = {}) {
+  let shortcutCandidates = options.shortcutCandidates
+  if (!shortcutCandidates) {
+    const desktop = await resolveDesktopDirectory()
+    shortcutCandidates = [join(desktop, 'mPython.lnk'), ...shortcutCandidatePaths()]
+  }
+  for (const shortcutPath of shortcutCandidates) {
+    if (!shortcutPath || !existsSync(shortcutPath)) continue
+    const target = await resolveShortcutTarget(shortcutPath)
+    if (target && existsSync(target)) return { shortcutPath, shortcutTarget: target, exe: target }
+  }
+  const exeCandidates = options.exeCandidates ?? exeCandidatePaths()
+  for (const exe of exeCandidates) {
+    if (exe && existsSync(exe)) return { shortcutPath: '', shortcutTarget: null, exe }
+  }
+  return null
+}
+
+/**
+ * Resolve the configured shortcut first, then the explicit exe.  Only when
+ * neither is configured do we look for a standard mPython install, so an
+ * explicit-but-missing path still reports "none" instead of silently using
+ * another installation.
+ */
 export async function getMpythonRuntime(config = {}) {
-  const shortcutPath = config.mpythonShortcut ? String(config.mpythonShortcut) : ''
+  const configuredShortcut = config.mpythonShortcut ? String(config.mpythonShortcut) : ''
   const configuredExe = config.mpythonExe ? String(config.mpythonExe) : ''
+  let shortcutPath = configuredShortcut
   let shortcutTarget = null
   if (shortcutPath && existsSync(shortcutPath)) shortcutTarget = await resolveShortcutTarget(shortcutPath)
-  const exe = shortcutTarget && existsSync(shortcutTarget) ? shortcutTarget : configuredExe
+  let exe = shortcutTarget && existsSync(shortcutTarget) ? shortcutTarget : configuredExe
   const exeExists = Boolean(exe && existsSync(exe))
+  let via = !exeExists ? 'none' : (shortcutTarget && shortcutTarget === exe ? 'shortcut' : 'config')
+  if (!configuredShortcut && !configuredExe) {
+    const found = await discoverMpythonRuntime()
+    if (found) {
+      shortcutPath = found.shortcutPath
+      shortcutTarget = found.shortcutTarget
+      exe = found.exe
+      via = 'auto'
+    } else {
+      shortcutPath = ''
+      shortcutTarget = null
+      exe = ''
+    }
+  }
   return {
     shortcutPath,
     shortcutExists: Boolean(shortcutPath && existsSync(shortcutPath)),
     shortcutTarget,
     exe,
-    exeExists,
-    via: !exeExists ? 'none' : (shortcutTarget && shortcutTarget === exe ? 'shortcut' : 'config'),
+    exeExists: Boolean(exe && existsSync(exe)),
+    via,
   }
 }
 
