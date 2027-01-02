@@ -10,7 +10,8 @@
 
 ## 安装（DeepSeek Harness）
 
-- **npm 安装**（推荐）：`dsh plugin --profile <profile> add dsh-mpython-blocks`（npm 包 `<https://www.npmjs.com/package/dsh-mpython-blocks>`）。
+- **npm 安装**（推荐）：`dsh plugin --profile <profile> add dsh-mpython-blocks@3.6.0`（npm 包 `<https://www.npmjs.com/package/dsh-mpython-blocks>`）。
+  > 刚发布时 pnpm 11 的 `minimumReleaseAge` 保护期可能让**裸包名** `dsh-mpython-blocks` 仍解析到 3.5.0；显式写 `@3.6.0`（或加 `--config.minimum-release-age=0`）即可立即装到 3.6.0。保护期过后裸包名会自动拿到 3.6.0。
 - **从 GitHub Release 安装**（预构建 tarball）：在 DSH Desktop 的「插件 → 添加插件」里填入
   `https://github.com/yaozhibo200/dsh-mpython-blocks/releases/download/v3.6.0/dsh-mpython-blocks-3.6.0.tgz`；
   或命令行：`dsh plugin --profile <profile> add https://github.com/yaozhibo200/dsh-mpython-blocks/releases/download/v3.6.0/dsh-mpython-blocks-3.6.0.tgz`。
@@ -212,6 +213,7 @@ config:
 
 - **50 / 50** 项 Node 测试通过（新增 `tests/regression.test.mjs` 的 10 项：Agent Teams 子代理归属、跨会话 `sinceRev`、`shortcut` 默认 action、`finish` 磁盘差异、多行文本生成、XML 控制字符、状态提交失败回滚、桌面快捷方式、自动发现、启动期间并发编辑），覆盖：mxml 解析/序列化往返（含 228 个官方示例）、引用稳定、字段/表达式/if 分支/变量/复制/移动/删除操作、生成器、Studio 持久化/备份/拒绝非法编辑、Host 路由与 owner 校验、内置原版引擎发现与媒体路由、引擎静态路由（owner/非 owner、方法、穿越拒绝、404、启动脚本注入）、Blockly 媒体路由、全部已适配积木都有 Blockly 定义、4 个工具注册与工具调用流程、启动环境处理与早退检测、主按钮文字颜色回归、按 DSH 对话隔离（工具/API/新对话为空/旧对话保留）、旧全局状态的迁移与认领、项目列表与切换（仅本对话可见、切换不新增步骤、选中项持久化、跨对话拒绝）。
 - **DSH 0.4.0-rc.2 实机**：`Runtime.getVersion` 返回 0.4.0-rc.2；当前 profile 中 4 个 mpython 工具已注册、`main` 槽与 `sidebar.panellist` 槽中的 `mpython-blocks` 均为 active；隔离 profile 安装、`--dump-config`、模块 import 与面板静态资源均验证通过。本次未重新启动真实 mPython 桌面版做 3.6.0 GUI 验收（沿用历史记录；3.6.0 的引擎校验改动见上）。
+- **npm 3.6.0**：`https://registry.npmjs.org/dsh-mpython-blocks` 的 `latest` 为 3.6.0；全新隔离 profile `mpython-npm-360c` 用 `dsh plugin --profile <profile> add dsh-mpython-blocks@3.6.0` 安装成功（17.3 秒，无 `extensions/`、`docs/`，含 `client.js`），`--dump-config` 出现 `mpython-blocks` 行。裸包名在 pnpm 11 保护期内可能装到 3.5.0（见安装说明）。
 - 以下为 3.0.0–3.5.0 在 DSH 0.3.0-rc.5 / mPython 0.8.8 上的历史验收记录：
 - 演示工程生成的 MicroPython 经 Python 3.8 `py_compile` 通过。
 - 真实 mPython GUI 验收：通过面板按钮启动 mPython（先清掉 `ELECTRON_RUN_AS_NODE`），在它弹出「是否覆盖源程序？」后点「覆盖」，mPython 载入 21 个积木的改写工程；从其 Vue store 读到文件名 `从网络同步时间-阿里云校时.mxml`、`ntp.aliyun.com`、`时间已同步`，并取得它实际生成的 680 字符代码与预览逐字相同。
